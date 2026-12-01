@@ -62,9 +62,13 @@ export function schemaFromCatalog(catalog) {
     if (id) types.add(id);
   }
   return {
-    kinds: asList(catalog?.kinds).map((item) => item?.id).filter(Boolean),
+    kinds: asList(catalog?.kinds)
+      .map((item) => item?.id)
+      .filter(Boolean),
     types: types.size > 0 ? RESOURCE_TYPE_IDS.filter((id) => types.has(id)) : RESOURCE_TYPE_IDS,
-    tags: asList(catalog?.tags).map((item) => item?.id).filter(Boolean),
+    tags: asList(catalog?.tags)
+      .map((item) => item?.id)
+      .filter(Boolean),
     statuses: STATUS_IDS,
   };
 }
@@ -242,7 +246,8 @@ export function resourceYearText(resource) {
   const years = resourceYears(resource);
   if (years.length > 0) return years.map((year) => `${year} 年`).join('、');
   const academicYears = resourceAcademicYears(resource);
-  if (academicYears.length > 0) return academicYears.map((value) => formatAcademicYear(value)).join('、');
+  if (academicYears.length > 0)
+    return academicYears.map((value) => formatAcademicYear(value)).join('、');
   return '年份待确认';
 }
 
@@ -291,7 +296,8 @@ export function courseMatchesResourceFilters(course, type, year = 'all') {
   const yearFilter = typeFilter === 'exams' ? year : 'all';
   return courseResources(course).some(
     (resource) =>
-      normalizeResourceType(resource?.type) === typeFilter && resourceMatchesYear(resource, yearFilter),
+      normalizeResourceType(resource?.type) === typeFilter &&
+      resourceMatchesYear(resource, yearFilter),
   );
 }
 
@@ -323,7 +329,9 @@ export function compareCourseCodes(a, b) {
 }
 
 function compareByCodeThenName(a, b) {
-  return compareCourseCodes(a, b) || String(a?.name ?? '').localeCompare(String(b?.name ?? ''), 'zh-CN');
+  return (
+    compareCourseCodes(a, b) || String(a?.name ?? '').localeCompare(String(b?.name ?? ''), 'zh-CN')
+  );
 }
 
 /**
@@ -436,11 +444,69 @@ export function groupResourcesByType(resources, typeLabels = {}) {
 
 /** 可识别的文件扩展名；只有末段命中且更早层级没有文件扩展名时才视为具体文件。 */
 const FILE_EXTENSIONS = new Set([
-  'pdf', 'zip', 'rar', '7z', 'tar', 'gz', 'tgz', 'bz2', 'xz', 'doc', 'docx', 'ppt', 'pptx',
-  'xls', 'xlsx', 'csv', 'txt', 'md', 'markdown', 'tex', 'djvu', 'epub', 'mobi', 'ps', 'ipynb',
-  'png', 'jpg', 'jpeg', 'gif', 'webp', 'svg', 'bmp', 'mp3', 'wav', 'mp4', 'mov', 'avi',
-  'c', 'cc', 'cpp', 'h', 'hpp', 'java', 'py', 'm', 'mm', 's', 'asm', 'v', 'vhd', 'sv',
-  'js', 'ts', 'json', 'xml', 'yaml', 'yml', 'bib', 'cls', 'sty', 'odt', 'ods', 'odp',
+  'pdf',
+  'zip',
+  'rar',
+  '7z',
+  'tar',
+  'gz',
+  'tgz',
+  'bz2',
+  'xz',
+  'doc',
+  'docx',
+  'ppt',
+  'pptx',
+  'xls',
+  'xlsx',
+  'csv',
+  'txt',
+  'md',
+  'markdown',
+  'tex',
+  'djvu',
+  'epub',
+  'mobi',
+  'ps',
+  'ipynb',
+  'png',
+  'jpg',
+  'jpeg',
+  'gif',
+  'webp',
+  'svg',
+  'bmp',
+  'mp3',
+  'wav',
+  'mp4',
+  'mov',
+  'avi',
+  'c',
+  'cc',
+  'cpp',
+  'h',
+  'hpp',
+  'java',
+  'py',
+  'm',
+  'mm',
+  's',
+  'asm',
+  'v',
+  'vhd',
+  'sv',
+  'js',
+  'ts',
+  'json',
+  'xml',
+  'yaml',
+  'yml',
+  'bib',
+  'cls',
+  'sty',
+  'odt',
+  'ods',
+  'odp',
 ]);
 
 function hasFileExtension(segment) {
@@ -526,22 +592,35 @@ export function locationLinkEntries(location) {
   }
   if (safeExternalUrl(location?.download_page)) {
     const kind = classifyUrlKind(location.download_page);
-    push(location.download_page, kind === 'page' ? '前往原站' : PAGE_KIND_LABELS[kind], 'download_page');
+    push(
+      location.download_page,
+      kind === 'page' ? '前往原站' : PAGE_KIND_LABELS[kind],
+      'download_page',
+    );
   }
   if (safeExternalUrl(location?.download_url)) {
     const kind = classifyUrlKind(location.download_url);
-    push(location.download_url, kind === 'file' ? '打开文件' : kind === 'directory' ? PAGE_KIND_LABELS.directory : '前往原站', 'download');
+    push(
+      location.download_url,
+      kind === 'file' ? '打开文件' : kind === 'directory' ? PAGE_KIND_LABELS.directory : '前往原站',
+      'download',
+    );
   }
   return [...entries.values()];
 }
 
 function entrySpecificity(entry) {
   switch (entry.label) {
-    case '打开文件': return 0;
-    case PAGE_KIND_LABELS.file: return 1;
-    case PAGE_KIND_LABELS.page: return 2;
-    case '前往原站': return 3;
-    default: return 4;
+    case '打开文件':
+      return 0;
+    case PAGE_KIND_LABELS.file:
+      return 1;
+    case PAGE_KIND_LABELS.page:
+      return 2;
+    case '前往原站':
+      return 3;
+    default:
+      return 4;
   }
 }
 
@@ -561,10 +640,11 @@ export function resourceLinkPlan(resource) {
   for (const { entries } of raw) {
     for (const entry of entries) {
       const current = best.get(entry.key);
-      if (!current || entrySpecificity(entry) < entrySpecificity(current)) best.set(entry.key, entry);
+      if (!current || entrySpecificity(entry) < entrySpecificity(current))
+        best.set(entry.key, entry);
     }
   }
-  const preferred = (entry) => (entry ? best.get(entry.key) ?? entry : null);
+  const preferred = (entry) => (entry ? (best.get(entry.key) ?? entry) : null);
 
   const keys = new Set();
   const details = raw.map(({ location, entries }) => {
@@ -591,7 +671,10 @@ export function resourceLinkPlan(resource) {
       if (!url) continue;
       const key = canonicalUrlKey(url);
       if (key !== compact.entry.key) {
-        compact.original = { location, entry: preferred(entries.find((entry) => entry.key === key)) };
+        compact.original = {
+          location,
+          entry: preferred(entries.find((entry) => entry.key === key)),
+        };
       }
       break;
     }

@@ -6,10 +6,7 @@
  * - 监控文件中未被引用的条目记为历史条目，单列而不计入统计；
  * - 无监控记录的 URL 记为「从未检查」，未收到 HTTP 响应不可判为「可访问」。
  */
-import {
-  HEALTH_EVIDENCE_LABELS,
-  summarizeHealth,
-} from '../../site/assets/health-evidence.mjs';
+import { HEALTH_EVIDENCE_LABELS, summarizeHealth } from '../../site/assets/health-evidence.mjs';
 
 const EVIDENCE_ORDER = ['responded', 'auth', 'missing', 'no_response', 'preflight', 'unchecked'];
 

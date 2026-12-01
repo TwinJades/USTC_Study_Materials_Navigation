@@ -241,11 +241,7 @@ async function writeFixture(t, { data = validData(), includeMonitoring = true } 
     'utf8',
   );
   if (includeMonitoring) {
-    await writeFile(
-      locations.monitoring,
-      `${JSON.stringify(data.monitoring, null, 2)}\n`,
-      'utf8',
-    );
+    await writeFile(locations.monitoring, `${JSON.stringify(data.monitoring, null, 2)}\n`, 'utf8');
   }
   return { root, locations };
 }
@@ -288,16 +284,10 @@ test('缺 courseCategory 或 courseGradation 即无效，不静默归为专业�
   assert.equal(filtered.records.length, 0);
   assert.deepEqual(
     filtered.invalid.map((item) => item.problems),
-    [
-      ['courseCategory.cn'],
-      ['courseGradation.cn'],
-      ['courseCategory.cn'],
-    ],
+    [['courseCategory.cn'], ['courseGradation.cn'], ['courseCategory.cn']],
   );
 
-  const merged = mergeCourseRecords([
-    { code: '20251', label: '2025秋', order: 0, lessons },
-  ]);
+  const merged = mergeCourseRecords([{ code: '20251', label: '2025秋', order: 0, lessons }]);
   assert.equal(merged.courses.length, 0);
   assert.equal(merged.invalid.length, 3);
   assert.equal(merged.stats.invalid_count, 3);
@@ -309,10 +299,7 @@ test('同码跨学期去重取最新名称，同名不同码不合并', () => {
       code: '20251',
       label: '2025秋',
       order: 0,
-      lessons: [
-        lesson('001001', '数学分析I', { gradation: '通修' }),
-        lesson('001002', '同名课程'),
-      ],
+      lessons: [lesson('001001', '数学分析I', { gradation: '通修' }), lesson('001002', '同名课程')],
     },
     {
       code: '20261',
@@ -411,9 +398,10 @@ test('目标学期只按固定 id/code 匹配，缺少即报告 missing', () => 
     code: target.code,
     name: target.label,
   }));
-  const { selected, missing } = selectTargetSemesters(
-    [...official, { id: 999, code: '99999', name: '非目标学期' }],
-  );
+  const { selected, missing } = selectTargetSemesters([
+    ...official,
+    { id: 999, code: '99999', name: '非目标学期' },
+  ]);
   assert.equal(selected.length, 4);
   assert.equal(missing.length, 0);
   assert.deepEqual(
@@ -462,10 +450,7 @@ test('分区文件路径编码保留前导零和加号，清单可确定性复�
     partitionPath({ bucket: 'with-resources', code: 'PHYS1008B+' }),
     'data/with-resources/PHYS1008B%2B.json',
   );
-  assert.equal(
-    partitionPath('without-resources', '001001'),
-    'data/without-resources/001001.json',
-  );
+  assert.equal(partitionPath('without-resources', '001001'), 'data/without-resources/001001.json');
 
   const params = new URLSearchParams({ code: 'PHYS1008B+' });
   assert.equal(params.toString(), 'code=PHYS1008B%2B');
@@ -475,12 +460,8 @@ test('分区文件路径编码保留前导零和加号，清单可确定性复�
   data.resources = [makeResource({ course_codes: ['PHYS1008B+'] })];
   const generated = generatePartitionFiles(data);
   assert.equal(generated.manifest.files.length, COURSES.length);
-  assert.ok(
-    generated.manifest.files.includes('data/with-resources/PHYS1008B%2B.json'),
-  );
-  const phys = generated.files.find((file) =>
-    file.path.endsWith('PHYS1008B%2B.json'),
-  );
+  assert.ok(generated.manifest.files.includes('data/with-resources/PHYS1008B%2B.json'));
+  const phys = generated.files.find((file) => file.path.endsWith('PHYS1008B%2B.json'));
   assert.deepEqual(phys.data, {
     code: 'PHYS1008B+',
     name: '大学物理B+',
@@ -522,7 +503,10 @@ test('集中入口优先于已证实首发的分散入口，保留作者而不�
       { resource_id: 'res-b', sha, algorithm: 'sha256' },
       { resource_id: 'res-a', sha, algorithm: 'sha256' },
     ],
-    new Map([['res-a', { centralized: true }], ['res-b', { primary: true }]]),
+    new Map([
+      ['res-a', { centralized: true }],
+      ['res-b', { primary: true }],
+    ]),
   );
   assert.equal(result.resources.length, 1);
   const kept = result.resources[0];
@@ -541,10 +525,14 @@ test('同等集中度优先已证实的一手入口，Git blob 与短摘要不�
     [secondary.id, { centralized: true }],
     [primary.id, { centralized: true, primary: true }],
   ]);
-  const evidence = (sha, algorithm) => resources.map(r => ({ resource_id: r.id, sha, algorithm }));
+  const evidence = (sha, algorithm) =>
+    resources.map((r) => ({ resource_id: r.id, sha, algorithm }));
   const ranked = mergeExactMirrors(resources, evidence('a'.repeat(64), 'sha256'), priority);
   assert.deepEqual(ranked.merged, [{ kept_id: primary.id, removed_ids: [secondary.id] }]);
-  for (const [sha, algorithm] of [['a'.repeat(64), 'git-blob'], ['a'.repeat(40), 'sha256']]) {
+  for (const [sha, algorithm] of [
+    ['a'.repeat(64), 'git-blob'],
+    ['a'.repeat(40), 'sha256'],
+  ]) {
     assert.deepEqual(mergeExactMirrors(resources, evidence(sha, algorithm), priority).merged, []);
   }
 });
@@ -594,11 +582,7 @@ test('mergeExactMirrors 课程归属不同不合', () => {
 
 test('mergeExactMirrors 同 SHA 但 coverage 年份/卷型/解答矛盾时拒绝合并并报告', () => {
   const sha = 'd'.repeat(64);
-  const patches = [
-    { years: [2021] },
-    { exam_kind: 'midterm' },
-    { has_solutions: true },
-  ];
+  const patches = [{ years: [2021] }, { exam_kind: 'midterm' }, { has_solutions: true }];
   for (const [index, patch] of patches.entries()) {
     const first = makeResource({ id: `conf-a-${index}` });
     const second = makeResource({
@@ -616,10 +600,7 @@ test('mergeExactMirrors 同 SHA 但 coverage 年份/卷型/解答矛盾时拒绝
     assert.deepEqual(result.merged, []);
     assert.equal(result.conflicts.length, 1);
     assert.equal(result.conflicts[0].reason, 'coverage_mismatch');
-    assert.deepEqual(
-      result.conflicts[0].resource_ids,
-      [first.id, second.id].sort(),
-    );
+    assert.deepEqual(result.conflicts[0].resource_ids, [first.id, second.id].sort());
   }
 });
 
@@ -649,13 +630,8 @@ test('mergeExactMirrors 只按证据摘要+type+课程集合同组，算法/证�
     id: 'codes-b',
     course_codes: ['001002', '001001', '001001'],
   });
-  const codesResult = mergeExactMirrors(
-    [codesFirst, codesSecond],
-    pair(codesFirst, codesSecond),
-  );
-  assert.deepEqual(codesResult.merged, [
-    { kept_id: 'codes-a', removed_ids: ['codes-b'] },
-  ]);
+  const codesResult = mergeExactMirrors([codesFirst, codesSecond], pair(codesFirst, codesSecond));
+  assert.deepEqual(codesResult.merged, [{ kept_id: 'codes-a', removed_ids: ['codes-b'] }]);
 
   const blobHash = makeResource({ id: 'algo-a' });
   const byteHash = makeResource({ id: 'algo-b' });
@@ -822,13 +798,7 @@ test('未知枚举、重复 ID、悬空引用和空白必需值均失败', () =>
 });
 
 test('资料类型固定为五类，旧分类必须迁移', () => {
-  assert.deepEqual([...RESOURCE_TYPES], [
-    'exams',
-    'homework',
-    'study',
-    'books',
-    'projects',
-  ]);
+  assert.deepEqual([...RESOURCE_TYPES], ['exams', 'homework', 'study', 'books', 'projects']);
   assert.deepEqual(Object.keys(RESOURCE_TYPE_LABELS), [...RESOURCE_TYPES]);
   for (const legacy of ['lectures', 'notes', 'open_book', 'guides']) {
     const data = validData();
@@ -912,11 +882,7 @@ test('homework 保留小测元数据，exams 禁用 quiz，其余类别必须清
           : {}),
       }),
     ];
-    assert.match(
-      messages(validateRepository(invalid)),
-      /只有试题与小测作业/,
-      type,
-    );
+    assert.match(messages(validateRepository(invalid)), /只有试题与小测作业/, type);
   }
 });
 
@@ -1006,7 +972,10 @@ test('教材与参考书必须是公开、免登录、免费的完整 PDF 直链
   ];
   assert.match(messages(validateRepository(noPdf)), /公开直链完整 PDF/);
 
-  for (const url of ['https://example.com/book.pdf/chapters', 'https://example.com/view?file=book.pdf']) {
+  for (const url of [
+    'https://example.com/book.pdf/chapters',
+    'https://example.com/view?file=book.pdf',
+  ]) {
     noPdf.resources[0].locations[0].download_url = url;
     assert.match(messages(validateRepository(noPdf)), /公开直链完整 PDF/);
   }
@@ -1088,9 +1057,13 @@ function examWithSnapshot(fileSnapshot, locationOverrides = {}) {
 test('评课登录原帖可下发多个摘要，但不能披露附件地址或混用公开快照', () => {
   const snapshots = [makeSnapshot(), makeSnapshot({ sha256: SOLUTION_SHA })];
   const location = {
-    source_id: 'icourse-club', access: 'login', page_kind: 'page',
+    source_id: 'icourse-club',
+    access: 'login',
+    page_kind: 'page',
     page_url: 'https://icourse.club/course/123/#review-456',
-    download_url: null, download_page: null, attachment_snapshots: snapshots,
+    download_url: null,
+    download_page: null,
+    attachment_snapshots: snapshots,
   };
   const fixture = (overrides = {}) => {
     const data = examWithSnapshot(undefined, { ...location, ...overrides });
@@ -1105,17 +1078,25 @@ test('评课登录原帖可下发多个摘要，但不能披露附件地址或�
   assert.deepEqual(projected.attachment_snapshots, snapshots);
   assert.equal(projected.download_url, null);
   for (const overrides of [
-    { source_id: data.sources[0].id }, { access: 'public' }, { page_kind: 'file' },
-    { download_url: 'https://example.com/test.pdf' }, { download_page: 'https://example.com/files' },
-    { page_url: 'https://icourse.club/course/123/' }, { file_snapshot: makeSnapshot() },
-    { role: 'solution' }, { attachment_snapshots: [] },
+    { source_id: data.sources[0].id },
+    { access: 'public' },
+    { page_kind: 'file' },
+    { download_url: 'https://example.com/test.pdf' },
+    { download_page: 'https://example.com/files' },
+    { page_url: 'https://icourse.club/course/123/' },
+    { file_snapshot: makeSnapshot() },
+    { role: 'solution' },
+    { attachment_snapshots: [] },
     { attachment_snapshots: [snapshots[0], snapshots[0]] },
     { attachment_snapshots: [...snapshots].reverse() },
     { attachment_snapshots: [makeSnapshot({ url: 'https://example.com/file' })] },
     { attachment_snapshots: [makeSnapshot({ checked_at: '2026-02-30' })] },
   ]) {
     const invalid = validateRepository(fixture(overrides));
-    assert.ok(invalid.errors.some((issue) => issue.path.includes('.attachment_snapshots')), JSON.stringify(overrides));
+    assert.ok(
+      invalid.errors.some((issue) => issue.path.includes('.attachment_snapshots')),
+      JSON.stringify(overrides),
+    );
   }
 });
 
@@ -1211,9 +1192,7 @@ test('文件快照只能附在免登录的公开直链上', () => {
   );
   assert.match(missingDirect, /文件快照必须对应免登录的文件直链/);
 
-  const loginOnly = messages(
-    validateRepository(examWithSnapshot(snapshot, { access: 'login' })),
-  );
+  const loginOnly = messages(validateRepository(examWithSnapshot(snapshot, { access: 'login' })));
   assert.match(loginOnly, /文件快照必须对应免登录的文件直链/);
 
   const privateHost = messages(
@@ -1253,9 +1232,7 @@ test('研究路径终态：candidate/duplicate/tool/stub 不单独完成，revie
   }
   const coverage = computeResearchCoverage(candidateOnly);
   assert.equal(coverage.complete, false);
-  assert.deepEqual(coverage.missing, [
-    { code: '001001', name: '数学分析', missing: ['web'] },
-  ]);
+  assert.deepEqual(coverage.missing, [{ code: '001001', name: '数学分析', missing: ['web'] }]);
   assert.equal(coverage.byChannel.web, COURSES.length - 1);
   assert.equal(coverage.byOutcome.candidate, 1);
   assert.match(
@@ -1412,10 +1389,7 @@ test('writeJsonAtomic 输出两空格 JSON 加换行，generated 清单可读可
     'data/without-resources/001002.json',
   ]);
   assert.deepEqual(
-    diffGeneratedManifest(
-      ['data/a.json', 'data/b.json'],
-      ['data/b.json', 'data/c.json'],
-    ),
+    diffGeneratedManifest(['data/a.json', 'data/b.json'], ['data/b.json', 'data/c.json']),
     {
       added: ['data/c.json'],
       removed: ['data/a.json'],
@@ -1435,11 +1409,7 @@ test('URL 只接受公开 http/https', () => {
 });
 
 test('枚举 labels 完整且有序', () => {
-  assert.deepEqual(Object.keys(COURSE_KIND_LABELS), [
-    'common',
-    'general',
-    'professional',
-  ]);
+  assert.deepEqual(Object.keys(COURSE_KIND_LABELS), ['common', 'general', 'professional']);
   assert.equal(RESOURCE_TYPE_LABELS.exams, '试题与解析');
   assert.equal(RESOURCE_TYPE_LABELS.homework, '作业、习题与小测');
   assert.equal(RESOURCE_TYPE_LABELS.study, '学习资料');

@@ -70,9 +70,7 @@ function ipv4ToInt(ip) {
 export function isBlockedIpv4(ip) {
   const value = ipv4ToInt(ip);
   if (value === null) return true;
-  return BLOCKED_IPV4_RANGES.some(
-    ({ network, mask }) => ((value & mask) >>> 0) === network,
-  );
+  return BLOCKED_IPV4_RANGES.some(({ network, mask }) => (value & mask) >>> 0 === network);
 }
 
 function parseIpv6(ip) {
@@ -84,9 +82,7 @@ function parseIpv6(ip) {
   if (dotted) {
     const v4 = ipv4ToInt(dotted[2]);
     if (v4 === null) return null;
-    text =
-      dotted[1] +
-      `${(v4 >>> 16).toString(16)}:${(v4 & 0xffff).toString(16)}`;
+    text = dotted[1] + `${(v4 >>> 16).toString(16)}:${(v4 & 0xffff).toString(16)}`;
   }
   const halves = text.split('::');
   if (halves.length > 2) return null;
@@ -119,12 +115,7 @@ export function isBlockedIpv6(ip) {
   if ((bytes[0] & 0xfe) === 0xfc) return true; // fc00::/7 unique local
   if (bytes[0] === 0xfe && (bytes[1] & 0xc0) === 0x80) return true; // fe80::/10
   if (bytes[0] === 0xff) return true; // multicast
-  if (
-    bytes[0] === 0x20 &&
-    bytes[1] === 0x01 &&
-    bytes[2] === 0x0d &&
-    bytes[3] === 0xb8
-  ) {
+  if (bytes[0] === 0x20 && bytes[1] === 0x01 && bytes[2] === 0x0d && bytes[3] === 0xb8) {
     return true; // 2001:db8::/32 documentation
   }
   return false;
@@ -138,7 +129,9 @@ export function isBlockedIp(ip) {
 }
 
 function normalizeHostname(hostname) {
-  let host = String(hostname ?? '').trim().toLowerCase();
+  let host = String(hostname ?? '')
+    .trim()
+    .toLowerCase();
   if (host.startsWith('[') && host.endsWith(']')) host = host.slice(1, -1);
   if (host.endsWith('.')) host = host.slice(0, -1);
   return host;
@@ -190,9 +183,7 @@ export function parsePublicHttpUrl(raw) {
 function headerValue(headers, name) {
   if (!headers) return null;
   if (typeof headers.get === 'function') return headers.get(name);
-  const entry = Object.entries(headers).find(
-    ([key]) => key.toLowerCase() === name.toLowerCase(),
-  );
+  const entry = Object.entries(headers).find(([key]) => key.toLowerCase() === name.toLowerCase());
   return entry ? entry[1] : null;
 }
 
@@ -276,7 +267,8 @@ export function classifyTransportError(error) {
   };
 }
 
-const LOGIN_PATH = /\/(?:login|log-in|signin|sign-in|sign_in|auth|cas|sso|oauth|passport)(?:[/?#._-]|$)/i;
+const LOGIN_PATH =
+  /\/(?:login|log-in|signin|sign-in|sign_in|auth|cas|sso|oauth|passport)(?:[/?#._-]|$)/i;
 const LOGIN_BODY =
   /(?:<title>\s*(?:sign in|log in|登录|统一身份认证)|please (?:sign in|log in)|请先登录|统一身份认证)/i;
 const ERROR_PAGE_BODY =
@@ -412,9 +404,8 @@ export function createHttpTransport() {
         let received = 0;
         response.on('data', (chunk) => {
           if (received >= maxBytes) return;
-          const take = chunk.length > maxBytes - received
-            ? chunk.subarray(0, maxBytes - received)
-            : chunk;
+          const take =
+            chunk.length > maxBytes - received ? chunk.subarray(0, maxBytes - received) : chunk;
           chunks.push(take);
           received += take.length;
           if (received >= maxBytes) {
@@ -426,11 +417,13 @@ export function createHttpTransport() {
             response.destroy();
           }
         });
-        response.on('end', () => finish(resolve, {
-          status,
-          headers: responseHeaders,
-          text: Buffer.concat(chunks).toString('utf8'),
-        }));
+        response.on('end', () =>
+          finish(resolve, {
+            status,
+            headers: responseHeaders,
+            text: Buffer.concat(chunks).toString('utf8'),
+          }),
+        );
         response.on('error', (error) => finish(reject, error));
       });
 
@@ -485,18 +478,21 @@ async function checkOne(originalUrl, ctx) {
     try {
       const requestDomain = normalizeHostname(hop.url.hostname);
       response = await ctx.withDomain(requestDomain, () =>
-        ctx.globalLimit(() => ctx.transport({
-          url: current,
-          method,
-          headers: {
-            'user-agent': USER_AGENT,
-            accept: '*/*',
-            'accept-language': 'zh-CN,zh;q=0.9,en;q=0.5',
-          },
-          signal: AbortSignal.timeout(ctx.timeoutMs),
-          maxBytes: BODY_SAMPLE_BYTES,
-          addresses: hop.addresses ?? null,
-        })));
+        ctx.globalLimit(() =>
+          ctx.transport({
+            url: current,
+            method,
+            headers: {
+              'user-agent': USER_AGENT,
+              accept: '*/*',
+              'accept-language': 'zh-CN,zh;q=0.9,en;q=0.5',
+            },
+            signal: AbortSignal.timeout(ctx.timeoutMs),
+            maxBytes: BODY_SAMPLE_BYTES,
+            addresses: hop.addresses ?? null,
+          }),
+        ),
+      );
     } catch (error) {
       const classified = classifyTransportError(error);
       return {

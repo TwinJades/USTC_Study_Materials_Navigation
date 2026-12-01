@@ -6,13 +6,7 @@
 
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import {
-  mkdirSync,
-  readFileSync,
-  renameSync,
-  rmSync,
-  writeFileSync,
-} from 'node:fs';
+import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 
 const MODULE_DIR = path.dirname(fileURLToPath(import.meta.url));
 
@@ -51,13 +45,7 @@ export const COURSE_KIND_LABELS = Object.freeze({
   professional: '专业课',
 });
 
-export const RESOURCE_TYPES = Object.freeze([
-  'exams',
-  'homework',
-  'study',
-  'books',
-  'projects',
-]);
+export const RESOURCE_TYPES = Object.freeze(['exams', 'homework', 'study', 'books', 'projects']);
 export const RESOURCE_TYPE_LABELS = Object.freeze({
   exams: '试题与解析',
   homework: '作业、习题与小测',
@@ -66,13 +54,7 @@ export const RESOURCE_TYPE_LABELS = Object.freeze({
   projects: '大作业与考核作品',
 });
 
-export const ACCESS_LEVELS = Object.freeze([
-  'public',
-  'login',
-  'campus',
-  'paid',
-  'unknown',
-]);
+export const ACCESS_LEVELS = Object.freeze(['public', 'login', 'campus', 'paid', 'unknown']);
 export const ACCESS_LABELS = Object.freeze({
   public: '公开',
   login: '需登录',
@@ -81,13 +63,7 @@ export const ACCESS_LABELS = Object.freeze({
   unknown: '待确认',
 });
 
-export const EXAM_KINDS = Object.freeze([
-  'midterm',
-  'final',
-  'quiz',
-  'mixed',
-  'unknown',
-]);
+export const EXAM_KINDS = Object.freeze(['midterm', 'final', 'quiz', 'mixed', 'unknown']);
 export const EXAM_KIND_LABELS = Object.freeze({
   midterm: '期中',
   final: '期末',
@@ -96,12 +72,7 @@ export const EXAM_KIND_LABELS = Object.freeze({
   unknown: '卷别待确认',
 });
 
-export const EXAM_FORMS = Object.freeze([
-  'original',
-  'recollection',
-  'practice',
-  'unknown',
-]);
+export const EXAM_FORMS = Object.freeze(['original', 'recollection', 'practice', 'unknown']);
 export const EXAM_FORM_LABELS = Object.freeze({
   original: '原题',
   recollection: '回忆版',
@@ -163,12 +134,7 @@ export const SOURCE_KIND_LABELS = Object.freeze({
 });
 
 export const RESEARCH_SCOPES = Object.freeze(['source', 'course', 'query']);
-export const RESEARCH_CHANNELS = Object.freeze([
-  'github',
-  'icourse',
-  'web',
-  'catalog',
-]);
+export const RESEARCH_CHANNELS = Object.freeze(['github', 'icourse', 'web', 'catalog']);
 export const RESEARCH_OUTCOMES = Object.freeze([
   'reviewed',
   'no_relevant_result',
@@ -198,12 +164,7 @@ export const RESEARCH_TERMINAL_OUTCOMES = Object.freeze([
   'blocked',
 ]);
 
-export const LINK_STATUSES = Object.freeze([
-  'reachable',
-  'missing',
-  'unknown',
-  'unchecked',
-]);
+export const LINK_STATUSES = Object.freeze(['reachable', 'missing', 'unknown', 'unchecked']);
 export const LINK_STATUS_LABELS = Object.freeze({
   reachable: '可访问',
   missing: '无法找到',
@@ -473,7 +434,11 @@ function requirePublicUrl(value, file, pathText, label, collector, { allowNull =
   if (value === null && allowNull) return null;
   const url = parsePublicHttpUrl(value);
   if (!url) {
-    collector.error(file, pathText, `${label}必须是公开 http/https URL，且不能含账号密码或指向本机/私网`);
+    collector.error(
+      file,
+      pathText,
+      `${label}必须是公开 http/https URL，且不能含账号密码或指向本机/私网`,
+    );
     return null;
   }
   return url;
@@ -626,7 +591,10 @@ export function loadGeneratedManifest(root = ROOT) {
   const value = readJson(locations.generatedFiles, { files: [] });
   const files = Array.isArray(value) ? value : value?.files;
   if (!Array.isArray(files) || files.some((entry) => typeof entry !== 'string')) {
-    throw new DataFileError(locations.generatedFiles, 'generated-files.json 必须是 {files: string[]}');
+    throw new DataFileError(
+      locations.generatedFiles,
+      'generated-files.json 必须是 {files: string[]}',
+    );
   }
   return [...files];
 }
@@ -853,7 +821,11 @@ export function mergeCourseRecords(semesters, options = {}) {
         previous_names: names.filter((name) => name !== latest.name),
         semesters: sorted
           .filter((record) => record.name !== latest.name)
-          .map((record) => ({ code: record.semester_code, label: record.semester_label, name: record.name })),
+          .map((record) => ({
+            code: record.semester_code,
+            label: record.semester_label,
+            name: record.name,
+          })),
       });
     }
 
@@ -879,10 +851,7 @@ export function mergeCourseRecords(semesters, options = {}) {
       name: latest.name,
       kind,
       basis_url: COURSE_QUERY_URL,
-      basis_note: basisNote(
-        { code: latest.semester_code, label: latest.semester_label },
-        latest,
-      ),
+      basis_note: basisNote({ code: latest.semester_code, label: latest.semester_label }, latest),
       semester_code: latest.semester_code,
       semester_label: latest.semester_label,
       category: latest.category,
@@ -961,7 +930,6 @@ export function selectTargetSemesters(semesterList, targets = SEMESTER_TARGETS) 
   return { selected, missing };
 }
 
-
 /* ------------------------------------------------------------------ */
 /* 分区                                                                 */
 /* ------------------------------------------------------------------ */
@@ -999,9 +967,7 @@ export function partitionPath(partitionOrBucket, code) {
  */
 export function buildPartitions(dataset) {
   const courses = Array.isArray(dataset?.courses) ? dataset.courses : [];
-  const courseMetadata = isPlainObject(dataset?.courseMetadata)
-    ? dataset.courseMetadata
-    : {};
+  const courseMetadata = isPlainObject(dataset?.courseMetadata) ? dataset.courseMetadata : {};
   const resources = Array.isArray(dataset?.resources) ? dataset.resources : [];
 
   const resourceIdsByCourse = new Map();
@@ -1073,7 +1039,9 @@ function mirrorCoverageSignature(coverage) {
     ? [...new Set(coverage.years.filter((year) => Number.isInteger(year)))].sort((a, b) => a - b)
     : [];
   const academicYears = Array.isArray(coverage.academic_years)
-    ? [...new Set(coverage.academic_years.filter((value) => parseAcademicYear(value) !== null))].sort()
+    ? [
+        ...new Set(coverage.academic_years.filter((value) => parseAcademicYear(value) !== null)),
+      ].sort()
     : [];
   return JSON.stringify({
     years,
@@ -1100,7 +1068,12 @@ function normalizeMirrorEvidence(evidence, knownIds) {
   for (const entry of Array.isArray(evidence) ? evidence : []) {
     if (!isPlainObject(entry)) continue;
     if (typeof entry.resource_id !== 'string' || !knownIds.has(entry.resource_id)) continue;
-    if (entry.algorithm !== 'sha256' || typeof entry.sha !== 'string' || !/^[0-9a-f]{64}$/u.test(entry.sha)) continue;
+    if (
+      entry.algorithm !== 'sha256' ||
+      typeof entry.sha !== 'string' ||
+      !/^[0-9a-f]{64}$/u.test(entry.sha)
+    )
+      continue;
     const sha = entry.sha;
     if (!grouped.has(entry.resource_id)) grouped.set(entry.resource_id, new Map());
     grouped.get(entry.resource_id).set(`${entry.algorithm}:${sha}`, {
@@ -1228,7 +1201,9 @@ export function mergeExactMirrors(resources, evidence = [], priority = new Map()
         const proof = priority.get(id);
         return 2 * Number(proof?.centralized === true) + Number(proof?.primary === true);
       };
-      const sorted = [...coverageGroup].sort((a, b) => score(b.id) - score(a.id) || compareStableIds(a.id, b.id));
+      const sorted = [...coverageGroup].sort(
+        (a, b) => score(b.id) - score(a.id) || compareStableIds(a.id, b.id),
+      );
       const kept = sorted[0];
       const removed = sorted.slice(1);
       replacements.set(kept.id, mergeMirrorGroup(kept, removed));
@@ -1528,16 +1503,23 @@ function validateCoverage(coverage, resourceType, file, pathText, collector) {
     }
   }
 
-  const validSolutions = (value) =>
-    value === null || value === true || value === false;
+  const validSolutions = (value) => value === null || value === true || value === false;
   if (resourceType === 'exams') {
     if (!EXAM_KIND_SET.has(coverage.exam_kind)) {
-      collector.error(file, `${pathText}.exam_kind`, `未知试题类型：「${String(coverage.exam_kind)}」`);
+      collector.error(
+        file,
+        `${pathText}.exam_kind`,
+        `未知试题类型：「${String(coverage.exam_kind)}」`,
+      );
     } else if (coverage.exam_kind === 'quiz') {
       collector.error(file, `${pathText}.exam_kind`, '小测归入 homework，不能登记为 exams');
     }
     if (!EXAM_FORM_SET.has(coverage.exam_form)) {
-      collector.error(file, `${pathText}.exam_form`, `未知试题形式：「${String(coverage.exam_form)}」`);
+      collector.error(
+        file,
+        `${pathText}.exam_form`,
+        `未知试题形式：「${String(coverage.exam_form)}」`,
+      );
     }
     if (!validSolutions(coverage.has_solutions)) {
       collector.error(file, `${pathText}.has_solutions`, 'has_solutions 必须是 true/false/null');
@@ -1549,7 +1531,11 @@ function validateCoverage(coverage, resourceType, file, pathText, collector) {
         coverage.exam_form !== undefined &&
         !EXAM_FORM_SET.has(coverage.exam_form)
       ) {
-        collector.error(file, `${pathText}.exam_form`, `未知试题形式：「${String(coverage.exam_form)}」`);
+        collector.error(
+          file,
+          `${pathText}.exam_form`,
+          `未知试题形式：「${String(coverage.exam_form)}」`,
+        );
       }
       if (!validSolutions(coverage.has_solutions)) {
         collector.error(file, `${pathText}.has_solutions`, 'has_solutions 必须是 true/false/null');
@@ -1648,7 +1634,18 @@ function validateResource(
   }
   checkExactKeys(
     resource,
-    ['id', 'course_codes', 'type', 'title', 'authors', 'notes', 'exercise_source', 'coverage', 'locations', 'verified_at'],
+    [
+      'id',
+      'course_codes',
+      'type',
+      'title',
+      'authors',
+      'notes',
+      'exercise_source',
+      'coverage',
+      'locations',
+      'verified_at',
+    ],
     file,
     itemPath,
     collector,
@@ -1682,7 +1679,13 @@ function validateResource(
     collector.error(file, `${itemPath}.type`, `未知资料类型：「${String(resource.type)}」`);
   }
   requireString(resource.title, file, `${itemPath}.title`, '资料标题', collector);
-  const authors = requireStringArray(resource.authors, file, `${itemPath}.authors`, '作者', collector);
+  const authors = requireStringArray(
+    resource.authors,
+    file,
+    `${itemPath}.authors`,
+    '作者',
+    collector,
+  );
   if (authors && authors.length === 0) {
     collector.warn(file, `${itemPath}.authors`, '未登记公开署名；请确认确实无法署名');
   }
@@ -1690,7 +1693,13 @@ function validateResource(
     collector.error(file, `${itemPath}.notes`, 'notes 必须是字符串');
   }
   if (resource.exercise_source !== undefined) {
-    requireString(resource.exercise_source, file, `${itemPath}.exercise_source`, '习题出处', collector);
+    requireString(
+      resource.exercise_source,
+      file,
+      `${itemPath}.exercise_source`,
+      '习题出处',
+      collector,
+    );
     if (resource.type !== 'homework') {
       collector.error(file, `${itemPath}.exercise_source`, '习题出处只用于作业、习题与小测');
     }
@@ -1730,15 +1739,13 @@ function validateResource(
       locationPath,
       collector,
     );
-    if (location.role !== undefined && (
-      location.role !== 'solution' || resource.type !== 'homework' || location.access !== 'public'
-    )) {
+    if (
+      location.role !== undefined &&
+      (location.role !== 'solution' || resource.type !== 'homework' || location.access !== 'public')
+    ) {
       collector.error(file, `${locationPath}.role`, '仅公开的习题配套解答可标为 solution');
     }
-    if (
-      location.page_kind !== undefined &&
-      !LOCATION_PAGE_KIND_SET.has(location.page_kind)
-    ) {
+    if (location.page_kind !== undefined && !LOCATION_PAGE_KIND_SET.has(location.page_kind)) {
       collector.error(
         file,
         `${locationPath}.page_kind`,
@@ -1770,7 +1777,13 @@ function validateResource(
         );
       }
     }
-    requirePublicUrl(location.page_url, file, `${locationPath}.page_url`, '资料原页面 URL', collector);
+    requirePublicUrl(
+      location.page_url,
+      file,
+      `${locationPath}.page_url`,
+      '资料原页面 URL',
+      collector,
+    );
     if (location.download_page !== null) {
       requirePublicUrl(
         location.download_page,
@@ -1800,11 +1813,17 @@ function validateResource(
     }
     if (location.attachment_snapshots !== undefined) {
       const snapshotPath = `${locationPath}.attachment_snapshots`;
-      if (location.source_id !== 'icourse-club' || location.access !== 'login' ||
-          location.page_kind !== 'page' || location.download_url !== null ||
-          location.download_page !== null || location.file_snapshot !== undefined ||
-          location.role !== undefined || typeof location.page_url !== 'string' ||
-          !/^https:\/\/icourse\.club\/course\/\d+\/#review-\d+$/.test(location.page_url)) {
+      if (
+        location.source_id !== 'icourse-club' ||
+        location.access !== 'login' ||
+        location.page_kind !== 'page' ||
+        location.download_url !== null ||
+        location.download_page !== null ||
+        location.file_snapshot !== undefined ||
+        location.role !== undefined ||
+        typeof location.page_url !== 'string' ||
+        !/^https:\/\/icourse\.club\/course\/\d+\/#review-\d+$/.test(location.page_url)
+      ) {
         collector.error(file, snapshotPath, '附件取样仅适用于需登录的评课社区原帖位置');
       }
       const snapshots = location.attachment_snapshots;
@@ -1824,9 +1843,19 @@ function validateResource(
       }
     }
     if (!ACCESS_SET.has(location.access)) {
-      collector.error(file, `${locationPath}.access`, `未知访问级别：「${String(location.access)}」`);
+      collector.error(
+        file,
+        `${locationPath}.access`,
+        `未知访问级别：「${String(location.access)}」`,
+      );
     }
-    requireString(location.license_note, file, `${locationPath}.license_note`, '许可说明', collector);
+    requireString(
+      location.license_note,
+      file,
+      `${locationPath}.license_note`,
+      '许可说明',
+      collector,
+    );
     const attribution = requireString(
       location.attribution,
       file,
@@ -1900,7 +1929,19 @@ function validateResearchLog(records, collector, { courseByCode, sourcesById }) 
     }
     checkExactKeys(
       item,
-      ['id', 'date', 'scope', 'channel', 'course_codes', 'source_ids', 'query', 'url', 'checked_scope', 'outcome', 'notes'],
+      [
+        'id',
+        'date',
+        'scope',
+        'channel',
+        'course_codes',
+        'source_ids',
+        'query',
+        'url',
+        'checked_scope',
+        'outcome',
+        'notes',
+      ],
       file,
       itemPath,
       collector,
@@ -1908,7 +1949,11 @@ function validateResearchLog(records, collector, { courseByCode, sourcesById }) 
     const id = requireString(item.id, file, `${itemPath}.id`, '记录 ID', collector);
     if (id) {
       if (!/^[A-Za-z0-9][A-Za-z0-9._:-]*$/.test(id)) {
-        collector.error(file, `${itemPath}.id`, '记录 ID 只能包含字母、数字、点、下划线、连字符、冒号');
+        collector.error(
+          file,
+          `${itemPath}.id`,
+          '记录 ID 只能包含字母、数字、点、下划线、连字符、冒号',
+        );
       }
       if (seen.has(id)) {
         collector.error(file, `${itemPath}.id`, `记录 ID 重复：「${id}」`);
@@ -2037,7 +2082,11 @@ function validateMonitoring(monitoring, collector, { sourcesById }, options) {
         link.http_status !== null &&
         (!Number.isInteger(link.http_status) || link.http_status < 100 || link.http_status > 599)
       ) {
-        collector.error(file, `${linkPath}.http_status`, 'http_status 必须是 100—599 的整数或 null');
+        collector.error(
+          file,
+          `${linkPath}.http_status`,
+          'http_status 必须是 100—599 的整数或 null',
+        );
       }
       requireString(link.reason, file, `${linkPath}.reason`, '状态原因', collector);
       if (link.checked_at !== null && !isIsoDateTime(link.checked_at)) {
@@ -2087,7 +2136,13 @@ function validateMonitoring(monitoring, collector, { sourcesById }, options) {
           continue;
         }
         checkExactKeys(entry, ['path', 'sha', 'type'], file, entryPath, collector);
-        const entryFile = requireString(entry.path, file, `${entryPath}.path`, '文件路径', collector);
+        const entryFile = requireString(
+          entry.path,
+          file,
+          `${entryPath}.path`,
+          '文件路径',
+          collector,
+        );
         if (entryFile) {
           if (filePaths.has(entryFile)) {
             collector.error(file, `${entryPath}.path`, `文件路径重复：「${entryFile}」`);
@@ -2098,7 +2153,11 @@ function validateMonitoring(monitoring, collector, { sourcesById }, options) {
           collector.error(file, `${entryPath}.sha`, 'sha 必须是 40 或 64 位十六进制');
         }
         if (!GIT_OBJECT_TYPES.has(entry.type)) {
-          collector.error(file, `${entryPath}.type`, `未知 Git 对象类型：「${String(entry.type)}」`);
+          collector.error(
+            file,
+            `${entryPath}.type`,
+            `未知 Git 对象类型：「${String(entry.type)}」`,
+          );
         }
       }
     }
@@ -2159,8 +2218,7 @@ export function computeResearchCoverage(dataset) {
   let completeCourses = 0;
   for (const course of byCode.values()) {
     const missingChannels = RESEARCH_PATH_CHANNELS.filter(
-      (channel) =>
-        !course.channels[channel].some((outcome) => RESEARCH_TERMINAL_SET.has(outcome)),
+      (channel) => !course.channels[channel].some((outcome) => RESEARCH_TERMINAL_SET.has(outcome)),
     );
     if (missingChannels.length) {
       missing.push({ code: course.code, name: course.name, missing: missingChannels });
@@ -2243,7 +2301,9 @@ export function summarizeDataset(dataset) {
   }
 
   const researchCoverage = computeResearchCoverage({ courses, researchLog });
-  const withResources = courses.filter((course) => courseCodesWithResources.has(course?.code)).length;
+  const withResources = courses.filter((course) =>
+    courseCodesWithResources.has(course?.code),
+  ).length;
 
   return {
     courses: {
