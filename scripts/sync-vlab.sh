@@ -87,7 +87,6 @@ if [[ ! -d $release ]]; then
     cd "$staging/tree"
     npm run validate -- --strict-research --require-monitoring
     YEXI_SELF_HOSTED=1 npm run build
-    test -s dist/index.html && test -s dist/data/catalog.json && test -s scripts/lib/visit-stats.mjs
   )
   mv -T "$staging/tree" "$release"
 fi

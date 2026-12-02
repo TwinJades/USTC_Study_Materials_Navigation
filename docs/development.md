@@ -8,7 +8,7 @@
 
 - 目录覆盖 2025 秋、2026 春、2026 夏和 2026 秋官方本科开课，按课号合并；36 个学科标签用于检索，不是官方分类。「暂未收录」只表示本站索引未收录。
 - [正式站点](https://twinjades.github.io/USTC_Study_Materials_Navigation/)由 GitHub Actions 从 `main` 发布。只登记稳定原站入口，不托管文件、不保存临时签名、不绕过登录。教材与参考书是补充资料，不等于学校指定教材。
-- 搜索和详情页只读取构建生成的 `dist/data/catalog.json`；页面使用相对路径，兼容子路径部署。
+- 首页读取构建生成的轻量索引，课程详情只读取当前课号的数据。页面使用相对路径，兼容子路径部署。
 
 ## 目录结构
 
@@ -41,7 +41,7 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 .github/workflows/           PR 校验、Pages 部署、周维护与每日流量归档
 ```
 
-`data/with-resources/`、`data/without-resources/`、`data/agent/`、`data/generated-files.json`、`docs/sources-and-search.md` 与 `dist/`（含 `dist/sources.html`）由 `npm run build` 生成。构建按清单仅增删自有产物，忽略清单外文件；请勿手工修改或搬动。
+`data/with-resources/`、`data/without-resources/`、`data/agent/`、`docs/sources-and-search.md` 与 `dist/`（含 `dist/sources.html`）由 `npm run build` 生成。构建只增删这些自有目录内的产物，本次未生成的文件会被清理；这些目录请勿手工修改或搬动。
 
 ## 数据文件
 
@@ -54,7 +54,6 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 | `data/sources.json` | `[{id, name, url, maintainer, kind, github, notes}]`；`kind` 为 `repository / website / index / tool / stub / mirror`，`github` 为 `{owner, repo, branch}` 或 `null` |
 | `data/research-log.jsonl` | 每行一条实际检索记录，11 个字段见下 |
 | `data/monitoring.json` | `monitoring-data` 分支唯一文件（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线 |
-| `data/generated-files.json` | 构建维护的自有产物清单 `{files: […]}`（仓库相对 POSIX 路径） |
 
 资料条目示例：
 
@@ -140,9 +139,11 @@ npm run monitor -- --publish
 ```
 
 - `validate`：离线检查重复代码 / ID、悬空引用、未知枚举、必需值空白、类别互斥与学科标签；默认将三路径未齐记为警告，`--strict-research` 升级为错误。
-- `build`：先执行非严格校验，通过后确定性生成分区、`docs/sources-and-search.md`、`data/agent/`、`dist/data/catalog.json`、`dist/sources.html` 与全部站点文件（输出无构建时间戳，排序与清单稳定）。
+- `build`：先执行非严格校验，通过后生成分区、`docs/sources-and-search.md`、`data/agent/`、页面数据与全部站点文件（输出无构建时间戳，排序稳定）。
 - 发布工作流在构建前从 `monitoring-data` 加载快照并执行 `npm run validate -- --strict-research --require-monitoring`；本地与普通 PR 支持离线构建。
-- `dist/data/catalog.json` 为脱敏后的浏览器数据，包含统计汇总（`counts / stats`）、课程、标签与枚举定义、实际引用来源、逐 URL 健康结果及 `health_evidence` 枚举（剔除检索日志、未确认候选与仓库文件基线）。
+- `dist/data/site/index.json` 供首页搜索：列出课号、课名、分类、标签、收录状态、分类型计数与试题公历年份，附全站汇总与访问统计，不含单条资料明细。
+- `dist/data/site/courses/<文件名>.json` 供详情页：每门课一个独立文件，含该课的资料、所需标签和来源名称、相关外链检查结果及页脚统计。文件名用 `encodeURIComponent` 编码归一化后的课号（NFKC、折叠空白、转小写），经 HTTP 读取时将文件名再编码一次。
+- 不再发布旧的 `dist/data/catalog.json`。浏览器使用上述页面文件，外部程序使用下文列出的 `data/agent/` 接口。
 
 ## Agent 与程序读取
 
@@ -150,7 +151,9 @@ npm run monitor -- --publish
 
 文件名规则为 `encodeURIComponent(code) + '.json'`（如 `229001.json`、`PHYS1008B%2B.json`）；经 HTTP 读取时路径须再编码一次（如 `PHYS1008B%252B.json`）。`download_url` 仅在确实登记时有值，禁止由 `page_url` 推断拼接；`has_resources: false` 表示暂未收录。
 
-交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)；Agent 检索请优先读取 `data/agent/`，而非拉取全量 `catalog.json`。
+评课社区从 GitHub Pages 读取 [`course-counts.json`](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/course-counts.json)，一次获取有资料的课号和条数，不再请求单课 JSON（[评课社区 #91](https://github.com/USTC-iCourse/ustc-course/pull/91)）。全量课号索引和单课 JSON 继续供 Agent 和其他使用方读取。这三类文件的公开地址和字段含义不随站内页面拆分而变。
+
+交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)。
 
 ## 搜索与 URL 参数
 

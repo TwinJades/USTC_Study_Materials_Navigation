@@ -5,7 +5,7 @@
 import {
   accessMarker,
   canonicalUrlKey,
-  courseExamYears,
+  courseDataPath,
   courseHref,
   courseResources,
   courseSummary,
@@ -17,7 +17,6 @@ import {
   isStale,
   LINK_STATUS_SYMBOL,
   linkHealth,
-  normalizeName,
   normalizeResourceType,
   paginate,
   parseFilters,
@@ -46,8 +45,6 @@ const STORAGE_KEY_COURSE_ONLY_SOLUTION = 'ustc-course-nav.course.only-solution';
 const STORAGE_KEY_COURSE_ONLY_OPEN = 'ustc-course-nav.course.only-open';
 const STORAGE_KEY_COURSE_VISITS = 'ustc-course-nav.course.visits';
 const MAX_STORED_VISITS = 200;
-
-const state = { schema: null };
 
 function readIndexStatus() {
   try {
@@ -172,17 +169,18 @@ function setText(node, text) {
   if (node && node.textContent !== text) node.textContent = text;
 }
 
-async function loadCatalog() {
-  const response = await fetch('data/catalog.json', {
+async function loadPageData(path, { allowMissing = false } = {}) {
+  const response = await fetch(path, {
     cache: 'no-cache',
     headers: { accept: 'application/json' },
   });
+  if (allowMissing && response.status === 404) return null;
   if (!response.ok) {
-    throw new Error(`课程目录请求失败：HTTP ${response.status}`);
+    throw new Error(`页面数据请求失败：${path} (HTTP ${response.status})`);
   }
   const data = await response.json();
-  if (!data || !Array.isArray(data.courses) || !Array.isArray(data.resource_types)) {
-    throw new Error('课程目录数据结构有误。');
+  if (data?.schema_version !== 1 || !Array.isArray(data.resource_types)) {
+    throw new Error(`页面数据结构有误：${path}`);
   }
   return data;
 }
@@ -293,7 +291,7 @@ function initIndex(catalog) {
   const siteFooter = document.querySelector('.site-footer');
   const resultsHeading = document.getElementById('results-heading');
 
-  const schema = state.schema;
+  const schema = schemaFromCatalog(catalog);
   const kindLabels = labelMap(catalog.kinds);
   const typeLabels = resourceTypeLabelMap(catalog.resource_types);
   const tagLabels = labelMap(catalog.tags);
@@ -336,11 +334,7 @@ function initIndex(catalog) {
   document.body.dataset.hero = !hasInitialUrlFilters && !isInitiallyDetailed ? 'centered' : 'expanded';
 
   if (heroPulse && heroPulseText) {
-    const courseTotal = catalog.counts?.courses ?? catalog.courses.length;
-    const withTotal = catalog.counts?.with_resources
-      ?? catalog.courses.filter((c) => courseResources(c).length > 0).length;
-    const resTotal = catalog.counts?.resources
-      ?? catalog.courses.reduce((sum, c) => sum + courseResources(c).length, 0);
+    const { courses: courseTotal, with_resources: withTotal, resources: resTotal } = catalog.counts;
     heroPulseText.textContent = `涵盖 ${courseTotal.toLocaleString('zh-CN')} 门本科课 · ${withTotal.toLocaleString('zh-CN')} 门已收资料 · 共 ${resTotal.toLocaleString('zh-CN')} 条`;
     heroPulse.hidden = false;
   }
@@ -622,7 +616,7 @@ function initIndex(catalog) {
     yearGroup.hidden = false;
     yearSelect.disabled = false;
     const previous = yearSelect.value;
-    const info = allYears(catalog.courses);
+    const info = catalog.exam_years;
     const fragment = document.createDocumentFragment();
     const all = el('option', null, '全部年份');
     all.value = 'all';
@@ -703,9 +697,9 @@ function initIndex(catalog) {
       setText(pageStatus, `第 ${paged.page} / ${paged.totalPages} 页，共 ${paged.total} 门`);
     }
 
-    const total = catalog.courses.length;
-    const allWithTotal = catalog.courses.filter((course) => courseResources(course).length > 0).length;
-    const withCount = results.filter((course) => courseResources(course).length > 0).length;
+    const total = catalog.counts.courses;
+    const allWithTotal = catalog.counts.with_resources;
+    const withCount = results.filter((course) => course.has_resources).length;
     const hiddenWithoutMatches =
       filters.status === 'with'
         ? filterCourses(catalog.courses, { ...filters, status: 'without' }).length
@@ -776,17 +770,6 @@ function initIndex(catalog) {
       saveIndexSearch(url.search);
     }
   }
-}
-
-function allYears(courses) {
-  const years = new Set();
-  let unknown = false;
-  for (const course of courses) {
-    const info = courseExamYears(course);
-    if (info.unknown) unknown = true;
-    for (const year of info.years) years.add(year);
-  }
-  return { years: [...years].sort((a, b) => b - a), unknown };
 }
 
 function describeFilters(filters, labels) {
@@ -874,7 +857,7 @@ function renderCourseItem(course, labels) {
 
 /* ============================== 课程详情 ============================== */
 
-function initCoursePage(catalog) {
+function initCoursePage(catalog, code) {
   const title = document.getElementById('course-title');
   const meta = document.getElementById('course-meta');
   const status = document.getElementById('course-status');
@@ -885,8 +868,7 @@ function initCoursePage(catalog) {
   const sections = document.getElementById('resource-sections');
   const notFound = document.getElementById('not-found');
 
-  const code = codeFromSearch(location.search).trim();
-  const course = findCourse(catalog.courses, code);
+  const course = catalog?.course;
 
   if (!course) {
     if (notFound) notFound.hidden = false;
@@ -924,9 +906,7 @@ function initCoursePage(catalog) {
     examForm: labelMap(catalog.exam_forms),
     access: labelMap(catalog.access),
     links: catalog.links,
-    sourceNames: new Map(
-      (Array.isArray(catalog.sources) ? catalog.sources : []).map((source) => [source.id, source.name]),
-    ),
+    sourceNames: new Map(Object.entries(catalog.sources)),
   };
 
   if (meta) {
@@ -1156,14 +1136,6 @@ function initCoursePage(catalog) {
   syncQuickFilters();
   const target = document.getElementById(window.location.hash.slice(1));
   if (target && sections.contains(target) && !target.hidden) target.scrollIntoView();
-}
-
-function findCourse(courses, code) {
-  if (!code) return null;
-  const exact = courses.find((course) => course.code === code);
-  if (exact) return exact;
-  const normalized = normalizeName(code).toLowerCase();
-  return courses.find((course) => normalizeName(course.code).toLowerCase() === normalized) ?? null;
 }
 
 function spanSep() {
@@ -1555,28 +1527,32 @@ function renderHealth(entry, labels) {
 /* ============================== 启动 ============================== */
 
 async function main() {
-  if (document.body.dataset.page === 'course') {
-    applySavedIndexBackLinks();
-  }
-  if (document.body.dataset.page === 'index' && document.body.dataset.mode !== 'detailed' && !location.search) {
-    document.body.dataset.hero = 'centered';
-  }
-  const catalog = await loadCatalog();
-  state.schema = schemaFromCatalog(catalog);
-  renderSiteStats(catalog.stats);
   const page = document.body.dataset.page;
   if (page === 'course') {
-    initCoursePage(catalog);
-  } else {
-    initIndex(catalog);
+    applySavedIndexBackLinks();
+    const code = codeFromSearch(location.search).trim();
+    const catalog = code ? await loadPageData(courseDataPath(code, true), { allowMissing: true }) : null;
+    if (catalog && !Array.isArray(catalog.course?.resources)) {
+      throw new Error('课程详情数据结构有误。');
+    }
+    renderSiteStats(catalog?.stats);
+    initCoursePage(catalog, code);
+    return;
   }
+  if (page === 'index' && document.body.dataset.mode !== 'detailed' && !location.search) {
+    document.body.dataset.hero = 'centered';
+  }
+  const catalog = await loadPageData('data/site/index.json');
+  if (!Array.isArray(catalog.courses)) throw new Error('课程目录数据结构有误。');
+  renderSiteStats(catalog.stats);
+  initIndex(catalog);
 }
 
 main().catch((error) => {
   console.error(error);
   if (document.body.dataset.hero === 'centered') document.body.dataset.hero = 'expanded';
   showLoadError(
-    '课程目录加载失败，请刷新页面重试；如仍打不开，可先查看来源与致谢。',
+    `${document.body.dataset.page === 'course' ? '课程详情' : '课程目录'}加载失败，请刷新页面重试；如仍打不开，可先查看来源与致谢。`,
   );
   const noResults = document.getElementById('no-results');
   if (noResults) noResults.hidden = true;
