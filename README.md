@@ -10,7 +10,7 @@
 
 - **覆盖全、课号准**：覆盖 2025 秋—2026 秋四个学期 **1,100+** 门官方本科开课，已为 **400+** 门课程收录 **2,700+** 条公开资料，聚合 **160+** 个课程主页、开源仓库、评课社区原帖与「我的科大」公开来源。全站按官方课号精准归档并辅以 36 个学科标签，同名不同层次的课程（如数学分析 B1、大学物理 B+）清晰区分、互不混淆。
 - **找试题特别顺手**：资料按「试题与解析、作业与小测、学习资料、教材与参考书、大作业」五类整理；往年试题按年份或学年分组展示，逐条标清期中 / 期末、原卷或回忆版以及是否附带解答，支持在课程页一键勾选「仅看含解答」「仅看免登录」，考前找卷更省时。
-- **校内互通 + AI 原生**：已直接接入 USTC 评课社区与「我的科大」，逛评课或查共享目录时可一键跳到对应课程资料页；同时提供 [Agent Skill](skills/ustc-course-materials/SKILL.md) 与结构化静态 JSON（`data/agent/`），既能让 AI 助手按课名或课号帮你查资料，也方便基于本站数据二次开发题库与工具。
+- **校内互通 + AI 原生**：已直接接入 USTC 评课社区与「我的科大」，逛评课或查共享目录时可一键跳到对应课程资料页；也可用 [Agent Skill](skills/ustc-course-materials/SKILL.md) 按课名或课号查资料。
 
 ## 在哪里用
 
@@ -48,7 +48,7 @@
 
 - **中科大在校同学交流群**：QQ 群 `1135099242`，找资料、反馈问题或提供线索都可以直接进群。
 - **推荐资料来源**：欢迎通过 [推荐资料来源表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml) 分享公开的资料页或仓库，也可以直接提 Pull Request，收录后我们会按你留下的署名公开致谢。
-- **提交衍生项目**：基于本站数据开发的开源工具或题库，可通过 [推荐衍生项目表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml) 提交至站内公告栏展示。
+- **数据合作**：需要镜像、转载或持续集成本站受保护的索引或文档，请先[联系维护者申请授权](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。已上线的工具或题库可通过[推荐衍生项目表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)申请在站内公告栏展示。
 
 ## 文档与许可
 
@@ -58,4 +58,4 @@
 - [协作流程](docs/workflow.md)：看板认领、分支、PR 审核与合并规则。
 - [来源、检索记录与致谢](docs/sources-and-search.md)：自动生成的全量来源、检索记录与外链状态。
 
-本仓库的代码、索引数据与文档采用 [MIT](LICENSE) 许可开源；站内链接指向的第三方资料，版权与许可归各自原作者及原站所有。
+项目代码采用 [MIT 许可](LICENSE)。`data/`、`docs/` 及其站点发布副本不适用 MIT：欢迎公开查阅、按需查询和分享原页面链接；受保护内容的批量复制、镜像、转载或持续集成须另获授权。此前已有效授出的许可不变，第三方资料的权利归各自权利人。详见 [许可范围与数据合作](LICENSE)。

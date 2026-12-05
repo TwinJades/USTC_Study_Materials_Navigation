@@ -1,5 +1,9 @@
 # 更新日志
 
+## 2026-12-05
+
+- 代码继续采用 MIT；索引数据、文档及其站点发布副本不再提供通用开放许可。按需查询照常；批量转载、镜像或持续集成受保护内容请先[申请数据合作](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。
+
 ## 2026-11-30
 
 - 接入 [USTC 评课社区](https://icourse.club/)：有资料的课程在评课社区列表页显示「课程资料」标签，课程详情页「课程主页」下方显示 `也西书架(N)` 直达本站对应课程页。

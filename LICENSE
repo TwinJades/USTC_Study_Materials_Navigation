@@ -1,3 +1,30 @@
+License scope / 许可范围
+
+The MIT license below applies to this project's software and accompanying
+software documentation, except for the content described in the next section.
+Third-party components with their own notices remain under those terms.
+
+Data and documentation / 数据与文档
+
+`data/`、`docs/` 及其在网站等渠道发布的副本（包括 `dist/data/`
+中的索引和 `sources.html` 中的报告内容）不适用下方 MIT 许可。对项目
+贡献者依法享有权利的原创文字及数据选编，除本声明明确允许的用途外，
+权利由相应权利人保留，不提供通用开放许可。
+
+欢迎浏览、分享原页面链接，或使用网站及公开 JSON 接口（包括通过 Agent）
+按需查询资料，并向查询者提供原始出处与链接。未经另行授权，不得批量复制、
+镜像、再发布或在外部产品中持续集成受保护的索引或文档内容。需要合作的，
+请通过下方入口提交用途、所需数据或文档及使用方式，先取得相关权利人的
+明确书面许可；提交请求不等于取得许可。
+
+https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml
+
+本声明不影响此前已有效授出的许可、法律允许的使用或 GitHub 服务条款允许
+的站内浏览与 Fork。课号、课名等事实信息不因收录而成为项目专有；第三方
+资料仍以各自权利人的授权为准。
+
+---
+
 MIT License
 
 Copyright (c) 2026 USTC Course Materials Navigation contributors

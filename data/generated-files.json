@@ -2383,6 +2383,7 @@
     "dist/assets/style.css",
     "dist/assets/visit-stats.mjs",
     "dist/course.html",
+    "dist/data/LICENSE.txt",
     "dist/data/agent/course-counts.json",
     "dist/data/agent/courses/001046.json",
     "dist/data/agent/courses/001065.json",
