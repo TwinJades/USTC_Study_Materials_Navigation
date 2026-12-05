@@ -17,5 +17,5 @@
     "monitor": "node scripts/monitor.mjs",
     "test": "node --test"
   },
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }

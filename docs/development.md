@@ -146,11 +146,13 @@ npm run monitor -- --publish
 
 ## Agent 与程序读取
 
-仓库与发布站点均提供 `data/agent/index.json`（全量课号、课名、收录状态）、`data/agent/course-counts.json`（仅含已收录资料课号与资料条数的紧凑映射 `{"schema_version":1,"counts":{"<课号>":<条数>}}`，面向外部站点轻量集成）及 `data/agent/courses/<文件名>.json`（单门课程的正式资料、出处、入口及来源名称），站点路径位于 `dist/data/agent/`。已知课号可直接读取单课文件，三者均含 `schema_version`。
+仓库与发布站点均提供 `data/agent/index.json`（全量课号、课名、收录状态）、`data/agent/course-counts.json`（仅含已收录资料课号与资料条数的紧凑映射 `{"schema_version":1,"counts":{"<课号>":<条数>}}`）及 `data/agent/courses/<文件名>.json`（单门课程的正式资料、出处、入口及来源名称），站点路径位于 `dist/data/agent/`。已知课号可直接读取单课文件，三者均含 `schema_version`。
 
 文件名规则为 `encodeURIComponent(code) + '.json'`（如 `229001.json`、`PHYS1008B%2B.json`）；经 HTTP 读取时路径须再编码一次（如 `PHYS1008B%252B.json`）。`download_url` 仅在确实登记时有值，禁止由 `page_url` 推断拼接；`has_resources: false` 表示暂未收录。
 
 交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)；Agent 检索请优先读取 `data/agent/`，而非拉取全量 `catalog.json`。
+
+公开 JSON 可用于按需查询。持续集成、镜像或再发布受保护的索引内容前，请按[许可声明](../LICENSE)申请授权；站点同步发布该声明至 `data/LICENSE.txt`。既有集成按已取得的许可或合作约定执行。
 
 ## 搜索与 URL 参数
 
@@ -221,6 +223,7 @@ vLab 内测版独立于 GitHub Pages：Node 24 下以 `YEXI_SELF_HOSTED=1` 构�
 - **隐私与上报边界**：构建输入 `data/traffic.local.json` 不入库。Pages 的网站浏览量由 GoatCounter 统计，vLab 的网站浏览量由本站 SQLite 统计，不混算。仅三类页面（`/`、`/course.html`、`/sources.html`）完整加载时上报，跳过查询参数与站内交互状态。
 - **历史归档**：每日 `Archive repository traffic` 工作流将已结束 UTC 日的计数与独立访客数写入独立分支 `traffic-history` 的 `traffic-history.json`（独立分支仅含该归档文件，失败时保留既有历史，重抓可刷新窗口内修订值，且不影响 Pages 部署）。
 
-## 处理读者推荐
+## 收录链接与处理复用申请
 
-「推荐资料来源」与「推荐衍生项目」Issue 仅收集公开链接（勿附文件原件或登录凭据），均由维护者人工核实归属、可用性与重复情况后再录入数据文件或 `site/assets/announcements.mjs`。
+- 资料提供者合作是请本站展示其原站链接；读者也可以推荐公开来源。维护者核实链接出处、归属、可用性和重复情况后录入索引；「推荐衍生项目」同样只登记公开项目链接。资料文件仍由原站提供，不上传原件或凭据，不将提供链接视为文件转载许可。
+- 复用申请只处理本站索引或项目文档，不替原站授权文件。先核对申请的内容、版本和用途是否已获许可；需要另行许可的，维护者协调相应权利人书面确认。只批准有权授权的范围，记录许可及覆盖范围，未获授权的部分不纳入。
