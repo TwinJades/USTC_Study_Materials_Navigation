@@ -1,10 +1,10 @@
-name: 申请数据合作
-description: 申请镜像、转载或持续集成也西书架受保护的索引数据或文档。
-title: '[数据合作] '
+name: 申请复用本站索引或项目文档
+description: 申请镜像、转载或持续集成也西书架受保护的链接索引或项目文档。
+title: '[复用授权] '
 body:
   - type: markdown
     attributes:
-      value: 这是公开 Issue，请勿填写个人联系方式、凭据或未公开的资料。维护者负责协调相关权利人；提交请求或收到受理回复不等于取得授权。
+      value: 此表单只用于复用本站内容。提交原站链接请走「推荐资料来源」；链接指向的文件由原权利人授权。请勿填写个人联系方式、凭据或未公开的资料。提交申请或收到受理回复不等于取得授权。
   - type: textarea
     id: project
     attributes:
@@ -16,6 +16,6 @@ body:
     id: scope
     attributes:
       label: 所需内容与使用方式
-      description: 列出所需的数据或文档（可附路径、版本或链接）、更新频率，以及是否会对外展示或分发。
+      description: 列出拟复用的本站索引或项目文档（可附路径、版本或链接）、更新频率，以及是否会对外展示或分发。
     validations:
       required: true

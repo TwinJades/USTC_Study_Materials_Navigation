@@ -4,27 +4,30 @@ The MIT license below applies to this project's software and accompanying
 software documentation, except for the content described in the next section.
 Third-party components with their own notices remain under those terms.
 
-Data and documentation / 数据与文档
+Project index and documentation / 项目索引与项目文档
 
-`data/`、`docs/` 及其在网站等渠道发布的副本（包括 `dist/data/`
-中的索引和 `sources.html` 中的报告内容）不适用下方 MIT 许可。对项目
-贡献者依法享有权利的原创文字及数据选编，除本声明明确允许的用途外，
-权利由相应权利人保留，不提供通用开放许可。
+`data/` 下的链接索引等数据、`docs/` 下的项目文档，以及这些内容在网站等
+渠道发布的副本（包括 `dist/data/` 中的索引和 `sources.html` 中的报告内容），
+不适用下方 MIT 许可。对其中受保护的原创说明及索引的选择、编排，除本声明
+明确允许的用途外，权利由相应权利人保留，不提供通用开放许可。
+
+也西书架只收录和展示第三方资料的原站链接，不接收或托管试卷、讲义、教材等
+原件。资料提供者提交链接，是请本站收录和展示该链接，不是提交文件，也不
+转让文件权利或授权本站转载、分发文件。文件留在原站，访客按原站规则访问。
+提交资料链接：https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml
 
 欢迎浏览、分享原页面链接，或使用网站及公开 JSON 接口（包括通过 Agent）
 按需查询资料，并向查询者提供原始出处与链接。未经另行授权，不得批量复制、
-镜像、再发布或在外部产品中持续集成受保护的索引或文档内容。需要合作的，
-请通过下方入口提交用途、所需内容及使用方式。维护者负责协调；除自己持有
-权利或已获明确书面授权（包括代表权利人许可或转授权）外，不能代他人批准。
-如涉及多位权利人，须逐一取得其对相应范围的明确书面许可，或由已获书面授权
-的代表在授权范围内办理。未获许可的部分不纳入合作；提交请求或收到受理回复
-不等于取得许可。
+镜像、再发布或在外部产品中持续集成本站受保护的索引或项目文档。需要复用的，
+请提交用途、所需内容及使用方式，由维护者协调相应权利人的书面许可。维护者
+仅能在自有权利或已获明确书面授权的范围内出具许可。该许可仅针对本站内容，
+不包含链接指向的第三方文件；受理申请不等于授权。
 
-https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml
+申请复用授权：https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml
 
 本声明不影响此前已有效授出的许可、法律允许的使用或 GitHub 服务条款允许
-的站内浏览与 Fork。课号、课名等事实信息不因收录而成为项目专有；第三方
-资料仍以各自权利人的授权为准。
+的站内浏览与 Fork。原站链接、课号、课名等事实信息不因收录而成为项目专有；
+第三方文件的许可由其权利人决定。
 
 ---
 
