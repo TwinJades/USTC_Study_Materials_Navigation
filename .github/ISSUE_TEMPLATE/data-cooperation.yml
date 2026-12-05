@@ -4,7 +4,7 @@ title: '[数据合作] '
 body:
   - type: markdown
     attributes:
-      value: 这是公开 Issue，请勿填写个人联系方式、凭据或未公开的资料。提交请求不等于取得授权。
+      value: 这是公开 Issue，请勿填写个人联系方式、凭据或未公开的资料。维护者负责协调相关权利人；提交请求或收到受理回复不等于取得授权。
   - type: textarea
     id: project
     attributes:
@@ -16,6 +16,6 @@ body:
     id: scope
     attributes:
       label: 所需内容与使用方式
-      description: 列出想使用的数据或文档、范围、更新频率，以及是否会对外展示或分发。
+      description: 列出所需的数据或文档（可附路径、版本或链接）、更新频率，以及是否会对外展示或分发。
     validations:
       required: true

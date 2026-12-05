@@ -48,7 +48,7 @@
 
 - **中科大在校同学交流群**：QQ 群 `1135099242`，找资料、反馈问题或提供线索都可以直接进群。
 - **推荐资料来源**：欢迎通过 [推荐资料来源表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml) 分享公开的资料页或仓库，也可以直接提 Pull Request，收录后我们会按你留下的署名公开致谢。
-- **数据合作**：需要镜像、转载或持续集成本站受保护的索引或文档，请先[联系维护者申请授权](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。已上线的工具或题库可通过[推荐衍生项目表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)申请在站内公告栏展示。
+- **数据合作**：需要镜像、转载或持续集成本站受保护的索引或文档，请先[提交合作申请](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)，由维护者协调相关权利人的书面许可。已上线的工具或题库可通过[推荐衍生项目表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)申请在站内公告栏展示。
 
 ## 文档与许可
 
