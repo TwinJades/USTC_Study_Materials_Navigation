@@ -36,7 +36,6 @@ export function createPaths(root = ROOT) {
     sources: path.join(dataDir, 'sources.json'),
     researchLog: path.join(dataDir, 'research-log.jsonl'),
     monitoring: path.join(dataDir, 'monitoring.json'),
-    generatedFiles: path.join(dataDir, 'generated-files.json'),
     withResourcesDir: path.join(dataDir, 'with-resources'),
     withoutResourcesDir: path.join(dataDir, 'without-resources'),
   });
@@ -617,30 +616,6 @@ export function loadResources(root = ROOT) {
   return value;
 }
 
-/**
- * 读取 generated-files.json 中由构建维护的仓库相对路径清单。
- * 文件不存在返回 []；格式错误抛出。
- */
-export function loadGeneratedManifest(root = ROOT) {
-  const locations = createPaths(root);
-  const value = readJson(locations.generatedFiles, { files: [] });
-  const files = Array.isArray(value) ? value : value?.files;
-  if (!Array.isArray(files) || files.some((entry) => typeof entry !== 'string')) {
-    throw new DataFileError(locations.generatedFiles, 'generated-files.json 必须是 {files: string[]}');
-  }
-  return [...files];
-}
-
-export function diffGeneratedManifest(previousFiles, nextFiles) {
-  const previous = new Set(previousFiles ?? []);
-  const next = new Set(nextFiles ?? []);
-  return {
-    added: [...next].filter((file) => !previous.has(file)).sort(),
-    removed: [...previous].filter((file) => !next.has(file)).sort(),
-    unchanged: [...next].filter((file) => previous.has(file)).sort(),
-  };
-}
-
 /* ------------------------------------------------------------------ */
 /* 官方开课采集的纯函数                                                */
 /* ------------------------------------------------------------------ */
@@ -1042,7 +1017,7 @@ export function buildPartitions(dataset) {
 }
 
 /**
- * 生成分区文件内容与 generated-files.json 清单。路径为仓库相对 POSIX 路径。
+ * 生成分区文件内容。路径为仓库相对 POSIX 路径。
  */
 export function generatePartitionFiles(dataset) {
   const entries = buildPartitions(dataset);
@@ -1059,7 +1034,6 @@ export function generatePartitionFiles(dataset) {
   return {
     entries,
     files,
-    manifest: { files: files.map((file) => file.path).sort() },
   };
 }
 

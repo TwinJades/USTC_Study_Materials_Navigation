@@ -16,6 +16,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { buildCatalog, renderSourcesHtml } from '../scripts/build.mjs';
+import { buildPageData } from '../scripts/lib/page-data.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE_DIR = path.join(ROOT, 'site');
@@ -294,9 +295,9 @@ function sendText(response, status, text) {
   response.end(text);
 }
 
-/** 只读服务 site/，并用内存中的合成 catalog 与 sources.html 覆盖对应路由。 */
-async function startSiteServer(catalog, { failCatalog = false } = {}) {
-  const catalogBody = JSON.stringify(catalog);
+/** 只读服务 site/，并提供构建投影的首页索引、单课详情及来源页。 */
+async function startSiteServer(catalog, { failDataPath, prefix = '', onDataRequest } = {}) {
+  const { index, courseFiles, courseData } = buildPageData(catalog);
   const sourcesBody = createFixtureSourcesHtml(catalog);
   const server = createServer(async (request, response) => {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
@@ -306,22 +307,28 @@ async function startSiteServer(catalog, { failCatalog = false } = {}) {
     }
     let pathname;
     try {
-      pathname = decodeURIComponent(new URL(request.url ?? '/', 'http://127.0.0.1').pathname);
+      const requestPath = new URL(request.url ?? '/', 'http://127.0.0.1').pathname;
+      pathname = decodeURIComponent(requestPath);
+      if (prefix && !pathname.startsWith(`${prefix}/`)) return sendText(response, 404, 'not found');
+      pathname = pathname.slice(prefix.length);
+      if (pathname.startsWith('/data/')) onDataRequest?.(requestPath);
     } catch {
       sendText(response, 400, 'bad request');
       return;
     }
-    if (pathname === '/data/catalog.json') {
-      if (failCatalog) return sendText(response, 503, 'catalog unavailable');
+    if (pathname === failDataPath) return sendText(response, 503, 'data unavailable');
+    const course = courseFiles.get(pathname.slice(1));
+    if (pathname === '/data/site/index.json' || course) {
+      const body = JSON.stringify(course ? courseData(course) : index);
       const headers = {
         'content-type': 'application/json; charset=utf-8',
-        'content-length': Buffer.byteLength(catalogBody),
+        'content-length': Buffer.byteLength(body),
         'cache-control': 'no-store',
         'x-content-type-options': 'nosniff',
       };
       response.writeHead(200, headers);
       if (request.method === 'HEAD') response.end();
-      else response.end(catalogBody);
+      else response.end(body);
       return;
     }
     if (pathname === '/sources.html') {
@@ -381,7 +388,7 @@ async function startSiteServer(catalog, { failCatalog = false } = {}) {
     server.listen(0, '127.0.0.1', resolve);
   });
   const { port } = server.address();
-  return { server, origin: `http://127.0.0.1:${port}` };
+  return { server, origin: `http://127.0.0.1:${port}${prefix}` };
 }
 
 /* ------------------------------------------------------------------ */
@@ -1167,10 +1174,52 @@ test('首页目录加载失败时显示恢复提示', {
   skip: !BROWSER_PATH,
   timeout: 90000,
 }, async (t) => {
-  const { origin, cdp } = await openBrowserEnv(t, { failCatalog: true });
+  const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/index.json' });
   await cdp.send('Page.navigate', { url: `${origin}/` });
   await cdp.waitFor(`document.querySelector('#load-error')?.textContent.includes('请刷新页面')`);
   assert.equal(await cdp.evaluate(`document.querySelector('#load-error').checkVisibility()`), true);
+});
+
+test('子路径部署：每页只取自己的数据，带加号、未知课号与空课号的深链接', {
+  skip: !BROWSER_PATH,
+  timeout: 90000,
+}, async (t) => {
+  const dataset = createFixtureDataset();
+  const code = 'PHYS1008B+';
+  dataset.courses.push({ code, name: '带加号的课程' });
+  dataset.courseMetadata[code] = { kind: 'common', tags: ['physics'] };
+  const requests = [];
+  const { origin, cdp } = await openBrowserEnv(t, {
+    catalog: buildCatalog(dataset), prefix: '/preview', onDataRequest: (pathname) => requests.push(pathname),
+  });
+
+  await cdp.send('Page.navigate', { url: `${origin}/` });
+  await cdp.waitFor(`!document.querySelector('#hero-pulse').hidden`);
+  assert.deepEqual(requests.splice(0), ['/preview/data/site/index.json']);
+
+  await cdp.send('Page.navigate', { url: `${origin}/course.html?code=phys1008b%2B` });
+  await cdp.waitFor(`document.title.includes('PHYS1008B+')`);
+  assert.match(await cdp.evaluate(`document.querySelector('#course-content').textContent`), /暂无|暂未/);
+  assert.deepEqual(requests.splice(0), ['/preview/data/site/courses/phys1008b%252B.json']);
+
+  await cdp.send('Page.navigate', { url: `${origin}/course.html?code=NO-SUCH-COURSE` });
+  await cdp.waitFor(`!document.querySelector('#not-found').hidden`);
+  assert.deepEqual(requests.splice(0), ['/preview/data/site/courses/no-such-course.json']);
+  assert.equal(await cdp.evaluate(`document.querySelector('#load-error').hidden`), true);
+
+  await cdp.send('Page.navigate', { url: `${origin}/course.html` });
+  await cdp.waitFor(`document.querySelector('#course-meta').textContent === '未指定课程代码'`);
+  assert.deepEqual(requests, []);
+});
+
+test('单课请求失败显示恢复提示，而不是课程不存在', {
+  skip: !BROWSER_PATH,
+  timeout: 90000,
+}, async (t) => {
+  const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/courses/math1001.json' });
+  await cdp.send('Page.navigate', { url: `${origin}/course.html?code=${COURSE_CODE}` });
+  await cdp.waitFor(`document.querySelector('#load-error')?.textContent.startsWith('课程详情加载失败')`);
+  assert.equal(await cdp.evaluate(`document.querySelector('#not-found').hidden`), true);
 });
 
 test(
