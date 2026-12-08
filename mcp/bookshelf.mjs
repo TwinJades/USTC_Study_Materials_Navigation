@@ -11,7 +11,7 @@ async function readIndexDocument(url, shutdown) {
   const response = await fetch(url, {
     redirect: 'error',
     headers: { accept: 'application/json' },
-    signal: AbortSignal.any([shutdown, AbortSignal.timeout(10_000)])
+    signal: AbortSignal.any([shutdown, AbortSignal.timeout(10_000)]),
   });
   if (!response.ok) {
     await response.body?.cancel();
@@ -36,8 +36,16 @@ function readCourses({ courses }) {
   for (const entry of courses) {
     if (!entry) continue;
     const { code, name, has_resources } = entry;
-    if (typeof code !== 'string' || !code || code.length > 64 || /[\u0000-\u001f\u007f/\\]/u.test(code) ||
-        typeof name !== 'string' || !name || byCode.has(code)) continue;
+    if (
+      typeof code !== 'string' ||
+      !code ||
+      code.length > 64 ||
+      /[\u0000-\u001f\u007f/\\]/u.test(code) ||
+      typeof name !== 'string' ||
+      !name ||
+      byCode.has(code)
+    )
+      continue;
     byCode.set(code, { code, name: name.slice(0, 200), hasResources: has_resources === true });
   }
   if (!byCode.size) throw new Error('课程目录无效');
@@ -60,10 +68,20 @@ function matchCourses(courses, query) {
 }
 
 function webLink(value) {
-  if (typeof value !== 'string' || value.length > 4096 || !value.trim() || /[\u0000-\u001f\u007f]/u.test(value)) return null;
+  if (
+    typeof value !== 'string' ||
+    value.length > 4096 ||
+    !value.trim() ||
+    /[\u0000-\u001f\u007f]/u.test(value)
+  )
+    return null;
   const link = URL.parse(value);
-  return link && (link.protocol === 'https:' || link.protocol === 'http:') && !link.username && !link.password
-    ? link.href : null;
+  return link &&
+    (link.protocol === 'https:' || link.protocol === 'http:') &&
+    !link.username &&
+    !link.password
+    ? link.href
+    : null;
 }
 
 function extractLinks(resources) {
@@ -89,7 +107,7 @@ function extractLinks(resources) {
         access: typeof location.access === 'string' ? location.access.slice(0, 60) : null,
         ...(role ? { role } : {}),
         url,
-        pageUrl
+        pageUrl,
       });
     }
   }
@@ -103,16 +121,25 @@ export function createBookshelf(shutdown) {
 
   async function courseIndex() {
     if (Date.now() < expiresAt) return cachedIndex;
-    pendingIndex ??= readIndexDocument(indexUrl, shutdown).then((data) => {
-      cachedIndex = readCourses(data);
-      expiresAt = Date.now() + indexTtl;
-      return cachedIndex;
-    }).finally(() => { pendingIndex = undefined; });
+    pendingIndex ??= readIndexDocument(indexUrl, shutdown)
+      .then((data) => {
+        cachedIndex = readCourses(data);
+        expiresAt = Date.now() + indexTtl;
+        return cachedIndex;
+      })
+      .finally(() => {
+        pendingIndex = undefined;
+      });
     return pendingIndex;
   }
 
   return async function lookup(query) {
-    const result = (status, message, details) => ({ status, message, source: bookshelf, ...details });
+    const result = (status, message, details) => ({
+      status,
+      message,
+      source: bookshelf,
+      ...details,
+    });
     let matches;
     try {
       matches = matchCourses(await courseIndex(), query);
@@ -127,18 +154,26 @@ export function createBookshelf(shutdown) {
       if (!course.hasResources) courses.push(course);
     }
     const candidates = { courses, courseCount: matches.length };
-    if (!withMaterials.length) return result('no-resources', '匹配的课程暂未收录资料。', candidates);
-    if (withMaterials.length > 1) return result('ambiguous', '匹配到多门有资料的课程，请按课号重查。', candidates);
+    if (!withMaterials.length)
+      return result('no-resources', '匹配的课程暂未收录资料。', candidates);
+    if (withMaterials.length > 1)
+      return result('ambiguous', '匹配到多门有资料的课程，请按课号重查。', candidates);
 
     const course = withMaterials[0];
     try {
       const filename = `${encodeURIComponent(encodeURIComponent(course.code))}.json`;
-      const data = await readIndexDocument(new URL(`data/agent/courses/${filename}`, bookshelf), shutdown);
+      const data = await readIndexDocument(
+        new URL(`data/agent/courses/${filename}`, bookshelf),
+        shutdown,
+      );
       if (data.code !== course.code) throw new Error('课号与课程目录不一致');
       const { links, truncated } = extractLinks(data.resources);
       return links.length
         ? result('ok', `找到 ${links.length} 条资料链接${truncated ? '（结果已截断）' : ''}。`, {
-            ...candidates, course, resources: links, truncated
+            ...candidates,
+            course,
+            resources: links,
+            truncated,
           })
         : result('no-resources', '该课程暂无可用的资料链接。', { ...candidates, course });
     } catch {
