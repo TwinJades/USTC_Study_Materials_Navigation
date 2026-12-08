@@ -1,6 +1,8 @@
 name: Review gate events
 
 on:
+  pull_request:
+    types: [opened, reopened, closed, synchronize, ready_for_review, labeled, unlabeled, edited]
   pull_request_review:
     types: [submitted, dismissed]
 
@@ -8,7 +10,7 @@ permissions: {}
 
 jobs:
   signal:
-    if: github.event.pull_request.base.ref == 'main'
+    if: github.event.pull_request.base.ref == 'main' || github.event.changes.base.ref.from == 'main'
     runs-on: ubuntu-24.04
     timeout-minutes: 2
     steps:

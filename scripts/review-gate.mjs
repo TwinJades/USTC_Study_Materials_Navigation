@@ -4,35 +4,29 @@ import { pathToFileURL } from 'node:url';
 const CONTEXT = 'Review gate';
 const RISK_LABEL = 'high-risk';
 const SHA = /^[0-9a-f]{40}$/;
+const OPEN_MAIN_PRS = '/pulls?state=open&base=main';
 const validNumber = (n) => Number.isSafeInteger(n) && n > 0;
 const highRisk = (pr) => pr.labels.some(({ name }) => name === RISK_LABEL);
 const openMain = (pr) => pr.state === 'open' && pr.base.ref === 'main';
 
 export async function resolveHeadShas(api, eventName, event) {
-  if (eventName === 'pull_request_target') {
-    if (event.pull_request.base.ref !== 'main' && event.changes?.base?.ref?.from !== 'main') return [];
-    return [...new Set([
-      event.pull_request.head.sha,
-      ...(event.action === 'synchronize' ? [event.before] : []),
-    ].filter(sha => typeof sha === 'string' && SHA.test(sha)))];
-  }
   if (eventName === 'workflow_dispatch') {
     const number = Number(event.inputs.pull_request);
     if (!validNumber(number)) throw new Error('Expected a positive pull request number');
     const pr = await api.get(`/pulls/${number}`);
     return openMain(pr) ? [pr.head.sha] : [];
   }
-  if (eventName !== 'workflow_run') throw new Error(`Unsupported event: ${eventName}`);
-  const run = event.workflow_run;
-  if (run.event !== 'pull_request_review' || run.path !== '.github/workflows/review-events.yml') return [];
-  // Fork workflow runs can omit pull_requests. Resolve the source repo and ref
-  // via GitHub's API without reading contributor-provided artifacts.
-  const repo = run.head_repository;
-  if (!repo || !run.head_branch) return [];
-  const shas = new Set();
-  for await (const pr of api.list('/pulls?state=open&base=main')) {
-    if (pr.head.repo?.id === repo.id && pr.head.ref === run.head_branch) shas.add(pr.head.sha);
+  if (eventName === 'workflow_run') {
+    const run = event.workflow_run;
+    if (!['pull_request', 'pull_request_review'].includes(run.event) ||
+        run.path !== '.github/workflows/review-events.yml' || run.conclusion !== 'success') return [];
+  } else if (eventName !== 'push' && eventName !== 'schedule') {
+    throw new Error(`Unsupported event: ${eventName}`);
   }
+  // Fork signals may report the base repository and no PR identity.
+  // Reconcile all active heads from GitHub, not from signal output.
+  const shas = new Set();
+  for await (const pr of api.list(OPEN_MAIN_PRS)) shas.add(pr.head.sha);
   return [...shas];
 }
 
@@ -58,7 +52,7 @@ async function validApprovals(api, pr) {
 async function pullRequestsAtHead(api, sha) {
   const numbers = [];
   const risky = [];
-  for await (const pr of api.list('/pulls?state=open&base=main')) {
+  for await (const pr of api.list(OPEN_MAIN_PRS)) {
     if (pr.head.sha !== sha) continue;
     numbers.push(pr.number);
     if (highRisk(pr)) risky.push(pr);
@@ -72,13 +66,22 @@ export async function publishReviewGate(api, sha, runUrl) {
   // Commit statuses are shared by every PR at this head. Re-read the whole
   // group under the SHA-level workflow lock, regardless of which PR triggered it.
   let snapshot = await pullRequestsAtHead(api, sha);
-  const post = (state, description) => api.post(`/statuses/${sha}`, {
-    state, context: CONTEXT, description, target_url: runUrl,
-  });
+  if (!snapshot.numbers.length) return;
+  let previous;
+  for await (const status of api.list(`/commits/${sha}/statuses`)) {
+    if (status.context === CONTEXT) {
+      previous = status;
+      break;
+    }
+  }
+  const post = async (state, description) => {
+    if (previous?.creator?.login === 'github-actions[bot]' &&
+        previous.state === state && previous.description === description) return;
+    await api.post(`/statuses/${sha}`, { state, context: CONTEXT, description, target_url: runUrl });
+  };
   for (let attempt = 0; attempt < 2; attempt++) {
     const { numbers, risky } = snapshot;
     if (!numbers.length) return;
-    if (risky.length) await post('pending', 'Counting approvals for high-risk PRs at this head');
     let blocked;
     for (const pr of risky) {
       const count = await validApprovals(api, pr);
@@ -97,6 +100,7 @@ export async function publishReviewGate(api, sha, runUrl) {
     console.log(`${sha}: ${description}`);
     return;
   }
+  await post('pending', 'High-risk PRs at this head changed during the recount');
 }
 
 function githubApi(repo, token) {
