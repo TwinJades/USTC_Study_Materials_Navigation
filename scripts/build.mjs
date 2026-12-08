@@ -45,17 +45,10 @@ import {
   summarizeLinkCoverage,
 } from './lib/link-coverage.mjs';
 import { buildPageData } from './lib/page-data.mjs';
-import {
-  safeExternalUrl,
-  sortResources,
-} from '../site/assets/search.mjs';
-
+import { safeExternalUrl, sortResources } from '../site/assets/search.mjs';
 
 // 外链证据分类由站点、构建与校验共用同一套纯函数。
-import {
-  HEALTH_EVIDENCE_LABELS,
-  classifyHealth,
-} from '../site/assets/health-evidence.mjs';
+import { HEALTH_EVIDENCE_LABELS, classifyHealth } from '../site/assets/health-evidence.mjs';
 
 const SITE_DIR = path.join(ROOT, 'site');
 const DIST_DIR = path.join(ROOT, 'dist');
@@ -109,10 +102,7 @@ function enumItems(values, labels) {
   const list = Array.isArray(values) ? values : [];
   return list.map((value) => {
     const id = typeof value === 'string' ? value : value?.id;
-    const label =
-      typeof value === 'object' && value?.label
-        ? value.label
-        : (labels?.[id] ?? id);
+    const label = typeof value === 'object' && value?.label ? value.label : (labels?.[id] ?? id);
     return { id, label };
   });
 }
@@ -223,13 +213,17 @@ function projectResource(resource) {
       page_kind: location.page_kind ?? null,
       ...(location.role ? { role: location.role } : {}),
       ...(location.file_snapshot ? { file_snapshot: location.file_snapshot } : {}),
-      ...(location.attachment_snapshots ? {
-        attachment_snapshots: location.attachment_snapshots.map(({ sha256, bytes, checked_at }) => ({
-          sha256,
-          bytes,
-          checked_at,
-        })),
-      } : {}),
+      ...(location.attachment_snapshots
+        ? {
+            attachment_snapshots: location.attachment_snapshots.map(
+              ({ sha256, bytes, checked_at }) => ({
+                sha256,
+                bytes,
+                checked_at,
+              }),
+            ),
+          }
+        : {}),
     })),
     verified_at: resource.verified_at,
   };
@@ -324,16 +318,24 @@ function buildCatalog(dataset) {
 
   const withResources = courses.filter((course) => course.has_resources).length;
   const rawStats = dataset.traffic ?? {};
-  const stats = Object.fromEntries(['repo_views_yesterday', 'repo_views_14d', 'site_views_yesterday', 'site_total_views'].map(key => {
-    const value = rawStats[key];
-    return [key, Number.isSafeInteger(value) && value >= 0 ? value : null];
-  }));
-  for (const [key, field] of [['repo_views_yesterday', 'repo_views_date_utc'], ['site_views_yesterday', 'site_views_date_utc']]) {
+  const stats = Object.fromEntries(
+    ['repo_views_yesterday', 'repo_views_14d', 'site_views_yesterday', 'site_total_views'].map(
+      (key) => {
+        const value = rawStats[key];
+        return [key, Number.isSafeInteger(value) && value >= 0 ? value : null];
+      },
+    ),
+  );
+  for (const [key, field] of [
+    ['repo_views_yesterday', 'repo_views_date_utc'],
+    ['site_views_yesterday', 'site_views_date_utc'],
+  ]) {
     stats[field] = /^\d{4}-\d{2}-\d{2}$/u.test(rawStats[field] ?? '') ? rawStats[field] : null;
     if (!stats[field]) stats[key] = null;
   }
   const collected = rawStats.collected_at;
-  stats.collected_at = typeof collected === 'string' && Number.isFinite(Date.parse(collected)) ? collected : null;
+  stats.collected_at =
+    typeof collected === 'string' && Number.isFinite(Date.parse(collected)) ? collected : null;
   stats.collected_at_beijing = stats.collected_at ? formatBeijingTime(collected) : null;
 
   return {
@@ -470,7 +472,9 @@ function buildReport(dataset, catalog, partitions) {
 
   for (const entry of log) {
     const codes = (entry.course_codes ?? []).filter(Boolean);
-    const isExcluded = ['blocked', 'tool', 'stub', 'candidate', 'duplicate'].includes(entry.outcome);
+    const isExcluded = ['blocked', 'tool', 'stub', 'candidate', 'duplicate'].includes(
+      entry.outcome,
+    );
     if (isExcluded) {
       blocked.push({ ...entry, codes });
     }
@@ -580,9 +584,13 @@ function renderDocs(report) {
   );
 
   lines.push('## 概览', '');
-  lines.push(`- 课程：${report.courseCount} 门（已收录 ${report.withResources} 门，暂未收录 ${report.withoutResources} 门）。`);
+  lines.push(
+    `- 课程：${report.courseCount} 门（已收录 ${report.withResources} 门，暂未收录 ${report.withoutResources} 门）。`,
+  );
   lines.push(`- 资料：${report.resources} 条（分类与年份覆盖见下节）。`);
-  lines.push(`- 来源：共 ${report.sourceCount} 个，其中 ${report.usedSourceCount} 个关联正式资料。`);
+  lines.push(
+    `- 来源：共 ${report.sourceCount} 个，其中 ${report.usedSourceCount} 个关联正式资料。`,
+  );
   lines.push(`- 检索记录：${report.logCount} 条，覆盖 ${report.courseLogs.length} 门课程。`);
   if (report.incomplete.length === 0) {
     lines.push('- 检索覆盖：所有课程均已记录 GitHub、评课社区与公开网页三条检索路径的结果。');
@@ -712,7 +720,8 @@ function renderHtmlLogEntry(entry) {
   ];
   const details = [];
   if (entry.query) details.push(`<li>查询：${escapeHtml(oneLine(entry.query))}</li>`);
-  if (entry.checked_scope) details.push(`<li>检查范围：${escapeHtml(oneLine(entry.checked_scope))}</li>`);
+  if (entry.checked_scope)
+    details.push(`<li>检查范围：${escapeHtml(oneLine(entry.checked_scope))}</li>`);
   if (entry.notes) details.push(`<li>说明：${escapeHtml(oneLine(entry.notes))}</li>`);
   if (Array.isArray(entry.source_ids) && entry.source_ids.length > 0) {
     details.push(`<li>来源 ID：${escapeHtml(entry.source_ids.join('、'))}</li>`);
@@ -730,7 +739,11 @@ function renderSourcesHtml(report) {
     site_views_yesterday: '网站昨日浏览（UTC）',
     site_total_views: '网站累计浏览',
   };
-  const hasStats = Object.keys(statLabels).some(key => stats[key] != null) || stats.repo_views_date_utc || stats.site_views_date_utc || stats.collected_at;
+  const hasStats =
+    Object.keys(statLabels).some((key) => stats[key] != null) ||
+    stats.repo_views_date_utc ||
+    stats.site_views_date_utc ||
+    stats.collected_at;
 
   const parts = [];
   parts.push(`<!doctype html>
@@ -839,7 +852,9 @@ function renderSourcesHtml(report) {
       </section>
 `);
 
-  parts.push('      <section class="sources-section" aria-labelledby="sources-heading">\n        <h2 id="sources-heading">资料来源</h2>\n        <ul class="source-list" role="list">');
+  parts.push(
+    '      <section class="sources-section" aria-labelledby="sources-heading">\n        <h2 id="sources-heading">资料来源</h2>\n        <ul class="source-list" role="list">',
+  );
   for (const source of report.sources) {
     const meta = [
       `<span>类型：${escapeHtml(SOURCE_KIND_LABELS[source.kind] ?? source.kind ?? '未登记')}</span>`,
@@ -872,7 +887,9 @@ function renderSourcesHtml(report) {
     parts.push('        <div class="coverage-grid mode-detail">');
     for (const course of report.coverage) {
       const meta = [course.kind, ...course.tags].filter(Boolean).join(' · ');
-      parts.push(`          <article class="coverage-card"><h3>${escapeHtml(course.code)} ${escapeHtml(course.name)}</h3>`);
+      parts.push(
+        `          <article class="coverage-card"><h3>${escapeHtml(course.code)} ${escapeHtml(course.name)}</h3>`,
+      );
       if (meta) parts.push(`          <p class="meta-line">${escapeHtml(meta)}</p>`);
       parts.push('          <ul>');
       for (const group of course.lines) {
@@ -909,7 +926,9 @@ function renderSourcesHtml(report) {
   }
   parts.push('      </section>\n');
 
-  parts.push('      <section class="sources-section mode-detail" aria-labelledby="blocked-heading">\n        <h2 id="blocked-heading">待复核与未收录记录</h2>');
+  parts.push(
+    '      <section class="sources-section mode-detail" aria-labelledby="blocked-heading">\n        <h2 id="blocked-heading">待复核与未收录记录</h2>',
+  );
   if (report.blocked.length === 0) {
     parts.push('        <p>暂无记录。</p>');
   } else {
@@ -920,7 +939,9 @@ function renderSourcesHtml(report) {
       const scope = entry.codes.length > 0 ? `课程 ${entry.codes.join('、')}` : '通用来源';
       const link = entry.url ? htmlLink(entry.url, entry.url) : '（未记录 URL）';
       const note = entry.notes ? `：${escapeHtml(oneLine(entry.notes))}` : '';
-      parts.push(`          <li>${escapeHtml(scope)} · ${escapeHtml(channel)} · ${escapeHtml(outcome)} · ${link}${note}</li>`);
+      parts.push(
+        `          <li>${escapeHtml(scope)} · ${escapeHtml(channel)} · ${escapeHtml(outcome)} · ${link}${note}</li>`,
+      );
     }
     parts.push('        </ul>');
   }
@@ -948,20 +969,30 @@ function renderSourcesHtml(report) {
           <p>如果这个项目对你有帮助，欢迎到<a href="https://github.com/TwinJades/USTC_Study_Materials_Navigation">我的仓库</a>点一颗 Star 支持，谢谢！</p>
         </div>
         <dl id="site-stats" class="site-stats" aria-label="访问统计"${hasStats ? '' : ' hidden'}>
-          ${Object.entries(statLabels).map(([key, label]) => {
-            const value = stats[key];
-            const date = key === 'repo_views_yesterday' ? stats.repo_views_date_utc
-              : key === 'site_views_yesterday' ? stats.site_views_date_utc : null;
-            const visible = value != null || date;
-            return `<div class="stat-pill" data-stat-item="${key}"${visible ? '' : ' hidden'}>
+          ${Object.entries(statLabels)
+            .map(([key, label]) => {
+              const value = stats[key];
+              const date =
+                key === 'repo_views_yesterday'
+                  ? stats.repo_views_date_utc
+                  : key === 'site_views_yesterday'
+                    ? stats.site_views_date_utc
+                    : null;
+              const visible = value != null || date;
+              return `<div class="stat-pill" data-stat-item="${key}"${visible ? '' : ' hidden'}>
             <dt>${label}${date ? ` · ${escapeHtml(date)}` : ''}</dt>
             <dd data-stat-value="${key}">${value?.toLocaleString('zh-CN') ?? (visible ? '暂无数据' : '')}</dd>
           </div>`;
-          }).join('\n          ')}
-          ${stats.collected_at ? `<div class="stat-pill" data-stat-item="collected_at">
+            })
+            .join('\n          ')}
+          ${
+            stats.collected_at
+              ? `<div class="stat-pill" data-stat-item="collected_at">
             <dt>统计更新（北京时间）</dt>
             <dd><time datetime="${escapeHtml(stats.collected_at)}" data-stat-value="collected_at">${escapeHtml(stats.collected_at_beijing)}</time></dd>
-          </div>` : ''}
+          </div>`
+              : ''
+          }
         </dl>
       </div>
     </footer>
@@ -1027,12 +1058,28 @@ async function main() {
   if (counter && !/^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/u.test(counter)) {
     throw new Error('GOATCOUNTER_SITE 必须是 GoatCounter 子域名，不能填写完整 URL');
   }
-  const addCounter = (html, page) => counter ? html.replace('</head>',
-    `  <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://${counter}.goatcounter.com/count" data-goatcounter-settings='${escapeHtml(JSON.stringify({ path: page, referrer: '', title: '也西书架 · 中科大本科课程资料导航' }))}' referrerpolicy="no-referrer"></script>\n  </head>`,
-  ).replace('</footer>', '<p class="wrap source-note">网站浏览量由 <a href="https://www.goatcounter.com/help/privacy" rel="noreferrer">GoatCounter</a> 统计。</p>\n    </footer>') : html;
-  const addSelfHostedCounter = (html) => html.replace('</head>',
-    '  <script type="module" src="assets/visit-stats.mjs" data-self-hosted-stats></script>\n  </head>',
-  ).replace('</footer>', '<p class="wrap source-note">网站浏览量由本站统计，不保存 IP、搜索词或课程号。</p>\n    </footer>');
+  const addCounter = (html, page) =>
+    counter
+      ? html
+          .replace(
+            '</head>',
+            `  <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://${counter}.goatcounter.com/count" data-goatcounter-settings='${escapeHtml(JSON.stringify({ path: page, referrer: '', title: '也西书架 · 中科大本科课程资料导航' }))}' referrerpolicy="no-referrer"></script>\n  </head>`,
+          )
+          .replace(
+            '</footer>',
+            '<p class="wrap source-note">网站浏览量由 <a href="https://www.goatcounter.com/help/privacy" rel="noreferrer">GoatCounter</a> 统计。</p>\n    </footer>',
+          )
+      : html;
+  const addSelfHostedCounter = (html) =>
+    html
+      .replace(
+        '</head>',
+        '  <script type="module" src="assets/visit-stats.mjs" data-self-hosted-stats></script>\n  </head>',
+      )
+      .replace(
+        '</footer>',
+        '<p class="wrap source-note">网站浏览量由本站统计，不保存 IP、搜索词或课程号。</p>\n    </footer>',
+      );
 
   const validation = validateRepository(dataset);
   const errors = validation.errors ?? [];
@@ -1078,22 +1125,34 @@ async function main() {
   const sourcesHtml = renderSourcesHtml(report);
 
   const agentFiles = [
-    ['data/agent/index.json', {
-      schema_version: 1,
-      courses: catalog.courses.map(({ code, name, has_resources }) => ({ code, name, has_resources })),
-    }],
-    ['data/agent/course-counts.json', buildCourseCountsIndex(catalog), { compact: true }],
+    [
+      'data/agent/index.json',
+      {
+        schema_version: 1,
+        courses: catalog.courses.map(({ code, name, has_resources }) => ({
+          code,
+          name,
+          has_resources,
+        })),
+      },
+    ],
+    ['data/agent/course-counts.json', buildCourseCountsIndex(catalog)],
   ];
   const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
   for (const course of catalog.courses) {
-    const sources = Object.fromEntries(course.resources.flatMap(({ locations }) =>
-      locations.map(({ source_id }) => [source_id, sourceNames.get(source_id)]),
-    ));
-    agentFiles.push([`data/agent/courses/${encodeURIComponent(course.code)}.json`, {
-      schema_version: 1,
-      ...course,
-      sources,
-    }]);
+    const sources = Object.fromEntries(
+      course.resources.flatMap(({ locations }) =>
+        locations.map(({ source_id }) => [source_id, sourceNames.get(source_id)]),
+      ),
+    );
+    agentFiles.push([
+      `data/agent/courses/${encodeURIComponent(course.code)}.json`,
+      {
+        schema_version: 1,
+        ...course,
+        sources,
+      },
+    ]);
   }
 
   const siteFiles = await listSiteFiles();
@@ -1115,17 +1174,12 @@ async function main() {
   for (const file of partitions.files) {
     await writeJson(absolute(toPosix(file.path)), file.data);
   }
-  for (const [file, data, options] of agentFiles) {
-    if (options?.compact) {
-      await writeText(absolute(file), `${JSON.stringify(data)}\n`);
-    } else {
-      await writeJson(absolute(file), data);
-    }
+  for (const [file, data] of agentFiles) {
+    await writeJson(absolute(file), data);
     const target = absolute(`dist/${file}`);
     await mkdir(path.dirname(target), { recursive: true });
     await copyFile(absolute(file), target);
   }
-
 
   await writeText(absolute(DOCS_RELATIVE), docs);
 
@@ -1137,36 +1191,51 @@ async function main() {
       const page = relativePath === 'index.html' ? '/' : `/${relativePath}`;
       const html = await readFile(source, 'utf8');
       await writeText(target, selfHosted ? addSelfHostedCounter(html) : addCounter(html, page));
-    }
-    else await copyFile(source, target);
+    } else await copyFile(source, target);
   }
   await writeText(absolute('dist/data/site/index.json'), `${JSON.stringify(pageData.index)}\n`);
   await mkdir(absolute('dist/data/site/courses'), { recursive: true });
   for (const [file, course] of pageData.courseFiles) {
-    await writeFile(absolute(`dist/${file}`), `${JSON.stringify(pageData.courseData(course))}\n`, 'utf8');
+    await writeFile(
+      absolute(`dist/${file}`),
+      `${JSON.stringify(pageData.courseData(course))}\n`,
+      'utf8',
+    );
   }
   await copyFile(absolute('LICENSE'), absolute(DIST_LICENSE_RELATIVE));
   if (!selfHosted) {
-    const { repo_views_yesterday, repo_views_date_utc, repo_views_14d, collected_at } = catalog.stats;
+    const { repo_views_yesterday, repo_views_date_utc, repo_views_14d, collected_at } =
+      catalog.stats;
     await writeJson(path.join(DIST_DIR, 'data', 'repo-traffic.json'), {
-      repo_views_yesterday, repo_views_date_utc, repo_views_14d, collected_at,
+      repo_views_yesterday,
+      repo_views_date_utc,
+      repo_views_14d,
+      collected_at,
     });
   }
-  await writeText(path.join(DIST_DIR, 'sources.html'), selfHosted
-    ? addSelfHostedCounter(sourcesHtml) : addCounter(sourcesHtml, '/sources.html'));
-  await writeFile(
-    path.join(DIST_DIR, '.nojekyll'),
-    '',
-    'utf8',
+  await writeText(
+    path.join(DIST_DIR, 'sources.html'),
+    selfHosted ? addSelfHostedCounter(sourcesHtml) : addCounter(sourcesHtml, '/sources.html'),
   );
+  await writeFile(path.join(DIST_DIR, '.nojekyll'), '', 'utf8');
 
   console.log('构建完成：');
-  console.log(`  课程 ${catalog.counts.courses} 门（已收录 ${catalog.counts.with_resources}，暂未收录 ${catalog.counts.without_resources}）`);
-  console.log(`  资料 ${catalog.counts.resources} 条；实际引用来源 ${catalog.sources.length} 个；标签 ${catalog.tags.length} 个`);
-  console.log(`  检索记录 ${report.logCount} 条${report.incomplete.length > 0 ? `；待补检索 ${report.incomplete.length} 门` : '；三条检索路径均已记录'}`);
-  console.log(`  分区文件 ${partitions.files.length} 个；站点文件 ${siteFiles.length} 个；已生成首页索引及 ${pageData.courseFiles.size} 份单课详情`);
+  console.log(
+    `  课程 ${catalog.counts.courses} 门（已收录 ${catalog.counts.with_resources}，暂未收录 ${catalog.counts.without_resources}）`,
+  );
+  console.log(
+    `  资料 ${catalog.counts.resources} 条；实际引用来源 ${catalog.sources.length} 个；标签 ${catalog.tags.length} 个`,
+  );
+  console.log(
+    `  检索记录 ${report.logCount} 条${report.incomplete.length > 0 ? `；待补检索 ${report.incomplete.length} 门` : '；三条检索路径均已记录'}`,
+  );
+  console.log(
+    `  分区文件 ${partitions.files.length} 个；站点文件 ${siteFiles.length} 个；已生成首页索引及 ${pageData.courseFiles.size} 份单课详情`,
+  );
   if (report.checkedAt) {
-    console.log(`  外链巡检：${report.checkedAt}；${healthScopeText(report.health)}；${healthCountsText(report.health)}`);
+    console.log(
+      `  外链巡检：${report.checkedAt}；${healthScopeText(report.health)}；${healthCountsText(report.health)}`,
+    );
   } else {
     console.log(`  外链巡检：未载入快照（共 ${report.health.universe} 条外链）`);
   }
@@ -1176,8 +1245,7 @@ async function main() {
   console.log(`  清理过期自有产物 ${stale.length} 个`);
 }
 
-const isMain =
-  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   main().catch((error) => {
     console.error(error);

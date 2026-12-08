@@ -17,15 +17,20 @@
 1. 从最新 `main` 切出工作分支（外部贡献者可先 Fork 仓库，推到自己的分支后再向本仓 `main` 提 PR）。
 2. 每个 PR 聚焦一个主题，说明改动范围与验证结果；完整解决 Issue 时写 `Closes #123`，仅相关则普通引用；界面改动请附简要验证步骤，截图按需提供（注意隐去个人信息）。
 3. 修改资料索引时，注明课号、原始链接、归属依据、访问方式与作者署名；按 [开发与数据契约](docs/development.md#数据文件) 修改源文件，再用构建脚本同步生成产物。
-4. 使用 Node.js 24 及以上版本运行本地检查，如有跳过项请在 PR 中说明：
+4. 用 Node.js 24 或更高版本运行以下命令。第一条安装开发依赖；如果跳过了某项检查，请在 PR 里说明。
 
    ```sh
+   npm ci
+   npm run format:check
    npm run validate -- --strict-research
    npm test
    npm run build
    ```
 
+   如果格式检查没通过，运行 `npm run format`，确认改动后再提交。哪些文件会被格式化，见 [代码格式](docs/development.md#代码格式)。
+
    `npm test` 包含 Chrome / Edge 浏览器回归测试，可用 `CHROME_PATH` 或 `EDGE_PATH` 指定浏览器路径；本地预览可运行 `npm run serve`。
+
 5. 合并前须通过 `PR checks` 并获得至少一位非作者维护者的 `Approve`；涉及发布、权限或批量资料归属时，需另由一位维护者复核。完整协作与审核规则见 [协作流程](docs/workflow.md)。
 
 ### 链接收录与项目贡献

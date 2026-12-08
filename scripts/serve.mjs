@@ -75,7 +75,9 @@ function matchesETag(header, opaqueTag) {
   if (header === undefined) return false;
   if (header.trim() === '*') return true;
   // GET / HEAD 用弱比较；引号内的逗号不是列表分隔符。
-  for (const [, tag] of header.matchAll(/(?:^|,)[ \t]*(?:W\/)?("[\x21\x23-\x7e\x80-\xff]*")[ \t]*(?=,|$)/gu)) {
+  for (const [, tag] of header.matchAll(
+    /(?:^|,)[ \t]*(?:W\/)?("[\x21\x23-\x7e\x80-\xff]*")[ \t]*(?=,|$)/gu,
+  )) {
     if (tag === opaqueTag) return true;
   }
   return false;
@@ -178,12 +180,11 @@ async function handleRequest(req, res) {
 }
 
 const server = createServer((req, res) => {
-  handleRequest(req, res)
-    .catch((error) => {
-      console.error('请求处理失败：', error);
-      if (!res.headersSent) sendText(res, 500, '服务器内部错误。');
-      else res.destroy();
-    });
+  handleRequest(req, res).catch((error) => {
+    console.error('请求处理失败：', error);
+    if (!res.headersSent) sendText(res, 500, '服务器内部错误。');
+    else res.destroy();
+  });
   if (!isVlab) {
     res.once('finish', () => console.log(`${req.method} ${req.url} -> ${res.statusCode}`));
   }
@@ -199,7 +200,9 @@ server.on('error', (error) => {
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`${isVlab ? 'vLab' : '本地预览'}：http://${HOST}:${server.address().port}/（服务目录 dist/）`);
+  console.log(
+    `${isVlab ? 'vLab' : '本地预览'}：http://${HOST}:${server.address().port}/（服务目录 dist/）`,
+  );
   if (!isVlab) console.log('按 Ctrl+C 停止。');
 });
 

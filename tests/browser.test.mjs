@@ -370,7 +370,8 @@ async function startSiteServer(catalog, { failDataPath, prefix = '', onDataReque
       return;
     }
     const headers = {
-      'content-type': MIME_TYPES.get(path.extname(absolute).toLowerCase()) ?? 'application/octet-stream',
+      'content-type':
+        MIME_TYPES.get(path.extname(absolute).toLowerCase()) ?? 'application/octet-stream',
       'content-length': info.size,
       'cache-control': 'no-store',
       'x-content-type-options': 'nosniff',
@@ -529,9 +530,10 @@ function createCdpClient(webSocket) {
       userGesture: true,
     });
     if (result.exceptionDetails) {
-      const description = result.exceptionDetails.exception?.description
-        ?? result.exceptionDetails.text
-        ?? '未知异常';
+      const description =
+        result.exceptionDetails.exception?.description ??
+        result.exceptionDetails.text ??
+        '未知异常';
       throw new Error(`页面脚本执行失败：${description}`);
     }
     return result.result?.value;
@@ -549,7 +551,9 @@ function createCdpClient(webSocket) {
       }
       await delay(100);
     }
-    throw new Error(`等待页面状态超时：${expression}${lastError ? `（最后一次错误：${lastError.message}）` : ''}`);
+    throw new Error(
+      `等待页面状态超时：${expression}${lastError ? `（最后一次错误：${lastError.message}）` : ''}`,
+    );
   }
 
   return { send, evaluate, waitFor, close: () => webSocket.close() };
@@ -613,9 +617,12 @@ test(
       }
       await stopBrowser(browser);
       await new Promise((resolve) => server.close(resolve));
-      await rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }).catch(
-        () => {},
-      );
+      await rm(userDataDir, {
+        recursive: true,
+        force: true,
+        maxRetries: 10,
+        retryDelay: 200,
+      }).catch(() => {});
     });
 
     browser = launchBrowser(BROWSER_PATH, userDataDir);
@@ -786,8 +793,14 @@ test(
     assert.equal(compactAgain.bodyText.includes(QUESTION_SHA), false);
     assert.equal(compactAgain.bodyText.includes(SOLUTION_SHA), false);
     assert.equal(compactAgain.storage, null);
-    assert.equal(compactAgain.questionLinkTexts.some((text) => text.includes('题目')), true);
-    assert.equal(compactAgain.solutionLinkTexts.some((text) => text.includes('配套解答')), true);
+    assert.equal(
+      compactAgain.questionLinkTexts.some((text) => text.includes('题目')),
+      true,
+    );
+    assert.equal(
+      compactAgain.solutionLinkTexts.some((text) => text.includes('配套解答')),
+      true,
+    );
   },
 );
 
@@ -852,12 +865,18 @@ test(
     const { origin, cdp, openTab } = await openBrowserEnv(t);
 
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.body.dataset.hero === 'centered'`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.body.dataset.hero === 'centered'`,
+    );
 
     // 预置旧的全站键，重载后两组均应保持默认简洁且不迁移旧键，主题默认浅色，且初始居中隐藏结果与页脚。
-    await cdp.evaluate(`localStorage.setItem(${JSON.stringify(MODE_STORAGE_KEY_LEGACY)}, 'detailed')`);
+    await cdp.evaluate(
+      `localStorage.setItem(${JSON.stringify(MODE_STORAGE_KEY_LEGACY)}, 'detailed')`,
+    );
     await cdp.send('Page.reload', { ignoreCache: true });
-    await cdp.waitFor(`document.readyState === 'complete' && document.body.dataset.hero === 'centered'`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.body.dataset.hero === 'centered'`,
+    );
 
     const indexCompact = await cdp.evaluate(`(() => {
       const isVisible = (node) => Boolean(node && getComputedStyle(node).display !== 'none' && node.getClientRects().length > 0);
@@ -905,7 +924,11 @@ test(
     })()`);
     for (const item of iconCheck) {
       assert.equal(Math.abs(item.width - item.height) <= 1, true, '顶栏圆按钮应为正圆');
-      assert.equal(item.svgWidth >= 14 && item.svgHeight >= 14, true, '顶栏圆按钮内 SVG 图标不得被压缩隐藏');
+      assert.equal(
+        item.svgWidth >= 14 && item.svgHeight >= 14,
+        true,
+        '顶栏圆按钮内 SVG 图标不得被压缩隐藏',
+      );
     }
 
     // 点击搜索框：从居中态平滑展开，显示结果与页脚。
@@ -913,20 +936,40 @@ test(
       const r = document.querySelector('#q').getBoundingClientRect();
       return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
     })()`);
-    await cdp.send('Input.dispatchMouseEvent', { type: 'mousePressed', button: 'left', clickCount: 1, x: qBox.x, y: qBox.y });
-    await cdp.send('Input.dispatchMouseEvent', { type: 'mouseReleased', button: 'left', clickCount: 1, x: qBox.x, y: qBox.y });
-    await cdp.waitFor(`document.body.dataset.hero === 'expanded' && getComputedStyle(document.querySelector('.results')).display !== 'none'`);
+    await cdp.send('Input.dispatchMouseEvent', {
+      type: 'mousePressed',
+      button: 'left',
+      clickCount: 1,
+      x: qBox.x,
+      y: qBox.y,
+    });
+    await cdp.send('Input.dispatchMouseEvent', {
+      type: 'mouseReleased',
+      button: 'left',
+      clickCount: 1,
+      x: qBox.x,
+      y: qBox.y,
+    });
+    await cdp.waitFor(
+      `document.body.dataset.hero === 'expanded' && getComputedStyle(document.querySelector('.results')).display !== 'none'`,
+    );
     assert.equal(
-      await cdp.evaluate(`getComputedStyle(document.querySelector('.site-footer')).display !== 'none'`),
+      await cdp.evaluate(
+        `getComputedStyle(document.querySelector('.site-footer')).display !== 'none'`,
+      ),
       true,
     );
 
     const sourcesTab = await openTab(`${origin}/sources.html`);
-    await sourcesTab.waitFor(`document.readyState === 'complete' && document.querySelector('[data-mode-toggle]') !== null`);
+    await sourcesTab.waitFor(
+      `document.readyState === 'complete' && document.querySelector('[data-mode-toggle]') !== null`,
+    );
     assert.equal(await sourcesTab.evaluate(`document.body.dataset.mode ?? null`), null);
 
     const courseTab = await openTab(`${origin}/course.html?code=${COURSE_CODE}`);
-    await courseTab.waitFor(`document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`);
+    await courseTab.waitFor(
+      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
+    );
     assert.equal(await courseTab.evaluate(`document.body.dataset.mode ?? null`), null);
 
     // 顶栏主题圆按钮循环切换：light -> dark -> system -> light，全站同步。
@@ -941,9 +984,13 @@ test(
 
     // 重新打开全新首页在居中态直接切详细：自动展开并展示学科抽屉按钮。
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.body.dataset.hero === 'centered'`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.body.dataset.hero === 'centered'`,
+    );
     await cdp.evaluate(`document.querySelector('[data-mode-toggle]').click()`);
-    await cdp.waitFor(`document.body.dataset.mode === 'detailed' && document.body.dataset.hero === 'expanded'`);
+    await cdp.waitFor(
+      `document.body.dataset.mode === 'detailed' && document.body.dataset.hero === 'expanded'`,
+    );
     await sourcesTab.waitFor(`document.body.dataset.mode === 'detailed'`);
     assert.equal(await courseTab.evaluate(`document.body.dataset.mode ?? null`), null);
     const indexDetailed = await cdp.evaluate(`(() => {
@@ -987,7 +1034,9 @@ test(
     const queryUrl = `${origin}/?q=${encodeURIComponent('数学')}&type=exams&year=2024&tag=math&status=none`;
 
     await cdp.send('Page.navigate', { url: queryUrl });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('#no-results') && !document.querySelector('#no-results').hidden`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('#no-results') && !document.querySelector('#no-results').hidden`,
+    );
     await cdp.waitFor(`getComputedStyle(document.querySelector('#clear-search')).opacity === '1'`);
 
     const readFormState = `(() => ({
@@ -1018,7 +1067,11 @@ test(
     assert.equal(beforeToggle.statusWith, false);
     assert.equal(beforeToggle.statusWithout, false);
     assert.equal(beforeToggle.tagMath, true);
-    assert.equal(beforeToggle.clearOpacity, '1', '输入框或筛选有内容时清除叉号应直接可见（照顾手机端）');
+    assert.equal(
+      beforeToggle.clearOpacity,
+      '1',
+      '输入框或筛选有内容时清除叉号应直接可见（照顾手机端）',
+    );
     assert.doesNotMatch(beforeToggle.noResultsText, /清除筛选|点击.*按钮/);
 
     // 切模式不得破坏 URL、表单状态与结果。
@@ -1041,7 +1094,9 @@ test(
     // 键盘焦点移到 #clear-search 后按 Enter 一键复位，且保持在展开态。
     await cdp.send('Page.bringToFront');
     await cdp.evaluate(`document.querySelector('#clear-search').focus()`);
-    await cdp.waitFor(`document.activeElement?.id === 'clear-search' && getComputedStyle(document.querySelector('#clear-search')).opacity === '1'`);
+    await cdp.waitFor(
+      `document.activeElement?.id === 'clear-search' && getComputedStyle(document.querySelector('#clear-search')).opacity === '1'`,
+    );
     await cdp.send('Input.dispatchKeyEvent', {
       type: 'keyDown',
       key: 'Enter',
@@ -1058,7 +1113,9 @@ test(
       windowsVirtualKeyCode: 13,
       nativeVirtualKeyCode: 13,
     });
-    await cdp.waitFor(`location.search === '' && document.querySelectorAll('#course-list li').length === 2`);
+    await cdp.waitFor(
+      `location.search === '' && document.querySelectorAll('#course-list li').length === 2`,
+    );
 
     const afterClear = await cdp.evaluate(readFormState);
     assert.equal(afterClear.hero, 'expanded', '一键清除后应停留在展开态');
@@ -1108,7 +1165,9 @@ test(
       await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: viewport.mobile });
 
       await cdp.send('Page.navigate', { url: `${origin}/` });
-      await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 2`);
+      await cdp.waitFor(
+        `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 2`,
+      );
       const indexLayout = await cdp.evaluate(`(() => {
         return {
           scrollWidth: document.documentElement.scrollWidth,
@@ -1119,16 +1178,25 @@ test(
           submitRect: document.querySelector('.query-actions button').getBoundingClientRect().toJSON(),
         };
       })()`);
-      assert.equal(indexLayout.scrollWidth <= indexLayout.innerWidth, true, `首页在 ${viewport.width}px 下不应水平溢出`);
+      assert.equal(
+        indexLayout.scrollWidth <= indexLayout.innerWidth,
+        true,
+        `首页在 ${viewport.width}px 下不应水平溢出`,
+      );
       assert.equal(indexLayout.clearRect.right <= indexLayout.inputRect.right + 1, true);
       assert.equal(indexLayout.toggleRect.right <= viewport.width + 1, true);
-      assert.ok(Math.abs(indexLayout.inputRect.top - indexLayout.submitRect.top) < 2, `搜索按钮在 ${viewport.width}px 应与输入框同排`);
+      assert.ok(
+        Math.abs(indexLayout.inputRect.top - indexLayout.submitRect.top) < 2,
+        `搜索按钮在 ${viewport.width}px 应与输入框同排`,
+      );
       assert.ok(indexLayout.submitRect.left >= indexLayout.inputRect.right);
       assert.ok(indexLayout.submitRect.right <= viewport.width);
       if (viewport.mobile) assert.ok(indexLayout.submitRect.height >= 44);
 
       await cdp.send('Page.navigate', { url: `${origin}/course.html?code=${QUIZ_COURSE_CODE}` });
-      await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`);
+      await cdp.waitFor(
+        `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
+      );
       const courseLayout = await cdp.evaluate(`(() => {
         const refButtons = document.querySelectorAll('.exercise-references .link-button').length;
         const headerPosition = getComputedStyle(document.querySelector('.site-header')).position;
@@ -1149,13 +1217,21 @@ test(
           buttons,
         };
       })()`);
-      assert.equal(courseLayout.scrollWidth <= courseLayout.innerWidth, true, `课程详情在 ${viewport.width}px 下不应水平溢出`);
+      assert.equal(
+        courseLayout.scrollWidth <= courseLayout.innerWidth,
+        true,
+        `课程详情在 ${viewport.width}px 下不应水平溢出`,
+      );
       assert.equal(courseLayout.refButtons, 0, '配套解答按钮不应混在出处段落内');
       assert.equal(courseLayout.buttons.length, 2, '应并排显示题目与配套解答按钮');
       const [qBtn, solBtn] = courseLayout.buttons;
       assert.equal(qBtn.rect.right <= viewport.width && solBtn.rect.right <= viewport.width, true);
       assert.equal(Math.abs(qBtn.rect.height - solBtn.rect.height) <= 2, true, '按钮高度应一致');
-      assert.equal(qBtn.rect.right <= solBtn.rect.left + 1 || qBtn.rect.bottom <= solBtn.rect.top + 1, true, '按钮不得互相重叠');
+      assert.equal(
+        qBtn.rect.right <= solBtn.rect.left + 1 || qBtn.rect.bottom <= solBtn.rect.top + 1,
+        true,
+        '按钮不得互相重叠',
+      );
       assert.equal(courseLayout.headerPosition, viewport.mobile ? 'static' : 'sticky');
       if (viewport.mobile) {
         assert.ok(courseLayout.originalRect, '应保留独立的原始页面入口');
@@ -1170,57 +1246,81 @@ test(
   },
 );
 
-test('首页目录加载失败时显示恢复提示', {
-  skip: !BROWSER_PATH,
-  timeout: 90000,
-}, async (t) => {
-  const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/index.json' });
-  await cdp.send('Page.navigate', { url: `${origin}/` });
-  await cdp.waitFor(`document.querySelector('#load-error')?.textContent.includes('请刷新页面')`);
-  assert.equal(await cdp.evaluate(`document.querySelector('#load-error').checkVisibility()`), true);
-});
+test(
+  '首页目录加载失败时显示恢复提示',
+  {
+    skip: !BROWSER_PATH,
+    timeout: 90000,
+  },
+  async (t) => {
+    const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/index.json' });
+    await cdp.send('Page.navigate', { url: `${origin}/` });
+    await cdp.waitFor(`document.querySelector('#load-error')?.textContent.includes('请刷新页面')`);
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('#load-error').checkVisibility()`),
+      true,
+    );
+  },
+);
 
-test('子路径部署：每页只取自己的数据，带加号、未知课号与空课号的深链接', {
-  skip: !BROWSER_PATH,
-  timeout: 90000,
-}, async (t) => {
-  const dataset = createFixtureDataset();
-  const code = 'PHYS1008B+';
-  dataset.courses.push({ code, name: '带加号的课程' });
-  dataset.courseMetadata[code] = { kind: 'common', tags: ['physics'] };
-  const requests = [];
-  const { origin, cdp } = await openBrowserEnv(t, {
-    catalog: buildCatalog(dataset), prefix: '/preview', onDataRequest: (pathname) => requests.push(pathname),
-  });
+test(
+  '子路径部署：每页只取自己的数据，带加号、未知课号与空课号的深链接',
+  {
+    skip: !BROWSER_PATH,
+    timeout: 90000,
+  },
+  async (t) => {
+    const dataset = createFixtureDataset();
+    const code = 'PHYS1008B+';
+    dataset.courses.push({ code, name: '带加号的课程' });
+    dataset.courseMetadata[code] = { kind: 'common', tags: ['physics'] };
+    const requests = [];
+    const { origin, cdp } = await openBrowserEnv(t, {
+      catalog: buildCatalog(dataset),
+      prefix: '/preview',
+      onDataRequest: (pathname) => requests.push(pathname),
+    });
 
-  await cdp.send('Page.navigate', { url: `${origin}/` });
-  await cdp.waitFor(`!document.querySelector('#hero-pulse').hidden`);
-  assert.deepEqual(requests.splice(0), ['/preview/data/site/index.json']);
+    await cdp.send('Page.navigate', { url: `${origin}/` });
+    await cdp.waitFor(`!document.querySelector('#hero-pulse').hidden`);
+    assert.deepEqual(requests.splice(0), ['/preview/data/site/index.json']);
 
-  await cdp.send('Page.navigate', { url: `${origin}/course.html?code=phys1008b%2B` });
-  await cdp.waitFor(`document.title.includes('PHYS1008B+')`);
-  assert.match(await cdp.evaluate(`document.querySelector('#course-content').textContent`), /暂无|暂未/);
-  assert.deepEqual(requests.splice(0), ['/preview/data/site/courses/phys1008b%252B.json']);
+    await cdp.send('Page.navigate', { url: `${origin}/course.html?code=phys1008b%2B` });
+    await cdp.waitFor(`document.title.includes('PHYS1008B+')`);
+    assert.match(
+      await cdp.evaluate(`document.querySelector('#course-content').textContent`),
+      /暂无|暂未/,
+    );
+    assert.deepEqual(requests.splice(0), ['/preview/data/site/courses/phys1008b%252B.json']);
 
-  await cdp.send('Page.navigate', { url: `${origin}/course.html?code=NO-SUCH-COURSE` });
-  await cdp.waitFor(`!document.querySelector('#not-found').hidden`);
-  assert.deepEqual(requests.splice(0), ['/preview/data/site/courses/no-such-course.json']);
-  assert.equal(await cdp.evaluate(`document.querySelector('#load-error').hidden`), true);
+    await cdp.send('Page.navigate', { url: `${origin}/course.html?code=NO-SUCH-COURSE` });
+    await cdp.waitFor(`!document.querySelector('#not-found').hidden`);
+    assert.deepEqual(requests.splice(0), ['/preview/data/site/courses/no-such-course.json']);
+    assert.equal(await cdp.evaluate(`document.querySelector('#load-error').hidden`), true);
 
-  await cdp.send('Page.navigate', { url: `${origin}/course.html` });
-  await cdp.waitFor(`document.querySelector('#course-meta').textContent === '未指定课程代码'`);
-  assert.deepEqual(requests, []);
-});
+    await cdp.send('Page.navigate', { url: `${origin}/course.html` });
+    await cdp.waitFor(`document.querySelector('#course-meta').textContent === '未指定课程代码'`);
+    assert.deepEqual(requests, []);
+  },
+);
 
-test('单课请求失败显示恢复提示，而不是课程不存在', {
-  skip: !BROWSER_PATH,
-  timeout: 90000,
-}, async (t) => {
-  const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/courses/math1001.json' });
-  await cdp.send('Page.navigate', { url: `${origin}/course.html?code=${COURSE_CODE}` });
-  await cdp.waitFor(`document.querySelector('#load-error')?.textContent.startsWith('课程详情加载失败')`);
-  assert.equal(await cdp.evaluate(`document.querySelector('#not-found').hidden`), true);
-});
+test(
+  '单课请求失败显示恢复提示，而不是课程不存在',
+  {
+    skip: !BROWSER_PATH,
+    timeout: 90000,
+  },
+  async (t) => {
+    const { origin, cdp } = await openBrowserEnv(t, {
+      failDataPath: '/data/site/courses/math1001.json',
+    });
+    await cdp.send('Page.navigate', { url: `${origin}/course.html?code=${COURSE_CODE}` });
+    await cdp.waitFor(
+      `document.querySelector('#load-error')?.textContent.startsWith('课程详情加载失败')`,
+    );
+    assert.equal(await cdp.evaluate(`document.querySelector('#not-found').hidden`), true);
+  },
+);
 
 test(
   '公告栏：悬吊挂牌入口、未读提醒、横屏双栏宽板与竖屏居中适配',
@@ -1256,7 +1356,11 @@ test(
     assert.equal(initialState.unread, 'true');
     assert.equal(initialState.hasPreviewBar, false, '正式版不应渲染底部预览条');
     assert.equal(initialState.hasPreviewStrip, false, '正式版不应渲染面板预览条');
-    assert.equal(Math.abs(initialState.width - initialState.height) <= 1, true, '公告入口按钮应为正圆');
+    assert.equal(
+      Math.abs(initialState.width - initialState.height) <= 1,
+      true,
+      '公告入口按钮应为正圆',
+    );
     assert.equal(initialState.svgWidth >= 14 && initialState.svgHeight >= 14, true);
     assert.equal(initialState.seen, null);
 
@@ -1287,15 +1391,33 @@ test(
       const r = document.querySelector('#announcement-projects-tab').getBoundingClientRect();
       return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
     })()`);
-    await cdp.send('Input.dispatchMouseEvent', { type: 'mousePressed', button: 'left', clickCount: 1, x: projTabBox.x, y: projTabBox.y });
-    await cdp.send('Input.dispatchMouseEvent', { type: 'mouseReleased', button: 'left', clickCount: 1, x: projTabBox.x, y: projTabBox.y });
-    await cdp.waitFor(`document.querySelector('#announcement-projects-tab').getAttribute('aria-selected') === 'true'`);
+    await cdp.send('Input.dispatchMouseEvent', {
+      type: 'mousePressed',
+      button: 'left',
+      clickCount: 1,
+      x: projTabBox.x,
+      y: projTabBox.y,
+    });
+    await cdp.send('Input.dispatchMouseEvent', {
+      type: 'mouseReleased',
+      button: 'left',
+      clickCount: 1,
+      x: projTabBox.x,
+      y: projTabBox.y,
+    });
+    await cdp.waitFor(
+      `document.querySelector('#announcement-projects-tab').getAttribute('aria-selected') === 'true'`,
+    );
     assert.equal(
-      await cdp.evaluate(`document.querySelector('#announcement-projects-tab').matches(':focus-visible')`),
+      await cdp.evaluate(
+        `document.querySelector('#announcement-projects-tab').matches(':focus-visible')`,
+      ),
       false,
       '鼠标点击 tab 不应出现残留焦点蓝框',
     );
-    const projectText = await cdp.evaluate(`document.querySelector('#announcement-projects').textContent`);
+    const projectText = await cdp.evaluate(
+      `document.querySelector('#announcement-projects').textContent`,
+    );
     assert.match(projectText, /USTC Question Bank/);
     assert.match(projectText, /DDNdles/);
 
@@ -1315,11 +1437,15 @@ test(
       windowsVirtualKeyCode: 37,
       nativeVirtualKeyCode: 37,
     });
-    await cdp.waitFor(`document.querySelector('#announcement-news-tab').getAttribute('aria-selected') === 'true'`);
+    await cdp.waitFor(
+      `document.querySelector('#announcement-news-tab').getAttribute('aria-selected') === 'true'`,
+    );
 
     // 3. 点击关闭按钮退出。
     await cdp.evaluate(`document.querySelector('#announcements [data-close]').click()`);
-    await cdp.waitFor(`document.querySelector('.announcement-toggle').getAttribute('aria-expanded') === 'false'`);
+    await cdp.waitFor(
+      `document.querySelector('.announcement-toggle').getAttribute('aria-expanded') === 'false'`,
+    );
 
     // 4. 校验桌面 1280px / 1600px 与手机 390px / 320px 下的比例、方向与键盘导航。
     const viewports = [
@@ -1333,10 +1459,14 @@ test(
       await cdp.send('Emulation.setDeviceMetricsOverride', viewport);
       await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: viewport.mobile });
       await cdp.send('Page.navigate', { url: `${origin}/` });
-      await cdp.waitFor(`document.readyState === 'complete' && !document.querySelector('.announcement-toggle').hidden`);
+      await cdp.waitFor(
+        `document.readyState === 'complete' && !document.querySelector('.announcement-toggle').hidden`,
+      );
 
       await cdp.evaluate(`document.querySelector('.announcement-toggle').click()`);
-      await cdp.waitFor(`document.querySelector('.announcement-toggle').getAttribute('aria-expanded') === 'true'`);
+      await cdp.waitFor(
+        `document.querySelector('.announcement-toggle').getAttribute('aria-expanded') === 'true'`,
+      );
       await new Promise((resolve) => setTimeout(resolve, 260));
 
       const metrics = await cdp.evaluate(`(() => {
@@ -1355,18 +1485,33 @@ test(
         };
       })()`);
 
-      assert.equal(metrics.scrollWidth <= metrics.innerWidth, true, `${viewport.width}px 不应横向溢出`);
+      assert.equal(
+        metrics.scrollWidth <= metrics.innerWidth,
+        true,
+        `${viewport.width}px 不应横向溢出`,
+      );
       assert.equal(metrics.toggleRect.right <= viewport.width + 1, true);
-      assert.ok(metrics.rect.left >= -1 && metrics.rect.right <= viewport.width + 1, `${viewport.width}px 不应超出左右视口`);
-      assert.ok(metrics.rect.top >= -1 && metrics.rect.bottom <= viewport.height + 1, `${viewport.width}px 不应超出上下视口`);
-      const centerDiff = Math.abs((metrics.rect.left + metrics.rect.right) / 2 - viewport.width / 2);
+      assert.ok(
+        metrics.rect.left >= -1 && metrics.rect.right <= viewport.width + 1,
+        `${viewport.width}px 不应超出左右视口`,
+      );
+      assert.ok(
+        metrics.rect.top >= -1 && metrics.rect.bottom <= viewport.height + 1,
+        `${viewport.width}px 不应超出上下视口`,
+      );
+      const centerDiff = Math.abs(
+        (metrics.rect.left + metrics.rect.right) / 2 - viewport.width / 2,
+      );
       assert.ok(centerDiff <= 12, `${viewport.width}px 下公告板应水平居中`);
 
       if (!viewport.mobile) {
         const minW = viewport.width >= 1600 ? 900 : 720;
         assert.ok(metrics.rect.width >= minW, `桌面 ${viewport.width}px 公告板应按比例放大`);
         assert.equal(metrics.orientation, 'vertical');
-        assert.ok(metrics.tablistRect.right <= metrics.bodyRect.left + 2, '桌面端导航栏应在正文左侧');
+        assert.ok(
+          metrics.tablistRect.right <= metrics.bodyRect.left + 2,
+          '桌面端导航栏应在正文左侧',
+        );
 
         // 纵向 tablist 支持 ArrowDown 切换。
         await cdp.evaluate(`document.querySelector('#announcement-news-tab').focus()`);
@@ -1384,14 +1529,27 @@ test(
           windowsVirtualKeyCode: 40,
           nativeVirtualKeyCode: 40,
         });
-        await cdp.waitFor(`document.querySelector('#announcement-projects-tab').getAttribute('aria-selected') === 'true'`);
+        await cdp.waitFor(
+          `document.querySelector('#announcement-projects-tab').getAttribute('aria-selected') === 'true'`,
+        );
       } else {
         assert.equal(metrics.orientation, 'horizontal');
-        assert.ok(metrics.tablistRect.bottom <= metrics.bodyRect.top + 2, '手机端导航栏应在正文上方');
-        assert.ok(metrics.rect.height <= Math.ceil(viewport.height * 0.74), '手机端公告板应轻巧收紧高度');
-        assert.ok(metrics.rect.left >= 14 && viewport.width - metrics.rect.right >= 14, '手机端两侧应留呼吸边距');
+        assert.ok(
+          metrics.tablistRect.bottom <= metrics.bodyRect.top + 2,
+          '手机端导航栏应在正文上方',
+        );
+        assert.ok(
+          metrics.rect.height <= Math.ceil(viewport.height * 0.74),
+          '手机端公告板应轻巧收紧高度',
+        );
+        assert.ok(
+          metrics.rect.left >= 14 && viewport.width - metrics.rect.right >= 14,
+          '手机端两侧应留呼吸边距',
+        );
       }
 
+      // 原生 Escape 关闭对话框需要当前页面有焦点。
+      await cdp.send('Page.bringToFront');
       await cdp.send('Input.dispatchKeyEvent', {
         type: 'keyDown',
         key: 'Escape',
@@ -1406,7 +1564,9 @@ test(
         windowsVirtualKeyCode: 27,
         nativeVirtualKeyCode: 27,
       });
-      await cdp.waitFor(`document.querySelector('.announcement-toggle').getAttribute('aria-expanded') === 'false'`);
+      await cdp.waitFor(
+        `document.querySelector('.announcement-toggle').getAttribute('aria-expanded') === 'false'`,
+      );
     }
   },
 );
@@ -1471,7 +1631,9 @@ test(
 
     const { origin, cdp } = await openBrowserEnv(t, { catalog: richCatalog });
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#hero-quick-links .hero-quick-chip').length === 6`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#hero-quick-links .hero-quick-chip').length === 6`,
+    );
 
     const initial = await cdp.evaluate(`(() => {
       const label = document.querySelector('.hero-quick-label')?.textContent ?? '';
@@ -1490,7 +1652,11 @@ test(
     assert.equal(initial.label, '课程直达：');
     assert.deepEqual(initial.codes, ['C007', 'C006', 'C005', 'C004', 'C003', 'C002']);
     await cdp.send('Input.dispatchKeyEvent', { type: 'keyDown', key: '/', code: 'Slash' });
-    assert.equal(await cdp.evaluate(`document.activeElement?.id`), 'q', '移除可见提示后仍保留快捷键');
+    assert.equal(
+      await cdp.evaluate(`document.activeElement?.id`),
+      'q',
+      '移除可见提示后仍保留快捷键',
+    );
     assert.equal(initial.withChecked, true);
     assert.equal(initial.withoutChecked, false);
     assert.equal(initial.withCheckBg, 'rgb(16, 125, 50)', '浅色下「已收录」复选框应为深绿底');
@@ -1500,7 +1666,9 @@ test(
     await cdp.evaluate(`document.querySelector('[data-theme-toggle]').click()`);
     await cdp.waitFor(`document.documentElement.dataset.theme === 'dark'`);
     assert.equal(
-      await cdp.evaluate(`getComputedStyle(document.querySelector('input[name="status"][value="with"]')).backgroundColor`),
+      await cdp.evaluate(
+        `getComputedStyle(document.querySelector('input[name="status"][value="with"]')).backgroundColor`,
+      ),
       'rgb(21, 128, 61)',
       '深色下「已收录」复选框应为协调的深绿底',
     );
@@ -1515,52 +1683,83 @@ test(
       q.value = '尚未收录测试课';
       q.dispatchEvent(new Event('input', { bubbles: true }));
     })()`);
-    await cdp.waitFor(`document.querySelector('#show-without-courses') && !document.querySelector('#show-without-courses').hidden`);
+    await cdp.waitFor(
+      `document.querySelector('#show-without-courses') && !document.querySelector('#show-without-courses').hidden`,
+    );
     assert.match(
       await cdp.evaluate(`document.querySelector('#no-results-text').textContent`),
       /有匹配课程尚未收录资料/,
     );
     await cdp.evaluate(`document.querySelector('#show-without-courses').click()`);
-    await cdp.waitFor(`document.querySelectorAll('#course-list li').length === 1 && document.querySelector('#show-without-courses').hidden`);
-    assert.equal(
-      await cdp.evaluate(`localStorage.getItem('ustc-course-nav.index.status')`),
-      'all',
+    await cdp.waitFor(
+      `document.querySelectorAll('#course-list li').length === 1 && document.querySelector('#show-without-courses').hidden`,
     );
+    assert.equal(await cdp.evaluate(`localStorage.getItem('ustc-course-nav.index.status')`), 'all');
 
     // 新打开干净首页应记住上次勾选；显式 URL ?status=with 优先于 localStorage 且不覆盖记忆。
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 8`);
-    assert.equal(await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`), true);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 8`,
+    );
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`),
+      true,
+    );
 
     await cdp.send('Page.navigate', { url: `${origin}/?status=with` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 7`);
-    assert.equal(await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`), false);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 7`,
+    );
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`),
+      false,
+    );
     assert.equal(await cdp.evaluate(`localStorage.getItem('ustc-course-nav.index.status')`), 'all');
 
     // 取消勾选两项使状态为 none 时，不将 none 写入 localStorage；已有 none 也回退到默认 with。
     await cdp.evaluate(`document.querySelector('input[name="status"][value="with"]').click()`);
-    await cdp.waitFor(`location.search.includes('status=none') && document.querySelectorAll('#course-list li').length === 0`);
+    await cdp.waitFor(
+      `location.search.includes('status=none') && document.querySelectorAll('#course-list li').length === 0`,
+    );
     assert.equal(await cdp.evaluate(`localStorage.getItem('ustc-course-nav.index.status')`), 'all');
 
     await cdp.evaluate(`localStorage.setItem('ustc-course-nav.index.status', 'none')`);
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 7`);
-    assert.equal(await cdp.evaluate(`document.querySelector('input[name="status"][value="with"]').checked`), true);
-    assert.equal(await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`), false);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 7`,
+    );
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('input[name="status"][value="with"]').checked`),
+      true,
+    );
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`),
+      false,
+    );
 
     // 多次访问 C001（包含一次刷新，刷新不重复计次）后回到首页，「课程直达」应把 C001 排到第一位，总数仍为 6。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=C001` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
+    );
     await cdp.send('Page.reload', { ignoreCache: true });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
+    );
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=C001` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
+    );
 
-    const visitsCount = await cdp.evaluate(`JSON.parse(localStorage.getItem('ustc-course-nav.course.visits') || '{}').C001`);
+    const visitsCount = await cdp.evaluate(
+      `JSON.parse(localStorage.getItem('ustc-course-nav.course.visits') || '{}').C001`,
+    );
     assert.equal(visitsCount, 2, '刷新页面不应重复增加访问计数');
 
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#hero-quick-links .hero-quick-chip').length === 6`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#hero-quick-links .hero-quick-chip').length === 6`,
+    );
     const reorderedCodes = await cdp.evaluate(
       `[...document.querySelectorAll('#hero-quick-links .hero-quick-code')].map((n) => n.textContent)`,
     );
@@ -1596,8 +1795,25 @@ test(
           title: '2025 期末含解',
           authors: [],
           notes: '',
-          coverage: { years: [2025], academic_years: [], exam_kind: 'final', exam_form: 'original', has_solutions: true, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/2025-sol', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [2025],
+            academic_years: [],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: true,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/2025-sol',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1607,8 +1823,25 @@ test(
           title: '2025 期末无解',
           authors: [],
           notes: '',
-          coverage: { years: [2025], academic_years: [], exam_kind: 'final', exam_form: 'original', has_solutions: false, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/2025-nosol', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [2025],
+            academic_years: [],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: false,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/2025-nosol',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1618,8 +1851,25 @@ test(
           title: '2024 期末含解需登录',
           authors: [],
           notes: '',
-          coverage: { years: [2024], academic_years: [], exam_kind: 'final', exam_form: 'original', has_solutions: true, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/2024-sol-login', download_page: null, download_url: null, access: 'login', page_kind: 'page' }],
+          coverage: {
+            years: [2024],
+            academic_years: [],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: true,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/2024-sol-login',
+              download_page: null,
+              download_url: null,
+              access: 'login',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1629,8 +1879,25 @@ test(
           title: '2024 期末无解',
           authors: [],
           notes: '',
-          coverage: { years: [2024], academic_years: [], exam_kind: 'final', exam_form: 'original', has_solutions: false, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/2024-nosol', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [2024],
+            academic_years: [],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: false,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/2024-nosol',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1640,8 +1907,23 @@ test(
           title: 'A 学年期末含解',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: ['2023-2024'], exam_kind: 'final', exam_form: 'original', has_solutions: true, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/academic-sol', access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [],
+            academic_years: ['2023-2024'],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: true,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/academic-sol',
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1651,8 +1933,23 @@ test(
           title: 'B 年代不详的期末卷',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: [], exam_kind: 'final', exam_form: 'original', has_solutions: false, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/unknown-year', access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [],
+            academic_years: [],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: false,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/unknown-year',
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1662,8 +1959,23 @@ test(
           title: 'C 学年期末无解',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: ['2023-2024'], exam_kind: 'final', exam_form: 'original', has_solutions: false, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/academic-nosol', access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [],
+            academic_years: ['2023-2024'],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: false,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/academic-nosol',
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1673,8 +1985,25 @@ test(
           title: '课后作业无解',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: [], exam_kind: null, exam_form: null, has_solutions: null, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/hw', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [],
+            academic_years: [],
+            exam_kind: null,
+            exam_form: null,
+            has_solutions: null,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/hw',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1684,10 +2013,33 @@ test(
           title: '课后作业带配套解答',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: [], exam_kind: null, exam_form: null, has_solutions: null, evidence_url: null, note: '' },
+          coverage: {
+            years: [],
+            academic_years: [],
+            exam_kind: null,
+            exam_form: null,
+            has_solutions: null,
+            evidence_url: null,
+            note: '',
+          },
           locations: [
-            { source_id: 'fixture-source', page_url: 'https://example.org/hw-q', download_page: null, download_url: null, access: 'public', page_kind: 'page' },
-            { source_id: 'fixture-source', page_url: 'https://example.org/hw-sol', download_page: null, download_url: 'https://example.org/hw-sol.pdf', access: 'public', page_kind: 'file', role: 'solution' },
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/hw-q',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/hw-sol',
+              download_page: null,
+              download_url: 'https://example.org/hw-sol.pdf',
+              access: 'public',
+              page_kind: 'file',
+              role: 'solution',
+            },
           ],
           verified_at: SNAPSHOT_DATE,
         },
@@ -1698,8 +2050,25 @@ test(
           title: '学习讲义无解',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: [], exam_kind: null, exam_form: null, has_solutions: null, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/study', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [],
+            academic_years: [],
+            exam_kind: null,
+            exam_form: null,
+            has_solutions: null,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/study',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1709,8 +2078,25 @@ test(
           title: '无解答试卷',
           authors: [],
           notes: '',
-          coverage: { years: [2025], academic_years: [], exam_kind: 'final', exam_form: 'original', has_solutions: false, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/ns-1', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [2025],
+            academic_years: [],
+            exam_kind: 'final',
+            exam_form: 'original',
+            has_solutions: false,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/ns-1',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
         {
@@ -1720,8 +2106,25 @@ test(
           title: '无解答讲义',
           authors: [],
           notes: '',
-          coverage: { years: [], academic_years: [], exam_kind: null, exam_form: null, has_solutions: null, evidence_url: null, note: '' },
-          locations: [{ source_id: 'fixture-source', page_url: 'https://example.org/ns-2', download_page: null, download_url: null, access: 'public', page_kind: 'page' }],
+          coverage: {
+            years: [],
+            academic_years: [],
+            exam_kind: null,
+            exam_form: null,
+            has_solutions: null,
+            evidence_url: null,
+            note: '',
+          },
+          locations: [
+            {
+              source_id: 'fixture-source',
+              page_url: 'https://example.org/ns-2',
+              download_page: null,
+              download_url: null,
+              access: 'public',
+              page_kind: 'page',
+            },
+          ],
           verified_at: SNAPSHOT_DATE,
         },
       ],
@@ -1733,16 +2136,22 @@ test(
 
     // 先验证零解答课程即使首次默认「仅看含解答」，也不会隐藏已有资料。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=NOSOL2002` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
+    );
     assert.equal(
-      await cdp.evaluate(`[...document.querySelectorAll('[data-resource-item]')].filter((el) => !el.hidden).length`),
+      await cdp.evaluate(
+        `[...document.querySelectorAll('[data-resource-item]')].filter((el) => !el.hidden).length`,
+      ),
       2,
       '无解答资料课程不应被默认「仅看含解答」全部藏掉',
     );
 
     // 打开有混合解答与需登录资料的课程：默认开启「仅看含解答」。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=EXAM2001` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-solution"]') !== null`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-solution"]') !== null`,
+    );
 
     const readCourseDetail = `(() => {
       const visibleItems = [...document.querySelectorAll('[data-resource-item]')].filter((el) => !el.hidden).length;
@@ -1797,7 +2206,9 @@ test(
 
     // 叠加「仅看免登录」后，2024（需登录）分组整组隐藏，2025 保持 1 条，刷新后仍记住两项状态。
     await cdp.evaluate(`document.querySelector('[data-filter-kind="only-open"]').click()`);
-    await cdp.waitFor(`document.querySelector('[data-filter-kind="only-open"]').getAttribute('aria-pressed') === 'true'`);
+    await cdp.waitFor(
+      `document.querySelector('[data-filter-kind="only-open"]').getAttribute('aria-pressed') === 'true'`,
+    );
     const state2 = await cdp.evaluate(readCourseDetail);
     assert.equal(state2.visibleItems, 3);
     assert.equal(state2.dividers['2024'].hidden, true);
@@ -1807,7 +2218,9 @@ test(
     assert.equal(state2.nav.study.hidden, true);
 
     await cdp.send('Page.reload', { ignoreCache: true });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-open"]') !== null`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-open"]') !== null`,
+    );
     const reloadedOn = await cdp.evaluate(readCourseDetail);
     assert.equal(reloadedOn.solPressed, 'true');
     assert.equal(reloadedOn.openPressed, 'true');
@@ -1816,7 +2229,9 @@ test(
     // 全部关闭后计数与隐藏的分类/跳转恢复，并持久化关闭状态。
     await cdp.evaluate(`document.querySelector('[data-filter-kind="only-solution"]').click()`);
     await cdp.evaluate(`document.querySelector('[data-filter-kind="only-open"]').click()`);
-    await cdp.waitFor(`document.querySelector('[data-filter-kind="only-solution"]').getAttribute('aria-pressed') === 'false' && document.querySelector('[data-filter-kind="only-open"]').getAttribute('aria-pressed') === 'false'`);
+    await cdp.waitFor(
+      `document.querySelector('[data-filter-kind="only-solution"]').getAttribute('aria-pressed') === 'false' && document.querySelector('[data-filter-kind="only-open"]').getAttribute('aria-pressed') === 'false'`,
+    );
 
     const stateOff = await cdp.evaluate(readCourseDetail);
     assert.equal(stateOff.visibleItems, 10);
@@ -1825,10 +2240,17 @@ test(
     assert.deepEqual(stateOff.dividers['2023-2024'], { hidden: false, count: '2 条' });
     assert.deepEqual(stateOff.dividers[''], { hidden: false, count: '1 条' });
     assert.deepEqual(stateOff.examList, [
-      '2025', '2025 期末含解', '2025 期末无解',
-      '2024', '2024 期末含解需登录', '2024 期末无解',
-      '2023—2024 学年', 'A 学年期末含解', 'C 学年期末无解',
-      '年份待确认', 'B 年代不详的期末卷',
+      '2025',
+      '2025 期末含解',
+      '2025 期末无解',
+      '2024',
+      '2024 期末含解需登录',
+      '2024 期末无解',
+      '2023—2024 学年',
+      'A 学年期末含解',
+      'C 学年期末无解',
+      '年份待确认',
+      'B 年代不详的期末卷',
     ]);
     assert.deepEqual(stateOff.nav.exams, { hidden: false, count: '7' });
     assert.deepEqual(stateOff.nav.homework, { hidden: false, count: '2' });
@@ -1837,7 +2259,9 @@ test(
     assert.equal(stateOff.secCounts.study.hidden, false);
 
     await cdp.send('Page.reload', { ignoreCache: true });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-solution"]') !== null`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-solution"]') !== null`,
+    );
     const reloadedOff = await cdp.evaluate(readCourseDetail);
     assert.equal(reloadedOff.solPressed, 'false');
     assert.equal(reloadedOff.openPressed, 'false');
@@ -1856,7 +2280,9 @@ test(
   async (t) => {
     const { origin, cdp } = await openBrowserEnv(t);
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 2`);
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 2`,
+    );
 
     // 在首页输入搜索词，筛选出单门课程。
     await cdp.evaluate(`(() => {
@@ -1864,11 +2290,15 @@ test(
       input.value = 'A2';
       input.dispatchEvent(new Event('input', { bubbles: true }));
     })()`);
-    await cdp.waitFor(`new URLSearchParams(location.search).get('q') === 'A2' && document.querySelectorAll('#course-list li').length === 1`);
+    await cdp.waitFor(
+      `new URLSearchParams(location.search).get('q') === 'A2' && document.querySelectorAll('#course-list li').length === 1`,
+    );
 
     // 点击课程卡片进入详情页。
     await cdp.evaluate(`document.querySelector('#course-list .course-link').click()`);
-    await cdp.waitFor(`document.body.dataset.page === 'course' && document.querySelector('#course-title').textContent.includes('A2')`);
+    await cdp.waitFor(
+      `document.body.dataset.page === 'course' && document.querySelector('#course-title').textContent.includes('A2')`,
+    );
 
     const backState = await cdp.evaluate(`(() => {
       const back = document.querySelector('.breadcrumb a');
@@ -1883,7 +2313,9 @@ test(
 
     // 点击「← 返回课程目录」，验证搜索框内容与筛选结果保留。
     await cdp.evaluate(`document.querySelector('.breadcrumb a').click()`);
-    await cdp.waitFor(`document.body.dataset.page === 'index' && document.querySelector('#q')?.value === 'A2' && document.querySelectorAll('#course-list li').length === 1`);
+    await cdp.waitFor(
+      `document.body.dataset.page === 'index' && document.querySelector('#q')?.value === 'A2' && document.querySelectorAll('#course-list li').length === 1`,
+    );
     assert.equal(await cdp.evaluate(`new URLSearchParams(location.search).get('q')`), 'A2');
   },
 );

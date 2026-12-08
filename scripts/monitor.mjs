@@ -86,7 +86,9 @@ export function parseArgs(argv) {
 
 export function parseRepoSlug(value) {
   const text = String(value ?? '').trim();
-  const match = text.match(/^([A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?)\/([A-Za-z0-9._-]+?)(?:\.git)?$/);
+  const match = text.match(
+    /^([A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?)\/([A-Za-z0-9._-]+?)(?:\.git)?$/,
+  );
   if (!match) throw new MonitorError(`无法识别的仓库目标：${text}`, { code: 'invalid_target' });
   return { owner: match[1], repo: match[2] };
 }
@@ -121,9 +123,12 @@ export async function resolveTarget({ explicit = null, env = process.env } = {})
   }
   const parsed = remote ? parseGitRemote(remote) : null;
   if (!parsed) {
-    throw new MonitorError('无法确定目标仓库：请设置 GITHUB_REPOSITORY、传入 --repo 或配置 git remote origin', {
-      code: 'missing_target',
-    });
+    throw new MonitorError(
+      '无法确定目标仓库：请设置 GITHUB_REPOSITORY、传入 --repo 或配置 git remote origin',
+      {
+        code: 'missing_target',
+      },
+    );
   }
   return { ...parsed, source: 'git-remote' };
 }
@@ -150,15 +155,24 @@ export function normalizeMonitoring(raw, schemaVersion = 1) {
     );
   }
   if (!Array.isArray(raw.links)) {
-    throw new MonitorError('data/monitoring.json 的 links 必须是数组', { code: 'invalid_monitoring' });
+    throw new MonitorError('data/monitoring.json 的 links 必须是数组', {
+      code: 'invalid_monitoring',
+    });
   }
-  if (raw.repositories === null || typeof raw.repositories !== 'object' || Array.isArray(raw.repositories)) {
+  if (
+    raw.repositories === null ||
+    typeof raw.repositories !== 'object' ||
+    Array.isArray(raw.repositories)
+  ) {
     throw new MonitorError('data/monitoring.json 的 repositories 必须是对象', {
       code: 'invalid_monitoring',
     });
   }
-  if (raw.issue_number !== null && raw.issue_number !== undefined &&
-      !Number.isInteger(raw.issue_number)) {
+  if (
+    raw.issue_number !== null &&
+    raw.issue_number !== undefined &&
+    !Number.isInteger(raw.issue_number)
+  ) {
     throw new MonitorError('data/monitoring.json 的 issue_number 必须是整数或 null', {
       code: 'invalid_monitoring',
     });
@@ -196,8 +210,14 @@ function validateGithubDescriptor(source) {
     });
   }
   const { owner, repo, branch } = github;
-  if (typeof owner !== 'string' || !owner || typeof repo !== 'string' || !repo ||
-      typeof branch !== 'string' || !branch) {
+  if (
+    typeof owner !== 'string' ||
+    !owner ||
+    typeof repo !== 'string' ||
+    !repo ||
+    typeof branch !== 'string' ||
+    !branch
+  ) {
     throw new MonitorError(`来源 ${source?.id ?? '（无 id）'} 的 github 字段不完整`, {
       code: 'invalid_source',
     });
@@ -310,13 +330,14 @@ export function buildSourceReport(result, { nowIso } = {}) {
 export function buildSourceChunks(result, { nowIso } = {}) {
   const text = buildSourceReport(result, { nowIso });
   // Reserve room for the longest marker (three chunk digits is plenty).
-  const reserved = chunkMarker({
-    sourceId: result.source_id,
-    oldHead: result.previous_head,
-    newHead: result.head_sha,
-    chunk: 999,
-    chunks: 999,
-  }).length + 2;
+  const reserved =
+    chunkMarker({
+      sourceId: result.source_id,
+      oldHead: result.previous_head,
+      newHead: result.head_sha,
+      chunk: 999,
+      chunks: 999,
+    }).length + 2;
   const budget = Math.max(1000, MAX_COMMENT_CHARS - reserved);
   const parts = chunkText(text, budget);
   return parts.map((part, index) => {
@@ -394,34 +415,42 @@ function applyBaselineUpdates(baseline, repoResults, { mode, nowIso }) {
 }
 
 async function readPublishedMonitoring(client, { owner, repo }) {
-  const file = await client.getContents(owner, repo, MONITORING_RELATIVE_PATH, { ref: MONITORING_BRANCH });
+  const file = await client.getContents(owner, repo, MONITORING_RELATIVE_PATH, {
+    ref: MONITORING_BRANCH,
+  });
   if (!file) {
     throw new MonitorError(`${MONITORING_BRANCH} 分支缺少 ${MONITORING_RELATIVE_PATH}`, {
       code: 'remote_monitoring_missing',
     });
   }
-  if (file.type !== 'file' || (file.encoding !== 'none' &&
-      (file.encoding !== 'base64' || typeof file.content !== 'string'))) {
+  if (
+    file.type !== 'file' ||
+    (file.encoding !== 'none' && (file.encoding !== 'base64' || typeof file.content !== 'string'))
+  ) {
     throw new MonitorError('无法读取已发布的监控快照', { code: 'remote_content_unavailable' });
   }
   if (typeof file.sha !== 'string' || !/^[0-9a-f]{40}$/.test(file.sha)) {
     throw new MonitorError('监控快照缺少有效的 blob SHA', { code: 'invalid_response' });
   }
-  const bytes = file.encoding === 'none'
-    ? await client.getBlob(owner, repo, file.sha)
-    : Buffer.from(file.content, 'base64');
+  const bytes =
+    file.encoding === 'none'
+      ? await client.getBlob(owner, repo, file.sha)
+      : Buffer.from(file.content, 'base64');
   let monitoring;
   try {
     monitoring = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
   } catch (cause) {
     throw new MonitorError('已发布的监控快照不是有效 JSON', {
-      code: 'invalid_remote_monitoring', cause,
+      code: 'invalid_remote_monitoring',
+      cause,
     });
   }
   const { validateMonitoringBaseline, formatIssue } = await import('./lib/data.mjs');
   const [error] = validateMonitoringBaseline(monitoring);
   if (error) {
-    throw new MonitorError(`已发布的监控快照校验失败：${formatIssue(error)}`, { code: 'invalid_monitoring' });
+    throw new MonitorError(`已发布的监控快照校验失败：${formatIssue(error)}`, {
+      code: 'invalid_monitoring',
+    });
   }
   return { monitoring, sha: file.sha };
 }
@@ -457,7 +486,8 @@ export async function runMonitor(options = {}) {
   const nowIso = (nowDate instanceof Date ? nowDate : new Date(nowDate)).toISOString();
 
   let dataModule = options.data ?? null;
-  const needDataModule = !options.sources || !options.resources || !options.loadMonitoring || !options.saveMonitoring;
+  const needDataModule =
+    !options.sources || !options.resources || !options.loadMonitoring || !options.saveMonitoring;
   if (needDataModule && !dataModule) {
     try {
       dataModule = await import('./lib/data.mjs');
@@ -473,8 +503,7 @@ export async function runMonitor(options = {}) {
   const sources = options.sources ?? (await dataModule.loadSources());
   const resources = options.resources ?? (await dataModule.loadResources());
   const loadMonitoring =
-    options.loadMonitoring ??
-    (() => dataModule.readJson(dataModule.paths.monitoring, null));
+    options.loadMonitoring ?? (() => dataModule.readJson(dataModule.paths.monitoring, null));
   const saveMonitoring =
     options.saveMonitoring ??
     ((value) => dataModule.writeJsonAtomic(dataModule.paths.monitoring, value));
@@ -613,17 +642,12 @@ export async function runMonitor(options = {}) {
     await saveMonitoring(baseline);
   } else if (mode === 'publish') {
     const payload = `${JSON.stringify(monitoring, null, 2)}\n`;
-    const result = await client.putContents(
-      target.owner,
-      target.repo,
-      MONITORING_RELATIVE_PATH,
-      {
-        content: payload,
-        message: `chore: update source monitoring ${nowIso}`,
-        branch: MONITORING_BRANCH,
-        sha: startingSha,
-      },
-    );
+    const result = await client.putContents(target.owner, target.repo, MONITORING_RELATIVE_PATH, {
+      content: payload,
+      message: `chore: update source monitoring ${nowIso}`,
+      branch: MONITORING_BRANCH,
+      sha: startingSha,
+    });
     remote = {
       sha: result.data?.content?.sha ?? null,
       commit: result.data?.commit?.sha ?? null,
@@ -683,9 +707,7 @@ export function formatReport(report) {
   );
   if (health.preflight > 0) {
     const scope = total > 0 && health.preflight === total ? '全部' : `${health.preflight} 条`;
-    lines.push(
-      `环境提示：${scope}链接未通过安全预检，未向当前目标发出 HTTP 请求。`,
-    );
+    lines.push(`环境提示：${scope}链接未通过安全预检，未向当前目标发出 HTTP 请求。`);
   }
 
   const whollyPreflighted = total > 0 && health.preflight === total;
@@ -713,7 +735,9 @@ export function formatReport(report) {
         ? `${result.owner}/${result.repo}@${result.branch}`
         : result.source_id;
       if (result.status === 'error') {
-        lines.push(`- ${result.source_id} (${repo}) 检查失败：${result.error.code} ${result.error.message}`);
+        lines.push(
+          `- ${result.source_id} (${repo}) 检查失败：${result.error.code} ${result.error.message}`,
+        );
         continue;
       }
       let line = `- ${result.source_id} (${repo}) head=${result.head_sha} ${result.status}`;

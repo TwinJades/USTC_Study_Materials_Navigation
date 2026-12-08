@@ -55,9 +55,7 @@ if (args.has('--stdin') && args.has('--browser')) {
   process.exit();
 }
 
-const unknownArgs = [...args].filter(
-  (arg) => !['--stdin', '--browser'].includes(arg),
-);
+const unknownArgs = [...args].filter((arg) => !['--stdin', '--browser'].includes(arg));
 if (unknownArgs.length) {
   console.error(`未知参数：${unknownArgs.join(', ')}`);
   process.exitCode = 1;
@@ -147,7 +145,8 @@ function readStdinPayload() {
   } catch (error) {
     throw new Error(`读取标准输入失败：${error?.message ?? error}`);
   }
-  if (!text.trim()) throw new Error('标准输入为空；请通过管道传入从官方开课页面获取的最小化 JSON 响应');
+  if (!text.trim())
+    throw new Error('标准输入为空；请通过管道传入从官方开课页面获取的最小化 JSON 响应');
   try {
     return JSON.parse(text);
   } catch (error) {
@@ -171,7 +170,9 @@ function normalizeIncomingPayload(payload) {
     const id = String(term.id ?? '');
     if (!id) throw new Error('terms 缺少 id');
     if (!SEMESTER_TARGETS.some((target) => String(target.id) === id)) {
-      throw new Error(`terms 含非目标学期 id=${id}；仅接受 ${SEMESTER_TARGETS.map((t) => t.id).join(' / ')}`);
+      throw new Error(
+        `terms 含非目标学期 id=${id}；仅接受 ${SEMESTER_TARGETS.map((t) => t.id).join(' / ')}`,
+      );
     }
     if (rowsById.has(id)) throw new Error(`terms 含重复学期 id=${id}`);
     const rows = term.rows ?? term.lessons;
@@ -289,7 +290,12 @@ async function collectBrowser() {
     }
     const contentType = String(request.headers['content-type'] ?? '');
     if (!/^application\/json(?:;|$)/i.test(contentType)) {
-      sendJson(response, 415, { ok: false, error: 'content-type must be application/json' }, origin);
+      sendJson(
+        response,
+        415,
+        { ok: false, error: 'content-type must be application/json' },
+        origin,
+      );
       return;
     }
     const announcedLength = Number(request.headers['content-length'] ?? 0);
@@ -359,7 +365,9 @@ async function collectBrowser() {
   console.log('已启动一次性本机同源桥（仅监听 127.0.0.1）。');
   console.log(`POST http://127.0.0.1:${port}/collect?token=${token}`);
   console.log(`允许 Origin：${ALLOWED_ORIGIN}；body ≤ 16 MiB；成功接收一次后立即关闭。`);
-  console.log('在浏览器打开的 catalog.ustc.edu.cn 页面执行同源 fetch，POST {semesters, terms} 最小化数据。');
+  console.log(
+    '在浏览器打开的 catalog.ustc.edu.cn 页面执行同源 fetch，POST {semesters, terms} 最小化数据。',
+  );
 
   const timeout = setTimeout(() => {
     rejectPayload(new Error('等待浏览器数据超时（10 分钟）'));
@@ -450,7 +458,9 @@ function finalize(terms) {
     `合并完成：${merged.courses.length} 门本科课程；名称变化 ${merged.nameChanges.length}，分类变化 ${merged.classificationChanges.length}，冲突 0，无效 0。`,
   );
   console.log(`已写入 ${paths.courses}`);
-  console.log(`分类草稿：${METADATA_DRAFT}（tags 为空，需研究后填写正式 data/course-metadata.json）`);
+  console.log(
+    `分类草稿：${METADATA_DRAFT}（tags 为空，需研究后填写正式 data/course-metadata.json）`,
+  );
   console.log(`采集报告：${DRAFT_REPORT}`);
 }
 

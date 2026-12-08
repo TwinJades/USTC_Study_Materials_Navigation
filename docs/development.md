@@ -43,17 +43,23 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 
 `data/with-resources/`、`data/without-resources/`、`data/agent/`、`docs/sources-and-search.md` 与 `dist/`（含 `dist/sources.html`）由 `npm run build` 生成。构建只增删这些自有目录内的产物，本次未生成的文件会被清理；这些目录请勿手工修改或搬动。
 
+## 代码格式
+
+仓库固定 Prettier 的版本，用它整理手写的 JS、HTML、CSS、YAML、Markdown 和 JSON。用 `npm ci` 安装开发依赖。`npm run format` 会改写文件，`npm run format:check` 只检查。规则是两个空格缩进、LF 换行、文件末尾留一个换行。
+
+`.prettierignore` 排除构建产物、本地数据快照、npm 锁文件和 JSONL 日志。检索日志 `data/research-log.jsonl` 仍是每行一条记录。生成的 Agent JSON 由构建脚本按 UTF-8、两个空格缩进和末尾换行写出，不用手动排版。
+
 ## 数据文件
 
-| 文件 | 结构与约束 |
-| --- | --- |
-| `data/courses.json` | `[{code, name}]`，仅此两字段，按 `code` 升序；保留前导零与 `+` |
-| `data/course-metadata.json` | 以课号为键：`{kind, tags, basis_url, basis_note}`；`kind` 为 `common / general / professional`，`tags` 为非空学科 ID 数组 |
-| `data/tags.json` | `[{id, label}]`，须匹配 `data.mjs` 内置学科枚举（未使用标签会触发告警），禁止 `other / 其他` |
-| `data/resources.json` | 正式资料条目数组，结构与规则见下 |
-| `data/sources.json` | `[{id, name, url, maintainer, kind, github, notes}]`；`kind` 为 `repository / website / index / tool / stub / mirror`，`github` 为 `{owner, repo, branch}` 或 `null` |
-| `data/research-log.jsonl` | 每行一条实际检索记录，11 个字段见下 |
-| `data/monitoring.json` | `monitoring-data` 分支唯一文件（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线 |
+| 文件                        | 结构与约束                                                                                                                                                           |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `data/courses.json`         | `[{code, name}]`，仅此两字段，按 `code` 升序；保留前导零与 `+`                                                                                                       |
+| `data/course-metadata.json` | 以课号为键：`{kind, tags, basis_url, basis_note}`；`kind` 为 `common / general / professional`，`tags` 为非空学科 ID 数组                                            |
+| `data/tags.json`            | `[{id, label}]`，须匹配 `data.mjs` 内置学科枚举（未使用标签会触发告警），禁止 `other / 其他`                                                                         |
+| `data/resources.json`       | 正式资料条目数组，结构与规则见下                                                                                                                                     |
+| `data/sources.json`         | `[{id, name, url, maintainer, kind, github, notes}]`；`kind` 为 `repository / website / index / tool / stub / mirror`，`github` 为 `{owner, repo, branch}` 或 `null` |
+| `data/research-log.jsonl`   | 每行一条实际检索记录，11 个字段见下                                                                                                                                  |
+| `data/monitoring.json`      | `monitoring-data` 分支唯一文件（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线                            |
 
 资料条目示例：
 
@@ -147,11 +153,15 @@ npm run monitor -- --publish
 
 ## Agent 与程序读取
 
-仓库与发布站点均提供 `data/agent/index.json`（全量课号、课名、收录状态）、`data/agent/course-counts.json`（仅含已收录资料课号与资料条数的紧凑映射 `{"schema_version":1,"counts":{"<课号>":<条数>}}`）及 `data/agent/courses/<文件名>.json`（单门课程的正式资料、出处、入口及来源名称），站点路径位于 `dist/data/agent/`。已知课号可直接读取单课文件，三者均含 `schema_version`。
+这三种 JSON 都在仓库的 `data/agent/` 下，构建时会复制到 `dist/data/agent/`。不用克隆仓库，也可以从发布站点的 `data/agent/` 读取这些文件。每份文件都有 `schema_version`。
+
+- `index.json`：查全部课号、课名和收录状态。
+- [`course-counts.json`](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/course-counts.json)：查各门课有几条资料，只列已有资料的课号。例如 `{"schema_version":1,"counts":{"MATH1006":71}}` 表示 `MATH1006` 有 71 条资料。
+- `courses/<文件名>.json`：已知课号时，直接读取这门课的正式资料、出处、入口和来源名称。
 
 文件名规则为 `encodeURIComponent(code) + '.json'`（如 `229001.json`、`PHYS1008B%2B.json`）；经 HTTP 读取时路径须再编码一次（如 `PHYS1008B%252B.json`）。`download_url` 仅在确实登记时有值，禁止由 `page_url` 推断拼接；`has_resources: false` 表示暂未收录。
 
-评课社区从 GitHub Pages 读取 [`course-counts.json`](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/course-counts.json)，一次获取有资料的课号和条数，不再请求单课 JSON（[评课社区 #91](https://github.com/USTC-iCourse/ustc-course/pull/91)）。全量课号索引和单课 JSON 继续供 Agent 和其他使用方读取。这三类文件的公开地址和字段含义不随站内页面拆分而变。
+评课社区从 GitHub Pages 一次读取 `course-counts.json`，不再逐门课请求 JSON（[评课社区 #91](https://github.com/USTC-iCourse/ustc-course/pull/91)）。这三类文件的公开地址和字段含义不随站内页面拆分而变。
 
 交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)。
 
@@ -163,14 +173,14 @@ npm run monitor -- --publish
 
 筛选维度间取交集（AND），学科标签组内取并集（OR）；资料类型与试题年份须由同一条资料满足。
 
-| 参数 | 取值 |
-| --- | --- |
-| `q` | 课程代码或名称 |
-| `kind` | `all / common / general / professional` |
-| `tag` | 可重复；学科 ID |
-| `type` | `all / exams / homework / study / books / projects`；旧 `lectures / notes / open_book / guides` 解析为 `study` |
-| `year` | 仅 `type=exams` 时生效：四位公历年份或 `unknown` |
-| `status` | `all / with / without / none`（`none` 表示两项均未勾选，返回零结果） |
+| 参数     | 取值                                                                                                           |
+| -------- | -------------------------------------------------------------------------------------------------------------- |
+| `q`      | 课程代码或名称                                                                                                 |
+| `kind`   | `all / common / general / professional`                                                                        |
+| `tag`    | 可重复；学科 ID                                                                                                |
+| `type`   | `all / exams / homework / study / books / projects`；旧 `lectures / notes / open_book / guides` 解析为 `study` |
+| `year`   | 仅 `type=exams` 时生效：四位公历年份或 `unknown`                                                               |
+| `status` | `all / with / without / none`（`none` 表示两项均未勾选，返回零结果）                                           |
 
 未知参数或枚举值忽略，旧 `access` 参数自动从地址栏清理。表单提交写入 `pushState`，输入或勾选使用 `replaceState`。外链仅允许 `http / https`。
 
@@ -201,6 +211,7 @@ npm run monitor -- --publish
 - `--publish`：写入固定 Issue 通知，基于起始文件 SHA 更新 `monitoring-data` 分支并同步本地快照（并发冲突时中止以保留远端更新，仅操作数据分支）。
 
 外链与仓库检测规则：
+
 - **HTTP 检查**：15 秒超时、总并发 4、按实际请求主机每域 1 并发；先 `HEAD`，不支持（`405 / 501`）时改用有限字节 `GET`；最多 5 跳，每跳重新校验公开 `http / https` 并将连接绑定到已校验 DNS 地址。`401 / 403 / 429`、登录跳转、超时、网络错误、5xx 记 `unknown`；`404 / 410` 记 `missing`；正常 2xx 且未识别登录 / 错误页记 `reachable`。
 - **证据分类与投影**：`site/assets/health-evidence.mjs` 的 `classifyHealth` 将记录分为 6 类（`unchecked / preflight / no_response / auth / missing / responded`，对应「从未检查」「预检未放行」「请求无响应」「需登录或认证」「确认 404/410」「已响应」）；`scripts/lib/link-coverage.mjs` 将其投影到站点实际引用的 URL（未引用记录单列为历史条目）。若全部 URL 均停在安全预检且既有基线包含最终 HTTP 响应证据，写入模式保留原基线（`publish` 同时跳过 Issue 通知）。
 - **GitHub 仓库监控**：仅读取登记的固定 `branch`；head 未变时跳过，变化时按 `path + SHA` 对比完整文件树（遇 `truncated` 逐子树拉取），写入固定 Issue「资料来源变化待核验」，通知分块全部成功后才推进对应基线。
