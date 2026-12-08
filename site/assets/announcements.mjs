@@ -44,8 +44,7 @@ export const ANNOUNCEMENTS = {
       tag: '新功能',
       tagTone: 'feature',
       title: '公告栏上线，随时查看站内更新与衍生项目',
-      summary:
-        '点击顶栏图标即可打开，集中查看近期重要更新和同学们基于本站做的衍生项目。',
+      summary: '点击顶栏图标即可打开，集中查看近期重要更新和同学们基于本站做的衍生项目。',
     },
     {
       id: '2026-11-25-catalog-growth',
@@ -66,7 +65,8 @@ export const ANNOUNCEMENTS = {
         '支持浅色 / 深色主题与简洁 / 详细双模式，补齐评课社区原帖入口；详细模式下还可查看来源说明、文件大小与 SHA-256 校验值。',
     },
   ],
-  changelogUrl: 'https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/main/CHANGELOG.md',
+  changelogUrl:
+    'https://github.com/TwinJades/USTC_Study_Materials_Navigation/blob/main/CHANGELOG.md',
   submitProjectUrl:
     'https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml',
   projects: [

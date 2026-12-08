@@ -44,9 +44,7 @@ export class GitHubApiError extends Error {
 function getHeader(headers, name) {
   if (!headers) return null;
   if (typeof headers.get === 'function') return headers.get(name);
-  const entry = Object.entries(headers).find(
-    ([key]) => key.toLowerCase() === name.toLowerCase(),
-  );
+  const entry = Object.entries(headers).find(([key]) => key.toLowerCase() === name.toLowerCase());
   return entry ? entry[1] : null;
 }
 
@@ -89,8 +87,7 @@ export function createGitHubClient(options = {}) {
   const isApiOrigin = base.origin === GITHUB_API_ORIGIN;
   const loopbackHosts = new Set(['127.0.0.1', 'localhost', '::1', '[::1]']);
   const isLoopback =
-    (base.protocol === 'http:' || base.protocol === 'https:') &&
-    loopbackHosts.has(base.hostname);
+    (base.protocol === 'http:' || base.protocol === 'https:') && loopbackHosts.has(base.hostname);
   if (!isApiOrigin) {
     if (token) {
       throw new TypeError('GitHub token may only be sent to https://api.github.com');
@@ -159,9 +156,10 @@ export function createGitHubClient(options = {}) {
     } catch (error) {
       if (error instanceof GitHubApiError) throw error;
       throw new GitHubApiError(`GitHub API request failed: ${error?.message ?? error}`, {
-        code: error?.name === 'TimeoutError' || error?.name === 'AbortError'
-          ? 'timeout'
-          : 'network_error',
+        code:
+          error?.name === 'TimeoutError' || error?.name === 'AbortError'
+            ? 'timeout'
+            : 'network_error',
         url: requestUrl,
       });
     }
@@ -182,8 +180,10 @@ export function createGitHubClient(options = {}) {
     if (allowStatus.includes(response.status)) {
       return { status: response.status, data, headers: response.headers, text };
     }
-    if ((response.status === 403 || response.status === 429) &&
-        getHeader(response.headers, 'x-ratelimit-remaining') === '0') {
+    if (
+      (response.status === 403 || response.status === 429) &&
+      getHeader(response.headers, 'x-ratelimit-remaining') === '0'
+    ) {
       throw new GitHubApiError(`GitHub API rate limit exhausted for ${requestUrl}`, {
         status: response.status,
         code: 'rate_limited',
@@ -398,14 +398,25 @@ export function createGitHubClient(options = {}) {
       });
     }
     const { data } = await request(`${repoBase(owner, repo)}/git/blobs/${sha}`);
-    if (data?.sha !== sha || data.encoding !== 'base64' || typeof data.content !== 'string' ||
-        /[^A-Za-z0-9+/=\r\n]/.test(data.content)) {
-      throw new GitHubApiError(`Invalid Git blob response for ${sha}`, { code: 'invalid_response' });
+    if (
+      data?.sha !== sha ||
+      data.encoding !== 'base64' ||
+      typeof data.content !== 'string' ||
+      /[^A-Za-z0-9+/=\r\n]/.test(data.content)
+    ) {
+      throw new GitHubApiError(`Invalid Git blob response for ${sha}`, {
+        code: 'invalid_response',
+      });
     }
     const bytes = Buffer.from(data.content, 'base64');
-    const actualSha = createHash('sha1').update(`blob ${bytes.length}\0`).update(bytes).digest('hex');
+    const actualSha = createHash('sha1')
+      .update(`blob ${bytes.length}\0`)
+      .update(bytes)
+      .digest('hex');
     if (actualSha !== sha) {
-      throw new GitHubApiError(`Git blob content does not match ${sha}`, { code: 'invalid_response' });
+      throw new GitHubApiError(`Git blob content does not match ${sha}`, {
+        code: 'invalid_response',
+      });
     }
     return bytes;
   }
@@ -425,8 +436,11 @@ export function createGitHubClient(options = {}) {
       });
       return { status, data };
     } catch (error) {
-      if (error instanceof GitHubApiError && (error.status === 409 || error.status === 422) &&
-          /sha|does not match|conflict/i.test(error.body ?? '')) {
+      if (
+        error instanceof GitHubApiError &&
+        (error.status === 409 || error.status === 422) &&
+        /sha|does not match|conflict/i.test(error.body ?? '')
+      ) {
         error.code = 'conflict';
       }
       throw error;
@@ -482,7 +496,8 @@ export function diffFiles(previousFiles = [], nextFiles = []) {
     if (!next.has(path)) removed.push({ ...file });
   }
 
-  const sortByPath = (items) => items.sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
+  const sortByPath = (items) =>
+    items.sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0));
   return {
     added: sortByPath(added),
     modified: sortByPath(modified),
@@ -495,7 +510,6 @@ export function githubFileUrl(owner, repo, branch, path) {
   const encodedBranch = branch.split('/').map(encodeURIComponent).join('/');
   return `https://github.com/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/blob/${encodedBranch}/${encodedPath}`;
 }
-
 
 export function monitorIssueBody() {
   return [
@@ -518,7 +532,6 @@ export function chunkMarker({ sourceId, oldHead, newHead, chunk, chunks }) {
   const newValue = sanitizeMarkerValue(newHead);
   return `<!-- ustc-source-monitor source=${sanitizeMarkerValue(sourceId)} old=${oldValue} new=${newValue} chunk=${chunk}/${chunks} -->`;
 }
-
 
 /**
  * Split a comment body into chunks under `maxChars`, preferring line

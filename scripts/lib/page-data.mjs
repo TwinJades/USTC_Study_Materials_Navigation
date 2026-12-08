@@ -15,7 +15,16 @@ export function buildPageData(catalog) {
     if (has_resources) item.inventory = courseInventory(course);
     return item;
   });
-  const index = { schema_version, counts, stats, kinds, resource_types, tags, courses, exam_years: allExamYears(courses) };
+  const index = {
+    schema_version,
+    counts,
+    stats,
+    kinds,
+    resource_types,
+    tags,
+    courses,
+    exam_years: allExamYears(courses),
+  };
   const tagLabels = new Map(tags.map((tag) => [tag.id, tag]));
   const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
 

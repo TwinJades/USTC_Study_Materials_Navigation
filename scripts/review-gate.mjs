@@ -10,11 +10,16 @@ const openMain = (pr) => pr.state === 'open' && pr.base.ref === 'main';
 
 export async function resolveHeadShas(api, eventName, event) {
   if (eventName === 'pull_request_target') {
-    if (event.pull_request.base.ref !== 'main' && event.changes?.base?.ref?.from !== 'main') return [];
-    return [...new Set([
-      event.pull_request.head.sha,
-      ...(event.action === 'synchronize' ? [event.before] : []),
-    ].filter(sha => typeof sha === 'string' && SHA.test(sha)))];
+    if (event.pull_request.base.ref !== 'main' && event.changes?.base?.ref?.from !== 'main')
+      return [];
+    return [
+      ...new Set(
+        [
+          event.pull_request.head.sha,
+          ...(event.action === 'synchronize' ? [event.before] : []),
+        ].filter((sha) => typeof sha === 'string' && SHA.test(sha)),
+      ),
+    ];
   }
   if (eventName === 'workflow_dispatch') {
     const number = Number(event.inputs.pull_request);
@@ -24,7 +29,8 @@ export async function resolveHeadShas(api, eventName, event) {
   }
   if (eventName !== 'workflow_run') throw new Error(`Unsupported event: ${eventName}`);
   const run = event.workflow_run;
-  if (run.event !== 'pull_request_review' || run.path !== '.github/workflows/review-events.yml') return [];
+  if (run.event !== 'pull_request_review' || run.path !== '.github/workflows/review-events.yml')
+    return [];
   // Fork workflow runs can omit pull_requests. Resolve the source repo and ref
   // via GitHub's API without reading contributor-provided artifacts.
   const repo = run.head_repository;
@@ -49,7 +55,9 @@ async function validApprovals(api, pr) {
   let count = 0;
   for (const review of latest.values()) {
     if (review.state !== 'APPROVED' || review.commit_id !== pr.head.sha) continue;
-    const { permission } = await api.get(`/collaborators/${encodeURIComponent(review.user.login)}/permission`);
+    const { permission } = await api.get(
+      `/collaborators/${encodeURIComponent(review.user.login)}/permission`,
+    );
     if (permission === 'write' || permission === 'admin') count += 1;
   }
   return count;
@@ -72,9 +80,13 @@ export async function publishReviewGate(api, sha, runUrl) {
   // Commit statuses are shared by every PR at this head. Re-read the whole
   // group under the SHA-level workflow lock, regardless of which PR triggered it.
   let snapshot = await pullRequestsAtHead(api, sha);
-  const post = (state, description) => api.post(`/statuses/${sha}`, {
-    state, context: CONTEXT, description, target_url: runUrl,
-  });
+  const post = (state, description) =>
+    api.post(`/statuses/${sha}`, {
+      state,
+      context: CONTEXT,
+      description,
+      target_url: runUrl,
+    });
   for (let attempt = 0; attempt < 2; attempt++) {
     const { numbers, risky } = snapshot;
     if (!numbers.length) return;
@@ -89,10 +101,13 @@ export async function publishReviewGate(api, sha, runUrl) {
     }
     snapshot = await pullRequestsAtHead(api, sha);
     if (!snapshot.numbers.length) return;
-    if (risky.map(pr => pr.number).join() !== snapshot.risky.map(pr => pr.number).join()) continue;
-    const description = blocked ?? (risky.length
-      ? 'All high-risk PRs at this head have two valid approvals'
-      : 'Standard risk: GitHub enforces the normal approval requirement');
+    if (risky.map((pr) => pr.number).join() !== snapshot.risky.map((pr) => pr.number).join())
+      continue;
+    const description =
+      blocked ??
+      (risky.length
+        ? 'All high-risk PRs at this head have two valid approvals'
+        : 'Standard risk: GitHub enforces the normal approval requirement');
     await post(blocked ? 'failure' : 'success', description);
     console.log(`${sha}: ${description}`);
     return;
@@ -100,7 +115,8 @@ export async function publishReviewGate(api, sha, runUrl) {
 }
 
 function githubApi(repo, token) {
-  if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token) throw new Error('Missing GitHub repository or token');
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token)
+    throw new Error('Missing GitHub repository or token');
   const base = `https://api.github.com/repos/${repo}`;
   const headers = {
     authorization: `Bearer ${token}`,
@@ -115,7 +131,8 @@ function githubApi(repo, token) {
       signal: AbortSignal.timeout(15_000),
       redirect: 'error',
     });
-    if (!response.ok) throw new Error(`GitHub ${body ? 'POST' : 'GET'} ${path}: HTTP ${response.status}`);
+    if (!response.ok)
+      throw new Error(`GitHub ${body ? 'POST' : 'GET'} ${path}: HTTP ${response.status}`);
     return response.json();
   }
   return {
@@ -140,7 +157,11 @@ async function main(env, mode) {
     const shas = await resolveHeadShas(api, env.GITHUB_EVENT_NAME, event);
     appendFileSync(env.GITHUB_OUTPUT, `shas=${JSON.stringify(shas)}\n`);
   } else if (mode === 'publish') {
-    await publishReviewGate(api, env.HEAD_SHA, `https://github.com/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}`);
+    await publishReviewGate(
+      api,
+      env.HEAD_SHA,
+      `https://github.com/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}`,
+    );
   } else {
     throw new Error(`Unknown review gate mode: ${mode}`);
   }

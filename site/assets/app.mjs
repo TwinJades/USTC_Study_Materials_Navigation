@@ -89,7 +89,9 @@ function saveIndexSearch(search) {
 function applySavedIndexBackLinks() {
   const savedSearch = readSavedIndexSearch();
   if (!savedSearch) return;
-  for (const link of document.querySelectorAll('.breadcrumb a[href="./"], #not-found a[href="./"]')) {
+  for (const link of document.querySelectorAll(
+    '.breadcrumb a[href="./"], #not-found a[href="./"]',
+  )) {
     link.href = `./${savedSearch}`;
   }
 }
@@ -234,7 +236,13 @@ function showLoadError(message) {
 function renderSiteStats(stats) {
   const container = document.getElementById('site-stats');
   if (!container) return;
-  const keys = ['repo_views_yesterday', 'repo_views_14d', 'site_views_yesterday', 'site_total_views', 'collected_at'];
+  const keys = [
+    'repo_views_yesterday',
+    'repo_views_14d',
+    'site_views_yesterday',
+    'site_total_views',
+    'collected_at',
+  ];
   const selfHosted = document.querySelector('[data-self-hosted-stats]') !== null;
 
   for (const key of keys) {
@@ -243,14 +251,23 @@ function renderSiteStats(stats) {
     const valueNode = container.querySelector(`[data-stat-value="${key}"]`);
     if (!item || !valueNode) continue;
     const raw = stats?.[key];
-    const date = key === 'repo_views_yesterday' ? stats?.repo_views_date_utc
-      : key === 'site_views_yesterday' ? stats?.site_views_date_utc : null;
+    const date =
+      key === 'repo_views_yesterday'
+        ? stats?.repo_views_date_utc
+        : key === 'site_views_yesterday'
+          ? stats?.site_views_date_utc
+          : null;
     const dateNode = item.querySelector('[data-stat-date]');
     if (dateNode) dateNode.textContent = date ? ` · ${date}` : '';
     if (key === 'collected_at' && raw) valueNode.dateTime = raw;
-    const text = key === 'collected_at' ? stats?.collected_at_beijing
-      : Number.isSafeInteger(raw) && raw >= 0 ? raw.toLocaleString('zh-CN')
-        : date ? '暂无数据' : null;
+    const text =
+      key === 'collected_at'
+        ? stats?.collected_at_beijing
+        : Number.isSafeInteger(raw) && raw >= 0
+          ? raw.toLocaleString('zh-CN')
+          : date
+            ? '暂无数据'
+            : null;
     valueNode.textContent = text ?? '';
     item.hidden = !text;
   }
@@ -331,7 +348,8 @@ function initIndex(catalog) {
   const hasInitialUrlFilters =
     hasInitialExplicitStatus || serializeFilters({ ...initial, status: 'all' }).toString() !== '';
   const isInitiallyDetailed = document.body.dataset.mode === 'detailed';
-  document.body.dataset.hero = !hasInitialUrlFilters && !isInitiallyDetailed ? 'centered' : 'expanded';
+  document.body.dataset.hero =
+    !hasInitialUrlFilters && !isInitiallyDetailed ? 'centered' : 'expanded';
 
   if (heroPulse && heroPulseText) {
     const { courses: courseTotal, with_resources: withTotal, resources: resTotal } = catalog.counts;
@@ -348,10 +366,7 @@ function initIndex(catalog) {
       for (const course of quickCourses) {
         const chip = el('a', 'hero-quick-chip');
         chip.href = courseHref(course.code);
-        chip.append(
-          el('span', 'hero-quick-code', course.code),
-          el('span', null, course.name),
-        );
+        chip.append(el('span', 'hero-quick-code', course.code), el('span', null, course.name));
         quickFrag.append(chip);
       }
       heroQuickLinks.replaceChildren(quickFrag);
@@ -367,7 +382,13 @@ function initIndex(catalog) {
   document.addEventListener('keydown', (event) => {
     if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
     const active = document.activeElement;
-    if (active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT' || active.isContentEditable)) {
+    if (
+      active &&
+      (active.tagName === 'INPUT' ||
+        active.tagName === 'TEXTAREA' ||
+        active.tagName === 'SELECT' ||
+        active.isContentEditable)
+    ) {
       return;
     }
     if (document.querySelector('dialog[open]')) return;
@@ -514,7 +535,9 @@ function initIndex(catalog) {
   window.addEventListener('popstate', () => {
     page = 1;
     saveIndexSearch(location.search);
-    const { filters, hasExplicitStatus } = resolveIndexFilters(new URLSearchParams(location.search));
+    const { filters, hasExplicitStatus } = resolveIndexFilters(
+      new URLSearchParams(location.search),
+    );
     if (hasExplicitStatus || serializeFilters({ ...filters, status: 'all' }).toString() !== '') {
       expandHero({ animate: false });
     }
@@ -720,9 +743,10 @@ function initIndex(catalog) {
     } else if (!hasOtherFilters && filters.status === 'with') {
       statusText = `已显示 ${results.length} 门已收录课程，另有 ${total - withCount} 门暂未收录`;
     } else if (filters.status === 'with') {
-      statusText = hiddenWithoutMatches > 0
-        ? `找到 ${results.length} 门已收录课程（另有 ${hiddenWithoutMatches} 门匹配课程暂未收录）`
-        : `找到 ${results.length} 门已收录课程`;
+      statusText =
+        hiddenWithoutMatches > 0
+          ? `找到 ${results.length} 门已收录课程（另有 ${hiddenWithoutMatches} 门匹配课程暂未收录）`
+          : `找到 ${results.length} 门已收录课程`;
     } else if (filters.status === 'without') {
       statusText = `找到 ${results.length} 门暂未收录课程`;
     } else if (hasOtherFilters) {
@@ -739,10 +763,7 @@ function initIndex(catalog) {
     }
     if (empty) {
       if (filters.status === 'none') {
-        setText(
-          noResultsText,
-          '请至少勾选「已收录」或「暂未收录」中的一项。',
-        );
+        setText(noResultsText, '请至少勾选「已收录」或「暂未收录」中的一项。');
       } else if (hiddenWithoutMatches > 0) {
         setText(
           noResultsText,
@@ -775,7 +796,8 @@ function initIndex(catalog) {
 function describeFilters(filters, labels) {
   const parts = [];
   if (filters.q) parts.push(`关键词「${filters.q}」`);
-  if (filters.kind !== 'all') parts.push(`类别「${labels.kindLabels.get(filters.kind) ?? filters.kind}」`);
+  if (filters.kind !== 'all')
+    parts.push(`类别「${labels.kindLabels.get(filters.kind) ?? filters.kind}」`);
   if (filters.tags.length > 0) {
     parts.push(`学科「${filters.tags.map((tag) => labels.tagLabels.get(tag) ?? tag).join('、')}」`);
   }
@@ -801,17 +823,16 @@ function renderCourseItem(course, labels) {
   const top = el('div', 'course-top');
   const link = el('a', 'course-link');
   link.href = courseHref(course.code);
-  link.append(
-    el('span', 'course-code', course.code),
-    el('span', 'course-name', course.name),
-  );
+  link.append(el('span', 'course-code', course.code), el('span', 'course-name', course.name));
   const status = el('span', `badge ${hasRes ? 'with' : 'without'}`);
   status.textContent = hasRes ? '已收录' : '暂未收录';
   top.append(link, status);
   item.append(top);
 
   const kindText = labels.kindLabels.get(course.kind);
-  const tagNames = (course.tags ?? []).map((tag) => labels.tagLabels.get(tag) ?? tag).filter(Boolean);
+  const tagNames = (course.tags ?? [])
+    .map((tag) => labels.tagLabels.get(tag) ?? tag)
+    .filter(Boolean);
   if (course.kind || tagNames.length > 0) {
     const submeta = el('div', 'course-submeta');
     if (course.kind) {
@@ -1194,13 +1215,7 @@ function renderTypeSection(group, labels) {
 function renderEmptyState() {
   const section = el('section', 'empty-state');
   section.append(el('h2', null, '暂未收录资料'));
-  section.append(
-    el(
-      'p',
-      null,
-      '这门课目前还没有收录到公开资料，欢迎通过 GitHub 仓库推荐来源。',
-    ),
-  );
+  section.append(el('p', null, '这门课目前还没有收录到公开资料，欢迎通过 GitHub 仓库推荐来源。'));
   return section;
 }
 
@@ -1214,10 +1229,14 @@ function renderResource(resource, labels) {
 
   const facts = resourceFacts(resource, { examKind: labels.examKind, examForm: labels.examForm });
   const solutions = (resource.locations ?? []).filter((location) => location.role === 'solution');
-  const plan = resourceLinkPlan(solutions.length ? {
-    ...resource,
-    locations: resource.locations.filter((location) => location.role !== 'solution'),
-  } : resource);
+  const plan = resourceLinkPlan(
+    solutions.length
+      ? {
+          ...resource,
+          locations: resource.locations.filter((location) => location.role !== 'solution'),
+        }
+      : resource,
+  );
   const markers = [...resourceMarkers(resource, { examForm: labels.examForm })];
   const access = plan.compact
     ? accessMarker(plan.compact.location?.access, { access: labels.access })
@@ -1249,7 +1268,9 @@ function renderResource(resource, labels) {
     solutionLinks.push(url);
   }
   if (resource.exercise_source) {
-    titleWrap.append(el('p', 'resource-notes exercise-references', `出处：${resource.exercise_source}`));
+    titleWrap.append(
+      el('p', 'resource-notes exercise-references', `出处：${resource.exercise_source}`),
+    );
   }
   head.append(titleWrap);
   head.append(
@@ -1287,7 +1308,9 @@ function renderResource(resource, labels) {
 
   const detailSolutions = solutions
     .map((location) => {
-      const url = safeExternalUrl(location.download_url ?? location.download_page ?? location.page_url);
+      const url = safeExternalUrl(
+        location.download_url ?? location.download_page ?? location.page_url,
+      );
       if (!url) return null;
       return { location, entries: [{ url, label: '配套解答' }] };
     })
@@ -1309,7 +1332,9 @@ function renderResource(resource, labels) {
   const item = el('li');
   item.dataset.resourceItem = 'true';
   item.dataset.hasSolution = String(resourceHasSolution(resource));
-  item.dataset.isOpen = String((resource?.locations ?? []).some((location) => location?.access === 'public'));
+  item.dataset.isOpen = String(
+    (resource?.locations ?? []).some((location) => location?.access === 'public'),
+  );
   item.append(article);
   return item;
 }
@@ -1336,7 +1361,11 @@ function renderCompactLinks(plan, labels, { exerciseTitle = '', solutionLinks = 
     if (!compact.original || compact.original.location.source_id !== compact.location.source_id) {
       const label = compact.original ? '另见' : '来源';
       mainGroup.append(
-        el('span', 'source-note', `${label}：${sourceNames(labels.sourceNames, compact.location.source_id)}`),
+        el(
+          'span',
+          'source-note',
+          `${label}：${sourceNames(labels.sourceNames, compact.location.source_id)}`,
+        ),
       );
     }
     const actions = el('div', 'compact-link-actions');
@@ -1382,11 +1411,15 @@ function renderCoverage(resource, type, labels) {
   if (examLike) {
     rows.push([
       '卷别',
-      coverage.exam_kind ? labels.examKind.get(coverage.exam_kind) ?? coverage.exam_kind : '待确认',
+      coverage.exam_kind
+        ? (labels.examKind.get(coverage.exam_kind) ?? coverage.exam_kind)
+        : '待确认',
     ]);
     rows.push([
       '形式',
-      coverage.exam_form ? labels.examForm.get(coverage.exam_form) ?? coverage.exam_form : '待确认',
+      coverage.exam_form
+        ? (labels.examForm.get(coverage.exam_form) ?? coverage.exam_form)
+        : '待确认',
     ]);
     rows.push([
       '解答',
@@ -1439,7 +1472,9 @@ function renderLocation({ location, entries }, labels, index) {
   }
   if (location.attachment_snapshots?.length) {
     const snapshots = el('div', 'location-meta file-snapshot attachment-snapshots');
-    snapshots.append(el('p', null, `原帖附件（${location.attachment_snapshots.length} 个，需登录原帖获取）`));
+    snapshots.append(
+      el('p', null, `原帖附件（${location.attachment_snapshots.length} 个，需登录原帖获取）`),
+    );
     const list = el('ul');
     for (const { sha256, bytes, checked_at } of location.attachment_snapshots) {
       const item = el('li');
@@ -1531,7 +1566,9 @@ async function main() {
   if (page === 'course') {
     applySavedIndexBackLinks();
     const code = codeFromSearch(location.search).trim();
-    const catalog = code ? await loadPageData(courseDataPath(code, true), { allowMissing: true }) : null;
+    const catalog = code
+      ? await loadPageData(courseDataPath(code, true), { allowMissing: true })
+      : null;
     if (catalog && !Array.isArray(catalog.course?.resources)) {
       throw new Error('课程详情数据结构有误。');
     }

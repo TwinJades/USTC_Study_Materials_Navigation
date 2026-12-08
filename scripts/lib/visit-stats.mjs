@@ -2,7 +2,8 @@ import { isAbsolute } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 
 export function openVisitStats(filename) {
-  if (!filename || !isAbsolute(filename)) throw new Error('YEXI_STATS_DB 必须是持久数据库的绝对路径');
+  if (!filename || !isAbsolute(filename))
+    throw new Error('YEXI_STATS_DB 必须是持久数据库的绝对路径');
   const db = new DatabaseSync(filename, { timeout: 5000 });
   db.exec(`CREATE TABLE IF NOT EXISTS daily_visits (
     day TEXT PRIMARY KEY, views INTEGER NOT NULL
@@ -42,12 +43,17 @@ export function openVisitStats(filename) {
       const yesterday = now.toISOString().slice(0, 10);
       increment.run(today);
       const counts = readCounts.get(yesterday, yesterday);
-      res.writeHead(200, { 'content-type': 'application/json; charset=utf-8', 'x-content-type-options': 'nosniff' });
-      res.end(JSON.stringify({
-        site_views_yesterday: counts.yesterday,
-        site_views_date_utc: yesterday,
-        site_total_views: counts.total,
-      }));
+      res.writeHead(200, {
+        'content-type': 'application/json; charset=utf-8',
+        'x-content-type-options': 'nosniff',
+      });
+      res.end(
+        JSON.stringify({
+          site_views_yesterday: counts.yesterday,
+          site_views_date_utc: yesterday,
+          site_total_views: counts.total,
+        }),
+      );
     },
     close: () => db.close(),
   };

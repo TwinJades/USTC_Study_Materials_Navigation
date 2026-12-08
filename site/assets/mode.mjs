@@ -69,9 +69,7 @@ function applyMode(mode, { notify = false } = {}) {
   if (detailed) document.body.dataset.mode = DETAILED;
   else delete document.body.dataset.mode;
 
-  const label = detailed
-    ? '当前详细模式，点击切换到简洁模式'
-    : '当前简洁模式，点击切换到详细模式';
+  const label = detailed ? '当前详细模式，点击切换到简洁模式' : '当前简洁模式，点击切换到详细模式';
 
   for (const toggle of document.querySelectorAll('[data-mode-toggle]')) {
     toggle.hidden = false;

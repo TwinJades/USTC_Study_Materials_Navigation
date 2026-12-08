@@ -99768,14 +99768,18 @@
   },
   {
     "id": "ustcgit-ai1001b-2026fa-05-mbrs",
-    "course_codes": ["AI1001B"],
+    "course_codes": [
+      "AI1001B"
+    ],
     "type": "homework",
     "title": "人工智能数学原理与算法B：MBRS 图像数字水印实验（2026 秋 05 班）",
     "authors": [],
     "notes": "独立于同班的 CNN、GNN 选题。讲义介绍图像水印模型的训练、测试与 JPEG 压缩鲁棒性评估。",
     "coverage": {
       "years": [],
-      "academic_years": ["2026-2027"],
+      "academic_years": [
+        "2026-2027"
+      ],
       "exam_kind": null,
       "exam_form": null,
       "has_solutions": null,
@@ -101451,13 +101455,19 @@
   },
   {
     "id": "issue-16-cs1002a-2025-fall-midterm-recollection",
-    "course_codes": ["CS1002A"],
+    "course_codes": [
+      "CS1002A"
+    ],
     "type": "exams",
     "title": "计算系统概论A 2025 秋期中（学生回忆版）",
-    "authors": ["tree127"],
+    "authors": [
+      "tree127"
+    ],
     "notes": "10 页学生回忆整理，不是原卷；部分题目数值未还原。",
     "coverage": {
-      "years": [2025],
+      "years": [
+        2025
+      ],
       "exam_kind": "midterm",
       "exam_form": "recollection",
       "has_solutions": false,
@@ -101473,17 +101483,26 @@
         "access": "public",
         "license_note": "只链接公开投稿；README 声明原卷版权归原作者和开课单位。",
         "attribution": "tree127（学生回忆整理并投稿）",
-        "file_snapshot": { "sha256": "b97a90b888ef2eb80d06a445cb55794ac5c150d8974527c1654141616bb24ee2", "bytes": 104217, "checked_at": "2026-11-25" }
+        "file_snapshot": {
+          "sha256": "b97a90b888ef2eb80d06a445cb55794ac5c150d8974527c1654141616bb24ee2",
+          "bytes": 104217,
+          "checked_at": "2026-11-25"
+        }
       }
     ],
     "verified_at": "2026-11-25"
   },
   {
     "id": "issue-29-math-analysis-b1-b2-exercise-solutions",
-    "course_codes": ["MATH1006", "MATH1007"],
+    "course_codes": [
+      "MATH1006",
+      "MATH1007"
+    ],
     "type": "homework",
     "title": "《数学分析讲义（第一、二册）》习题解析（李清臣整理）",
-    "authors": ["李清臣（wanzhao-ysy）"],
+    "authors": [
+      "李清臣（wanzhao-ysy）"
+    ],
     "notes": "独立整理的教材习题详解，覆盖前两册第 1–13 章；不是课程组官方答案。",
     "exercise_source": "程艺、陈卿、李平《数学分析讲义》（第一版，第一、二册）",
     "coverage": {
@@ -101503,7 +101522,11 @@
         "access": "public",
         "license_note": "项目声明采用 GFDL 1.3；原教材权利不变，此处仅链接原发布页。",
         "attribution": "程艺、陈卿、李平（原教材）；李清臣（习题解析整理）",
-        "file_snapshot": { "sha256": "8d83c83e6a7a949992b4f9bb03c1078a299b10cf334570d41eb655ff691b08a6", "bytes": 4765145, "checked_at": "2026-11-25" }
+        "file_snapshot": {
+          "sha256": "8d83c83e6a7a949992b4f9bb03c1078a299b10cf334570d41eb655ff691b08a6",
+          "bytes": 4765145,
+          "checked_at": "2026-11-25"
+        }
       }
     ],
     "verified_at": "2026-11-25"
@@ -102799,13 +102822,17 @@
   },
   {
     "id": "ustcgit-cs4014-2020-labs",
-    "course_codes": ["CS4014"],
+    "course_codes": [
+      "CS4014"
+    ],
     "type": "projects",
     "title": "计算机体系结构：2020 年实验代码与要求",
     "authors": [],
     "notes": "课程实验发布仓库，含 RV32I 流水线、缓存、分支预测、Tomasulo 与多缓存一致性模拟实验。仓库参照 2019 年版更新实验安排与代码框架。",
     "coverage": {
-      "years": [2020],
+      "years": [
+        2020
+      ],
       "exam_kind": null,
       "exam_form": null,
       "has_solutions": null,
