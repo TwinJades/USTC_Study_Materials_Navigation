@@ -1,0 +1,10 @@
+/data/agent/
+/data/with-resources/
+/data/without-resources/
+/docs/sources-and-search.md
+/dist/
+
+*.jsonl
+/data/monitoring.json
+/data/traffic.local.json
+/package-lock.json

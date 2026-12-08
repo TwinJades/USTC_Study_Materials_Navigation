@@ -8,6 +8,8 @@
     "node": ">=24"
   },
   "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "collect:courses": "node scripts/collect-courses.mjs",
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",
@@ -17,5 +19,8 @@
     "monitor": "node scripts/monitor.mjs",
     "test": "node --test"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
 }

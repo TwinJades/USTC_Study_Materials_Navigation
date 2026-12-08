@@ -1,14 +1,24 @@
 <!doctype html>
 <html lang="zh-CN" data-theme="light">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="color-scheme" content="light dark">
-    <meta name="description" content="查看中科大本科课程的历年试题、作业小测、学习资料与原站入口。">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="查看中科大本科课程的历年试题、作业小测、学习资料与原站入口。"
+    />
     <title>课程资料 · 也西书架</title>
-    <link rel="icon" type="image/png" href="assets/logo.png">
-    <script>try{var t=localStorage.getItem('ustc-course-nav.theme');document.documentElement.dataset.theme=t==='dark'||t==='system'?t:'light';}catch{document.documentElement.dataset.theme='light';}</script>
-    <link rel="stylesheet" href="assets/style.css">
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <script>
+      try {
+        var t = localStorage.getItem('ustc-course-nav.theme');
+        document.documentElement.dataset.theme = t === 'dark' || t === 'system' ? t : 'light';
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+    <link rel="stylesheet" href="assets/style.css" />
     <script type="module" src="assets/mode.mjs"></script>
     <script type="module" src="assets/announcements.mjs"></script>
     <script type="module" src="assets/app.mjs"></script>
@@ -20,8 +30,15 @@
       <div class="wrap header-inner">
         <p class="brand">
           <a href="./">
-            <img class="brand-logo" src="assets/logo.png" alt="" width="28" height="28">
-            <svg class="brand-slash" viewBox="0 0 16 22" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+            <img class="brand-logo" src="assets/logo.png" alt="" width="28" height="28" />
+            <svg
+              class="brand-slash"
+              viewBox="0 0 16 22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.35"
+              aria-hidden="true"
+            >
               <path d="M13 2L3 20"></path>
             </svg>
             <span class="brand-text">也西书架</span>
@@ -29,32 +46,109 @@
         </p>
         <nav class="site-nav" aria-label="主导航">
           <div class="nav-icon-group">
-            <button type="button" class="icon-circle-btn announcement-toggle" aria-label="公告栏" title="公告栏" aria-haspopup="dialog" aria-expanded="false" aria-controls="announcements" hidden>
-              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <button
+              type="button"
+              class="icon-circle-btn announcement-toggle"
+              aria-label="公告栏"
+              title="公告栏"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-controls="announcements"
+              hidden
+            >
+              <svg
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
                 <path d="M6.5 2.75V6.25M13.5 2.75V6.25"></path>
                 <rect x="2.75" y="6.25" width="14.5" height="10.75" rx="2"></rect>
                 <path d="M6 10.25h8M6 13.5h5.25"></path>
               </svg>
             </button>
-            <button type="button" class="icon-circle-btn mode-icon-btn" data-mode-toggle aria-pressed="false" aria-label="切换简洁或详细模式" hidden>
-              <svg class="icon-mode-compact" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <button
+              type="button"
+              class="icon-circle-btn mode-icon-btn"
+              data-mode-toggle
+              aria-pressed="false"
+              aria-label="切换简洁或详细模式"
+              hidden
+            >
+              <svg
+                class="icon-mode-compact"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
                 <rect x="4" y="2.5" width="12" height="15" rx="2"></rect>
                 <path d="M7.5 7.5h5M7.5 11.5h3.5"></path>
               </svg>
-              <svg class="icon-mode-detailed" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg
+                class="icon-mode-detailed"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
                 <rect x="4" y="2.5" width="12" height="15" rx="2"></rect>
                 <path d="M7 6.5h6M7 9.5h6M7 12.5h6M7 15h4"></path>
               </svg>
             </button>
-            <button type="button" class="icon-circle-btn theme-icon-btn" data-theme-toggle aria-label="切换外观主题" hidden>
-              <svg class="icon-theme-light" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <button
+              type="button"
+              class="icon-circle-btn theme-icon-btn"
+              data-theme-toggle
+              aria-label="切换外观主题"
+              hidden
+            >
+              <svg
+                class="icon-theme-light"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
                 <circle cx="10" cy="10" r="3.5"></circle>
-                <path d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1.05 1.05M14.25 14.25l1.05 1.05M15.3 4.7l-1.05 1.05M5.75 14.25l-1.05 1.05"></path>
+                <path
+                  d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1.05 1.05M14.25 14.25l1.05 1.05M15.3 4.7l-1.05 1.05M5.75 14.25l-1.05 1.05"
+                ></path>
               </svg>
-              <svg class="icon-theme-dark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg
+                class="icon-theme-dark"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
                 <path d="M16.2 12.6A6.8 6.8 0 0 1 7.4 3.8a7 7 0 1 0 8.8 8.8Z"></path>
               </svg>
-              <svg class="icon-theme-system" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg
+                class="icon-theme-system"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
                 <rect x="2.75" y="3.5" width="14.5" height="9.75" rx="1.6"></rect>
                 <path d="M7.5 16.5h5M10 13.25v3.25"></path>
               </svg>
@@ -101,7 +195,12 @@
         <div class="footer-notes">
           <p>资料均直达原站，版权归原作者所有。</p>
           <p><a href="sources.html">来源与致谢</a></p>
-          <p>如果这个项目对你有帮助，欢迎到<a href="https://github.com/TwinJades/USTC_Study_Materials_Navigation">我的仓库</a>点一颗 Star 支持，谢谢！</p>
+          <p>
+            如果这个项目对你有帮助，欢迎到<a
+              href="https://github.com/TwinJades/USTC_Study_Materials_Navigation"
+              >我的仓库</a
+            >点一颗 Star 支持，谢谢！
+          </p>
         </div>
         <dl id="site-stats" class="site-stats" aria-label="访问统计" hidden>
           <div class="stat-pill" data-stat-item="repo_views_yesterday" hidden>

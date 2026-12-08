@@ -2046,7 +2046,11 @@
     "url": "https://github.com/tree127/ustc-ics-midterm-2025",
     "maintainer": "tree127",
     "kind": "repository",
-    "github": { "owner": "tree127", "repo": "ustc-ics-midterm-2025", "branch": "main" },
+    "github": {
+      "owner": "tree127",
+      "repo": "ustc-ics-midterm-2025",
+      "branch": "main"
+    },
     "notes": "投稿人公开发布的学生回忆版；README 说明部分题目数值未还原，原卷版权归原作者与开课单位。"
   },
   {
@@ -2055,7 +2059,11 @@
     "url": "https://github.com/wanzhao-ysy/ustc-math-analysis-solutions",
     "maintainer": "李清臣（wanzhao-ysy）",
     "kind": "repository",
-    "github": { "owner": "wanzhao-ysy", "repo": "ustc-math-analysis-solutions", "branch": "main" },
+    "github": {
+      "owner": "wanzhao-ysy",
+      "repo": "ustc-math-analysis-solutions",
+      "branch": "main"
+    },
     "notes": "项目公开发布第一版讲义前两册的第三方习题解析，GitHub Release 提供完整解析 PDF。"
   },
   {
