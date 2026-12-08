@@ -16,13 +16,22 @@ const fixture = `
       if (++indexReads === 1) return new Response(null, { status: 503 });
       if (indexReads !== 2) throw new Error('directory was fetched again');
       return json({ courses: [course('001046', '数值分析'), course('MATH3014', '数值分析'),
-        course('PHYS1008B+', '大学物理实验'), course('EMPTY', '暂无资料', false)] });
+        course('PHYS1008B+', '大学物理实验'), course('EMPTY', '暂无资料', false),
+        ...Array.from({ length: 31 }, (_, i) => course('EMPTY-' + i, '专题  实验 ' + i, false)),
+        course('LAB-1', '专题实验甲'), course('LAB-2', '专题 实验乙')] });
     }
+    if (url.href === root + 'courses/LAB-2.json') return json({ code: 'LAB-2', resources: [
+      { title: '专题实验讲义', locations: [{ page_url: 'https://example.org/topic-lab/' }] }
+    ] });
     if (url.href === root + 'courses/001046.json') return json({ code: '001046', resources: [
       { title: '数值分析期末', locations: [
         { download_url: 'https://example.org/exam.pdf' },
         { download_url: 'https://example.org/exam.pdf' },
         { download_url: 'javascript:alert(1)', page_url: 'https://example.org/source/' },
+        { page_url: 'https://example.org/original/', download_page: 'https://example.org/download/' },
+        { page_url: 'https://example.org/original/', download_page: 'https://example.org/download/',
+          download_url: 'https://example.org/solution.pdf', role: 'solution' },
+        { download_url: '/not-an-original-link.pdf' },
         { download_url: 'https://name:secret@example.org/private.pdf' }
       ] }
     ] });
@@ -61,12 +70,25 @@ test('Agent lists and calls the standalone bookshelf MCP over stdio', { timeout:
   assert.equal(ambiguous.status, 'ambiguous');
   assert.deepEqual(ambiguous.courses.map(({ code }) => code), ['001046', 'MATH3014']);
 
+  const crowded = await search('专题');
+  assert.equal(crowded.status, 'ambiguous');
+  assert.equal(crowded.courseCount, 33);
+  assert.deepEqual(crowded.courses.map(({ code }) => code), [
+    'LAB-1', 'LAB-2', ...Array.from({ length: 28 }, (_, i) => 'EMPTY-' + i)
+  ]);
+  const spaced = await search('专题　 实验');
+  assert.equal(spaced.status, 'ok');
+  assert.equal(spaced.course.code, 'LAB-2');
+
   const hit = await call({ query: ' 001046 ' });
   assert.equal(hit.structuredContent.status, 'ok');
   assert.equal(hit.structuredContent.course.name, '数值分析');
   assert.deepEqual(JSON.parse(hit.content[0].text), hit.structuredContent);
-  assert.deepEqual(hit.structuredContent.resources.map(({ url }) => url), [
-    'https://example.org/exam.pdf', 'https://example.org/source/'
+  assert.deepEqual(hit.structuredContent.resources.map(({ url, pageUrl, role }) => [url, pageUrl, role ?? null]), [
+    ['https://example.org/exam.pdf', null, null],
+    ['https://example.org/source/', 'https://example.org/source/', null],
+    ['https://example.org/download/', 'https://example.org/original/', null],
+    ['https://example.org/solution.pdf', 'https://example.org/original/', 'solution']
   ]);
 
   const encoded = await search('ｐｈｙｓ１００８ｂ＋');

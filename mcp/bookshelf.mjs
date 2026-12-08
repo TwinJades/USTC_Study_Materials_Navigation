@@ -5,7 +5,7 @@ const indexTtl = 10 * 60_000;
 const courseLimit = 30;
 const linkLimit = 100;
 
-const searchKey = (value) => value.normalize('NFKC').toLowerCase();
+const searchKey = (value) => value.normalize('NFKC').replace(/\s+/gu, ' ').trim().toLowerCase();
 
 async function readIndexDocument(url, shutdown) {
   const response = await fetch(url, {
@@ -59,9 +59,9 @@ function matchCourses(courses, query) {
   return exactCode.length ? exactCode : exactName.length ? exactName : partial;
 }
 
-function webLink(value, base) {
+function webLink(value) {
   if (typeof value !== 'string' || value.length > 4096 || !value.trim() || /[\u0000-\u001f\u007f]/u.test(value)) return null;
-  const link = URL.parse(value, base);
+  const link = URL.parse(value);
   return link && (link.protocol === 'https:' || link.protocol === 'http:') && !link.username && !link.password
     ? link.href : null;
 }
@@ -74,10 +74,12 @@ function extractLinks(resources) {
     if (!Array.isArray(resource?.locations) || typeof resource.title !== 'string') continue;
     for (const location of resource.locations) {
       if (!location) continue;
-      const pageUrl = webLink(location.page_url, bookshelf) ?? webLink(location.download_page, bookshelf);
-      const url = webLink(location.download_url, pageUrl ?? bookshelf) ?? pageUrl;
+      const downloadPage = webLink(location.download_page);
+      const pageUrl = webLink(location.page_url) ?? downloadPage;
+      const url = webLink(location.download_url) ?? downloadPage ?? pageUrl;
       if (!url) continue;
-      const key = JSON.stringify([resource.title, url, pageUrl]);
+      const role = location.role === 'solution' ? 'solution' : null;
+      const key = JSON.stringify([resource.title, url, pageUrl, role]);
       if (seen.has(key)) continue;
       if (links.length === linkLimit) return { links, truncated: true };
       seen.add(key);
@@ -85,6 +87,7 @@ function extractLinks(resources) {
         title: resource.title.slice(0, 300),
         type: typeof resource.type === 'string' ? resource.type.slice(0, 60) : null,
         access: typeof location.access === 'string' ? location.access.slice(0, 60) : null,
+        ...(role ? { role } : {}),
         url,
         pageUrl
       });
@@ -117,8 +120,13 @@ export function createBookshelf(shutdown) {
       return result('unavailable', '暂时无法读取也西书架的公开课程目录。');
     }
     if (!matches.length) return result('not-found', '未找到匹配的课程。');
-    const candidates = { courses: matches.slice(0, courseLimit), courseCount: matches.length };
     const withMaterials = matches.filter((course) => course.hasResources);
+    const courses = withMaterials.slice(0, courseLimit);
+    for (const course of matches) {
+      if (courses.length === courseLimit) break;
+      if (!course.hasResources) courses.push(course);
+    }
+    const candidates = { courses, courseCount: matches.length };
     if (!withMaterials.length) return result('no-resources', '匹配的课程暂未收录资料。', candidates);
     if (withMaterials.length > 1) return result('ambiguous', '匹配到多门有资料的课程，请按课号重查。', candidates);
 

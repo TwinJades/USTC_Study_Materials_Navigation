@@ -17,7 +17,7 @@ npm --prefix mcp ci
   "mcpServers": {
     "yexi-bookshelf": {
       "command": "node",
-      "args": ["D:/path/to/Yexi-Bookshelf/mcp/server.mjs"]
+      "args": ["D:/path/to/USTC_Study_Materials_Navigation/mcp/server.mjs"]
     }
   }
 }
