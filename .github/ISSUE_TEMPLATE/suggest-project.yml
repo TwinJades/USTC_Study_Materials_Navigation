@@ -2,6 +2,9 @@ name: 推荐衍生项目
 description: 分享基于也西书架数据开发的公开项目、工具或题库。
 title: '[衍生项目] '
 body:
+  - type: markdown
+    attributes:
+      value: 如果项目要镜像或持续集成本站受保护的索引，请先[申请复用本站索引或项目文档](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。
   - type: input
     id: project-name
     attributes:

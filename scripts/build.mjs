@@ -53,6 +53,7 @@ import { HEALTH_EVIDENCE_LABELS, classifyHealth } from '../site/assets/health-ev
 const SITE_DIR = path.join(ROOT, 'site');
 const DIST_DIR = path.join(ROOT, 'dist');
 const DOCS_RELATIVE = 'docs/sources-and-search.md';
+const DIST_LICENSE_RELATIVE = 'dist/data/LICENSE.txt';
 const OWNED_OUTPUT_DIRS = Object.freeze([
   'data/with-resources',
   'data/without-resources',
@@ -576,7 +577,11 @@ function logEntryLines(entry) {
 function renderDocs(report) {
   const lines = [];
   lines.push('# 来源、检索记录与致谢', '');
-  lines.push('> 本文件由 `npm run build` 生成，勿直接编辑。', '');
+  lines.push(
+    '> 本文件由 `npm run build` 生成，勿直接编辑。',
+    '> 本报告不适用代码的 MIT 许可；详见[许可范围与数据合作](../LICENSE)。',
+    '',
+  );
 
   lines.push('## 概览', '');
   lines.push(
@@ -814,6 +819,7 @@ function renderSourcesHtml(report) {
         <div class="hero-main">
           <h1>来源、检索记录与致谢</h1>
           <p class="intro">感谢历届中科大师生与社区维护者公开分享课程资料。本页列出本站收录的全部公开来源，点击即可前往原站。</p>
+          <p class="intro">转载或集成本站受保护的索引与报告前，请查看<a href="data/LICENSE.txt">数据许可与合作方式</a>。</p>
         </div>
       </header>
 `);
@@ -1154,6 +1160,7 @@ async function main() {
     ...partitions.files.map((file) => toPosix(file.path)),
     ...agentFiles.flatMap(([file]) => [file, `dist/${file}`]),
     DOCS_RELATIVE,
+    DIST_LICENSE_RELATIVE,
     'dist/data/site/index.json',
     ...Array.from(pageData.courseFiles.keys(), (file) => `dist/${file}`),
     ...(!selfHosted ? ['dist/data/repo-traffic.json'] : []),
@@ -1195,6 +1202,7 @@ async function main() {
       'utf8',
     );
   }
+  await copyFile(absolute('LICENSE'), absolute(DIST_LICENSE_RELATIVE));
   if (!selfHosted) {
     const { repo_views_yesterday, repo_views_date_utc, repo_views_14d, collected_at } =
       catalog.stats;

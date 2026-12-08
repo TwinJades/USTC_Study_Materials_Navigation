@@ -1,5 +1,5 @@
 name: 推荐资料来源
-description: 推荐公开的中科大本科课程资料页、目录或仓库。
+description: 资料提供者可提交原站链接供本站收录；读者也可推荐公开的资料页、目录或仓库。本站不接收文件原件。
 title: '[资料来源] '
 labels: [source]
 body:
@@ -7,7 +7,7 @@ body:
     id: source-url
     attributes:
       label: 原始来源链接
-      description: 请填写公开可访问的原站链接（无需上传文件原件，也不要粘贴临时签名链接）。
+      description: 请填写公开可定位的原站链接。本站只收录和展示链接，不托管文件。请勿上传原件或粘贴临时签名链接。
       placeholder: https://...
     validations:
       required: true
