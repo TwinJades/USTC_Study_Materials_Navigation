@@ -59,9 +59,9 @@
 
 ### 启用 `Review gate`
 
-合并工作流后先试跑，不立即设为必需。确认仓库已有 `high-risk` 标签；对已打开的 PR，可在 Actions 的 **Recalculate review gate** 中输入 PR 编号手动刷新。用真实 fork PR 核对：普通 PR 交给原生一票；高风险当前版本一票为失败、两票为成功、撤销第二票后重新失败，推送新提交不沿用旧票。检查 `Review gate` 出现在 PR 的检查区，且状态属于对应的提交。fork 的审核事件只读，默认分支工作流重读 API 后写入状态，不执行 PR 代码。
+合并工作流后先试跑，不立即设为必需。确认仓库已有 `high-risk` 标签；对已打开的 PR，可在 Actions 的 **Recalculate review gate** 中输入 PR 编号手动刷新。用真实 fork PR 核对：普通 PR 交给原生一票；高风险当前版本一票为失败、两票为成功，撤销第二票后重新失败，推送新提交不沿用旧票。也要核对贴标及取消贴标后状态更新，且检查属于对应的提交。
 
-遇到首次提交的公开 fork PR，或有人刚撤回批准时，合并前到 Actions 确认对应的 **Review gate events** 没有卡在 `Waiting for approval`，并确认检查已反映最新票数。若事件仍在等待批准或票数未刷新，可手动运行 **Recalculate review gate**，输入 PR 编号，等检查更新后再决定能否合并。
+PR 变更和审核事件由无写权限的 **Review gate events** 发信号；默认分支上的 **Recalculate review gate** 从 GitHub API 重查所有指向 `main` 的开放 PR，不执行 PR 代码。遇到有冲突、fork 工作流等待批准或事件没有触发，计划任务每半小时补查。合并前若票数未更新，手动重算对应 PR 并核对当前提交，不要等计划任务或按旧结果合并。
 
 GitHub 按提交共享检查结果。同一 head SHA 有多条指向 `main` 的开放 PR 时，所有带 `high-risk` 标签的 PR 各自满足两票才会亮绿灯；验收时用一条普通 PR 与一条高风险 PR 共用 head，确认普通 PR 的刷新不会覆盖高风险的一票阻断。若两条 PR 不应一起等待，让其中一条使用不同的提交。
 

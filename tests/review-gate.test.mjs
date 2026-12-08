@@ -32,6 +32,13 @@ function fixture() {
       assert.fail(`Unexpected GET ${path}`);
     },
     async *list(path) {
+      if (/^\/commits\/[a-f]{40}\/statuses$/u.test(path)) {
+        const latest = writes.findLast(
+          (write) => `/commits/${write.path.split('/').at(-1)}/statuses` === path,
+        );
+        if (latest) yield { ...latest, creator: { login: 'github-actions[bot]' } };
+        return;
+      }
       if (path === '/pulls?state=open&base=main') {
         yield* structuredClone([pr, other].filter((item) => item.state === 'open'));
         return;
@@ -120,7 +127,7 @@ test('a new high-risk label blocks a shared head in the same refresh', async () 
   await publishReviewGate(api, HEAD, RUN);
   assert.deepEqual(
     writes.map(({ state }) => state),
-    ['pending', 'failure'],
+    ['failure'],
   );
   assert.match(writes.at(-1).description, /PR #28 has 1\/2/);
 });
@@ -145,70 +152,105 @@ test('a high-risk set that changes again during the recount does not publish a v
   );
 });
 
-test('fork review run with an empty PR list resolves via repository ID and source branch', async () => {
+test('a fork signal with the upstream repository and no PR metadata still recounts current heads', async () => {
+  const { api, pr, reviews, writes } = fixture();
+  pr.head = { sha: HEAD, ref: 'topic', repo: { id: 7 } };
+  reviews.push(makeReview(2), makeReview(3));
   const event = {
     workflow_run: {
       event: 'pull_request_review',
       path: '.github/workflows/review-events.yml',
-      head_repository: { id: 7 },
+      conclusion: 'success',
+      head_repository: { id: 8 },
       head_branch: 'topic',
+      head_sha: NEW_HEAD,
       pull_requests: [],
     },
   };
-  const api = {
-    async *list(path) {
-      assert.equal(path, '/pulls?state=open&base=main');
-      yield { number: 42, head: { repo: { id: 8 }, ref: 'topic', sha: NEW_HEAD } };
-      yield { number: 43, head: { repo: { id: 7 }, ref: 'other', sha: NEW_HEAD } };
-      yield { number: 44, head: { repo: { id: 7 }, ref: 'topic', sha: HEAD } };
-    },
-  };
-  assert.deepEqual(await resolveHeadShas(api, 'workflow_run', event), [HEAD]);
+  const shas = await resolveHeadShas(api, 'workflow_run', event);
+  assert.deepEqual(shas, [HEAD]);
+  await publishReviewGate(api, shas[0], RUN);
+  assert.equal(writes.at(-1).path, `/statuses/${HEAD}`);
+  assert.equal(writes.at(-1).state, 'success');
 });
 
-test('review run without a source repository or branch resolves no heads', async () => {
-  const api = {
-    list() {
-      assert.fail('No source to look up');
+test('ordinary PR events and scheduled checks reconcile the current heads without reposting identical statuses', async () => {
+  const { api, pr, reviews, writes } = fixture();
+  const event = {
+    workflow_run: {
+      event: 'pull_request',
+      path: '.github/workflows/review-events.yml',
+      conclusion: 'success',
     },
   };
-  for (const source of [
-    { head_repository: null, head_branch: 'topic' },
-    { head_repository: { id: 7 } },
+  reviews.push(makeReview(2));
+  for (const sha of await resolveHeadShas(api, 'workflow_run', event))
+    await publishReviewGate(api, sha, RUN);
+  assert.equal(writes.length, 1);
+  assert.match(writes[0].description, /1\/2/);
+  for (const sha of await resolveHeadShas(api, 'schedule', {}))
+    await publishReviewGate(api, sha, RUN);
+  assert.equal(writes.length, 1);
+  reviews.push(makeReview(3));
+  for (const sha of await resolveHeadShas(api, 'schedule', {}))
+    await publishReviewGate(api, sha, RUN);
+  assert.deepEqual(
+    writes.map(({ state }) => state),
+    ['failure', 'success'],
+  );
+  pr.labels = [];
+  for (const sha of await resolveHeadShas(api, 'push', {})) await publishReviewGate(api, sha, RUN);
+  assert.match(writes.at(-1).description, /^Standard risk:/);
+});
+
+test('unrelated or skipped workflow signals do not recount PRs', async () => {
+  const api = {
+    list() {
+      assert.fail('Unrelated signals must not list PRs');
+    },
+  };
+  const signal = {
+    event: 'pull_request',
+    path: '.github/workflows/review-events.yml',
+    conclusion: 'success',
+  };
+  for (const override of [
+    { conclusion: 'skipped' },
+    { path: '.github/workflows/pr-ci.yml' },
+    { event: 'push' },
   ]) {
-    const event = {
-      workflow_run: {
-        event: 'pull_request_review',
-        path: '.github/workflows/review-events.yml',
-        ...source,
-      },
-    };
-    assert.deepEqual(await resolveHeadShas(api, 'workflow_run', event), []);
+    assert.deepEqual(
+      await resolveHeadShas(api, 'workflow_run', { workflow_run: { ...signal, ...override } }),
+      [],
+    );
   }
 });
 
 test('an ordinary PR sharing a head cannot clear the block of a high-risk PR', async () => {
   const { api, pr, other, reviews, writes } = fixture();
   reviews.push(makeReview(2));
-  const resolveOrdinary = () =>
-    resolveHeadShas(api, 'pull_request_target', { action: 'opened', pull_request: other });
-  let [sha] = await resolveOrdinary();
+  const signal = {
+    workflow_run: {
+      event: 'pull_request',
+      path: '.github/workflows/review-events.yml',
+      conclusion: 'success',
+    },
+  };
+  let [sha] = await resolveHeadShas(api, 'workflow_run', signal);
   await publishReviewGate(api, sha, RUN);
   assert.equal(writes.at(-1).state, 'failure');
   assert.match(writes.at(-1).description, /PR #28 has 1\/2/);
 
   pr.head.sha = NEW_HEAD;
-  const shas = await resolveHeadShas(api, 'pull_request_target', {
-    action: 'synchronize',
-    before: HEAD,
-    pull_request: pr,
-  });
-  assert.deepEqual(shas, [NEW_HEAD, HEAD]);
+  const shas = await resolveHeadShas(api, 'workflow_run', signal);
+  assert.deepEqual(new Set(shas), new Set([NEW_HEAD, HEAD]));
   for (sha of shas) await publishReviewGate(api, sha, RUN);
   assert.equal(
     writes.filter((write) => write.path === `/statuses/${NEW_HEAD}`).at(-1).state,
     'failure',
   );
-  assert.equal(writes.at(-1).path, `/statuses/${HEAD}`);
-  assert.equal(writes.at(-1).state, 'success');
+  assert.equal(
+    writes.filter((write) => write.path === `/statuses/${HEAD}`).at(-1).state,
+    'success',
+  );
 });
