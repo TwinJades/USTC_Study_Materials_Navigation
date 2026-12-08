@@ -2,7 +2,7 @@
  * 课程资料导航的搜索与筛选纯函数。
  *
  * 该模块不访问 DOM、不发网络请求，浏览器页面与 Node 测试共用。
- * 课程类别与 tag 的归属来自 data/course-metadata.json（经 catalog.json 下发），
+ * 课程类别与 tag 的归属来自 data/course-metadata.json（经构建产物下发），
  * 这里只处理检索顺序、筛选维度、年份与健康状态展示，不重新判断课程分类。
  */
 
@@ -54,7 +54,7 @@ export const DEFAULT_FILTERS = Object.freeze({
   status: 'all',
 });
 
-/** 从 catalog.json 得到可接受的筛选值集合；旧分类 id 归一到五类正式分类。 */
+/** 从首页索引得到可接受的筛选值集合；旧分类 id 归一到五类正式分类。 */
 export function schemaFromCatalog(catalog) {
   const types = new Set();
   for (const item of asList(catalog?.resource_types)) {
@@ -188,6 +188,12 @@ export function codeFromSearch(search) {
   return params.get('code') ?? '';
 }
 
+/** 统一详情文件的课号大小写及 NFKC；HTTP 请求要把文件名里的百分号再编码一层。 */
+export function courseDataPath(code, forRequest = false) {
+  const filename = `${encodeURIComponent(normalizeSearchText(code))}.json`;
+  return `data/site/courses/${forRequest ? encodeURIComponent(filename) : filename}`;
+}
+
 export function courseResources(course) {
   return asList(course?.resources);
 }
@@ -248,6 +254,9 @@ export function resourceYearText(resource) {
 
 /** 课程的试题年份概览。unknown 表示有试题但年份尚未确认。 */
 export function courseExamYears(course) {
+  if (course?.inventory) {
+    return { years: course.inventory.exam_years, unknown: course.inventory.unknown_exam_year };
+  }
   const years = new Set();
   let unknown = false;
   for (const resource of courseResources(course)) {
@@ -288,6 +297,14 @@ export function resourceMatchesYear(resource, year) {
 export function courseMatchesResourceFilters(course, type, year = 'all') {
   const typeFilter = normalizeResourceType(type);
   if (!typeFilter) return true;
+  if (course?.inventory) {
+    const { by_type, exam_years, unknown_exam_year } = course.inventory;
+    if (!by_type[typeFilter]) return false;
+    if (typeFilter !== 'exams' || !year || year === 'all') return true;
+    if (year === 'unknown') return unknown_exam_year;
+    const wanted = validYear(year);
+    return wanted === null || exam_years.includes(wanted);
+  }
   const yearFilter = typeFilter === 'exams' ? year : 'all';
   return courseResources(course).some(
     (resource) =>
@@ -339,7 +356,7 @@ export function filterCourses(courses, filters = {}) {
 
   for (const course of asList(courses)) {
     if (!course || typeof course.code !== 'string') continue;
-    const hasResources = courseResources(course).length > 0;
+    const hasResources = courseResourceCount(course) > 0;
     if (state.status === 'with' && !hasResources) continue;
     if (state.status === 'without' && hasResources) continue;
     if (state.kind !== 'all' && course.kind !== state.kind) continue;
@@ -417,7 +434,7 @@ export function sortResources(resources) {
 
 /**
  * 按五类资料分组（保持固定顺序，空组也返回，由页面决定是否展示）。
- * 显示名称由 catalog.json 注入，模块内不保存第二套 label。
+ * 显示名称由站点数据注入，模块内不保存第二套 label。
  */
 export function groupResourcesByType(resources, typeLabels = {}) {
   const groups = new Map(RESOURCE_TYPE_IDS.map((type) => [type, []]));
@@ -703,25 +720,34 @@ export function safeExternalUrl(value) {
   }
 }
 
-/** 课程资料的简要统计，用于结果列表。 */
-export function courseSummary(course, typeLabels = {}) {
+function courseResourceCount(course) {
+  return course?.inventory?.total ?? courseResources(course).length;
+}
+
+/** 构建首页所需的课程资料计数和公历试题年份，不带单条资料。 */
+export function courseInventory(course) {
   const resources = courseResources(course);
-  const counts = new Map();
+  const by_type = {};
   for (const resource of resources) {
     const type = resourceTypeOf(resource);
-    if (!type) continue;
-    counts.set(type, (counts.get(type) ?? 0) + 1);
+    if (type) by_type[type] = (by_type[type] ?? 0) + 1;
   }
-  const examYears = courseExamYears(course);
+  const { years, unknown } = courseExamYears(course);
+  return { total: resources.length, by_type, exam_years: years, unknown_exam_year: unknown };
+}
+
+/** 课程资料的简要统计，用于结果列表和详情页。 */
+export function courseSummary(course, typeLabels = {}) {
+  const { total, by_type, exam_years, unknown_exam_year } = course?.inventory ?? courseInventory(course);
   return {
-    total: resources.length,
-    types: RESOURCE_TYPE_IDS.filter((type) => counts.has(type)).map((type) => ({
+    total,
+    types: RESOURCE_TYPE_IDS.filter((type) => by_type[type]).map((type) => ({
       type,
       label: typeLabels?.get?.(type) ?? typeLabels?.[type] ?? type,
-      count: counts.get(type),
+      count: by_type[type],
     })),
-    examYears: examYears.years,
-    hasUnknownExamYear: examYears.unknown,
+    examYears: exam_years,
+    hasUnknownExamYear: unknown_exam_year,
   };
 }
 
@@ -741,7 +767,7 @@ export function pickQuickCourses(courses, visits = {}, limit = 6) {
   for (const course of asList(courses)) {
     if (!course || typeof course.code !== 'string') continue;
     const visitCount = visitCounts.get(course.code) ?? 0;
-    const resourceCount = courseResources(course).length;
+    const resourceCount = courseResourceCount(course);
     if (visitCount === 0 && resourceCount === 0) continue;
     candidates.push({ course, visitCount, resourceCount });
   }

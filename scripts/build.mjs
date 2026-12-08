@@ -2,12 +2,11 @@
 /**
  * 离线构建：先验证数据，再生成
  *   data/with-resources/<code>.json、data/without-resources/<code>.json
- *   data/generated-files.json（本构建自己的产物清单）
  *   docs/sources-and-search.md（来源、检索记录与致谢）
  *   data/agent/（课程名索引与逐课资料；同时发布到 dist/data/agent/）
- *   dist/（站点、catalog.json、sources.html）
+ *   dist/（站点、首页索引、单课详情与 sources.html）
  *
- * 只更新清单列出的自有文件；不联网、不抓取资料、不执行来源项目代码。
+ * 只增删自有目录内的产物；不联网、不抓取资料、不执行来源项目代码。
  */
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -27,7 +26,6 @@ import {
   generatePartitionFiles,
   LINK_STATUS_LABELS,
   LINK_STATUSES,
-  loadGeneratedManifest,
   loadRepository,
   normalizePageKind,
   RESEARCH_OUTCOME_LABELS,
@@ -46,6 +44,7 @@ import {
   normalizedHttpUrl,
   summarizeLinkCoverage,
 } from './lib/link-coverage.mjs';
+import { buildPageData } from './lib/page-data.mjs';
 import {
   safeExternalUrl,
   sortResources,
@@ -61,7 +60,12 @@ import {
 const SITE_DIR = path.join(ROOT, 'site');
 const DIST_DIR = path.join(ROOT, 'dist');
 const DOCS_RELATIVE = 'docs/sources-and-search.md';
-const MANIFEST_RELATIVE = 'data/generated-files.json';
+const OWNED_OUTPUT_DIRS = Object.freeze([
+  'data/with-resources',
+  'data/without-resources',
+  'data/agent',
+  'dist',
+]);
 // data.mjs 只导出 RESEARCH_CHANNELS（ID）；渠道中文名仅用于本文件的可读报告。
 const CHANNEL_LABELS = {
   github: 'GitHub',
@@ -154,14 +158,38 @@ async function listSiteFiles(dir = SITE_DIR, prefix = '') {
   return files;
 }
 
-function isOwnedGeneratedPath(relativePath) {
-  return (
-    relativePath === DOCS_RELATIVE ||
-    relativePath.startsWith('data/with-resources/') ||
-    relativePath.startsWith('data/without-resources/') ||
-    relativePath.startsWith('data/agent/') ||
-    relativePath.startsWith('dist/')
-  );
+async function listFilesUnder(absDir, relDir) {
+  let entries;
+  try {
+    entries = await readdir(absDir, { withFileTypes: true });
+  } catch (error) {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  }
+  entries.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
+  const files = [];
+  for (const entry of entries) {
+    const rel = `${relDir}/${entry.name}`;
+    const abs = path.join(absDir, entry.name);
+    if (entry.isDirectory()) files.push(...(await listFilesUnder(abs, rel)));
+    else if (entry.isFile()) files.push(rel);
+  }
+  return files;
+}
+
+/** 删除自有目录内本次未生成的文件；目录缺失视为空。返回被删的仓库相对路径。 */
+export async function cleanOwnedOutputs(root, generatedFiles) {
+  const keep = new Set(generatedFiles);
+  const stale = [];
+  for (const relDir of OWNED_OUTPUT_DIRS) {
+    const absDir = path.join(root, ...relDir.split('/'));
+    for (const rel of await listFilesUnder(absDir, relDir)) {
+      if (!keep.has(rel)) stale.push(rel);
+    }
+  }
+  stale.sort();
+  for (const rel of stale) await rm(path.join(root, ...rel.split('/')), { force: true });
+  return stale;
 }
 
 /* ------------------------------ 数据整理 ------------------------------ */
@@ -1041,6 +1069,7 @@ async function main() {
   }
 
   const catalog = buildCatalog(dataset);
+  const pageData = buildPageData(catalog);
   const report = buildReport(dataset, catalog, partitions);
   const docs = renderDocs(report);
   const sourcesHtml = renderSourcesHtml(report);
@@ -1069,31 +1098,15 @@ async function main() {
     ...partitions.files.map((file) => toPosix(file.path)),
     ...agentFiles.flatMap(([file]) => [file, `dist/${file}`]),
     DOCS_RELATIVE,
-    'dist/data/catalog.json',
+    'dist/data/site/index.json',
+    ...Array.from(pageData.courseFiles.keys(), (file) => `dist/${file}`),
     ...(!selfHosted ? ['dist/data/repo-traffic.json'] : []),
     'dist/sources.html',
     'dist/.nojekyll',
     ...siteFiles.map((file) => `dist/${file}`),
   ].sort();
 
-  const oldManifest = await loadGeneratedManifest(ROOT);
-  const stale = oldManifest.filter(
-    (relativePath) =>
-      typeof relativePath === 'string' &&
-      isOwnedGeneratedPath(relativePath) &&
-      !generated.includes(relativePath),
-  );
-  for (const relativePath of stale) {
-    await rm(absolute(relativePath), { force: true });
-  }
-  const unsafeOld = oldManifest.filter(
-    (relativePath) => typeof relativePath === 'string' && !isOwnedGeneratedPath(relativePath),
-  );
-  if (unsafeOld.length > 0) {
-    console.warn(
-      `清单中有 ${unsafeOld.length} 条不属于构建产物的路径，已忽略、未删除：${unsafeOld.slice(0, 5).join('、')}`,
-    );
-  }
+  const stale = await cleanOwnedOutputs(ROOT, generated);
 
   for (const file of partitions.files) {
     await writeJson(absolute(toPosix(file.path)), file.data);
@@ -1123,7 +1136,11 @@ async function main() {
     }
     else await copyFile(source, target);
   }
-  await writeJson(path.join(DIST_DIR, 'data', 'catalog.json'), catalog);
+  await writeText(absolute('dist/data/site/index.json'), `${JSON.stringify(pageData.index)}\n`);
+  await mkdir(absolute('dist/data/site/courses'), { recursive: true });
+  for (const [file, course] of pageData.courseFiles) {
+    await writeFile(absolute(`dist/${file}`), `${JSON.stringify(pageData.courseData(course))}\n`, 'utf8');
+  }
   if (!selfHosted) {
     const { repo_views_yesterday, repo_views_date_utc, repo_views_14d, collected_at } = catalog.stats;
     await writeJson(path.join(DIST_DIR, 'data', 'repo-traffic.json'), {
@@ -1138,13 +1155,11 @@ async function main() {
     'utf8',
   );
 
-  await writeJson(absolute(MANIFEST_RELATIVE), { files: generated });
-
   console.log('构建完成：');
   console.log(`  课程 ${catalog.counts.courses} 门（已收录 ${catalog.counts.with_resources}，暂未收录 ${catalog.counts.without_resources}）`);
   console.log(`  资料 ${catalog.counts.resources} 条；实际引用来源 ${catalog.sources.length} 个；标签 ${catalog.tags.length} 个`);
   console.log(`  检索记录 ${report.logCount} 条${report.incomplete.length > 0 ? `；待补检索 ${report.incomplete.length} 门` : '；三条检索路径均已记录'}`);
-  console.log(`  分区文件 ${partitions.files.length} 个；站点文件 ${siteFiles.length} 个；dist/data/catalog.json 与 dist/sources.html 已生成`);
+  console.log(`  分区文件 ${partitions.files.length} 个；站点文件 ${siteFiles.length} 个；已生成首页索引及 ${pageData.courseFiles.size} 份单课详情`);
   if (report.checkedAt) {
     console.log(`  外链巡检：${report.checkedAt}；${healthScopeText(report.health)}；${healthCountsText(report.health)}`);
   } else {
