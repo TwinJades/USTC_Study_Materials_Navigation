@@ -166,6 +166,8 @@ npm run monitor -- --publish
 
 交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)。
 
+公开 JSON 可用于按需查询。持续集成、镜像或再发布受保护的索引内容前，请按[许可声明](../LICENSE)申请授权；站点同步发布该声明至 `data/LICENSE.txt`。既有集成按已取得的许可或合作约定执行。
+
 [`mcp/`](../mcp/) 是独立的 stdio 服务，按需读取上述公开 JSON，不参与站点构建。安装见 [MCP 接入说明](yexi-bookshelf-mcp.md)；在仓库根目录运行 `npm --prefix mcp ci` 和 `npm --prefix mcp test` 可验证工具注册及查询。
 
 ## 搜索与 URL 参数
@@ -238,6 +240,7 @@ vLab 内测版独立于 GitHub Pages：Node 24 下以 `YEXI_SELF_HOSTED=1` 构�
 - **隐私与上报边界**：构建输入 `data/traffic.local.json` 不入库。Pages 的网站浏览量由 GoatCounter 统计，vLab 的网站浏览量由本站 SQLite 统计，不混算。仅三类页面（`/`、`/course.html`、`/sources.html`）完整加载时上报，跳过查询参数与站内交互状态。
 - **历史归档**：每日 `Archive repository traffic` 工作流将已结束 UTC 日的计数与独立访客数写入独立分支 `traffic-history` 的 `traffic-history.json`（独立分支仅含该归档文件，失败时保留既有历史，重抓可刷新窗口内修订值，且不影响 Pages 部署）。
 
-## 处理读者推荐
+## 收录链接与处理复用申请
 
-「推荐资料来源」与「推荐衍生项目」Issue 仅收集公开链接（勿附文件原件或登录凭据），均由维护者人工核实归属、可用性与重复情况后再录入数据文件或 `site/assets/announcements.mjs`。
+- 资料提供者合作是请本站展示其原站链接；读者也可以推荐公开来源。维护者核实链接出处、归属、可用性和重复情况后录入索引；「推荐衍生项目」同样只登记公开项目链接。资料文件仍由原站提供，不上传原件或凭据，不将提供链接视为文件转载许可。
+- 复用申请只处理本站索引或项目文档，不替原站授权文件。先核对申请的内容、版本和用途是否已获许可；需要另行许可的，维护者协调相应权利人书面确认。只批准有权授权的范围，记录许可及覆盖范围，未获授权的部分不纳入。
