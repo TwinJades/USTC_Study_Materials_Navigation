@@ -60,15 +60,19 @@ const coverage = research.coverage;
 const monitoring = stats.monitoring;
 
 console.log('');
-console.log(`课程：${stats.courses.total} 门；已收录资料 ${stats.courses.withResources} 门，暂未收录 ${stats.courses.withoutResources} 门`);
+console.log(
+  `课程：${stats.courses.total} 门；已收录资料 ${stats.courses.withResources} 门，暂未收录 ${stats.courses.withoutResources} 门`,
+);
 console.log(
   `分类：通修课 ${kinds.common} / 通识课 ${kinds.general} / 专业课 ${kinds.professional}`,
 );
 console.log(
-  `资料：${resources.total} 条（${Object.entries(resources.byType)
-    .filter(([, count]) => count > 0)
-    .map(([type, count]) => `${RESOURCE_TYPE_LABELS[type]} ${count}`)
-    .join('、') || '无'}）`,
+  `资料：${resources.total} 条（${
+    Object.entries(resources.byType)
+      .filter(([, count]) => count > 0)
+      .map(([type, count]) => `${RESOURCE_TYPE_LABELS[type]} ${count}`)
+      .join('、') || '无'
+  }）`,
 );
 if (monitoring.present) {
   // 统计分母是站点引用的网址；未监控、预检未放行与已响应必须分开表述。
@@ -89,7 +93,6 @@ if (!coverage.complete) {
 if (coverage.blockedOnly.length) {
   console.log(`三路径均受阻：${coverage.blockedOnly.length} 门`);
 }
-
 
 console.log('');
 if (errors.length) {

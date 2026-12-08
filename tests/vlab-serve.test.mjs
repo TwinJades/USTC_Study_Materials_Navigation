@@ -12,7 +12,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
-import { cp, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, realpath, rm, writeFile } from 'node:fs/promises';
 import http from 'node:http';
 import { DatabaseSync } from 'node:sqlite';
 import os from 'node:os';
@@ -34,7 +34,8 @@ function utcDay(offsetDays = 0) {
 /* ------------------------------------------------------------------ */
 
 async function createRelease() {
-  const root = await mkdtemp(path.join(os.tmpdir(), 'yexi-vlab-'));
+  // Node 解析模块 URL 时会展开临时目录路径中的符号链接。
+  const root = await realpath(await mkdtemp(path.join(os.tmpdir(), 'yexi-vlab-')));
   const release = path.join(root, 'release');
   await cp(path.join(ROOT, 'scripts'), path.join(release, 'scripts'), { recursive: true });
   await mkdir(path.join(release, 'dist', 'assets'), { recursive: true });
@@ -74,13 +75,17 @@ async function harness(t) {
 /* ------------------------------------------------------------------ */
 
 async function startServer(release, env = {}) {
-  const child = spawn(process.execPath, [path.join(release.release, 'scripts', 'serve.mjs'), '--vlab'], {
-    // 工作目录放在发布目录之外：dist 与 SQLite 都必须相对脚本解析，而不是相对 cwd。
-    cwd: os.tmpdir(),
-    env: { ...process.env, YEXI_VLAB_PORT: '0', YEXI_STATS_DB: release.dbPath, ...env },
-    stdio: ['ignore', 'pipe', 'pipe'],
-    windowsHide: true,
-  });
+  const child = spawn(
+    process.execPath,
+    [path.join(release.release, 'scripts', 'serve.mjs'), '--vlab'],
+    {
+      // 工作目录放在发布目录之外：dist 与 SQLite 都必须相对脚本解析，而不是相对 cwd。
+      cwd: os.tmpdir(),
+      env: { ...process.env, YEXI_VLAB_PORT: '0', YEXI_STATS_DB: release.dbPath, ...env },
+      stdio: ['ignore', 'pipe', 'pipe'],
+      windowsHide: true,
+    },
+  );
   let output = '';
   const collect = (chunk) => {
     output += chunk.toString('utf8');
@@ -89,7 +94,10 @@ async function startServer(release, env = {}) {
   child.stderr.on('data', collect);
 
   const origin = await new Promise((resolve, reject) => {
-    const timer = setTimeout(() => reject(new Error(`服务器 20 秒内没有输出监听地址：\n${output}`)), 20000);
+    const timer = setTimeout(
+      () => reject(new Error(`服务器 20 秒内没有输出监听地址：\n${output}`)),
+      20000,
+    );
     const check = () => {
       const match = output.match(/http:\/\/127\.0\.0\.1:(\d+)\//u);
       if (!match) return;
@@ -131,7 +139,12 @@ function request(origin, pathname, { method = 'GET', headers = {}, body } = {}) 
         res.on('data', (chunk) => chunks.push(chunk));
         res.on('end', () => {
           const text = Buffer.concat(chunks).toString('utf8');
-          resolve({ status: res.statusCode, headers: res.headers, text, json: () => JSON.parse(text) });
+          resolve({
+            status: res.statusCode,
+            headers: res.headers,
+            text,
+            json: () => JSON.parse(text),
+          });
         });
       },
     );
@@ -151,7 +164,11 @@ function postVisit(origin, headers = visitHeaders()) {
 
 function assertStats(payload) {
   assert.deepEqual(Object.keys(payload).sort(), STATS_KEYS, '统计响应只暴露三个字段');
-  const { site_views_yesterday: yesterday, site_views_date_utc: stamp, site_total_views: total } = payload;
+  const {
+    site_views_yesterday: yesterday,
+    site_views_date_utc: stamp,
+    site_total_views: total,
+  } = payload;
   assert.ok(yesterday === null || Number.isInteger(yesterday), '昨日浏览数必须是整数或 null');
   assert.match(String(stamp), /^\d{4}-\d{2}-\d{2}$/u, '必须给出 UTC 日标记');
   assert.ok(Number.isInteger(total) && total >= 0, '累计浏览数必须是非负整数');
@@ -172,7 +189,9 @@ function assertStats(payload) {
 function seedDay(dbPath, day, views) {
   const db = new DatabaseSync(dbPath);
   try {
-    db.exec('CREATE TABLE IF NOT EXISTS daily_visits (day TEXT PRIMARY KEY, views INTEGER NOT NULL) STRICT');
+    db.exec(
+      'CREATE TABLE IF NOT EXISTS daily_visits (day TEXT PRIMARY KEY, views INTEGER NOT NULL) STRICT',
+    );
     db.prepare('INSERT OR REPLACE INTO daily_visits (day, views) VALUES (?, ?)').run(day, views);
   } finally {
     db.close();
@@ -200,7 +219,11 @@ function readStoredDays(dbPath) {
 test('vlab: 拒绝空值、非十进制和超范围端口，而不启动监听', async (t) => {
   const { start } = await harness(t);
   for (const port of ['', 'abc', '-1', '1.5', '65536']) {
-    await assert.rejects(start({ YEXI_VLAB_PORT: port }), /YEXI_VLAB_PORT 必须/u, JSON.stringify(port));
+    await assert.rejects(
+      start({ YEXI_VLAB_PORT: port }),
+      /YEXI_VLAB_PORT 必须/u,
+      JSON.stringify(port),
+    );
   }
 });
 
@@ -253,17 +276,24 @@ test('vlab: 静态 GET / HEAD 按 ETag 校验，文件变更后返回新版本',
   const etag = first.headers.etag;
   const condition = { 'if-none-match': etag };
   for (const [method, value] of [
-    ['GET', etag], ['GET', `"unrelated,tag", ${etag.replace(/^W\//u, '')}`],
-    ['GET', '*'], ['HEAD', etag],
+    ['GET', etag],
+    ['GET', `"unrelated,tag", ${etag.replace(/^W\//u, '')}`],
+    ['GET', '*'],
+    ['HEAD', etag],
   ]) {
-    const cached = await request(server.origin, asset, { method, headers: { 'if-none-match': value } });
+    const cached = await request(server.origin, asset, {
+      method,
+      headers: { 'if-none-match': value },
+    });
     assert.equal(cached.status, 304);
     assert.equal(cached.text, '');
     assert.equal(cached.headers.etag, etag);
     assert.equal(cached.headers['cache-control'], 'no-cache');
   }
 
-  const missed = await request(server.origin, asset, { headers: { 'if-none-match': '"different"' } });
+  const missed = await request(server.origin, asset, {
+    headers: { 'if-none-match': '"different"' },
+  });
   assert.equal(missed.status, 200);
   assert.equal(missed.text, first.text);
   assert.equal(missed.headers.etag, etag);
@@ -304,7 +334,10 @@ test('vlab: 首次访问只返回三个计数，昨日为空但给出 UTC 日标
 
   const stats = assertStats(response.json());
   assert.equal(stats.yesterday, null, '没有任何历史日时不补 0');
-  assert.ok([yesterdayBefore, yesterdayAfter].includes(stats.stamp), '日标记必须是被统计的 UTC 昨日');
+  assert.ok(
+    [yesterdayBefore, yesterdayAfter].includes(stats.stamp),
+    '日标记必须是被统计的 UTC 昨日',
+  );
   assert.equal(stats.total, 1);
 
   const proxied = await postVisit(server.origin, visitHeaders({ 'transfer-encoding': 'chunked' }));
@@ -354,7 +387,10 @@ test('vlab: 跨站、缺版本头、带请求体与 GET 都不计数', async (t)
     assert.ok(!response.text.includes('site_total_views'), `${label} 不得返回统计 JSON`);
   }
 
-  const read = await request(server.origin, '/api/visits', { method: 'GET', headers: visitHeaders() });
+  const read = await request(server.origin, '/api/visits', {
+    method: 'GET',
+    headers: visitHeaders(),
+  });
   assert.equal(read.status, 405);
   assert.equal(read.headers.allow, 'POST');
   assert.ok(!read.text.includes('site_total_views'), 'GET 不得返回统计 JSON');
@@ -490,7 +526,11 @@ test('vlab: 站点脚本上报一次并渲染昨日与累计', async (t) => {
   assert.equal(total.value.textContent, '8', '本次访问计入累计');
   assert.equal(yesterday.item.hidden, false);
   assert.equal(total.item.hidden, false);
-  assert.deepEqual(dom.appended, [{ key: 'site_views_yesterday', text: ` · ${seededDay}` }], '昨日数旁标注 UTC 日期');
+  assert.deepEqual(
+    dom.appended,
+    [{ key: 'site_views_yesterday', text: ` · ${seededDay}` }],
+    '昨日数旁标注 UTC 日期',
+  );
 
   const stored = readStoredDays(release.dbPath);
   assert.deepEqual(stored.columns.sort(), ['day', 'views'], '只保存日期与计数');
@@ -512,12 +552,16 @@ test('vlab: 缺少绝对路径的 YEXI_STATS_DB 时拒绝启动', async (t) => {
     delete env.YEXI_STATS_DB;
     if (value !== undefined) env.YEXI_STATS_DB = value;
 
-    const child = spawn(process.execPath, [path.join(release.release, 'scripts', 'serve.mjs'), '--vlab'], {
-      cwd: os.tmpdir(),
-      env,
-      stdio: ['ignore', 'pipe', 'pipe'],
-      windowsHide: true,
-    });
+    const child = spawn(
+      process.execPath,
+      [path.join(release.release, 'scripts', 'serve.mjs'), '--vlab'],
+      {
+        cwd: os.tmpdir(),
+        env,
+        stdio: ['ignore', 'pipe', 'pipe'],
+        windowsHide: true,
+      },
+    );
     let output = '';
     child.stdout.on('data', (chunk) => {
       output += chunk.toString('utf8');

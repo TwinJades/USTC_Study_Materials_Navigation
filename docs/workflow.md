@@ -44,7 +44,8 @@
 
 ## CI 闸门
 
-- `PR checks` 在面向 `main` 的 PR 上依次执行严格数据校验、测试与站点构建，仅授予只读权限；Pages 发布与周监控仅在上游默认分支运行，每日流量归档仅在默认分支运行。
+- `PR checks` 在面向 `main` 的 PR 上先用 `npm ci` 安装开发依赖，再依次检查格式、严格校验数据、运行测试和构建站点。构建后，检查提交里的 `data/agent/course-counts.json` 是否与重新生成的文件一致。格式不对就运行 `npm run format`；计数文件没更新就运行 `npm run build`。检查改动后再提交。
+- `PR checks` 仅授予只读权限。Pages 发布与周监控仅在上游默认分支运行，每日流量归档仅在默认分支运行。
 - fork PR 首次运行工作流前须经维护者检查改动后批准运行。
 - 本地与 CI 均须实际运行 Chrome / Edge 浏览器回归测试并通过 `skipped 0` 闸门（路径配置见 [测试](development.md#测试)）。
 

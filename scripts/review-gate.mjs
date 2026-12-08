@@ -18,8 +18,12 @@ export async function resolveHeadShas(api, eventName, event) {
   }
   if (eventName === 'workflow_run') {
     const run = event.workflow_run;
-    if (!['pull_request', 'pull_request_review'].includes(run.event) ||
-        run.path !== '.github/workflows/review-events.yml' || run.conclusion !== 'success') return [];
+    if (
+      !['pull_request', 'pull_request_review'].includes(run.event) ||
+      run.path !== '.github/workflows/review-events.yml' ||
+      run.conclusion !== 'success'
+    )
+      return [];
   } else if (eventName !== 'push' && eventName !== 'schedule') {
     throw new Error(`Unsupported event: ${eventName}`);
   }
@@ -43,7 +47,9 @@ async function validApprovals(api, pr) {
   let count = 0;
   for (const review of latest.values()) {
     if (review.state !== 'APPROVED' || review.commit_id !== pr.head.sha) continue;
-    const { permission } = await api.get(`/collaborators/${encodeURIComponent(review.user.login)}/permission`);
+    const { permission } = await api.get(
+      `/collaborators/${encodeURIComponent(review.user.login)}/permission`,
+    );
     if (permission === 'write' || permission === 'admin') count += 1;
   }
   return count;
@@ -75,9 +81,18 @@ export async function publishReviewGate(api, sha, runUrl) {
     }
   }
   const post = async (state, description) => {
-    if (previous?.creator?.login === 'github-actions[bot]' &&
-        previous.state === state && previous.description === description) return;
-    await api.post(`/statuses/${sha}`, { state, context: CONTEXT, description, target_url: runUrl });
+    if (
+      previous?.creator?.login === 'github-actions[bot]' &&
+      previous.state === state &&
+      previous.description === description
+    )
+      return;
+    await api.post(`/statuses/${sha}`, {
+      state,
+      context: CONTEXT,
+      description,
+      target_url: runUrl,
+    });
   };
   for (let attempt = 0; attempt < 2; attempt++) {
     const { numbers, risky } = snapshot;
@@ -92,10 +107,13 @@ export async function publishReviewGate(api, sha, runUrl) {
     }
     snapshot = await pullRequestsAtHead(api, sha);
     if (!snapshot.numbers.length) return;
-    if (risky.map(pr => pr.number).join() !== snapshot.risky.map(pr => pr.number).join()) continue;
-    const description = blocked ?? (risky.length
-      ? 'All high-risk PRs at this head have two valid approvals'
-      : 'Standard risk: GitHub enforces the normal approval requirement');
+    if (risky.map((pr) => pr.number).join() !== snapshot.risky.map((pr) => pr.number).join())
+      continue;
+    const description =
+      blocked ??
+      (risky.length
+        ? 'All high-risk PRs at this head have two valid approvals'
+        : 'Standard risk: GitHub enforces the normal approval requirement');
     await post(blocked ? 'failure' : 'success', description);
     console.log(`${sha}: ${description}`);
     return;
@@ -104,7 +122,8 @@ export async function publishReviewGate(api, sha, runUrl) {
 }
 
 function githubApi(repo, token) {
-  if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token) throw new Error('Missing GitHub repository or token');
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repo) || !token)
+    throw new Error('Missing GitHub repository or token');
   const base = `https://api.github.com/repos/${repo}`;
   const headers = {
     authorization: `Bearer ${token}`,
@@ -119,7 +138,8 @@ function githubApi(repo, token) {
       signal: AbortSignal.timeout(15_000),
       redirect: 'error',
     });
-    if (!response.ok) throw new Error(`GitHub ${body ? 'POST' : 'GET'} ${path}: HTTP ${response.status}`);
+    if (!response.ok)
+      throw new Error(`GitHub ${body ? 'POST' : 'GET'} ${path}: HTTP ${response.status}`);
     return response.json();
   }
   return {
@@ -144,7 +164,11 @@ async function main(env, mode) {
     const shas = await resolveHeadShas(api, env.GITHUB_EVENT_NAME, event);
     appendFileSync(env.GITHUB_OUTPUT, `shas=${JSON.stringify(shas)}\n`);
   } else if (mode === 'publish') {
-    await publishReviewGate(api, env.HEAD_SHA, `https://github.com/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}`);
+    await publishReviewGate(
+      api,
+      env.HEAD_SHA,
+      `https://github.com/${env.GITHUB_REPOSITORY}/actions/runs/${env.GITHUB_RUN_ID}`,
+    );
   } else {
     throw new Error(`Unknown review gate mode: ${mode}`);
   }

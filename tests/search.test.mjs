@@ -47,6 +47,9 @@ import {
   sortResources,
 } from '../site/assets/search.mjs';
 
+const modeButtonsPattern =
+  /<button\s+type="button"\s+class="icon-circle-btn mode-icon-btn"\s+data-mode-toggle\s+aria-pressed="false"\s+aria-label="切换简洁或详细模式"\s+hidden\s*>[\s\S]*<button\s+type="button"\s+class="icon-circle-btn theme-icon-btn"\s+data-theme-toggle\s+aria-label="切换外观主题"\s+hidden\s*>/;
+
 function examResource({ id, years, title = '试题', locations = [] }) {
   return {
     id,
@@ -85,9 +88,24 @@ const threeYearsCourse = {
   kind: 'common',
   tags: ['math'],
   resources: [
-    examResource({ id: 'exam-2014', years: [2014], title: '2014 期末', locations: [location('src-a', 'https://example.org/a/2014')] }),
-    examResource({ id: 'exam-2020', years: [2020], title: '2020 期末', locations: [location('src-a', 'https://example.org/a/2020')] }),
-    examResource({ id: 'exam-2025', years: [2025], title: '2025 期末', locations: [location('src-a', 'https://example.org/a/2025')] }),
+    examResource({
+      id: 'exam-2014',
+      years: [2014],
+      title: '2014 期末',
+      locations: [location('src-a', 'https://example.org/a/2014')],
+    }),
+    examResource({
+      id: 'exam-2020',
+      years: [2020],
+      title: '2020 期末',
+      locations: [location('src-a', 'https://example.org/a/2020')],
+    }),
+    examResource({
+      id: 'exam-2025',
+      years: [2025],
+      title: '2025 期末',
+      locations: [location('src-a', 'https://example.org/a/2025')],
+    }),
   ],
 };
 
@@ -120,7 +138,10 @@ test('2014/2020/2025 三卷各自按年份命中，不被合并成一套', () =>
   assert.deepEqual(allExamYears([course]).years, [2025, 2020, 2014]);
 
   for (const year of ['2014', '2020', '2025']) {
-    const filters = parseFilters(new URLSearchParams({ type: 'exams', year }), schemaFromCatalog(catalogFixture));
+    const filters = parseFilters(
+      new URLSearchParams({ type: 'exams', year }),
+      schemaFromCatalog(catalogFixture),
+    );
     const matched = filterCourses([course], filters);
     assert.equal(matched.length, 1, `年份 ${year} 应命中课程`);
     const hits = matched[0].resources.filter((resource) => resourceMatchesYear(resource, year));
@@ -130,7 +151,10 @@ test('2014/2020/2025 三卷各自按年份命中，不被合并成一套', () =>
 
   const noMatch = filterCourses(
     [course],
-    parseFilters(new URLSearchParams({ type: 'exams', year: '2019' }), schemaFromCatalog(catalogFixture)),
+    parseFilters(
+      new URLSearchParams({ type: 'exams', year: '2019' }),
+      schemaFromCatalog(catalogFixture),
+    ),
   );
   assert.deepEqual(noMatch, []);
 });
@@ -144,7 +168,10 @@ test('同年不同卷、不同解析版本各自保留', () => {
     resources: [
       examResource({ id: 'phys-2025-final-a', years: [2025], title: '2025 期末（A 卷）' }),
       examResource({ id: 'phys-2025-final-b', years: [2025], title: '2025 期末（B 卷）' }),
-      { ...examResource({ id: 'phys-2025-solutions', years: [2025], title: '2025 期末解析' }), coverage: { ...examResource({ id: 'x', years: [2025] }).coverage, has_solutions: true } },
+      {
+        ...examResource({ id: 'phys-2025-solutions', years: [2025], title: '2025 期末解析' }),
+        coverage: { ...examResource({ id: 'x', years: [2025] }).coverage, has_solutions: true },
+      },
     ],
   };
 
@@ -152,10 +179,16 @@ test('同年不同卷、不同解析版本各自保留', () => {
   const exams = groups.find((group) => group.type === 'exams');
   assert.equal(exams.resources.length, 3);
 
-  const filters = parseFilters(new URLSearchParams({ type: 'exams', year: '2025' }), schemaFromCatalog(catalogFixture));
+  const filters = parseFilters(
+    new URLSearchParams({ type: 'exams', year: '2025' }),
+    schemaFromCatalog(catalogFixture),
+  );
   const matched = filterCourses([course], filters);
   assert.equal(matched.length, 1);
-  assert.equal(matched[0].resources.filter((resource) => resourceMatchesYear(resource, '2025')).length, 3);
+  assert.equal(
+    matched[0].resources.filter((resource) => resourceMatchesYear(resource, '2025')).length,
+    3,
+  );
   assert.equal(courseSummary(course).total, 3);
 });
 
@@ -166,8 +199,22 @@ test('同年同标题的不同文件不按标题去重', () => {
     kind: 'professional',
     tags: [],
     resources: [
-      examResource({ id: 'cs-2025-a', years: [2025], title: '2025 期末', locations: [location('src-a', 'https://example.org/cs/a.pdf', 'https://example.org/cs/a.pdf')] }),
-      examResource({ id: 'cs-2025-b', years: [2025], title: '2025 期末', locations: [location('src-b', 'https://example.org/cs/b.pdf', 'https://example.org/cs/b.pdf')] }),
+      examResource({
+        id: 'cs-2025-a',
+        years: [2025],
+        title: '2025 期末',
+        locations: [
+          location('src-a', 'https://example.org/cs/a.pdf', 'https://example.org/cs/a.pdf'),
+        ],
+      }),
+      examResource({
+        id: 'cs-2025-b',
+        years: [2025],
+        title: '2025 期末',
+        locations: [
+          location('src-b', 'https://example.org/cs/b.pdf', 'https://example.org/cs/b.pdf'),
+        ],
+      }),
     ],
   };
   const exams = groupResourcesByType(course.resources).find((group) => group.type === 'exams');
@@ -186,7 +233,13 @@ test('PHYS1008B+ 代码经 URLSearchParams 往返不丢加号', () => {
 test('PHYS1008B+ 可按精确代码检索并排在包含匹配之前', () => {
   const courses = [
     { code: 'PHYS1008B', name: '大学物理-基础实验', kind: 'common', tags: [], resources: [] },
-    { code: 'PHYS1008B+', name: '大学物理-基础实验（进阶）', kind: 'common', tags: [], resources: [] },
+    {
+      code: 'PHYS1008B+',
+      name: '大学物理-基础实验（进阶）',
+      kind: 'common',
+      tags: [],
+      resources: [],
+    },
     { code: 'PHYS1008B2', name: '大学物理-综合实验', kind: 'common', tags: [], resources: [] },
   ];
   const result = filterCourses(courses, { q: 'phys1008b+' });
@@ -194,7 +247,10 @@ test('PHYS1008B+ 可按精确代码检索并排在包含匹配之前', () => {
   assert.equal(result[0].code, 'PHYS1008B+');
 
   const contains = filterCourses(courses, { q: 'PHYS1008B' });
-  assert.deepEqual(contains.map((course) => course.code), ['PHYS1008B', 'PHYS1008B+', 'PHYS1008B2']);
+  assert.deepEqual(
+    contains.map((course) => course.code),
+    ['PHYS1008B', 'PHYS1008B+', 'PHYS1008B2'],
+  );
 });
 
 test('名称 NFKC 与空白归一化，代码大小写不敏感，等级后缀不清除', () => {
@@ -202,7 +258,13 @@ test('名称 NFKC 与空白归一化，代码大小写不敏感，等级后缀�
   assert.equal(normalizeName('数学\t分析'), '数学 分析');
   assert.equal(normalizeName(' PHYS1008B+ '), 'PHYS1008B+');
 
-  const course = { code: 'MATH1001', name: '数学分析(A1)', kind: 'common', tags: [], resources: [] };
+  const course = {
+    code: 'MATH1001',
+    name: '数学分析(A1)',
+    kind: 'common',
+    tags: [],
+    resources: [],
+  };
   assert.equal(matchQuery(course, 'math1001'), 1);
   assert.equal(matchQuery(course, '数学分析(a1)'), 2);
   assert.equal(matchQuery(course, '数学分析'), 3);
@@ -212,26 +274,60 @@ test('名称 NFKC 与空白归一化，代码大小写不敏感，等级后缀�
 
 test('筛选维度：tag 内 OR、维度间 AND；未知参数忽略', () => {
   const courses = [
-    { code: 'A1', name: '甲课', kind: 'common', tags: ['math'], resources: [examResource({ id: 'a1', years: [2025] })] },
+    {
+      code: 'A1',
+      name: '甲课',
+      kind: 'common',
+      tags: ['math'],
+      resources: [examResource({ id: 'a1', years: [2025] })],
+    },
     { code: 'B2', name: '乙课', kind: 'professional', tags: ['physics', 'math'], resources: [] },
     { code: 'C3', name: '丙课', kind: 'general', tags: ['physics'], resources: [] },
   ];
   const schema = schemaFromCatalog(catalogFixture);
 
-  const bothTags = parseFilters(new URLSearchParams([['tag', 'math'], ['tag', 'physics']]), schema);
-  assert.deepEqual(filterCourses(courses, bothTags).map((course) => course.code), ['A1', 'B2', 'C3']);
+  const bothTags = parseFilters(
+    new URLSearchParams([
+      ['tag', 'math'],
+      ['tag', 'physics'],
+    ]),
+    schema,
+  );
+  assert.deepEqual(
+    filterCourses(courses, bothTags).map((course) => course.code),
+    ['A1', 'B2', 'C3'],
+  );
 
   const mathOnly = parseFilters(new URLSearchParams({ tag: 'math' }), schema);
-  assert.deepEqual(filterCourses(courses, mathOnly).map((course) => course.code), ['A1', 'B2']);
+  assert.deepEqual(
+    filterCourses(courses, mathOnly).map((course) => course.code),
+    ['A1', 'B2'],
+  );
 
-  const mathProfessional = parseFilters(new URLSearchParams({ tag: 'math', kind: 'professional' }), schema);
-  assert.deepEqual(filterCourses(courses, mathProfessional).map((course) => course.code), ['B2']);
+  const mathProfessional = parseFilters(
+    new URLSearchParams({ tag: 'math', kind: 'professional' }),
+    schema,
+  );
+  assert.deepEqual(
+    filterCourses(courses, mathProfessional).map((course) => course.code),
+    ['B2'],
+  );
 
   const withResources = parseFilters(new URLSearchParams({ status: 'with' }), schema);
-  assert.deepEqual(filterCourses(courses, withResources).map((course) => course.code), ['A1']);
+  assert.deepEqual(
+    filterCourses(courses, withResources).map((course) => course.code),
+    ['A1'],
+  );
 
   const unknown = parseFilters(
-    new URLSearchParams({ kind: 'bogus', type: 'bogus', access: 'bogus', status: 'bogus', year: '2025', tag: 'nope' }),
+    new URLSearchParams({
+      kind: 'bogus',
+      type: 'bogus',
+      access: 'bogus',
+      status: 'bogus',
+      year: '2025',
+      tag: 'nope',
+    }),
     schema,
   );
   assert.deepEqual(unknown, {
@@ -252,11 +348,21 @@ test('资料类型与年份筛选联动，访问要求参数被忽略', () => {
     title: '课件合集',
     authors: [],
     notes: '',
-    coverage: { years: [], exam_kind: null, exam_form: null, has_solutions: null, evidence_url: null, note: '' },
+    coverage: {
+      years: [],
+      exam_kind: null,
+      exam_form: null,
+      has_solutions: null,
+      evidence_url: null,
+      note: '',
+    },
     locations: [{ ...location('src-a', 'https://example.org/lecture'), access: 'login' }],
     verified_at: '2026-11-18',
   };
-  const course = { ...structuredClone(threeYearsCourse), resources: [...structuredClone(threeYearsCourse.resources), lectures] };
+  const course = {
+    ...structuredClone(threeYearsCourse),
+    resources: [...structuredClone(threeYearsCourse.resources), lectures],
+  };
   const schema = schemaFromCatalog(catalogFixture);
 
   const legacyType = parseFilters(new URLSearchParams({ type: 'lectures' }), schema);
@@ -268,7 +374,10 @@ test('资料类型与年份筛选联动，访问要求参数被忽略', () => {
   assert.equal('access' in ignoredAccess, false, '访问要求不再产生筛选维度');
   assert.equal(filterCourses([course], ignoredAccess).length, 1);
   assert.equal(
-    filterCourses([course], parseFilters(new URLSearchParams({ type: 'exams', year: '2019' }), schema)).length,
+    filterCourses(
+      [course],
+      parseFilters(new URLSearchParams({ type: 'exams', year: '2019' }), schema),
+    ).length,
     0,
   );
 });
@@ -303,7 +412,10 @@ test('访问要求不再参与筛选，资料上的 access 字段保持原样', 
   assert.equal(course.resources[1].locations[0].access, 'public');
 
   assert.equal(
-    filterCourses([course], parseFilters(new URLSearchParams({ type: 'exams', year: '2025' }), schema)).length,
+    filterCourses(
+      [course],
+      parseFilters(new URLSearchParams({ type: 'exams', year: '2025' }), schema),
+    ).length,
     1,
     '资料类型与年份仍须由同一条资料同时满足',
   );
@@ -311,22 +423,37 @@ test('访问要求不再参与筛选，资料上的 access 字段保持原样', 
 
 test('收录状态两项独立勾选：默认两项、单勾、双取消与旧链接语义', () => {
   const courses = [
-    { code: 'A1', name: '甲课', kind: 'common', tags: [], resources: [examResource({ id: 'a1', years: [2025] })] },
+    {
+      code: 'A1',
+      name: '甲课',
+      kind: 'common',
+      tags: [],
+      resources: [examResource({ id: 'a1', years: [2025] })],
+    },
     { code: 'B2', name: '乙课', kind: 'professional', tags: [], resources: [] },
   ];
   const schema = schemaFromCatalog(catalogFixture);
 
   const defaults = parseFilters(new URLSearchParams(), schema);
   assert.equal(defaults.status, 'all', '两项默认都勾选');
-  assert.deepEqual(filterCourses(courses, defaults).map((course) => course.code), ['A1', 'B2']);
+  assert.deepEqual(
+    filterCourses(courses, defaults).map((course) => course.code),
+    ['A1', 'B2'],
+  );
 
   const withOnly = parseFilters(new URLSearchParams({ status: 'with' }), schema);
   assert.equal(withOnly.status, 'with');
-  assert.deepEqual(filterCourses(courses, withOnly).map((course) => course.code), ['A1']);
+  assert.deepEqual(
+    filterCourses(courses, withOnly).map((course) => course.code),
+    ['A1'],
+  );
 
   const withoutOnly = parseFilters(new URLSearchParams({ status: 'without' }), schema);
   assert.equal(withoutOnly.status, 'without');
-  assert.deepEqual(filterCourses(courses, withoutOnly).map((course) => course.code), ['B2']);
+  assert.deepEqual(
+    filterCourses(courses, withoutOnly).map((course) => course.code),
+    ['B2'],
+  );
 
   const none = parseFilters(new URLSearchParams({ status: 'none' }), schema);
   assert.equal(none.status, 'none', '两项都取消是明确的空选状态');
@@ -385,22 +512,28 @@ test('首页筛选结构：顶栏圆按钮、单一清除叉、学科抽屉与�
   const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
   assert.match(html, /<p class="intro mode-detail">/);
   assert.match(html, /<div class="filter-groups mode-detail">/);
-  assert.match(html, /<button type="button" id="tag-toggle" class="tag-drawer-toggle" aria-expanded="false" aria-controls="tag-drawer">/);
-  assert.match(html, /<div id="tag-drawer" class="tag-drawer mode-detail" data-open="false" hidden>/);
-  assert.match(html, /<div id="tag-options" class="tag-options" role="group" aria-labelledby="tag-group-label"><\/div>/);
+  assert.match(
+    html,
+    /<button\s+type="button"\s+id="tag-toggle"\s+class="tag-drawer-toggle"\s+aria-expanded="false"\s+aria-controls="tag-drawer"\s*>/,
+  );
+  assert.match(
+    html,
+    /<div id="tag-drawer" class="tag-drawer mode-detail" data-open="false" hidden>/,
+  );
+  assert.match(
+    html,
+    /<div\s+id="tag-options"\s+class="tag-options"\s+role="group"\s+aria-labelledby="tag-group-label"\s*><\/div>/,
+  );
   assert.match(html, /本站整理的学科标签，支持多选/);
   assert.match(html, /name="status" value="with" checked/);
   assert.doesNotMatch(html, /name="status" value="without" checked/);
-  assert.match(html, /name="status" value="without">/);
+  assert.match(html, /name="status"\s+value="without"\s*\/?>/);
   assert.doesNotMatch(html, /name="access"|id="access"/);
   assert.match(html, /id="clear-search"[^>]*aria-label="清除搜索与筛选"/);
   assert.match(html, /id="show-without-courses"/);
   assert.doesNotMatch(html, /id="clear-filters"|id="no-results-clear"/);
   assert.match(html, /<nav id="pagination" class="pagination" aria-label="课程结果翻页" hidden>/);
-  assert.match(
-    html,
-    /<button type="button" class="icon-circle-btn mode-icon-btn" data-mode-toggle aria-pressed="false" aria-label="切换简洁或详细模式" hidden>[\s\S]*<button type="button" class="icon-circle-btn theme-icon-btn" data-theme-toggle aria-label="切换外观主题" hidden>/,
-  );
+  assert.match(html, modeButtonsPattern);
   assert.match(
     html,
     /<dl id="site-stats" class="site-stats" aria-label="访问统计" hidden>[\s\S]*<div class="stat-pill" data-stat-item="repo_views_14d" hidden>[\s\S]*<dt>仓库浏览（近 14 天）<\/dt>[\s\S]*<dd data-stat-value="repo_views_14d"><\/dd>[\s\S]*<div class="stat-pill" data-stat-item="site_total_views" hidden>[\s\S]*<dt>网站累计浏览<\/dt>[\s\S]*<dd data-stat-value="site_total_views"><\/dd>/,
@@ -418,10 +551,16 @@ test('年份待确认与已确认年份分开筛选', () => {
   };
   assert.deepEqual(courseExamYears(course), { years: [2025], unknown: true });
 
-  const unknownFilters = parseFilters(new URLSearchParams({ type: 'exams', year: 'unknown' }), schemaFromCatalog(catalogFixture));
+  const unknownFilters = parseFilters(
+    new URLSearchParams({ type: 'exams', year: 'unknown' }),
+    schemaFromCatalog(catalogFixture),
+  );
   const hits = filterCourses([course], unknownFilters);
   assert.equal(hits.length, 1);
-  assert.equal(hits[0].resources.filter((resource) => resourceMatchesYear(resource, 'unknown')).length, 1);
+  assert.equal(
+    hits[0].resources.filter((resource) => resourceMatchesYear(resource, 'unknown')).length,
+    1,
+  );
   assert.deepEqual(allExamYears([course]), { years: [2025], unknown: true });
 });
 
@@ -442,7 +581,14 @@ test('URLSearchParams 往返保持筛选条件，默认值不写入', () => {
   const parsed = parseFilters(params, schemaFromCatalog(catalogFixture));
   assert.deepEqual(parsed, { ...filters, tags: ['math', 'physics'], q: '数学 分析' });
 
-  const defaults = serializeFilters({ q: '', kind: 'all', tags: [], type: 'all', year: '2025', status: 'all' });
+  const defaults = serializeFilters({
+    q: '',
+    kind: 'all',
+    tags: [],
+    type: 'all',
+    year: '2025',
+    status: 'all',
+  });
   assert.equal(defaults.toString(), '', '非试题类型不应写出 year');
 
   assert.equal(
@@ -492,15 +638,10 @@ test('详情排序：五类资料固定顺序，试题年份新到旧、未知�
     { ...lecturesResource(), id: 'h-1', type: 'homework', title: '作业' },
   ];
   const sorted = sortResources(resources);
-  assert.deepEqual(sorted.map((resource) => resource.id), [
-    'e-2025',
-    'e-2014',
-    'e-unknown',
-    'h-1',
-    'l-1',
-    'b-1',
-    'p-1',
-  ]);
+  assert.deepEqual(
+    sorted.map((resource) => resource.id),
+    ['e-2025', 'e-2014', 'e-unknown', 'h-1', 'l-1', 'b-1', 'p-1'],
+  );
 
   const groups = groupResourcesByType(resources);
   assert.deepEqual(
@@ -522,7 +663,14 @@ function lecturesResource() {
     title: '课件',
     authors: [],
     notes: '',
-    coverage: { years: [], exam_kind: null, exam_form: null, has_solutions: null, evidence_url: null, note: '' },
+    coverage: {
+      years: [],
+      exam_kind: null,
+      exam_form: null,
+      has_solutions: null,
+      evidence_url: null,
+      note: '',
+    },
     locations: [],
     verified_at: '2026-11-18',
   };
@@ -553,9 +701,18 @@ test('链接健康与过期判断', () => {
     unknown: '无法自动确认',
     unchecked: '未检查',
   };
-  assert.equal(healthLabel(linkHealth(links, 'https://example.org/ok').status, linkLabels), '可访问');
-  assert.equal(healthLabel(linkHealth(links, 'https://example.org/gone').status, linkLabels), '无法找到');
-  assert.equal(healthLabel(linkHealth(links, 'https://example.org/unchecked').status, linkLabels), '未检查');
+  assert.equal(
+    healthLabel(linkHealth(links, 'https://example.org/ok').status, linkLabels),
+    '可访问',
+  );
+  assert.equal(
+    healthLabel(linkHealth(links, 'https://example.org/gone').status, linkLabels),
+    '无法找到',
+  );
+  assert.equal(
+    healthLabel(linkHealth(links, 'https://example.org/unchecked').status, linkLabels),
+    '未检查',
+  );
   assert.equal(linkHealth(undefined, 'https://example.org/ok').status, 'unchecked');
 
   const now = Date.parse('2026-11-18T12:00:00.000Z');
@@ -573,10 +730,20 @@ test('外部链接只接受 http/https', () => {
   assert.equal(safeExternalUrl('/relative'), null);
   assert.equal(safeExternalUrl(''), null);
   assert.equal(healthLabel('unknown', {}), 'unknown');
-  assert.deepEqual(resourceYears({ coverage: { years: [2025, 2014, 2025, 'nope'] } }), [2025, 2014]);
+  assert.deepEqual(
+    resourceYears({ coverage: { years: [2025, 2014, 2025, 'nope'] } }),
+    [2025, 2014],
+  );
 });
 
-function studyFixture({ id = 'study-1', type = 'study', locations = [], coverage = {}, notes = '', title = '学习资料' } = {}) {
+function studyFixture({
+  id = 'study-1',
+  type = 'study',
+  locations = [],
+  coverage = {},
+  notes = '',
+  title = '学习资料',
+} = {}) {
   return {
     id,
     type,
@@ -672,7 +839,9 @@ test('学年区间只按学年展示，不折算成公历年', () => {
   assert.equal(formatAcademicYear('bad'), '');
 
   assert.deepEqual(
-    resourceAcademicYears({ coverage: { academic_years: ['2024-2025', '2025-2026', '2024-2025', 'x'] } }),
+    resourceAcademicYears({
+      coverage: { academic_years: ['2024-2025', '2025-2026', '2024-2025', 'x'] },
+    }),
     ['2025-2026', '2024-2025'],
   );
   assert.equal(
@@ -700,7 +869,9 @@ test('位置类型：数据的 page_kind 优先，缺失时按 URL 形态保守�
   );
   assert.equal(classifyUrlKind('https://example.org/course/123'), 'page');
   assert.equal(
-    classifyUrlKind('https://share.feixu.site/计算机类/图论/2019年秋季学期图论期末试题.pdf/答案.pdf'),
+    classifyUrlKind(
+      'https://share.feixu.site/计算机类/图论/2019年秋季学期图论期末试题.pdf/答案.pdf',
+    ),
     'directory',
     '嵌套 .pdf/ 路径是目录入口，不当作文件',
   );
@@ -740,7 +911,10 @@ test('位置链接：保留真实目标类型，合并下载网页文案并去�
     page_url: 'https://example.org/a.pdf',
     download_url: 'https://example.org/a.pdf/',
   });
-  assert.deepEqual(sameUrl.map(({ label, role }) => [label, role]), [['打开文件', 'download']]);
+  assert.deepEqual(
+    sameUrl.map(({ label, role }) => [label, role]),
+    [['打开文件', 'download']],
+  );
 
   const softPage = locationLinkEntries({ download_page: 'https://example.org/files/download' });
   assert.equal(softPage[0].label, '前往原站');
@@ -808,8 +982,10 @@ test('链接计划：简洁模式保留原始出处和文件直链，详情不�
     }
   }
   assert.equal(seen.size, 4);
-  assert.deepEqual(plan.details.flatMap(({ entries }) => entries.map(({ label }) => label)),
-    ['原始页面', '前往原站', '打开文件', '文件页面']);
+  assert.deepEqual(
+    plan.details.flatMap(({ entries }) => entries.map(({ label }) => label)),
+    ['原始页面', '前往原站', '打开文件', '文件页面'],
+  );
 
   const onlyFile = resourceLinkPlan(
     studyFixture({
@@ -826,7 +1002,9 @@ test('链接计划：简洁模式保留原始出处和文件直链，详情不�
   assert.equal(onlyFile.compact.original, undefined);
 
   const pageOnly = resourceLinkPlan(
-    studyFixture({ locations: [locationFixture({ pageUrl: 'https://github.com/u/r/blob/main/2019.pdf' })] }),
+    studyFixture({
+      locations: [locationFixture({ pageUrl: 'https://github.com/u/r/blob/main/2019.pdf' })],
+    }),
   );
   assert.equal(pageOnly.compact.entry.label, '文件页面');
 });
@@ -844,7 +1022,10 @@ test('简洁行摘要：试题与小测保留年份、卷别、形式与解答�
     ]),
   };
 
-  assert.deepEqual(resourceFacts(examResource({ id: 'e', years: [2025] }), labels), ['2025 年', '期末']);
+  assert.deepEqual(resourceFacts(examResource({ id: 'e', years: [2025] }), labels), [
+    '2025 年',
+    '期末',
+  ]);
   const academicOnly = examResource({ id: 'a', years: [] });
   academicOnly.coverage.academic_years = ['2025-2026'];
   assert.deepEqual(resourceFacts(academicOnly, labels), ['2025—2026 学年', '期末']);
@@ -917,10 +1098,7 @@ test('课程详情页结构与模式脚本', async () => {
   const html = await readFile(new URL('../site/course.html', import.meta.url), 'utf8');
   assert.match(html, /<div id="resource-sections"><\/div>/);
   assert.match(html, /<section id="not-found" class="empty-state" hidden/);
-  assert.match(
-    html,
-    /<button type="button" class="icon-circle-btn mode-icon-btn" data-mode-toggle aria-pressed="false" aria-label="切换简洁或详细模式" hidden>[\s\S]*<button type="button" class="icon-circle-btn theme-icon-btn" data-theme-toggle aria-label="切换外观主题" hidden>/,
-  );
+  assert.match(html, modeButtonsPattern);
   assert.match(
     html,
     /<dl id="site-stats" class="site-stats" aria-label="访问统计" hidden>[\s\S]*<dt>仓库浏览（近 14 天）<\/dt>[\s\S]*<dd data-stat-value="repo_views_14d"><\/dd>[\s\S]*<dt>网站累计浏览<\/dt>[\s\S]*<dd data-stat-value="site_total_views"><\/dd>/,
@@ -957,9 +1135,14 @@ test('来源页预留统计槽位在无数据时隐藏、有数据时独立展�
 
   const emptyCatalog = buildCatalog(baseDataset);
   assert.deepEqual(emptyCatalog.stats, {
-    repo_views_yesterday: null, repo_views_14d: null, site_views_yesterday: null,
-    site_total_views: null, repo_views_date_utc: null, site_views_date_utc: null,
-    collected_at: null, collected_at_beijing: null,
+    repo_views_yesterday: null,
+    repo_views_14d: null,
+    site_views_yesterday: null,
+    site_total_views: null,
+    repo_views_date_utc: null,
+    site_views_date_utc: null,
+    collected_at: null,
+    collected_at_beijing: null,
   });
   const emptyHtml = renderSourcesHtml({ ...baseReport, catalog: emptyCatalog });
   assert.match(emptyHtml, /<dl id="site-stats" class="site-stats" aria-label="访问统计" hidden>/);
@@ -971,10 +1154,7 @@ test('来源页预留统计槽位在无数据时隐藏、有数据时独立展�
     emptyHtml,
     /<div class="stat-pill" data-stat-item="site_total_views" hidden>[\s\S]*<dt>网站累计浏览<\/dt>[\s\S]*<dd data-stat-value="site_total_views"><\/dd>/,
   );
-  assert.match(
-    emptyHtml,
-    /<button type="button" class="icon-circle-btn mode-icon-btn" data-mode-toggle aria-pressed="false" aria-label="切换简洁或详细模式" hidden>[\s\S]*<button type="button" class="icon-circle-btn theme-icon-btn" data-theme-toggle aria-label="切换外观主题" hidden>/,
-  );
+  assert.match(emptyHtml, modeButtonsPattern);
 
   const filledCatalog = buildCatalog({
     ...baseDataset,
@@ -982,23 +1162,47 @@ test('来源页预留统计槽位在无数据时隐藏、有数据时独立展�
       links: [],
       repositories: {},
     },
-    traffic: { repo_views_yesterday: 0, repo_views_14d: 1234, site_views_yesterday: 23, site_total_views: 5678,
-      repo_views_date_utc: '2026-11-17', site_views_date_utc: '2026-11-17', collected_at: '2026-11-18T17:02:03.000Z' },
+    traffic: {
+      repo_views_yesterday: 0,
+      repo_views_14d: 1234,
+      site_views_yesterday: 23,
+      site_total_views: 5678,
+      repo_views_date_utc: '2026-11-17',
+      site_views_date_utc: '2026-11-17',
+      collected_at: '2026-11-18T17:02:03.000Z',
+    },
   });
   assert.deepEqual(filledCatalog.stats, {
-    repo_views_yesterday: 0, repo_views_14d: 1234, site_views_yesterday: 23,
-    site_total_views: 5678, repo_views_date_utc: '2026-11-17', site_views_date_utc: '2026-11-17',
-    collected_at: '2026-11-18T17:02:03.000Z', collected_at_beijing: '2026-11-19 01:02:03',
+    repo_views_yesterday: 0,
+    repo_views_14d: 1234,
+    site_views_yesterday: 23,
+    site_total_views: 5678,
+    repo_views_date_utc: '2026-11-17',
+    site_views_date_utc: '2026-11-17',
+    collected_at: '2026-11-18T17:02:03.000Z',
+    collected_at_beijing: '2026-11-19 01:02:03',
   });
   const filledHtml = renderSourcesHtml({ ...baseReport, catalog: filledCatalog });
   assert.match(filledHtml, /<dl id="site-stats" class="site-stats" aria-label="访问统计">/);
-  assert.match(filledHtml, /<dt>仓库昨日浏览（UTC） · 2026-11-17<\/dt>\s*<dd data-stat-value="repo_views_yesterday">0<\/dd>/);
-  assert.match(filledHtml, /<time datetime="2026-11-18T17:02:03.000Z"[^>]*>2026-11-19 01:02:03<\/time>/);
-  const missing = buildCatalog({ ...baseDataset, traffic: { repo_views_date_utc: '2026-11-17', site_views_date_utc: '2026-11-17' } });
+  assert.match(
+    filledHtml,
+    /<dt>仓库昨日浏览（UTC） · 2026-11-17<\/dt>\s*<dd data-stat-value="repo_views_yesterday">0<\/dd>/,
+  );
+  assert.match(
+    filledHtml,
+    /<time datetime="2026-11-18T17:02:03.000Z"[^>]*>2026-11-19 01:02:03<\/time>/,
+  );
+  const missing = buildCatalog({
+    ...baseDataset,
+    traffic: { repo_views_date_utc: '2026-11-17', site_views_date_utc: '2026-11-17' },
+  });
   const missingHtml = renderSourcesHtml({ ...baseReport, catalog: missing });
   assert.match(missingHtml, /仓库昨日浏览（UTC） · 2026-11-17<\/dt>\s*<dd[^>]*>暂无数据<\/dd>/);
   assert.match(missingHtml, /网站昨日浏览（UTC） · 2026-11-17<\/dt>\s*<dd[^>]*>暂无数据<\/dd>/);
-  assert.match(filledHtml, /<dt>网站昨日浏览（UTC） · 2026-11-17<\/dt>\s*<dd data-stat-value="site_views_yesterday">23<\/dd>/);
+  assert.match(
+    filledHtml,
+    /<dt>网站昨日浏览（UTC） · 2026-11-17<\/dt>\s*<dd data-stat-value="site_views_yesterday">23<\/dd>/,
+  );
   assert.match(
     filledHtml,
     /<div class="stat-pill" data-stat-item="repo_views_14d">\s*<dt>仓库浏览（近 14 天）<\/dt>\s*<dd data-stat-value="repo_views_14d">1,234<\/dd>/,
@@ -1046,7 +1250,7 @@ test('公告栏入口图标、配置数据与衍生项目边界', async () => {
   });
 
   const togglePattern =
-    /<button type="button" class="icon-circle-btn announcement-toggle" aria-label="公告栏" title="公告栏" aria-haspopup="dialog" aria-expanded="false" aria-controls="announcements" hidden>[\s\S]*?<rect x="2\.75" y="6\.25" width="14\.5" height="10\.75" rx="2"><\/rect>/;
+    /<button\s+type="button"\s+class="icon-circle-btn announcement-toggle"\s+aria-label="公告栏"\s+title="公告栏"\s+aria-haspopup="dialog"\s+aria-expanded="false"\s+aria-controls="announcements"\s+hidden\s*>[\s\S]*?<rect\s+x="2\.75"\s+y="6\.25"\s+width="14\.5"\s+height="10\.75"\s+rx="2"\s*><\/rect>/;
   assert.match(indexHtml, togglePattern);
   assert.match(courseHtml, togglePattern);
   assert.match(sourcesHtml, togglePattern);
@@ -1055,16 +1259,27 @@ test('公告栏入口图标、配置数据与衍生项目边界', async () => {
   assert.equal(ANNOUNCEMENTS.news[0].isLatest, true);
   assert.equal(ANNOUNCEMENTS.news.filter((item) => item.isLatest).length, 1);
   assert.match(ANNOUNCEMENTS.news[0].title, /镜像站|返回体验/);
-  assert.equal(ANNOUNCEMENTS.news.some((item) => /评课社区/.test(item.title)), true);
   assert.equal(
-    ANNOUNCEMENTS.news.some((item) => /界面优化|快捷筛选/.test(item.title) && /记住/.test(item.summary)),
+    ANNOUNCEMENTS.news.some((item) => /评课社区/.test(item.title)),
     true,
   );
-  assert.equal(ANNOUNCEMENTS.news.some((item) => /公告栏上线/.test(item.title)), true);
+  assert.equal(
+    ANNOUNCEMENTS.news.some(
+      (item) => /界面优化|快捷筛选/.test(item.title) && /记住/.test(item.summary),
+    ),
+    true,
+  );
+  assert.equal(
+    ANNOUNCEMENTS.news.some((item) => /公告栏上线/.test(item.title)),
+    true,
+  );
   assert.match(ANNOUNCEMENTS.news.map((item) => item.summary).join('\n'), /2,782/);
   assert.equal(new Set(ANNOUNCEMENTS.news.map((item) => item.id)).size, ANNOUNCEMENTS.news.length);
   assert.match(ANNOUNCEMENTS.submitProjectUrl, /template=suggest-project\.yml$/);
-  assert.equal(ANNOUNCEMENTS.projects.some((p) => p.name === 'USTC Question Bank' && p.author === 'DDNdles'), true);
+  assert.equal(
+    ANNOUNCEMENTS.projects.some((p) => p.name === 'USTC Question Bank' && p.author === 'DDNdles'),
+    true,
+  );
   assert.doesNotMatch(readme, /## 基于本仓库做的项目/);
   assert.match(projectTemplate, /^name:\s*推荐衍生项目/m);
   assert.match(projectTemplate, /title:\s*'\[衍生项目\] '/);

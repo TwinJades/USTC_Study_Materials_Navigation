@@ -212,10 +212,13 @@ test('links: URL policy rejects non-http and malformed values', () => {
   assert.equal(parsePublicHttpUrl('ftp://example.com/file').reason, 'unsupported_scheme');
   assert.equal(parsePublicHttpUrl('not a url').reason, 'invalid_url');
   assert.equal(parsePublicHttpUrl('https://example.com/a#frag').url.hash, '');
-  assert.deepEqual(classifyResponse({ status: 200, originalUrl: 'https://a/x', finalUrl: 'https://a/x' }), {
-    status: 'reachable',
-    reason: 'ok',
-  });
+  assert.deepEqual(
+    classifyResponse({ status: 200, originalUrl: 'https://a/x', finalUrl: 'https://a/x' }),
+    {
+      status: 'reachable',
+      reason: 'ok',
+    },
+  );
   assert.equal(
     classifyResponse({
       status: 200,
@@ -358,17 +361,17 @@ test('links: redirects from different origins to one target share its per-domain
     return { status: 200, headers: {}, text: 'ok' };
   };
 
-  const links = await checkLinks(
-    ['https://a.test/start', 'https://b.test/start'],
-    {
-      transport,
-      lookup: PUBLIC_LOOKUP,
-      now: () => NOW.getTime(),
-      concurrency: 4,
-      perDomain: 1,
-    },
+  const links = await checkLinks(['https://a.test/start', 'https://b.test/start'], {
+    transport,
+    lookup: PUBLIC_LOOKUP,
+    now: () => NOW.getTime(),
+    concurrency: 4,
+    perDomain: 1,
+  });
+  assert.deepEqual(
+    links.map((link) => link.status),
+    ['reachable', 'reachable'],
   );
-  assert.deepEqual(links.map((link) => link.status), ['reachable', 'reachable']);
   assert.equal(maxTargetActive, 1, 'the shared redirect target must never run concurrently');
 });
 
@@ -468,7 +471,11 @@ function createGithubFixture(options = {}) {
         ...options.monitoringMetadata,
       });
     }
-    if (method === 'GET' && path === `/repos/o/r/git/blobs/${state.monitoringSha}` && options.blob) {
+    if (
+      method === 'GET' &&
+      path === `/repos/o/r/git/blobs/${state.monitoringSha}` &&
+      options.blob
+    ) {
       return json(options.blobStatus ?? 200, options.blob);
     }
     if (path === `/repos/o/r/contents/${MONITORING_RELATIVE_PATH}` && method === 'PUT') {
@@ -635,7 +642,10 @@ test('github: tree helpers produce stable baselines and a set difference', () =>
     { path: 'dir', type: 'tree', sha: 't' },
     { path: 'a.txt', type: 'blob', sha: '1' },
   ]);
-  assert.deepEqual(files.map((file) => file.path), ['a.txt', 'b.txt']);
+  assert.deepEqual(
+    files.map((file) => file.path),
+    ['a.txt', 'b.txt'],
+  );
 
   const diff = diffFiles(
     [
@@ -649,9 +659,18 @@ test('github: tree helpers produce stable baselines and a set difference', () =>
       { path: 'add', sha: '4', type: 'blob' },
     ],
   );
-  assert.deepEqual(diff.added.map((file) => file.path), ['add']);
-  assert.deepEqual(diff.modified.map((file) => file.path), ['change']);
-  assert.deepEqual(diff.removed.map((file) => file.path), ['remove']);
+  assert.deepEqual(
+    diff.added.map((file) => file.path),
+    ['add'],
+  );
+  assert.deepEqual(
+    diff.modified.map((file) => file.path),
+    ['change'],
+  );
+  assert.deepEqual(
+    diff.removed.map((file) => file.path),
+    ['remove'],
+  );
   assert.equal(diff.hasChanges, true);
   assert.equal(diffFiles([], []).hasChanges, false);
   assert.equal(
@@ -727,11 +746,24 @@ test('monitor: write-local keeps the old baseline while file changes await publi
   const report = await runMonitor(options);
 
   assert.equal(report.repositories[0].status, 'changed');
-  assert.deepEqual(report.repositories[0].diff.added.map((f) => f.path), ['add.txt']);
-  assert.deepEqual(report.repositories[0].diff.modified.map((f) => f.path), ['change.txt']);
-  assert.deepEqual(report.repositories[0].diff.removed.map((f) => f.path), ['remove.txt']);
+  assert.deepEqual(
+    report.repositories[0].diff.added.map((f) => f.path),
+    ['add.txt'],
+  );
+  assert.deepEqual(
+    report.repositories[0].diff.modified.map((f) => f.path),
+    ['change.txt'],
+  );
+  assert.deepEqual(
+    report.repositories[0].diff.removed.map((f) => f.path),
+    ['remove.txt'],
+  );
   assert.deepEqual(report.pending_sources, ['src-a']);
-  assert.equal(saved.value.repositories['src-a'].head_sha, HEAD_OLD, 'pending changes are not swallowed');
+  assert.equal(
+    saved.value.repositories['src-a'].head_sha,
+    HEAD_OLD,
+    'pending changes are not swallowed',
+  );
   assert.equal(fixture.state.issue, null);
 });
 
@@ -771,24 +803,35 @@ test('monitor: publish reads a large baseline by its blob SHA before checking, t
     files: [],
     last_checked_at: baseline.checked_at,
   };
-  const fixture = largeMonitoringFixture(Buffer.from(`${JSON.stringify(baseline)}${' '.repeat(1024 * 1024)}`));
+  const fixture = largeMonitoringFixture(
+    Buffer.from(`${JSON.stringify(baseline)}${' '.repeat(1024 * 1024)}`),
+  );
   const startingSha = fixture.state.monitoringSha;
   const { options, saved } = baseRunOptions(fixture, { mode: 'publish' });
   const checkLinks = options.checkLinksImpl;
   options.checkLinksImpl = (...args) => {
-    assert.deepEqual(fixture.state.requests.map(({ method, path }) => [method, path]), [
-      ['GET', '/repos/o/r'],
-      ['GET', `/repos/o/r/contents/${MONITORING_RELATIVE_PATH}`],
-      ['GET', `/repos/o/r/git/blobs/${startingSha}`],
-    ]);
+    assert.deepEqual(
+      fixture.state.requests.map(({ method, path }) => [method, path]),
+      [
+        ['GET', '/repos/o/r'],
+        ['GET', `/repos/o/r/contents/${MONITORING_RELATIVE_PATH}`],
+        ['GET', `/repos/o/r/git/blobs/${startingSha}`],
+      ],
+    );
     return checkLinks(...args);
   };
   const report = await runMonitor(options);
 
   assert.equal(report.repositories[0].status, 'changed');
-  assert.deepEqual(report.repositories[0].diff.removed.map(({ path }) => path), ['old.txt']);
+  assert.deepEqual(
+    report.repositories[0].diff.removed.map(({ path }) => path),
+    ['old.txt'],
+  );
   assert.equal(fixture.state.comments.length, 1);
-  assert.deepEqual(fixture.state.puts.map(({ sha }) => sha), [startingSha]);
+  assert.deepEqual(
+    fixture.state.puts.map(({ sha }) => sha),
+    [startingSha],
+  );
   assert.equal(saved.value.repositories['src-a'].head_sha, HEAD_NEW);
   assert.equal(Object.hasOwn(saved.value.repositories, 'src-retired'), false);
   const published = JSON.parse(Buffer.from(fixture.state.puts[0].content, 'base64'));
@@ -810,10 +853,20 @@ test('monitor: an unreadable or invalid large remote baseline makes no writes', 
     ['invalid JSON', '{', {}, { code: 'invalid_remote_monitoring' }],
     ['JSON null', 'null', {}, { code: 'invalid_monitoring' }],
     ['invalid schema', '{}', {}, { code: 'invalid_monitoring' }],
-    ['invalid repository head SHA', invalidHead, {}, { code: 'invalid_monitoring', message: /head_sha/ }],
+    [
+      'invalid repository head SHA',
+      invalidHead,
+      {},
+      { code: 'invalid_monitoring', message: /head_sha/ },
+    ],
     ['invalid link entry', invalidLink, {}, { code: 'invalid_monitoring', message: /links\[0\]/ }],
     ['missing starting SHA', valid, { contentsPatch: { sha: null } }, { code: 'invalid_response' }],
-    ['non-file', valid, { contentsPatch: { type: 'symlink' } }, { code: 'remote_content_unavailable' }],
+    [
+      'non-file',
+      valid,
+      { contentsPatch: { type: 'symlink' } },
+      { code: 'remote_content_unavailable' },
+    ],
   ]) {
     await t.test(name, async () => {
       const fixture = largeMonitoringFixture(Buffer.from(text), response);
@@ -821,7 +874,10 @@ test('monitor: an unreadable or invalid large remote baseline makes no writes', 
       options.checkLinksImpl = () => assert.fail('baseline must be verified before checking links');
       await assert.rejects(runMonitor(options), expectedError);
       assert.equal(saved.value, null);
-      assert.deepEqual(fixture.state.requests.filter(({ method }) => method !== 'GET'), []);
+      assert.deepEqual(
+        fixture.state.requests.filter(({ method }) => method !== 'GET'),
+        [],
+      );
       if (expectedError.code === 'remote_content_unavailable') {
         assert.equal(fixture.state.requests.length, 2, 'non-files must not trigger a blob read');
       }
@@ -851,7 +907,9 @@ test('monitor: publish creates the marked issue, posts once and advances the bas
   assert.equal(saved.value.repositories['src-a'].head_sha, HEAD_NEW);
   assert.equal(saved.value.issue_number, 7);
   assert.equal(fixture.state.puts.length, 1);
-  const uploaded = JSON.parse(Buffer.from(fixture.state.puts[0].content, 'base64').toString('utf8'));
+  const uploaded = JSON.parse(
+    Buffer.from(fixture.state.puts[0].content, 'base64').toString('utf8'),
+  );
   assert.equal(uploaded.repositories['src-a'].head_sha, HEAD_NEW);
   assert.equal(uploaded.schema_version, 1);
 });
@@ -886,10 +944,13 @@ test('monitor: notification failure rejects the run and does not advance the bas
     monitoring: monitoringWith(oldFiles),
   });
 
-  await assert.rejects(() => runMonitor(options), (error) => {
-    assert.equal(error.status, 503);
-    return true;
-  });
+  await assert.rejects(
+    () => runMonitor(options),
+    (error) => {
+      assert.equal(error.status, 503);
+      return true;
+    },
+  );
   assert.equal(saved.value, null);
   assert.equal(fixture.state.puts.length, 0, 'monitoring must not be overwritten');
   assert.equal(fixture.state.comments.length, 0);
@@ -1006,15 +1067,21 @@ test('monitor: publish keeps the starting SHA so a remote edit during checks cau
   const client = createGitHubClient({ token: 'test-token', transport });
   // The local checkout has no monitoring file; the remote content must be the
   // baseline (otherwise this would be treated as an initial baseline).
-  const { options, saved } = baseRunOptions({ client }, {
-    mode: 'publish',
-    monitoring: null,
-  });
+  const { options, saved } = baseRunOptions(
+    { client },
+    {
+      mode: 'publish',
+      monitoring: null,
+    },
+  );
 
-  await assert.rejects(() => runMonitor(options), (error) => {
-    assert.equal(error.code, 'conflict');
-    return true;
-  });
+  await assert.rejects(
+    () => runMonitor(options),
+    (error) => {
+      assert.equal(error.code, 'conflict');
+      return true;
+    },
+  );
   assert.equal(remoteEdited, true);
   assert.equal(saved.value, null);
   assert.equal(fixture.state.puts.length, 0);
@@ -1034,10 +1101,13 @@ test('monitor: contents update conflict is reported and never overwrites the con
     monitoring: monitoringWith(oldFiles),
   });
 
-  await assert.rejects(() => runMonitor(options), (error) => {
-    assert.equal(error.code, 'conflict');
-    return true;
-  });
+  await assert.rejects(
+    () => runMonitor(options),
+    (error) => {
+      assert.equal(error.code, 'conflict');
+      return true;
+    },
+  );
   assert.equal(saved.value, null);
   assert.equal(fixture.state.puts.length, 0);
 });
@@ -1098,15 +1168,21 @@ test('monitor: GitHub rate limiting is a per-source error and keeps the previous
     throw new Error(`unexpected request ${url}`);
   };
   const client = createGitHubClient({ token: 'test-token', transport });
-  await assert.rejects(() => client.getBranchHead('o', 'r', 'main'), (error) => {
-    assert.equal(error.code, 'rate_limited');
-    return true;
-  });
+  await assert.rejects(
+    () => client.getBranchHead('o', 'r', 'main'),
+    (error) => {
+      assert.equal(error.code, 'rate_limited');
+      return true;
+    },
+  );
 
-  const { options } = baseRunOptions({ client }, {
-    mode: 'dry-run',
-    monitoring: monitoringWith({ 'a.txt': 'sha-a' }),
-  });
+  const { options } = baseRunOptions(
+    { client },
+    {
+      mode: 'dry-run',
+      monitoring: monitoringWith({ 'a.txt': 'sha-a' }),
+    },
+  );
   const report = await runMonitor(options);
   assert.equal(report.repositories[0].status, 'error');
   assert.equal(report.repositories[0].error.code, 'rate_limited');
@@ -1124,10 +1200,13 @@ test('monitor: branch 404 is a source error that preserves the previous baseline
     throw new Error(`unexpected request ${url}`);
   };
   const client = createGitHubClient({ token: 'test-token', transport });
-  const { options, saved } = baseRunOptions({ client }, {
-    mode: 'write-local',
-    monitoring: monitoringWith({ 'a.txt': 'sha-a' }),
-  });
+  const { options, saved } = baseRunOptions(
+    { client },
+    {
+      mode: 'write-local',
+      monitoring: monitoringWith({ 'a.txt': 'sha-a' }),
+    },
+  );
   const report = await runMonitor(options);
   assert.equal(report.repositories[0].status, 'error');
   assert.equal(report.repositories[0].error.code, 'branch_not_found');
@@ -1170,15 +1249,42 @@ test('health evidence: categories distinguish HTTP responses, preflight stops an
   const checkedAt = NOW.toISOString();
   const cases = [
     [{ status: 'reachable', http_status: 200, reason: 'ok', checked_at: checkedAt }, 'responded'],
-    [{ status: 'unknown', http_status: 503, reason: 'server_error', checked_at: checkedAt }, 'responded'],
-    [{ status: 'missing', http_status: 410, reason: 'not_found', checked_at: checkedAt }, 'missing'],
-    [{ status: 'unknown', http_status: 401, reason: 'auth_required', checked_at: checkedAt }, 'auth'],
-    [{ status: 'reachable', http_status: 200, reason: 'login_required', checked_at: checkedAt }, 'auth'],
-    [{ status: 'unknown', http_status: null, reason: 'private_host', checked_at: checkedAt }, 'preflight'],
-    [{ status: 'unknown', http_status: 302, reason: 'private_host', checked_at: checkedAt }, 'preflight'],
-    [{ status: 'unknown', http_status: null, reason: 'dns_error', checked_at: checkedAt }, 'preflight'],
-    [{ status: 'unknown', http_status: null, reason: 'timeout', checked_at: checkedAt }, 'no_response'],
-    [{ status: 'unknown', http_status: null, reason: 'connection_refused', checked_at: checkedAt }, 'no_response'],
+    [
+      { status: 'unknown', http_status: 503, reason: 'server_error', checked_at: checkedAt },
+      'responded',
+    ],
+    [
+      { status: 'missing', http_status: 410, reason: 'not_found', checked_at: checkedAt },
+      'missing',
+    ],
+    [
+      { status: 'unknown', http_status: 401, reason: 'auth_required', checked_at: checkedAt },
+      'auth',
+    ],
+    [
+      { status: 'reachable', http_status: 200, reason: 'login_required', checked_at: checkedAt },
+      'auth',
+    ],
+    [
+      { status: 'unknown', http_status: null, reason: 'private_host', checked_at: checkedAt },
+      'preflight',
+    ],
+    [
+      { status: 'unknown', http_status: 302, reason: 'private_host', checked_at: checkedAt },
+      'preflight',
+    ],
+    [
+      { status: 'unknown', http_status: null, reason: 'dns_error', checked_at: checkedAt },
+      'preflight',
+    ],
+    [
+      { status: 'unknown', http_status: null, reason: 'timeout', checked_at: checkedAt },
+      'no_response',
+    ],
+    [
+      { status: 'unknown', http_status: null, reason: 'connection_refused', checked_at: checkedAt },
+      'no_response',
+    ],
     [{ status: 'unchecked', http_status: null, reason: null, checked_at: null }, 'unchecked'],
     [{ url: 'https://example.com/never-checked' }, 'unchecked'],
     [null, 'unchecked'],
@@ -1191,10 +1297,14 @@ test('health evidence: categories distinguish HTTP responses, preflight stops an
     'responded',
     '5xx is an observed response, not a missing file',
   );
-  assert.deepEqual(
-    Object.keys(HEALTH_EVIDENCE_LABELS).sort(),
-    ['auth', 'missing', 'no_response', 'preflight', 'responded', 'unchecked'],
-  );
+  assert.deepEqual(Object.keys(HEALTH_EVIDENCE_LABELS).sort(), [
+    'auth',
+    'missing',
+    'no_response',
+    'preflight',
+    'responded',
+    'unchecked',
+  ]);
 });
 
 test('health evidence: summary counts observed HTTP responses without merging categories', () => {
