@@ -1,6 +1,6 @@
 # 开发与数据契约
 
-运行环境：Node.js >= 24、ESM，零第三方运行依赖。站点为原生 HTML / CSS / JS，构建产物为纯静态文件。
+站点使用 Node.js >= 24、ESM，零第三方运行依赖。站点为原生 HTML / CSS / JS，构建产物为纯静态文件。
 
 协作流程见 [协作流程](workflow.md)，跨轮次待办见 [GitHub Project「也西书架」](https://github.com/users/TwinJades/projects/1)。
 
@@ -37,6 +37,7 @@ scripts/
 tests/                       隔离 fixture 的单元、监控与浏览器回归测试
 data/                        正式索引与生成分区（见下）
 skills/                      Agent 检索 Skill
+mcp/                         独立的 Agent MCP 服务
 docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 .github/workflows/           PR 校验、Pages 部署、周维护与每日流量归档
 ```
@@ -166,6 +167,8 @@ npm run monitor -- --publish
 交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)。
 
 公开 JSON 可用于按需查询。持续集成、镜像或再发布受保护的索引内容前，请按[许可声明](../LICENSE)申请授权；站点同步发布该声明至 `data/LICENSE.txt`。既有集成按已取得的许可或合作约定执行。
+
+[`mcp/`](../mcp/) 是独立的 stdio 服务，按需读取上述公开 JSON，不参与站点构建。安装见 [MCP 接入说明](yexi-bookshelf-mcp.md)；在仓库根目录运行 `npm --prefix mcp ci` 和 `npm --prefix mcp test` 可验证工具注册及查询。
 
 ## 搜索与 URL 参数
 

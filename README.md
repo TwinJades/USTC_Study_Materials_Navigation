@@ -44,7 +44,9 @@
 
 ### 让 AI 帮你查
 
-安装或加载 [查找中科大课程资料 Skill](skills/ustc-course-materials/SKILL.md)，即可让 AI Agent 按课名或课号帮你检索并获取本站索引的公开资料（例如直接问「帮我找 `MATH1006` 数学分析 B1 的往年期末卷」）。脚本或外部工具也可直接读取 `data/agent/` 下的静态 JSON 接口（格式见 [开发与数据契约](docs/development.md#agent-与程序读取)）。
+- 支持 MCP 的客户端：按[也西书架 MCP 安装说明](docs/yexi-bookshelf-mcp.md)接入，直接在对话里按课名或课号查资料。
+- 支持 Skill 的客户端：安装或加载[查找中科大课程资料 Skill](skills/ustc-course-materials/SKILL.md)，例如问「帮我找 `MATH1006` 数学分析 B1 的往年期末卷」。
+- 脚本或外部工具可按需读取 `data/agent/` 下的静态 JSON 接口，格式见[开发与数据契约](docs/development.md#agent-与程序读取)。
 
 ## 交流与贡献
 
