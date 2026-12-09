@@ -11,11 +11,20 @@ export const ANNOUNCEMENTS = {
   seenStorageKey: 'ustc-course-nav.announcements.seen',
   news: [
     {
+      id: '2026-12-09-dsh-ustc-campus',
+      date: '2026-12-09',
+      tag: '相关项目',
+      tagTone: 'feature',
+      isLatest: true,
+      title: '科大校园工作台已收录，可在 AI 对话里查课程资料',
+      summary:
+        '在 DeepSeek Harness（DSH）或词元工坊安装插件后，可以对 AI 说「去也西书架找找这门课的资料」。插件还支持查看课表、报名二课、提交作业和预约图书馆；安装方式见「与本项目相关的项目」。',
+    },
+    {
       id: '2026-12-01-vps-mirror-and-ux',
       date: '2026-12-01',
       tag: '站点更新',
       tagTone: 'feature',
-      isLatest: true,
       title: '新增独立镜像站入口，优化课程页返回体验',
       summary:
         '新增独立部署镜像站（yexibookshelf.stoneyu.cn）与 GitHub Pages 同步提供检索服务；从课程详情页点击「返回课程目录」现已保留先前的搜索词与筛选条件。',
@@ -43,8 +52,8 @@ export const ANNOUNCEMENTS = {
       date: '2026-11-25',
       tag: '新功能',
       tagTone: 'feature',
-      title: '公告栏上线，随时查看站内更新与衍生项目',
-      summary: '点击顶栏图标即可打开，集中查看近期重要更新和同学们基于本站做的衍生项目。',
+      title: '公告栏上线，随时查看站内更新和相关项目',
+      summary: '点击顶栏图标即可打开，集中查看近期重要更新和与也西书架相关的公开项目。',
     },
     {
       id: '2026-11-25-catalog-growth',
@@ -70,6 +79,15 @@ export const ANNOUNCEMENTS = {
   submitProjectUrl:
     'https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml',
   projects: [
+    {
+      id: 'dsh-ustc-campus',
+      name: '科大校园工作台',
+      author: 'TwinJades',
+      tags: ['校园工具', 'DSH / 词元工坊'],
+      summary:
+        '适用于 DeepSeek Harness（DSH）和词元工坊的非官方校园插件。可在 AI 对话中查找也西书架的公开课程资料，也能查看课表、报名二课、提交作业和预约图书馆。',
+      repoUrl: 'https://github.com/TwinJades/dsh-ustc-campus',
+    },
     {
       id: 'ustc-question-bank',
       name: 'USTC Question Bank',
@@ -246,7 +264,10 @@ function buildProjectsList() {
     const actions = el('div', 'announcement-project-actions');
     const repoLink = externalLink(project.repoUrl, '查看项目仓库', 'link-button primary-link');
     const noticeLink = externalLink(project.noticeUrl, '出处说明', 'link-button');
-    if (repoLink) actions.append(repoLink);
+    if (repoLink) {
+      repoLink.setAttribute('aria-label', `查看项目仓库：${project.name}`);
+      actions.append(repoLink);
+    }
     if (noticeLink) actions.append(noticeLink);
 
     li.append(head, summary);
@@ -303,7 +324,7 @@ function buildPanel() {
   projectsTab.setAttribute('role', 'tab');
   projectsTab.setAttribute('aria-selected', 'false');
   projectsTab.tabIndex = -1;
-  projectsTab.append(el('span', 'announcement-tab-label', '衍生项目'));
+  projectsTab.append(el('span', 'announcement-tab-label', '与本项目相关的项目'));
   projectsTab.append(el('span', 'announcement-tab-count', String(ANNOUNCEMENTS.projects.length)));
 
   tablist.append(newsTab, projectsTab);
@@ -342,10 +363,10 @@ function buildPanel() {
 
   const footerProjects = el('div', 'announcement-footer-row');
   footerProjects.hidden = true;
-  footerProjects.append(el('span', 'announcement-footer-note', '有基于本站的开源项目？'));
+  footerProjects.append(el('span', 'announcement-footer-note', '知道与也西书架相关的公开项目？'));
   const submitLink = externalLink(
     ANNOUNCEMENTS.submitProjectUrl,
-    '前往 GitHub 提交',
+    '推荐相关项目',
     'announcement-footer-link',
     ' →',
   );

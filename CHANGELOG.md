@@ -1,5 +1,9 @@
 # 更新日志
 
+## 2026-12-09
+
+- 公告栏「衍生项目」更名为「与本项目相关的项目」，并在公告栏和 README 收录[科大校园工作台](https://github.com/TwinJades/dsh-ustc-campus)，可在插件内用 AI 查找也西书架的课程资料。
+
 ## 2026-12-05
 
 - 代码继续采用 MIT；本站链接索引和项目文档不再提供通用开放许可。查阅和分享原站链接照常；批量转载、镜像或持续集成本站受保护的内容，请先[申请复用授权](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。

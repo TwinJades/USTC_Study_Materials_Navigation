@@ -1387,8 +1387,8 @@
   .announcement-tablist {
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding: 0 20px;
+    gap: 8px;
+    padding: 0 12px;
     border-block-end: 1px solid var(--border);
     flex-shrink: 0;
     overflow-x: auto;
@@ -1403,7 +1403,7 @@
     justify-content: center;
     gap: 6px;
     min-block-size: 36px;
-    padding: 6px 8px;
+    padding: 6px 4px;
     border: 0;
     border-radius: 0;
     background: transparent;

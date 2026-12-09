@@ -1,6 +1,6 @@
-name: 推荐衍生项目
-description: 分享基于也西书架数据开发的公开项目、工具或题库。
-title: '[衍生项目] '
+name: 推荐相关项目
+description: 分享与也西书架有联系的公开项目、工具或题库。
+title: '[相关项目] '
 body:
   - type: markdown
     attributes:
@@ -24,14 +24,14 @@ body:
     id: author
     attributes:
       label: 作者或维护者
-      description: 希望在公告栏「衍生项目」中展示的作者名或 GitHub 用户名。
+      description: 希望在公告栏「与本项目相关的项目」中展示的作者名或 GitHub 用户名。
     validations:
       required: true
   - type: textarea
     id: summary
     attributes:
       label: 项目简介
-      description: 简述项目做什么、怎么用，以及用到了也西书架的哪些数据。
+      description: 简述项目做什么、怎么用，以及它与也西书架有什么联系（例如可在项目中查询本站资料）。
     validations:
       required: true
   - type: input
