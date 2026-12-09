@@ -294,7 +294,7 @@ function buildPanel() {
   const titleCopy = el('div', 'announcement-title-copy');
   const title = el('h2', 'announcement-title', '公告栏');
   title.id = 'announcement-title';
-  const subtitle = el('p', 'announcement-subtitle', '站内动态与社区项目');
+  const subtitle = el('p', 'announcement-subtitle', '站内动态与相关项目');
   titleCopy.append(title, subtitle);
   titleWrap.append(iconBadge, titleCopy);
 
