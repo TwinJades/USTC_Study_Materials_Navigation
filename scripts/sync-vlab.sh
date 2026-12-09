@@ -15,9 +15,21 @@ exec 9>"$base/sync.lock"
 flock -n 9 || exit 0
 
 if [[ ! -d $repo ]]; then git init --quiet --bare "$repo"; fi
-git -C "$repo" fetch --atomic --quiet --no-tags "$upstream" \
-  refs/heads/main:refs/heads/main \
-  refs/heads/monitoring-data:refs/heads/monitoring-data
+for fetch_attempt in 1 2 3; do
+  if timeout --kill-after=5s 60s git -C "$repo" fetch --atomic --quiet --no-tags "$upstream" \
+    refs/heads/main:refs/heads/main \
+    refs/heads/monitoring-data:refs/heads/monitoring-data; then
+    break
+  else
+    fetch_status=$?
+  fi
+  if (( fetch_attempt == 3 )); then
+    printf 'GitHub 拉取连续失败（退出码 %s），保留当前版本。\n' "$fetch_status" >&2
+    exit "$fetch_status"
+  fi
+  printf 'GitHub 拉取第 %s 次失败（退出码 %s），将重试。\n' "$fetch_attempt" "$fetch_status" >&2
+  sleep "$((fetch_attempt * 3))"
+done
 main=$(git -C "$repo" rev-parse 'refs/heads/main^{commit}')
 monitor=$(git -C "$repo" rev-parse 'refs/heads/monitoring-data:data/monitoring.json')
 if [[ -e $base/current && ! -L $base/current ]]; then
