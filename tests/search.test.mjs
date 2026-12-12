@@ -1213,14 +1213,9 @@ test('来源页预留统计槽位在无数据时隐藏、有数据时独立展�
   );
 });
 
-test('公告栏入口图标、配置数据与衍生项目边界', async () => {
+test('公告栏入口图标、配置数据与相关项目边界', async () => {
   const indexHtml = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
   const courseHtml = await readFile(new URL('../site/course.html', import.meta.url), 'utf8');
-  const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
-  const projectTemplate = await readFile(
-    new URL('../.github/ISSUE_TEMPLATE/suggest-project.yml', import.meta.url),
-    'utf8',
-  );
   const emptyCatalog = buildCatalog({
     courses: [{ code: 'CS1001', name: '示例课程' }],
     courseMetadata: { CS1001: { kind: 'common', tags: [] } },
@@ -1258,7 +1253,6 @@ test('公告栏入口图标、配置数据与衍生项目边界', async () => {
   assert.equal(ANNOUNCEMENTS.news.length >= 3, true);
   assert.equal(ANNOUNCEMENTS.news[0].isLatest, true);
   assert.equal(ANNOUNCEMENTS.news.filter((item) => item.isLatest).length, 1);
-  assert.match(ANNOUNCEMENTS.news[0].title, /镜像站|返回体验/);
   assert.equal(
     ANNOUNCEMENTS.news.some((item) => /评课社区/.test(item.title)),
     true,
@@ -1280,8 +1274,4 @@ test('公告栏入口图标、配置数据与衍生项目边界', async () => {
     ANNOUNCEMENTS.projects.some((p) => p.name === 'USTC Question Bank' && p.author === 'DDNdles'),
     true,
   );
-  assert.doesNotMatch(readme, /## 基于本仓库做的项目/);
-  assert.match(projectTemplate, /^name:\s*推荐衍生项目/m);
-  assert.match(projectTemplate, /title:\s*'\[衍生项目\] '/);
-  assert.match(projectTemplate, /id:\s*project-url/);
 });

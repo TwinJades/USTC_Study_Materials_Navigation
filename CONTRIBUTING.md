@@ -1,13 +1,13 @@
 # 参与贡献
 
-欢迎推荐课程资料、分享衍生项目、反馈问题或提交 Pull Request（PR）。
+欢迎推荐课程资料、分享相关项目、反馈问题或提交 Pull Request（PR）。
 
 ## 提交 Issue
 
 提交前请先搜索已有 Issue 和 PR，避免重复。由于本仓库完全公开，请只分享公开链接，不要上传资料原件、账号凭据、临时签名链接或包含个人信息的截图。
 
 - [提交资料链接](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml)：欢迎资料提供者提交自己在原站发布的链接，也欢迎读者推荐已公开的原站入口。附上课名或课号及简要说明；本站只收录和展示链接，不收文件。
-- [推荐衍生项目](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)：分享基于也西书架数据开发的公开项目、工具或题库。
+- [推荐相关项目](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)：分享与也西书架有联系的公开项目、工具或题库，说明它与本站的联系。
 - [申请复用授权](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)：如需镜像、转载或持续集成本站受保护的链接索引或项目文档，请说明用途、范围与使用方式。这个入口不受理第三方文件授权，也不是提交资料链接的入口。
 - [报告问题](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=report-problem.yml)：反馈页面异常、外链失效或课程归属有误，尽量附上页面链接与复现方式。
 - [提出改进建议](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=feature-request.yml)：聊聊使用场景和遇到的不便；若涉及批量收录、数据结构或较大交互改动，建议先开 Issue 沟通方案。
