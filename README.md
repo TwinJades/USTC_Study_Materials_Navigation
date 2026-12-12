@@ -52,7 +52,14 @@
 
 - **中科大在校同学交流群**：QQ 群 `1135099242`，找资料、反馈问题或提供线索都可以直接进群。
 - **提交资料链接**：欢迎资料提供者[提交原站链接，请本站收录](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-source.yml)，也欢迎读者推荐公开来源。文件留在原站，请勿上传原件；收录后按你留下的署名致谢。
-- **复用本站索引**：需要镜像、转载或持续集成本站受保护的链接索引或项目文档，请先[申请复用授权](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。已上线的工具或题库可通过[推荐衍生项目表单](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)申请在站内公告栏展示。
+- **复用本站索引**：需要镜像、转载或持续集成本站受保护的链接索引或项目文档，请先[申请复用授权](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=data-cooperation.yml)。
+
+### 与本项目相关的项目
+
+- [科大校园工作台（dsh-ustc-campus）](https://github.com/TwinJades/dsh-ustc-campus)：DeepSeek Harness（DSH）和词元工坊的非官方校园插件，可在 AI 对话中查也西书架的课程资料，也可查看课表、报名二课、提交作业和预约图书馆。
+- [USTC Question Bank](https://github.com/DDNdles/USTC-Question-Bank)：参考也西书架等索引整理的本科课程题库，按课程和知识点组织题目与解析，提供 JSONL 数据。
+
+也欢迎[推荐相关项目](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)在站内公告栏展示。
 
 ## 文档与许可
 

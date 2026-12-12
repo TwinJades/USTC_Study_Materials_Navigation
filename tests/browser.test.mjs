@@ -1383,8 +1383,13 @@ test(
     assert.equal(afterOpen.unread, null, '打开公告栏后未读红点应消除');
     assert.ok(afterOpen.seen, '应写入已读版本号到 localStorage');
     assert.match(afterOpen.newsText, /公告栏上线/);
+    assert.match(afterOpen.newsText, /科大校园工作台已收录/);
     assert.equal(afterOpen.hiddenPanelHeight, 0, '非活动 tabpanel 不应占高度');
     assert.equal(afterOpen.courseCount, 2, '打开公告栏不得影响当前搜索结果');
+    const projectsLabel = await cdp.evaluate(
+      `document.querySelector('#announcement-projects-tab .announcement-tab-label').textContent`,
+    );
+    assert.equal(projectsLabel, '与本项目相关的项目');
 
     // 2. 鼠标点击切页不应留下 :focus-visible 蓝框，键盘方向键可正常切换。
     const projTabBox = await cdp.evaluate(`(() => {
@@ -1420,8 +1425,14 @@ test(
     );
     assert.match(projectText, /USTC Question Bank/);
     assert.match(projectText, /DDNdles/);
+    const campusLink = await cdp.evaluate(`(() => {
+      const card = [...document.querySelectorAll('#announcement-projects li')]
+        .find((item) => item.querySelector('h3').textContent === '科大校园工作台');
+      return card?.querySelector('a')?.href;
+    })()`);
+    assert.equal(campusLink, 'https://github.com/TwinJades/dsh-ustc-campus');
 
-    // 键盘 ArrowLeft / ArrowRight 切换回近期更新再切回衍生项目。
+    // 键盘 ArrowLeft 切换回近期更新。
     await cdp.evaluate(`document.querySelector('#announcement-projects-tab').focus()`);
     await cdp.send('Input.dispatchKeyEvent', {
       type: 'keyDown',
@@ -1481,6 +1492,8 @@ test(
           toggleRect: toggle.getBoundingClientRect().toJSON(),
           tablistRect: tablist.getBoundingClientRect().toJSON(),
           bodyRect: body.getBoundingClientRect().toJSON(),
+          tablistScrollWidth: tablist.scrollWidth,
+          tablistClientWidth: tablist.clientWidth,
           orientation: tablist.getAttribute('aria-orientation'),
         };
       })()`);
@@ -1545,6 +1558,10 @@ test(
         assert.ok(
           metrics.rect.left >= 14 && viewport.width - metrics.rect.right >= 14,
           '手机端两侧应留呼吸边距',
+        );
+        assert.ok(
+          metrics.tablistScrollWidth <= metrics.tablistClientWidth,
+          '手机端应完整显示相关项目标签，无需横向滚动',
         );
       }
 
