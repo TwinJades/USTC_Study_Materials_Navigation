@@ -212,6 +212,8 @@ npm run monitor -- --publish
 
 ## 监控
 
+本地用 `node scripts/quality-report.mjs` 查看重复文件、未取样的公开直链、未知访问方式和缺少署名等复核线索。加 `--json` 输出结构化结果；发现线索时退出码为 1，读取失败为 2。该工具不改写资料。
+
 - `--dry-run`（默认）：只读运行，执行真实检查并打印报告，不写入本地或远端。
 - `--write-local`：执行真实检查，仅写入本地 `data/monitoring.json`。
 - `--load-published`：从 `monitoring-data` 获取并校验快照，剔除已下架来源基线后写入本地；缺失或校验失败时直接退出。
