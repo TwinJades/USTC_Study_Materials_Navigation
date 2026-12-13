@@ -5,7 +5,8 @@
  * DevTools 协议（Node 内置 WebSocket）执行页面脚本并读取计算样式。
  * 合成 catalog 只存在于内存与临时 HTTP 服务中，不写入仓库或 dist。
  */
-import test from 'node:test';
+import test, { after } from 'node:test';
+import { browserArgs, browserSuite } from './support/browser-session.mjs';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { createReadStream, existsSync } from 'node:fs';
@@ -401,7 +402,7 @@ const delay = (milliseconds) => new Promise((resolve) => setTimeout(resolve, mil
 function launchBrowser(executable, userDataDir) {
   const child = spawn(
     executable,
-    [
+    browserArgs([
       '--headless=new',
       '--disable-gpu',
       '--hide-scrollbars',
@@ -420,7 +421,7 @@ function launchBrowser(executable, userDataDir) {
       `--user-data-dir=${userDataDir}`,
       '--window-size=1280,900',
       'about:blank',
-    ],
+    ]),
     { stdio: ['ignore', 'ignore', 'pipe'], windowsHide: true },
   );
   let stderr = '';
@@ -438,7 +439,7 @@ function launchBrowser(executable, userDataDir) {
   };
 }
 
-async function waitForDevToolsPort(portFile, browser) {
+async function waitForDevToolsUrl(portFile, browser) {
   const deadline = Date.now() + 20000;
   while (Date.now() < deadline) {
     if (browser.launchError()) {
@@ -449,42 +450,17 @@ async function waitForDevToolsPort(portFile, browser) {
     }
     try {
       const content = await readFile(portFile, 'utf8');
-      const [portLine] = content.trim().split(/\r?\n/u);
+      const [portLine, endpoint] = content.trim().split(/\r?\n/u);
       const port = Number(portLine);
-      if (Number.isInteger(port) && port > 0) return port;
+      if (Number.isInteger(port) && port > 0 && endpoint?.startsWith('/devtools/browser/')) {
+        return `ws://127.0.0.1:${port}${endpoint}`;
+      }
     } catch {
       // 端口文件尚未生成。
     }
     await delay(50);
   }
   throw new Error(`等待 DevTools 端口超时：${browser.stderr()}`);
-}
-
-async function fetchJson(url) {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`HTTP ${response.status}：${url}`);
-  return response.json();
-}
-
-async function waitForPageTarget(port, browser) {
-  const deadline = Date.now() + 10000;
-  while (Date.now() < deadline) {
-    try {
-      const targets = await fetchJson(`http://127.0.0.1:${port}/json/list`);
-      const page = targets.find((target) => target.type === 'page' && target.webSocketDebuggerUrl);
-      if (page) return page;
-    } catch {
-      // 浏览器尚未就绪。
-    }
-    if (browser.launchError()) {
-      throw new Error(`浏览器启动失败：${browser.launchError().message}`);
-    }
-    if (browser.child.exitCode !== null) {
-      throw new Error(`浏览器提前退出（code=${browser.child.exitCode}）：${browser.stderr()}`);
-    }
-    await delay(50);
-  }
-  throw new Error(`等待页面 target 超时：${browser.stderr()}`);
 }
 
 function createCdpClient(webSocket) {
@@ -502,6 +478,7 @@ function createCdpClient(webSocket) {
     const entry = pending.get(message.id);
     if (!entry) return;
     pending.delete(message.id);
+    clearTimeout(entry.timer);
     if (message.error) {
       entry.reject(new Error(`${message.error.message}（code=${message.error.code}）`));
     } else {
@@ -510,18 +487,29 @@ function createCdpClient(webSocket) {
   });
 
   webSocket.addEventListener('close', () => {
-    for (const entry of pending.values()) entry.reject(new Error('CDP 连接已关闭。'));
+    for (const entry of pending.values()) {
+      clearTimeout(entry.timer);
+      entry.reject(new Error('CDP 连接已关闭。'));
+    }
     pending.clear();
   });
 
-  function send(method, params = {}) {
+  function send(method, params = {}, sessionId) {
     return new Promise((resolve, reject) => {
-      const id = (nextId += 1);
-      pending.set(id, { resolve, reject });
-      webSocket.send(JSON.stringify({ id, method, params }));
+      if (webSocket.readyState !== WebSocket.OPEN) throw new Error('共享浏览器已断开，不再重启。');
+      const id = ++nextId;
+      const timer = setTimeout(() => {
+        pending.delete(id);
+        reject(new Error(`CDP 命令超时：${method}`));
+      }, 20000);
+      pending.set(id, { resolve, reject, timer });
+      webSocket.send(JSON.stringify({ id, method, params, sessionId }));
     });
   }
+  return { send, session: (id) => pageClient((method, params) => send(method, params, id)) };
+}
 
+function pageClient(send) {
   async function evaluate(expression) {
     const result = await send('Runtime.evaluate', {
       expression,
@@ -556,16 +544,24 @@ function createCdpClient(webSocket) {
     );
   }
 
-  return { send, evaluate, waitFor, close: () => webSocket.close() };
+  return { send, evaluate, waitFor };
 }
 
 function connectWebSocket(url) {
   return new Promise((resolve, reject) => {
     const webSocket = new WebSocket(url);
-    webSocket.addEventListener('open', () => resolve(webSocket), { once: true });
-    webSocket.addEventListener('error', () => reject(new Error(`WebSocket 连接失败：${url}`)), {
-      once: true,
-    });
+    const timer = setTimeout(() => {
+      reject(new Error('浏览器调试连接超时'));
+      webSocket.close();
+    }, 10000);
+    webSocket.onopen = () => {
+      clearTimeout(timer);
+      resolve(webSocket);
+    };
+    webSocket.onerror = () => {
+      clearTimeout(timer);
+      reject(new Error(`WebSocket 连接失败：${url}`));
+    };
   });
 }
 
@@ -574,7 +570,7 @@ function connectWebSocket(url) {
 /* ------------------------------------------------------------------ */
 
 async function stopBrowser(browser) {
-  if (!browser || !browser.child.pid || browser.child.exitCode !== null) return;
+  if (!browser?.child.pid || browser.child.exitCode !== null || browser.child.signalCode) return;
   if (process.platform === 'win32') {
     spawnSync('taskkill', ['/pid', String(browser.child.pid), '/T', '/F'], {
       stdio: 'ignore',
@@ -603,36 +599,7 @@ test(
     timeout: 90000,
   },
   async (t) => {
-    const catalog = createFixtureCatalog();
-    const { server, origin } = await startSiteServer(catalog);
-    const userDataDir = await mkdtemp(path.join(os.tmpdir(), 'ustc-nav-browser-'));
-    let browser = null;
-    let cdp = null;
-
-    t.after(async () => {
-      try {
-        cdp?.close();
-      } catch {
-        // 已关闭。
-      }
-      await stopBrowser(browser);
-      await new Promise((resolve) => server.close(resolve));
-      await rm(userDataDir, {
-        recursive: true,
-        force: true,
-        maxRetries: 10,
-        retryDelay: 200,
-      }).catch(() => {});
-    });
-
-    browser = launchBrowser(BROWSER_PATH, userDataDir);
-    const port = await waitForDevToolsPort(path.join(userDataDir, 'DevToolsActivePort'), browser);
-    const target = await waitForPageTarget(port, browser);
-    const webSocket = await connectWebSocket(target.webSocketDebuggerUrl);
-    cdp = createCdpClient(webSocket);
-    await cdp.send('Page.enable');
-    await cdp.send('Runtime.enable');
-
+    const { origin, cdp } = await openBrowserEnv(t);
     const courseUrl = `${origin}/course.html?code=${encodeURIComponent(COURSE_CODE)}`;
     await cdp.send('Page.navigate', { url: courseUrl });
     try {
@@ -804,53 +771,40 @@ test(
   },
 );
 
+let browser;
+let socket;
+let userDataDir;
+const openContext = browserSuite(async () => {
+  userDataDir = await mkdtemp(path.join(os.tmpdir(), 'ustc-nav-browser-'));
+  browser = launchBrowser(BROWSER_PATH, userDataDir);
+  const url = await waitForDevToolsUrl(path.join(userDataDir, 'DevToolsActivePort'), browser);
+  socket = await connectWebSocket(url);
+  return createCdpClient(socket);
+});
+
+after(async () => {
+  try {
+    socket?.close();
+    await stopBrowser(browser);
+  } finally {
+    if (userDataDir) {
+      await rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
+    }
+  }
+});
+
 async function openBrowserEnv(t, options = {}) {
+  const openTab = await openContext(t);
   const catalog = options.catalog ?? createFixtureCatalog();
   const { server, origin } = await startSiteServer(catalog, options);
-  const userDataDir = await mkdtemp(path.join(os.tmpdir(), 'ustc-nav-browser-'));
-  const browser = launchBrowser(BROWSER_PATH, userDataDir);
-  const port = await waitForDevToolsPort(path.join(userDataDir, 'DevToolsActivePort'), browser);
-  const target = await waitForPageTarget(port, browser);
-  const webSocket = await connectWebSocket(target.webSocketDebuggerUrl);
-  const cdp = createCdpClient(webSocket);
-  await cdp.send('Page.enable');
-  await cdp.send('Runtime.enable');
-
-  const extraClients = [];
-  t.after(async () => {
-    for (const client of extraClients) {
-      try {
-        client.close();
-      } catch {
-        // 已关闭。
-      }
-    }
-    try {
-      cdp.close();
-    } catch {
-      // 已关闭。
-    }
-    await stopBrowser(browser);
-    await new Promise((resolve) => server.close(resolve));
-    await rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }).catch(
-      () => {},
-    );
-  });
-
-  async function openTab(url) {
-    const { targetId } = await cdp.send('Target.createTarget', { url });
-    const targets = await fetchJson(`http://127.0.0.1:${port}/json/list`);
-    const found = targets.find((entry) => entry.id === targetId && entry.webSocketDebuggerUrl);
-    if (!found) throw new Error(`找不到新建标签页 target：${targetId}`);
-    const ws = await connectWebSocket(found.webSocketDebuggerUrl);
-    const client = createCdpClient(ws);
-    extraClients.push(client);
-    await client.send('Page.enable');
-    await client.send('Runtime.enable');
-    return client;
-  }
-
-  return { origin, cdp, openTab };
+  t.after(
+    () =>
+      new Promise((resolve) => {
+        server.close(resolve);
+        server.closeAllConnections();
+      }),
+  );
+  return { origin, cdp: await openTab('about:blank'), openTab };
 }
 
 test(

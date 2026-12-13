@@ -225,6 +225,8 @@ npm run monitor -- --publish
 
 - 改资料或数据契约：用 Node.js 24 或以上运行 `npm run validate -- --strict-research`、`npm test` 和 `npm run build`。
 - 改界面：构建后用 `npm run serve` 打开实际页面检查。浏览器测试可通过 `CHROME_PATH` 或 `EDGE_PATH` 指定路径；确认实际运行而非跳过。课程页回归覆盖两种模式下题面与配套解答的文件摘要、日期和大小。
+- 每轮 `tests/browser.test.mjs` 仅启动一次专用浏览器，连接或进程失败时整轮报错，不自动重启。每个用例创建独立站点和 BrowserContext，用例中的多个标签共用该上下文。新增用例统一使用 `openBrowserEnv`。
+- Windows 上统一合并 `--disable-features`，禁用 `AutofillAiWalletPrivatePasses` 与 `AutofillAmbientAutofill`（[Chromium 541310282](https://issues.chromium.org/issues/541310282)、[562403601](https://issues.chromium.org/issues/562403601)）。先用 `node --test tests/browser-session.test.mjs` 检查参数和生命周期，不启动浏览器。首次实际回归仅在专用测试账户或虚拟机中执行，核对进程参数及安全事件 4625；出现失败认证立即停止。`npm test` 也包含真实浏览器测试。
 
 ## 部署路径
 
