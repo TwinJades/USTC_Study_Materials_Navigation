@@ -30,6 +30,7 @@ import {
   parseArgs,
   runMonitor,
 } from '../scripts/monitor.mjs';
+import { HISTORY_RELATIVE_PATH } from '../scripts/lib/monitor-history.mjs';
 
 const NOW = new Date('2026-11-18T00:00:00.000Z');
 const HEAD_OLD = 'a'.repeat(40);
@@ -388,6 +389,10 @@ function createGithubFixture(options = {}) {
     nextCommentId: 1,
     monitoringSha: options.monitoringSha ?? null,
     monitoringContent: options.monitoringContent ?? null,
+    historySha: options.historySha ?? null,
+    historyContent: options.historyContent ?? null,
+    historyPuts: [],
+    historyConflictOnPut: options.historyConflictOnPut ?? false,
     defaultBranch: options.defaultBranch ?? 'main',
     puts: [],
     requests: [],
@@ -478,6 +483,27 @@ function createGithubFixture(options = {}) {
     ) {
       return json(options.blobStatus ?? 200, options.blob);
     }
+    if (path === `/repos/o/r/contents/${HISTORY_RELATIVE_PATH}` && method === 'GET') {
+      assert.equal(parsed.searchParams.get('ref'), MONITORING_BRANCH);
+      if (!state.historySha) return json(404, { message: 'Not Found' });
+      return json(200, {
+        type: 'file',
+        sha: state.historySha,
+        content: state.historyContent,
+        encoding: 'base64',
+      });
+    }
+    if (path === `/repos/o/r/contents/${HISTORY_RELATIVE_PATH}` && method === 'PUT') {
+      const payload = JSON.parse(body);
+      assert.equal(payload.branch, MONITORING_BRANCH);
+      if (state.historyConflictOnPut || (payload.sha && payload.sha !== state.historySha)) {
+        return json(409, { message: 'sha does not match the current file' });
+      }
+      state.historyPuts.push(payload);
+      state.historySha = blobSha(Buffer.from(payload.content, 'base64'));
+      state.historyContent = payload.content;
+      return json(200, { content: { sha: state.historySha }, commit: { sha: 'commit-2' } });
+    }
     if (path === `/repos/o/r/contents/${MONITORING_RELATIVE_PATH}` && method === 'PUT') {
       const payload = JSON.parse(body);
       assert.equal(payload.branch, MONITORING_BRANCH);
@@ -558,7 +584,7 @@ function baseRunOptions(fixture, { monitoring = null, mode = 'dry-run' } = {}) {
   if (mode === 'publish' && monitoring && fixture.state && !fixture.state.monitoringSha) {
     seedMonitoring(fixture, monitoring);
   }
-  const saved = { value: null };
+  const saved = { value: null, history: null };
   const sources = [
     {
       id: 'src-a',
@@ -576,6 +602,10 @@ function baseRunOptions(fixture, { monitoring = null, mode = 'dry-run' } = {}) {
       loadMonitoring: async () => monitoring,
       saveMonitoring: async (value) => {
         saved.value = value;
+      },
+      loadHistory: async () => null,
+      saveHistory: async (value) => {
+        saved.history = value;
       },
       client: fixture.client,
       checkLinksImpl: linkStub(['https://example.com/source-a']),
@@ -1485,4 +1515,249 @@ test('monitor: an empty URL set is not treated as preflight-blocked', async () =
   });
   assert.ok(saved.value);
   assert.deepEqual(saved.value.links, []);
+});
+
+// ---------------------------------------------------------------------------
+// 来源变化分级与外链历史
+
+function linkResult(url, overrides = {}) {
+  return {
+    url,
+    status: 'reachable',
+    http_status: 200,
+    reason: 'ok',
+    checked_at: NOW.toISOString(),
+    final_url: url,
+    ...overrides,
+  };
+}
+
+test('monitor: 仅修改无资料引用的 README 不发通知，仍保存最新基线', async () => {
+  const oldFiles = { 'README.md': HEAD_OLD };
+  const tree = treeFromFiles(oldFiles);
+  tree[HEAD_NEW].recursive.tree = [{ path: 'README.md', type: 'blob', sha: HEAD_NEW }];
+  const fixture = createGithubFixture({ head: HEAD_NEW, tree });
+  const { options, saved } = baseRunOptions(fixture, {
+    mode: 'publish',
+    monitoring: monitoringWith(oldFiles),
+  });
+  await runMonitor(options);
+  assert.equal(fixture.state.comments.length, 0);
+  assert.equal(saved.value.repositories['src-a'].head_sha, HEAD_NEW);
+});
+
+test('monitor: 来源变化按分级聚合，疑似改名与原始清单分开呈现，基线仍在通知后推进', async () => {
+  const blob = (n) => n.toString(16).padStart(40, '0');
+  const oldFiles = {
+    'exams/2024/final.pdf': blob(1),
+    'README.md': blob(2),
+    'notes/old.txt': blob(3),
+  };
+  const tree = treeFromFiles(oldFiles);
+  tree[HEAD_NEW].recursive.tree = [
+    { path: 'exams/2024/2024-final.pdf', type: 'blob', sha: blob(1) },
+    { path: 'README.md', type: 'blob', sha: blob(4) },
+    { path: 'exams/2025/midterm.pdf', type: 'blob', sha: blob(5) },
+    { path: 'notes/old.txt', type: 'blob', sha: blob(3) },
+  ];
+  const fixture = createGithubFixture({ head: HEAD_NEW, tree });
+  const { options, saved } = baseRunOptions(fixture, {
+    mode: 'publish',
+    monitoring: monitoringWith(oldFiles),
+  });
+  options.resources = [
+    {
+      id: 'res-1',
+      title: '2024 期末',
+      course_codes: ['MATH1001'],
+      locations: [
+        {
+          source_id: 'src-a',
+          page_url: 'https://github.com/o/r/blob/main/exams/2024/final.pdf',
+          download_page: null,
+          download_url: null,
+        },
+      ],
+    },
+  ];
+
+  const report = await runMonitor(options);
+  const changes = report.repositories[0].changes;
+  assert.deepEqual(changes.counts.tiers, { urgent: 1, high: 1, medium: 0, low: 1 });
+  assert.equal(changes.counts.renames, 1);
+  assert.equal(changes.counts.raw.added, 2);
+  assert.equal(changes.counts.raw.removed, 1);
+
+  const body = fixture.state.comments[0].body;
+  assert.match(body, /#### 紧急：已收录资料引用的文件被删除或移动（1）/);
+  assert.match(body, /exams\/2024\/final\.pdf.*→.*exams\/2024\/2024-final\.pdf/);
+  assert.match(body, /MATH1001/);
+  assert.match(body, /#### 高：新增试卷、答案、作业或课程目录（1）/);
+  assert.match(body, /`exams\/2025\/`：新增 1（\.pdf 1）/);
+  assert.match(body, /<details>/);
+  assert.match(body, /完整原始文件清单 · 疑似改名（1）/);
+  assert.equal(saved.value.repositories['src-a'].head_sha, HEAD_NEW);
+});
+
+test('monitor: 外链历史按证据推进，单次无响应只观察、持续无响应才入队、恢复后记事件', async () => {
+  const fixture = createGithubFixture({ tree: treeFromFiles({ 'a.txt': 'sha-a' }) });
+  const url = 'https://example.com/source-a';
+  const timeout = {
+    url,
+    status: 'unknown',
+    http_status: null,
+    reason: 'timeout',
+    checked_at: '2026-11-18T00:00:00.000Z',
+    final_url: null,
+  };
+  const run = async (link, history) => {
+    const { options, saved } = baseRunOptions(fixture, { mode: 'write-local' });
+    options.checkLinksImpl = async (urls) =>
+      urls.map((item) => (item === url ? link : linkRecord(item)));
+    options.loadHistory = async () => history;
+    const report = await runMonitor(options);
+    return { report, saved };
+  };
+
+  const first = await run(timeout, null);
+  assert.equal(first.report.link_queues.counts.watching, 1);
+  assert.equal(first.report.link_queues.counts.failed, 0);
+  assert.equal(first.saved.history.links[url].consecutive_failures, 1);
+
+  // 预检未放行的一轮没有证据：历史不变，也不重写文件。
+  const blocked = await run({ ...timeout, reason: 'private_host' }, first.saved.history);
+  assert.equal(blocked.report.history.changed, false);
+  assert.equal(blocked.saved.history, null);
+
+  const second = await run(
+    { ...timeout, checked_at: '2026-11-25T00:00:00.000Z' },
+    first.saved.history,
+  );
+  assert.equal(second.report.link_queues.counts.persistent, 1);
+  assert.equal(second.report.link_queues.failed[0].streak, 2);
+  assert.equal(second.report.link_queues.failed[0].newly_failed, false);
+  assert.equal(second.saved.history.links[url].consecutive_failures, 2);
+  assert.match(formatReport(second.report), /连续 2 次无响应/);
+
+  const third = await run(linkResult(url), second.saved.history);
+  assert.equal(third.report.link_queues.counts.recovered, 1);
+  assert.equal(third.saved.history.links[url].consecutive_failures, 0);
+  assert.equal(third.saved.history.links[url].last_success_at, NOW.toISOString());
+  assert.equal(third.saved.history.events[0].type, 'recovered');
+  assert.match(formatReport(third.report), /已恢复/);
+});
+
+test('monitor: 队列标出受影响的课程与资料，并区分有无备用入口', async () => {
+  const fixture = createGithubFixture({ tree: treeFromFiles({ 'a.txt': 'sha-a' }) });
+  const { options } = baseRunOptions(fixture, { mode: 'dry-run' });
+  options.resources = [
+    {
+      id: 'res-1',
+      title: '课程讲义',
+      course_codes: ['MATH1001'],
+      locations: [
+        {
+          source_id: 'src-a',
+          page_url: 'https://example.com/gone',
+          download_page: null,
+          download_url: null,
+        },
+      ],
+    },
+    {
+      id: 'res-2',
+      title: '历年试卷',
+      course_codes: ['MATH1002'],
+      locations: [
+        {
+          source_id: 'src-a',
+          page_url: 'https://example.com/gone',
+          download_page: null,
+          download_url: 'https://example.com/ok',
+        },
+      ],
+    },
+  ];
+  options.checkLinksImpl = async (urls) =>
+    urls.map((url) =>
+      url.endsWith('/gone')
+        ? linkResult(url, { status: 'missing', http_status: 404, reason: 'not_found' })
+        : linkResult(url),
+    );
+
+  const report = await runMonitor(options);
+  const [item] = report.link_queues.failed;
+  assert.equal(item.url, 'https://example.com/gone');
+  assert.equal(item.newly_failed, true);
+  assert.equal(item.sole_entry, true);
+  assert.deepEqual(
+    item.resources.map(({ id }) => id),
+    ['res-1', 'res-2'],
+  );
+  const text = formatReport(report);
+  assert.match(text, /MATH1001、MATH1002/);
+  assert.match(text, /无备用入口，优先处理/);
+});
+
+test('monitor: publish 先写外链历史再写快照；历史并发冲突时整体中止', async () => {
+  const oldFiles = { 'old.txt': HEAD_OLD };
+  const tree = treeFromFiles(oldFiles);
+  tree[HEAD_NEW].recursive.tree = [{ path: 'new.txt', type: 'blob', sha: HEAD_NEW }];
+  const fixture = createGithubFixture({ head: HEAD_NEW, tree, historyConflictOnPut: true });
+  const monitoring = monitoringWith(oldFiles);
+  monitoring.links = [linkResult('https://example.com/source-a')];
+  const { options, saved } = baseRunOptions(fixture, { mode: 'publish', monitoring });
+  options.checkLinksImpl = async (urls) =>
+    urls.map((url) =>
+      url.endsWith('/source-a')
+        ? linkResult(url, { status: 'missing', http_status: 404, reason: 'not_found' })
+        : linkResult(url),
+    );
+
+  await assert.rejects(runMonitor(options), { code: 'conflict' });
+  assert.equal(fixture.state.historyPuts.length, 0);
+  assert.equal(fixture.state.puts.length, 0, '监控快照不应在历史冲突后写入');
+  assert.equal(saved.value, null);
+  // 通知先于写入发出：一条来源变化，外加一条本轮确认失效的外链通知。
+  assert.equal(fixture.state.comments.length, 2, '通知已先于写入发出');
+  assert.match(fixture.state.comments[1].body, /^<!-- ustc-source-monitor queue=[0-9a-f]{32} -->/);
+  assert.match(fixture.state.comments[1].body, /已确认失效.*https:\/\/example\.com\/source-a/);
+
+  // 冲突未解除时重试：远端历史没变，外链通知按同一标记跳过，不会重复发评论。
+  fixture.state.historyConflictOnPut = false;
+  const retry = baseRunOptions(fixture, { mode: 'publish', monitoring });
+  retry.options.checkLinksImpl = options.checkLinksImpl;
+  await runMonitor(retry.options);
+  assert.equal(fixture.state.comments.length, 2, '同一轮重试不重复发外链通知');
+  assert.equal(fixture.state.historyPuts.length, 1);
+  assert.equal(fixture.state.puts.length, 1);
+});
+
+test('monitor: 全部预检未放行时不读取也不写入外链历史', async () => {
+  const oldFiles = { 'old.txt': HEAD_OLD };
+  const tree = treeFromFiles(oldFiles);
+  tree[HEAD_NEW].recursive.tree = [{ path: 'new.txt', type: 'blob', sha: HEAD_NEW }];
+  const fixture = createGithubFixture({ head: HEAD_NEW, tree });
+  const baseline = monitoringWith(oldFiles);
+  baseline.links = [linkResult('https://example.com/source-a')];
+  const { options, saved } = baseRunOptions(fixture, { mode: 'publish', monitoring: baseline });
+  options.checkLinksImpl = async (urls) =>
+    urls.map((url) =>
+      linkResult(url, {
+        status: 'unknown',
+        http_status: null,
+        reason: 'private_host',
+        final_url: null,
+      }),
+    );
+
+  const report = await runMonitor(options);
+  assert.equal(report.write_skipped.reason, 'preflight_only');
+  assert.equal(report.history.changed, false);
+  assert.equal(saved.history, null);
+  assert.equal(fixture.state.historyPuts.length, 0);
+  assert.ok(
+    !fixture.state.requests.some((request) => request.path.endsWith(HISTORY_RELATIVE_PATH)),
+    '没有证据的一轮不应读取远端历史',
+  );
 });

@@ -23,14 +23,33 @@ import {
 import {
   MAX_COMMENT_CHARS,
   chunkMarker,
-  chunkText,
   createGitHubClient,
   diffFiles,
   githubFileUrl,
   monitorIssueBody,
 } from './lib/github.mjs';
+import {
+  analyzeSourceChanges,
+  buildReferenceIndex,
+  buildSourceChangeBlocks,
+  chunkBlocks,
+  isMaintenancePath,
+} from './lib/monitor-changes.mjs';
+import {
+  HISTORY_RELATIVE_PATH,
+  buildLinkQueues,
+  buildQueueNotice,
+  createEmptyHistory,
+  formatLinkQueues,
+  formatSourceHealth,
+  normalizeHistory,
+  summarizeSourceHealth,
+  updateLinkHistory,
+} from './lib/monitor-history.mjs';
 
 export const MONITORING_RELATIVE_PATH = 'data/monitoring.json';
+// 外链历史不进入 data/monitoring.json：本地放在已忽略的工作目录，发布时单独写入数据分支。
+export const LOCAL_HISTORY_PATH = '.task-work/monitoring-history.json';
 const MONITORING_BRANCH = 'monitoring-data';
 export const MONITOR_MODES = ['dry-run', 'write-local', 'publish'];
 
@@ -51,7 +70,10 @@ const USAGE = `用法：node scripts/monitor.mjs [--dry-run|--write-local|--load
   --publish        检查后发送 Issue 通知，更新 monitoring-data 分支并同步本地快照
   --repo           指定目标 owner/repo（默认取 GITHUB_REPOSITORY 或 git remote origin）
 
-  环境变量：GITHUB_TOKEN（--publish 必需，其余模式可选）、GITHUB_REPOSITORY（可选）`;
+  环境变量：GITHUB_TOKEN（--publish 必需，其余模式可选）、GITHUB_REPOSITORY（可选）
+
+  外链历史独立于 data/monitoring.json：--write-local 写入 ${LOCAL_HISTORY_PATH}，
+  --publish 写入 ${MONITORING_BRANCH} 分支的 ${HISTORY_RELATIVE_PATH}。`;
 
 export function parseArgs(argv) {
   const options = { mode: null, repo: null, help: false };
@@ -225,7 +247,14 @@ function validateGithubDescriptor(source) {
   return { owner, repo, branch };
 }
 
-async function checkRepositorySources({ sources, baseline, client, nowIso, target }) {
+async function checkRepositorySources({
+  sources,
+  baseline,
+  client,
+  nowIso,
+  target,
+  references = null,
+}) {
   const results = [];
   const treeCache = new Map();
   const workflowUrl = target
@@ -260,6 +289,7 @@ async function checkRepositorySources({ sources, baseline, client, nowIso, targe
       status: 'error',
       files: previous?.files ?? [],
       diff: null,
+      changes: null,
       error: null,
       workflow_url: workflowUrl,
     };
@@ -281,6 +311,12 @@ async function checkRepositorySources({ sources, baseline, client, nowIso, targe
       }
       baseResult.files = files;
       baseResult.diff = diffFiles(previous?.files ?? [], files);
+      baseResult.changes = analyzeSourceChanges({
+        diff: baseResult.diff,
+        previousFiles: previous?.files ?? [],
+        descriptor: { owner, repo, branch },
+        references,
+      });
       baseResult.status = previous ? 'changed' : 'initialized';
       results.push(baseResult);
     } catch (error) {
@@ -296,39 +332,25 @@ async function checkRepositorySources({ sources, baseline, client, nowIso, targe
   return results;
 }
 
-function formatFileList(title, files, result) {
-  if (files.length === 0) return [];
-  const lines = [`#### ${title}（${files.length}）`];
-  for (const file of files) {
-    lines.push(
-      `- [\`${file.path}\`](${githubFileUrl(result.owner, result.repo, result.branch, file.path)}) \`${file.sha.slice(0, 12)}\``,
-    );
-  }
-  return lines;
+function sourceChangeBlocks(result, { nowIso, maxBlockChars } = {}) {
+  const changes =
+    result.changes ??
+    analyzeSourceChanges({ diff: result.diff, previousFiles: [], descriptor: result });
+  return buildSourceChangeBlocks(
+    { ...result, changes },
+    {
+      nowIso,
+      maxBlockChars,
+      fileUrl: (path) => githubFileUrl(result.owner, result.repo, result.branch, path),
+    },
+  );
 }
 
 export function buildSourceReport(result, { nowIso } = {}) {
-  const { diff } = result;
-  const oldHead = result.previous_head ?? '（首次基线）';
-  const lines = [
-    `### ${result.name || result.source_id}（${result.owner}/${result.repo}@${result.branch}）`,
-    '',
-    `- 来源 ID：\`${result.source_id}\``,
-    `- 旧 head：\`${oldHead}\``,
-    `- 新 head：\`${result.head_sha}\``,
-    `- 变化：新增 ${diff?.added.length ?? 0} / 修改 ${diff?.modified.length ?? 0} / 删除 ${diff?.removed.length ?? 0}`,
-    `- 发现时间：${nowIso ?? new Date().toISOString()}`,
-  ];
-  if (result.workflow_url) lines.push(`- 工作流：${result.workflow_url}`);
-  lines.push('', '以下仅为文件变化，尚未核验课程、年份或授权。', '');
-  lines.push(...formatFileList('新增', diff?.added ?? [], result));
-  lines.push(...formatFileList('修改', diff?.modified ?? [], result));
-  lines.push(...formatFileList('删除', diff?.removed ?? [], result));
-  return lines.join('\n');
+  return sourceChangeBlocks(result, { nowIso }).join('\n\n');
 }
 
 export function buildSourceChunks(result, { nowIso } = {}) {
-  const text = buildSourceReport(result, { nowIso });
   // Reserve room for the longest marker (three chunk digits is plenty).
   const reserved =
     chunkMarker({
@@ -339,7 +361,7 @@ export function buildSourceChunks(result, { nowIso } = {}) {
       chunks: 999,
     }).length + 2;
   const budget = Math.max(1000, MAX_COMMENT_CHARS - reserved);
-  const parts = chunkText(text, budget);
+  const parts = chunkBlocks(sourceChangeBlocks(result, { nowIso, maxBlockChars: budget }), budget);
   return parts.map((part, index) => {
     const marker = chunkMarker({
       sourceId: result.source_id,
@@ -350,6 +372,21 @@ export function buildSourceChunks(result, { nowIso } = {}) {
     });
     return { marker, body: `${marker}\n${part}`, chunk: index + 1, chunks: parts.length };
   });
+}
+
+/** 外链处理队列的通知：只有本轮出现状态变化时才生成一条，否则不打扰维护者。 */
+function queueNotices(queues, previous) {
+  const notice = buildQueueNotice(queues, previous);
+  if (!notice) return [];
+  return [
+    {
+      marker: notice.marker,
+      body: `${notice.marker}\n### 外链状态变化（需核验）\n\n${notice.text
+        .split('\n')
+        .map((line) => `- ${line}`)
+        .join('\n')}`,
+    },
+  ];
 }
 
 function commentMarkers(comments) {
@@ -363,8 +400,31 @@ function commentMarkers(comments) {
   return markers;
 }
 
-async function publishNotifications({ client, target, pending, issueNumber, nowIso }) {
-  const chunks = pending.flatMap((result) => buildSourceChunks(result, { nowIso }));
+async function publishNotifications({
+  client,
+  target,
+  pending,
+  issueNumber,
+  nowIso,
+  notices = [],
+}) {
+  const chunks = [
+    ...pending.flatMap((result) => {
+      // 仅维护性文件且未被资料引用的变更不发评论，仍推进该来源基线。
+      if (
+        result.changes.entries.every(
+          (entry) =>
+            entry.tier === 'low' &&
+            !entry.impact.resources &&
+            isMaintenancePath(entry.path) &&
+            (!entry.previous_path || isMaintenancePath(entry.previous_path)),
+        )
+      )
+        return [];
+      return buildSourceChunks(result, { nowIso });
+    }),
+    ...notices,
+  ];
   if (chunks.length === 0) return { issueNumber, posted: 0, skipped: 0 };
 
   const { issue } = await client.ensureMonitorIssue(target.owner, target.repo, {
@@ -455,6 +515,74 @@ async function readPublishedMonitoring(client, { owner, repo }) {
   return { monitoring, sha: file.sha };
 }
 
+async function readPublishedHistory(client, { owner, repo }) {
+  const file = await client.getContents(owner, repo, HISTORY_RELATIVE_PATH, {
+    ref: MONITORING_BRANCH,
+  });
+  if (!file) return { history: createEmptyHistory(), sha: null };
+  if (
+    file.type !== 'file' ||
+    (file.encoding !== 'none' && (file.encoding !== 'base64' || typeof file.content !== 'string'))
+  ) {
+    throw new MonitorError('无法读取已发布的外链历史', { code: 'remote_content_unavailable' });
+  }
+  if (typeof file.sha !== 'string' || !/^[0-9a-f]{40}$/.test(file.sha)) {
+    throw new MonitorError('外链历史缺少有效的 blob SHA', { code: 'invalid_response' });
+  }
+  const bytes =
+    file.encoding === 'none'
+      ? await client.getBlob(owner, repo, file.sha)
+      : Buffer.from(file.content, 'base64');
+  let raw;
+  try {
+    raw = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+  } catch (cause) {
+    throw new MonitorError('已发布的外链历史不是有效 JSON', {
+      code: 'invalid_remote_history',
+      cause,
+    });
+  }
+  try {
+    return { history: normalizeHistory(raw), sha: file.sha };
+  } catch (cause) {
+    throw new MonitorError(`已发布的外链历史校验失败：${cause.message}`, {
+      code: 'invalid_history',
+      cause,
+    });
+  }
+}
+
+async function readLocalHistory(filePath) {
+  const { readFile } = await import('node:fs/promises');
+  let text;
+  try {
+    text = await readFile(filePath, 'utf8');
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw new MonitorError(`无法读取本地外链历史 ${filePath}：${error.message}`, {
+      code: 'local_history_unreadable',
+      cause: error,
+    });
+  }
+  try {
+    return JSON.parse(text);
+  } catch (cause) {
+    throw new MonitorError(`本地外链历史 ${filePath} 不是有效 JSON`, {
+      code: 'invalid_local_history',
+      cause,
+    });
+  }
+}
+
+async function writeLocalHistory(filePath, history) {
+  const { mkdir, rename, writeFile } = await import('node:fs/promises');
+  const path = await import('node:path');
+  await mkdir(path.dirname(filePath), { recursive: true });
+  const temporary = `${filePath}.tmp`;
+  await writeFile(temporary, `${JSON.stringify(history, null, 2)}\n`, 'utf8');
+  await rename(temporary, filePath);
+}
+
 function removeRetiredBaselines(repositories, sources) {
   const registered = new Set(sources.map(({ id }) => id));
   for (const id of Object.keys(repositories)) {
@@ -467,8 +595,10 @@ async function loadPublishedMonitoring(repo) {
   const target = await resolveTarget({ explicit: repo });
   const client = createGitHubClient({ token: process.env.GITHUB_TOKEN || null });
   const { monitoring, sha } = await readPublishedMonitoring(client, target);
+  const { history } = await readPublishedHistory(client, target);
   removeRetiredBaselines(monitoring.repositories, loadSources());
   writeJsonAtomic(paths.monitoring, monitoring);
+  await writeLocalHistory(LOCAL_HISTORY_PATH, history);
   console.log(`已读取 ${MONITORING_BRANCH}:${MONITORING_RELATIVE_PATH}（blob ${sha}）`);
 }
 
@@ -507,6 +637,9 @@ export async function runMonitor(options = {}) {
   const saveMonitoring =
     options.saveMonitoring ??
     ((value) => dataModule.writeJsonAtomic(dataModule.paths.monitoring, value));
+  const historyPath = options.historyPath ?? LOCAL_HISTORY_PATH;
+  const loadHistory = options.loadHistory ?? (() => readLocalHistory(historyPath));
+  const saveHistory = options.saveHistory ?? ((history) => writeLocalHistory(historyPath, history));
 
   if (!Array.isArray(sources) || !Array.isArray(resources)) {
     throw new MonitorError('数据层返回的 sources 或 resources 不是数组', { code: 'invalid_data' });
@@ -583,12 +716,40 @@ export async function runMonitor(options = {}) {
         }
       : null;
 
+  // 外链历史独立于来源基线：本轮全部止于预检时既不读取也不推进。
+  let previousHistory = createEmptyHistory();
+  let historySha = null;
+  if (!writeSkipped) {
+    if (mode === 'publish') {
+      const published = await readPublishedHistory(client, target);
+      previousHistory = published.history;
+      historySha = published.sha;
+    } else {
+      previousHistory = normalizeHistory(await loadHistory());
+    }
+  }
+  const {
+    history,
+    events: historyEvents,
+    changed: historyChanged,
+  } = updateLinkHistory(previousHistory, links, { nowIso });
+  const linkQueues = buildLinkQueues({
+    links,
+    previous: previousHistory,
+    next: history,
+    events: historyEvents,
+    resources,
+    sources,
+  });
+  const sourceHealth = summarizeSourceHealth({ links, resources, sources });
+
   const repoResults = await checkRepositorySources({
     sources,
     baseline: baseline.repositories,
     client,
     nowIso,
     target,
+    references: buildReferenceIndex(resources, sources),
   });
 
   const pending = repoResults.filter(
@@ -604,6 +765,7 @@ export async function runMonitor(options = {}) {
 
   if (mode === 'publish' && !writeSkipped) {
     const notificationResult = await publishNotifications({
+      notices: queueNotices(linkQueues, previousHistory),
       client,
       target,
       pending,
@@ -623,6 +785,15 @@ export async function runMonitor(options = {}) {
         last_checked_at: nowIso,
       };
     }
+    // 外链历史只在本轮产生新证据时更新；先写历史，再写监控快照。
+    if (historyChanged) {
+      await client.putContents(target.owner, target.repo, HISTORY_RELATIVE_PATH, {
+        content: `${JSON.stringify(history, null, 2)}\n`,
+        message: `chore: update link health history ${nowIso}`,
+        branch: MONITORING_BRANCH,
+        sha: historySha,
+      });
+    }
   }
 
   const monitoring = {
@@ -635,7 +806,10 @@ export async function runMonitor(options = {}) {
 
   let remote = null;
   if (mode === 'write-local') {
-    if (!writeSkipped) await saveMonitoring(monitoring);
+    if (!writeSkipped) {
+      if (historyChanged) await saveHistory(history);
+      await saveMonitoring(monitoring);
+    }
   } else if (mode === 'publish' && writeSkipped) {
     // The sibling build still needs the last usable evidence, not this run's preflight failures.
     removeRetiredBaselines(baseline.repositories, sources);
@@ -655,6 +829,7 @@ export async function runMonitor(options = {}) {
     };
     try {
       await saveMonitoring(monitoring);
+      if (historyChanged) await saveHistory(history);
     } catch (error) {
       throw new MonitorError(
         `监控快照已发布，但同步写入本地 ${MONITORING_RELATIVE_PATH} 失败：${error.message}`,
@@ -677,6 +852,9 @@ export async function runMonitor(options = {}) {
     notifications,
     issue_number: issueNumber,
     monitoring,
+    link_queues: linkQueues,
+    source_health: sourceHealth,
+    history: { changed: historyChanged, path: HISTORY_RELATIVE_PATH },
     remote,
     target,
   };
@@ -728,6 +906,9 @@ export function formatReport(report) {
     }
   }
 
+  lines.push(...formatLinkQueues(report.link_queues));
+  lines.push(...formatSourceHealth(report.source_health));
+
   if (report.repositories.length > 0) {
     lines.push('GitHub 仓库：');
     for (const result of report.repositories) {
@@ -743,6 +924,12 @@ export function formatReport(report) {
       let line = `- ${result.source_id} (${repo}) head=${result.head_sha} ${result.status}`;
       if (result.diff && result.diff.hasChanges) {
         line += ` 新增 ${result.diff.added.length} / 修改 ${result.diff.modified.length} / 删除 ${result.diff.removed.length}`;
+      }
+      if (result.changes) {
+        const { tiers, renames, ambiguous } = result.changes.counts;
+        line += `；紧急 ${tiers.urgent} / 高 ${tiers.high} / 中 ${tiers.medium} / 低 ${tiers.low}`;
+        if (renames > 0) line += `；疑似改名 ${renames}`;
+        if (ambiguous > 0) line += `；同内容多路径 ${ambiguous} 组`;
       }
       lines.push(line);
     }

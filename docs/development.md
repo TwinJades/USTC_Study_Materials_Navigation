@@ -60,7 +60,7 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 | `data/resources.json`       | 正式资料条目数组，结构与规则见下                                                                                                                                     |
 | `data/sources.json`         | `[{id, name, url, maintainer, kind, github, notes}]`；`kind` 为 `repository / website / index / tool / stub / mirror`，`github` 为 `{owner, repo, branch}` 或 `null` |
 | `data/research-log.jsonl`   | 每行一条实际检索记录，11 个字段见下                                                                                                                                  |
-| `data/monitoring.json`      | `monitoring-data` 分支唯一文件（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线                            |
+| `data/monitoring.json`      | `monitoring-data` 分支的当前快照（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线                          |
 
 资料条目示例：
 
