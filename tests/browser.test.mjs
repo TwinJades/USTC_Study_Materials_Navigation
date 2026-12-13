@@ -317,7 +317,10 @@ async function startSiteServer(catalog, { failDataPath, prefix = '', onDataReque
       sendText(response, 400, 'bad request');
       return;
     }
-    if (pathname === failDataPath) return sendText(response, 503, 'data unavailable');
+    if (pathname === failDataPath) {
+      failDataPath = null;
+      return sendText(response, 503, 'data unavailable');
+    }
     const course = courseFiles.get(pathname.slice(1));
     if (pathname === '/data/site/index.json' || course) {
       const body = JSON.stringify(course ? courseData(course) : index);
@@ -1111,7 +1114,9 @@ test(
 
     for (const viewport of [
       { width: 320, height: 720, deviceScaleFactor: 2, mobile: true },
+      { width: 385, height: 800, deviceScaleFactor: 2, mobile: true },
       { width: 390, height: 844, deviceScaleFactor: 2, mobile: true },
+      { width: 417, height: 844, deviceScaleFactor: 2, mobile: true },
       { width: 800, height: 900, deviceScaleFactor: 1, mobile: false },
       { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false },
     ]) {
@@ -1209,11 +1214,15 @@ test(
   async (t) => {
     const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/index.json' });
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.querySelector('#load-error')?.textContent.includes('请刷新页面')`);
+    await cdp.waitFor(
+      `document.querySelector('#load-error')?.textContent.includes('课程目录加载失败')`,
+    );
     assert.equal(
       await cdp.evaluate(`document.querySelector('#load-error').checkVisibility()`),
       true,
     );
+    await cdp.evaluate(`document.querySelector('#load-error button').click()`);
+    await cdp.waitFor(`document.querySelectorAll('#course-list li').length === 2`);
   },
 );
 
@@ -1273,6 +1282,8 @@ test(
       `document.querySelector('#load-error')?.textContent.startsWith('课程详情加载失败')`,
     );
     assert.equal(await cdp.evaluate(`document.querySelector('#not-found').hidden`), true);
+    await cdp.evaluate(`document.querySelector('#load-error button').click()`);
+    await cdp.waitFor(`document.querySelector('#course-title')?.textContent.includes('数学分析')`);
   },
 );
 
@@ -1740,7 +1751,7 @@ test(
 );
 
 test(
-  '课程详情筛选联动计数与隐藏、默认仅看含解答、零解答兜底与持久化记忆',
+  '课程详情默认显示全部，手动筛选联动计数与隐藏、零解答兜底与持久化记忆',
   {
     skip: BROWSER_PATH
       ? false
@@ -2105,7 +2116,7 @@ test(
     // 模拟不提供 Map.groupBy 的浏览器，页面仍须渲染和筛选试卷分组。
     await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: 'delete Map.groupBy;' });
 
-    // 先验证零解答课程即使首次默认「仅看含解答」，也不会隐藏已有资料。
+    // 零解答课程不隐藏已有资料。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=NOSOL2002` });
     await cdp.waitFor(
       `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
@@ -2118,7 +2129,7 @@ test(
       '无解答资料课程不应被默认「仅看含解答」全部藏掉',
     );
 
-    // 打开有混合解答与需登录资料的课程：默认开启「仅看含解答」。
+    // 有混合解答与需登录资料的课程，首次也应展示全部。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=EXAM2001` });
     await cdp.waitFor(
       `document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-solution"]') !== null`,
@@ -2159,6 +2170,10 @@ test(
       };
     })()`;
 
+    const initial = await cdp.evaluate(readCourseDetail);
+    assert.equal(initial.solPressed, 'false');
+    assert.equal(initial.visibleItems, 10);
+    await cdp.evaluate(`document.querySelector('[data-filter-kind="only-solution"]').click()`);
     const state1 = await cdp.evaluate(readCourseDetail);
     assert.equal(state1.solPressed, 'true');
     assert.equal(state1.openPressed, 'false');
@@ -2241,6 +2256,58 @@ test(
 );
 
 test(
+  '同源标签在不同用例上下文中隔离，同一上下文共享存储',
+  { skip: !BROWSER_PATH, timeout: 60000 },
+  async (t) => {
+    const { origin, cdp, openTab } = await openBrowserEnv(t);
+    await cdp.send('Page.navigate', { url: origin });
+    await cdp.waitFor(`document.body?.dataset.page === 'index'`);
+    await cdp.evaluate(`localStorage.setItem('isolation-test', 'first')`);
+    const same = await openTab(origin);
+    const other = await (await openContext(t))(origin);
+    for (const page of [same, other]) await page.waitFor(`document.body?.dataset.page === 'index'`);
+    assert.equal(await same.evaluate(`localStorage.getItem('isolation-test')`), 'first');
+    assert.equal(await other.evaluate(`localStorage.getItem('isolation-test')`), null);
+  },
+);
+
+test(
+  '浏览全部包含未收录课，浏览器后退与面包屑都恢复翻页位置',
+  { skip: !BROWSER_PATH, timeout: 60000 },
+  async (t) => {
+    const data = createFixtureDataset();
+    for (let i = 0; i < 90; i++) {
+      const code = 'Z' + String(i).padStart(3, '0');
+      data.courses.push({ code, name: '无资料课程 ' + i });
+      data.courseMetadata[code] = { kind: 'common', tags: ['math'] };
+    }
+    const { origin, cdp } = await openBrowserEnv(t, { catalog: buildCatalog(data) });
+    await cdp.send('Page.navigate', { url: origin });
+    await cdp.waitFor(`document.querySelector('#hero-pulse')?.hidden === false`);
+    await cdp.evaluate(`document.querySelector('#hero-browse-all').click()`);
+    await cdp.waitFor(`document.querySelector('#page-status').textContent.includes('93 门')`);
+    await cdp.evaluate(`document.querySelector('#next-page').click()`);
+    const restored = `document.querySelector('#page-status')?.textContent.includes('第 2 / 2 页')`;
+    await cdp.waitFor(restored);
+    const first = await cdp.evaluate(`document.querySelector('#course-list .course-link').href`);
+    for (const back of ['history.back()', 'document.querySelector(".breadcrumb a").click()']) {
+      await cdp.evaluate(`window.scrollTo({top:900,behavior:'instant'})`);
+      await cdp.waitFor(`scrollY === 900`);
+      await cdp.evaluate(`document.querySelector('#course-list .course-link').click()`);
+      await cdp.waitFor(
+        `document.body?.dataset.page === 'course' && document.querySelector('.breadcrumb a')?.search.includes('page=2')`,
+      );
+      await cdp.evaluate(back);
+      await cdp.waitFor(restored + ' && Math.abs(scrollY - 900) <= 1');
+      assert.equal(
+        await cdp.evaluate(`document.querySelector('#course-list .course-link').href`),
+        first,
+      );
+    }
+  },
+);
+
+test(
   '从课程详情页点击「返回课程目录」保留首页搜索框内容与筛选条件',
   {
     skip: BROWSER_PATH
@@ -2255,6 +2322,21 @@ test(
       `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 2`,
     );
 
+    // 输入法确认前不提交中间串，确认后才更新地址和筛选结果。
+    await cdp.evaluate(`(() => {
+      const q = document.querySelector('#q');
+      q.dispatchEvent(new CompositionEvent('compositionstart'));
+      q.value = 'shu';
+      q.dispatchEvent(new InputEvent('input', {isComposing:true,bubbles:true}));
+      q.form.requestSubmit();
+    })()`);
+    assert.equal(await cdp.evaluate('location.search'), '');
+    await cdp.evaluate(`(() => {
+      const q = document.querySelector('#q');
+      q.value = '数学分析';
+      q.dispatchEvent(new CompositionEvent('compositionend'));
+    })()`);
+    await cdp.waitFor(`new URLSearchParams(location.search).get('q') === '数学分析'`);
     // 在首页输入搜索词，筛选出单门课程。
     await cdp.evaluate(`(() => {
       const input = document.querySelector('#q');

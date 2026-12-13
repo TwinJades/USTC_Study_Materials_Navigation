@@ -179,6 +179,7 @@ npm run monitor -- --publish
 | 参数     | 取值                                                                                                           |
 | -------- | -------------------------------------------------------------------------------------------------------------- |
 | `q`      | 课程代码或名称                                                                                                 |
+| `page`   | 目录页码，从 1 开始；筛选变更回到第一页                                                                        |
 | `kind`   | `all / common / general / professional`                                                                        |
 | `tag`    | 可重复；学科 ID                                                                                                |
 | `type`   | `all / exams / homework / study / books / projects`；旧 `lectures / notes / open_book / guides` 解析为 `study` |
