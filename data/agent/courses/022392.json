@@ -82,42 +82,6 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "mp-uexam-022392-2026-midterm-125399",
-      "type": "exams",
-      "title": "理论力学 2026 期中",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：杨睿智 (A)；文件：26FaTMAMidYRZ.pdf",
-      "coverage": {
-        "years": [
-          2026
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：杨睿智 (A)；文件：26FaTMAMidYRZ.pdf；卷面/首页学期：2026秋；首页可见日期 2026年10月；年份按首页考试日期 2026年10月；文本层可读；抽读前3页（共4页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/26FaTMAMidYRZ.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "f7387a6306b105f05612253406687830413bb910bc6b7945c3246f433c7a38bf",
-            "bytes": 430664,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-uexam-022392-2026-midterm-c67c51",
       "type": "exams",
       "title": "理论力学 2026 期中",
@@ -152,6 +116,80 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "mp-uexam-022392-2026-midterm-211d0c",
+      "type": "exams",
+      "title": "理论力学 2026 秋期中（第二次）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：杨睿智 (A) 第二次；文件：26FaTMAMid2YRZ.pdf",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [],
+        "offering_year": 2026,
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": null,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：杨睿智 (A) 第二次；文件：26FaTMAMid2YRZ.pdf；卷首标题「2026秋理论力学A杨睿智班第二次期中考试试卷」，考试时间 2026年11月21日；首页注明为整理人考试时誊抄稿（非扫描原卷）；全4页文本层已读，未见解答；与第一次期中（26FaTMAMid1YRZ.pdf）字节不同，按独立考试登记；目录与卷头一致，内容为考试时誊抄稿，非扫描件。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/26FaTMAMid2YRZ.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "211d0cea2bda47c8bc9f2f2c024bc67dbde6647d3a0bd0cf367ac45d069ab4b6",
+            "bytes": 365951,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "mp-uexam-022392-2026-midterm-125399",
+      "type": "exams",
+      "title": "理论力学 2026 秋期中（第一次）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：杨睿智 (A) 第一次；文件：26FaTMAMid1YRZ.pdf（上游改名，旧地址 26FaTMAMidYRZ.pdf 已失效）",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [],
+        "offering_year": 2026,
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": null,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：杨睿智 (A) 第一次；文件：26FaTMAMid1YRZ.pdf；卷首标题「2026秋理论力学A杨睿智班第一次期中考试试卷」，考试时间 2026年10月17日；首页注明为整理人考试时誊抄稿（非扫描原卷）；全4页文本层已读，未见解答；2026-12-12 复核：旧地址 26FaTMAMidYRZ.pdf 返回 404，目录改为 Mid1/Mid2 两个文件，Mid1 与旧文件完整 SHA-256 一致，保留原资料 ID 并改挂新地址；目录与卷头一致，内容为考试时誊抄稿，非扫描件。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/26FaTMAMid1YRZ.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "f7387a6306b105f05612253406687830413bb910bc6b7945c3246f433c7a38bf",
+            "bytes": 430664,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-022392-2024-final-cad72e",

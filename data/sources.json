@@ -1516,7 +1516,7 @@
       "repo": "MINIST-and-camera-based-written-number-recognition",
       "branch": "master"
     },
-    "notes": "摄像头手写数字识别课程项目；无许可声明。"
+    "notes": "摄像头手写数字识别课程项目；无许可声明。2026-12-12 复核：仓库与账号均返回 404，GitHub、Wayback 均无同名仓库或快照，已无正式资料引用；保留条目仅为与既有监控基线对账。"
   },
   {
     "id": "gh-qc1-course-materials",
@@ -2074,5 +2074,36 @@
     "kind": "repository",
     "github": null,
     "notes": "公开的课程实验发布仓库，含实验要求和代码框架。"
+  },
+  {
+    "id": "home-ustc-zhengruichen-ssp",
+    "name": "语音信号处理基础课程主页（2022 秋，助教郑瑞晨）",
+    "url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+    "maintainer": "郑瑞晨（课程助教）；授课教师凌震华、戴礼荣",
+    "kind": "website",
+    "github": null,
+    "notes": "2022 年秋季课程主页，公开列出课件、课程作业 1—4 与编程实验 1—2；教师旧页 http://staff.ustc.edu.cn/~zhling/Course_SSP 已声明迁移至此。页面未列课号，课号依据评课社区课程页 12857（EE400401）。"
+  },
+  {
+    "id": "gh-changshuoshen-ustc-ai3002-25fall",
+    "name": "ChangshuoShen/USTC-AI3002-25fall",
+    "url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall",
+    "maintainer": "ChangshuoShen",
+    "kind": "repository",
+    "github": {
+      "owner": "ChangshuoShen",
+      "repo": "USTC-AI3002-25fall",
+      "branch": "main"
+    },
+    "notes": "README 自述为人工智能与机器学习基础课程仓库，含书面作业 HW0—HW3、实验 LAB1—LAB3 与强化学习大作业；仓库标 Apache-2.0，该许可仅覆盖仓库自有内容，不视为第三方素材授权。"
+  },
+  {
+    "id": "advancedguide-sds-gitbook",
+    "name": "中国科学技术大学人工智能与数据科学学院本科进阶指南（GitBook）",
+    "url": "https://advancedguideforsds.gitbook.io/advancedguide/",
+    "maintainer": "Wanglulu（蜗壳进阶联盟）",
+    "kind": "website",
+    "github": null,
+    "notes": "公开的本科进阶指南，按学期解析培养方案课程并附课程经验；页面为经验性概述，不是官方任务书或试卷。"
   }
 ]

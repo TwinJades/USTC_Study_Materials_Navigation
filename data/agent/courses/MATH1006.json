@@ -56,7 +56,10 @@
         "years": [
           2025
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2024-2025"
+        ],
+        "offering_year": 2024,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": true,
@@ -97,9 +100,9 @@
         "academic_years": [],
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2025%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2025数学分析B1期末考试参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2025数学分析B1期末考试参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。该原件与本条另一入口已取样文件完整 SHA-256 相同（a876a37f13993c2020cda6ffe7870c20b833ed4a94cd56a7b12f0bfa0602b3b9，346191 字节）。"
       },
       "locations": [
         {
@@ -128,7 +131,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-c6d040",
@@ -143,9 +146,9 @@
         "academic_years": [],
         "exam_kind": "midterm",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2025%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2025数学分析B1期中考试参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2025数学分析B1期中考试参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。该原件与本条另一入口已取样文件完整 SHA-256 相同（8966b9d764951b8443e94923d284dc28ffc46e9bb662afd3d4ff6fee17572201，334863 字节）。"
       },
       "locations": [
         {
@@ -174,7 +177,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-776a65",
@@ -206,6 +209,40 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "mp-feixu-math1006-exams-e7883d",
+      "type": "exams",
+      "title": "数学分析 B1 · 2024 秋期末 A 卷（2025-01-13，含解答）",
+      "authors": [],
+      "notes": "目录：数学类/数学分析/数学分析(B1)真题答案；2024数学分析B1期末考试参考答案.pdf",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [
+          "2024-2025"
+        ],
+        "offering_year": 2024,
+        "exam_kind": "final",
+        "exam_form": "unknown",
+        "has_solutions": true,
+        "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2024数学分析B1期末考试参考答案.pdf；文本层编码不可读；抽读前3页（共7页），全文未逐页核验；2026-12-12 复核卷头：公历考试年为 2025 年。2026-12-12 抽看原件第 1、7 页。卷首明示 2024–2025 学年第一学期、A 卷、考试时间 2025-01-13。第一题附解，末页为推导。2026-12-12 完整文件取样：sha256 d23c4ebfdac057a875398dafc8671d042852db1f1d1f6bf0dd1d1f167e0a3806，434364 字节（该入口未登记直链，故不写文件快照）。"
+      },
+      "locations": [
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-MATH1006-362743e75a71c0b8",
@@ -246,37 +283,6 @@
       "verified_at": "2026-11-20"
     },
     {
-      "id": "mp-feixu-math1006-exams-e7883d",
-      "type": "exams",
-      "title": "2024数学分析B1期末考试参考答案",
-      "authors": [],
-      "notes": "目录：数学类/数学分析/数学分析(B1)真题答案；2024数学分析B1期末考试参考答案.pdf",
-      "coverage": {
-        "years": [
-          2024
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2024数学分析B1期末考试参考答案.pdf；文本层编码不可读；抽读前3页（共7页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-feixu-math1006-exams-4debfc",
       "type": "exams",
       "title": "2024数学分析B1期中考试参考答案",
@@ -289,9 +295,9 @@
         "academic_years": [],
         "exam_kind": "midterm",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2024数学分析B1期中考试参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2024数学分析B1期中考试参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。该原件与本条另一入口已取样文件完整 SHA-256 相同（8aad68d305f9c496ef1fcde141880587cfe296baa79d2e80d2bf2555e82e87d7，272659 字节）。"
       },
       "locations": [
         {
@@ -320,7 +326,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-math1006-2024-final-5790a2",
@@ -407,11 +413,12 @@
           2023
         ],
         "academic_years": [],
+        "offering_year": 2023,
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2023秋数学分析B1期末参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2023秋数学分析B1期末参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 抽看原件第 1、4 页。卷头为 2023–2024 学年数分 B1 期末考试参考答案，可见题目与逐问作答。该原件与本条另一入口已取样文件完整 SHA-256 相同（159563e90c61a65b6ad5be5bfc5edab059df643351cac2c5df2f3106d18fca4b，339602 字节）。"
       },
       "locations": [
         {
@@ -440,7 +447,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-41825e",
@@ -453,11 +460,12 @@
           2023
         ],
         "academic_years": [],
+        "offering_year": 2023,
         "exam_kind": "midterm",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2023秋数学分析B1期中参考答案.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2023秋数学分析B1期中参考答案.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 2373885505d4438e71d91611ee39b0935ae66d9710f01ef7ec9232877d141de7，576545 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -471,7 +479,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-math1006-2023-midterm-113679",
@@ -551,11 +559,12 @@
           2022
         ],
         "academic_years": [],
+        "offering_year": 2022,
         "exam_kind": "midterm",
         "exam_form": "original",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2022秋数学分析(B1)期中考试解析与评分细则.pdf；首页可见日期 2022年11月；年份按首页考试日期 2022年11月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2022秋数学分析(B1)期中考试解析与评分细则.pdf；首页可见日期 2022年11月；年份按首页考试日期 2022年11月；文本层可读；抽读前3页（共6页），全文未逐页核验；2026-12-12 核对原件文本层（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 d35c0dcd4b6923388ebb088bc20464cdbdba4163d6970630fbdb1b4ab54f15c5，104571 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -569,7 +578,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-MATH1006-93563cffb00f72e9",
@@ -620,11 +629,12 @@
           2021
         ],
         "academic_years": [],
+        "offering_year": 2021,
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2021秋数学分析(B1)期末参考答案.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2021秋数学分析(B1)期末参考答案.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 5 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 53ac79a6f7da95a47a543a6cbb7511bff27376c10727a346a4663022bddc6d75，301028 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -638,7 +648,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-cc8ebb",
@@ -651,11 +661,12 @@
           2021
         ],
         "academic_years": [],
+        "offering_year": 2021,
         "exam_kind": "midterm",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2021秋数学分析(B1)期中参考答案.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2021秋数学分析(B1)期中参考答案.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 c854197eea61e6e795bc79f3fa78bd1683f471d94cd5bc6fbe0105ce1bc8193d，304672 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -669,7 +680,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-MATH1006-555f05ea0e148f7c",
@@ -722,11 +733,12 @@
           2020
         ],
         "academic_years": [],
+        "offering_year": 2020,
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2020秋数学分析(B1)期末参考答案.pdf；文本层可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2020秋数学分析(B1)期末参考答案.pdf；文本层可读；抽读前3页（共5页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 5 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 043efe501aabd7af2ef4d5a841345da6ad0e215a22931f78ab5996b37bc292f3，1449342 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -740,7 +752,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-MATH1006-e09ae6680e2858bb",
@@ -886,11 +898,12 @@
           2019
         ],
         "academic_years": [],
+        "offering_year": 2019,
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2019%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2019秋数学分析(B1)期末考试解析与评分细则.pdf；无文本层（扫描件）；抽读前3页（共8页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2019秋数学分析(B1)期末考试解析与评分细则.pdf；无文本层（扫描件）；抽读前3页（共8页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 fa370d280a91fdc3dfa8633f5f6189626322fa5919e5d780ae0d7a48cf364d67，3480994 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -904,24 +917,27 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-68c10c",
       "type": "exams",
-      "title": "2018秋数学分析(B1)期末参考答案",
+      "title": "数学分析 B1 · 2018 秋期末（2019-01-11，含解答）",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B1)真题答案；2018秋数学分析(B1)期末参考答案.pdf",
       "coverage": {
         "years": [
-          2018
+          2019
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2018-2019"
+        ],
+        "offering_year": 2018,
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2018秋数学分析(B1)期末参考答案.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2018秋数学分析(B1)期末参考答案.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验；2026-12-12 复核卷头：公历考试年为 2019 年。2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 487c8a26bcf9b018adb8739e39203b90159356a071bc4e01d28048fe7b960fc0，329911 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -935,7 +951,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-aa15a9",
@@ -948,11 +964,12 @@
           2018
         ],
         "academic_years": [],
+        "offering_year": 2018,
         "exam_kind": "midterm",
         "exam_form": "original",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2018秋数学分析(B1)期中考试解析与评分细则.pdf；卷面/首页学期：2018—2019学年第一学期；首页可见日期 2018年11月；年份按首页考试日期 2018年11月；文本层编码不可读；已读全3页"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2018秋数学分析(B1)期中考试解析与评分细则.pdf；卷面/首页学期：2018—2019学年第一学期；首页可见日期 2018年11月；年份按首页考试日期 2018年11月；文本层编码不可读；已读全3页；2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 53b23cbd594fad006db511ca93baa9869a793037a227d6b81756f787060ed365，372217 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -966,7 +983,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-MATH1006-a06f28fd20948c2b",
@@ -1017,11 +1034,12 @@
           2017
         ],
         "academic_years": [],
+        "offering_year": 2017,
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2017%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2017秋数学分析(B1)期末考试解析与评分细则.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2017秋数学分析(B1)期末考试解析与评分细则.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。该原件与本条另一入口已取样文件完整 SHA-256 相同（10ba824905737fb14aaaa7c12fa6755dd8bc4c3d44fe5da6b3222eeda82da80a，312895 字节）。"
       },
       "locations": [
         {
@@ -1050,7 +1068,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-1f40ce",
@@ -1063,11 +1081,12 @@
           2017
         ],
         "academic_years": [],
+        "offering_year": 2017,
         "exam_kind": "midterm",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2017%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2017秋数学分析(B1)期中参考答案.pdf；文本层编码不可读；已读全3页"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；2017秋数学分析(B1)期中参考答案.pdf；文本层编码不可读；已读全3页；2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 d9a625f794cce21a6ad77c018f6694008e823d9c5f17800879ba6e230ac9da0c，367016 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -1081,7 +1100,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-21a6ec",
@@ -1670,9 +1689,9 @@
         "academic_years": [],
         "exam_kind": "unknown",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E5%8E%8B%E8%BD%B4%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；数学分析(B1)历年真题压轴题及答案.pdf；无明确年份信息，年份留空；含多个年份/合集，未逐一确认年份；未取得文件正文（仅目录/文件名信息）"
+        "note": "目录：数学类/数学分析/数学分析(B1)真题答案；数学分析(B1)历年真题压轴题及答案.pdf；无明确年份信息，年份留空；含多个年份/合集，未逐一确认年份；未取得文件正文（仅目录/文件名信息）；2026-12-12 抽看原件第 1、10 页。压轴题汇编第 1、10 页有印刷题面和手写推导。2026-12-12 完整文件取样：sha256 a9937981d295c9edf612a008af65a669ce3714fe2c7da1f7d631f74ca4b63a06，9949958 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -1686,7 +1705,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-3bf400",

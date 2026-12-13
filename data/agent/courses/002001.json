@@ -20,11 +20,12 @@
           2026
         ],
         "academic_years": [],
+        "offering_year": 2026,
         "exam_kind": "final",
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2026春；单元格：赵瑾 (A)；文件：26SpSSPAFinalZJ.pdf；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2026春；单元格：赵瑾 (A)；文件：26SpSSPAFinalZJ.pdf；文本层可读；已读全2页；2026-12-12 核对物理试卷站 SeniorPhy / 固体物理 · 2026春 行「考试」实际链接标签「赵瑾 (A)」与原件摘要，不推断命题人。"
       },
       "locations": [
         {
@@ -43,7 +44,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "ustcguide-002001-2022-final",

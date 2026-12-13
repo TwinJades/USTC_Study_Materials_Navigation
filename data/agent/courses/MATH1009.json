@@ -317,9 +317,9 @@
         "academic_years": [],
         "exam_kind": "mixed",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://icourse.club/course/5483/#review-80978",
-        "note": "在对应课程原帖正常登录后核对 3 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 3 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。2026-12-12 核对公开点评文字：发布者明确介绍往年试题与参考答案。 仅确认存在解答说明，未核对登录附件正文或完整性。"
       },
       "locations": [
         {
@@ -333,7 +333,7 @@
           "page_kind": "page"
         }
       ],
-      "verified_at": "2026-11-19"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-math1009-2020-final-52809c",
@@ -1169,9 +1169,9 @@
         "academic_years": [],
         "exam_kind": "unknown",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28B1%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98sxl%E7%AD%94%E6%A1%88.pdf",
-        "note": "25 页扫描；首页「资料来源：我的科大 https://wdkd.feixu.site/ 2021级 少年班学院 孙旭磊」；正文为 B1 历年题参考解答汇编，不作为单独一场考试。"
+        "note": "25 页扫描；首页「资料来源：我的科大 https://wdkd.feixu.site/ 2021级 少年班学院 孙旭磊」；正文为 B1 历年题参考解答汇编，不作为单独一场考试。2026-12-12 抽看原件第 1、25 页。线代 B1 手写合集首页与末页均可见印刷题面上的手写作答。2026-12-12 完整文件取样：sha256 4497a63afaa4cd537959a5167d211f231d0d6a7a417dcd7184ec8a327335add5，10154893 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -1185,7 +1185,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-MATH1009-58e09d2d45ac9711",

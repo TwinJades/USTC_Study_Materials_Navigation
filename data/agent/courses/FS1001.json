@@ -41,35 +41,53 @@
     {
       "id": "intake-FS1001-b561325fc4cf9f79",
       "type": "projects",
-      "title": "摄像头手写数字识别项目（CNN + MNIST）",
-      "authors": [],
-      "notes": "原点评公开给出项目代码仓库，仓库描述与课程项目一致，代码公开可访问。",
+      "title": "摄像头手写数字识别项目（CNN + MNIST，公开点评与结果截图）",
+      "authors": [
+        "Calvino_Asuka"
+      ],
+      "notes": "原代码仓库已删除；改挂匿名可读的点评原帖与正文结果截图，不保留失效入口。",
       "coverage": {
         "years": [],
         "academic_years": [],
+        "offering_year": 2024,
         "exam_kind": null,
         "exam_form": null,
         "has_solutions": null,
-        "evidence_url": "https://github.com/Calvino-Elon/MINIST-and-camera-based-written-number-recognition",
-        "note": "依据原点评公开正文给出的项目入口与目标页实际可访问性核验；仅登记公开入口。"
+        "evidence_url": "https://icourse.club/course/19381/#review-95034",
+        "note": "点评原帖（课程页标课程号 FS100130，张天柱班，点评标 2024 秋）正文自述该项目并给出原仓库地址；2026-12-12 复核：仓库与账号均返回 404，GitHub 无同名仓库或用户，Wayback 无快照；仅确认匿名可读的正文与 1 张结果截图，原仓库内容未核验，不登记代码。"
       },
       "locations": [
         {
-          "source_id": "gh-calvino-elon-mnist",
-          "page_url": "https://github.com/Calvino-Elon/MINIST-and-camera-based-written-number-recognition",
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/19381/#review-95034",
           "download_page": null,
           "download_url": null,
           "access": "public",
-          "license_note": "仅链接原始公开页面；内容权利归原作者，具体授权以原页声明为准",
-          "attribution": "原始公开发布者（见原页面）",
-          "page_kind": "directory"
+          "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
+          "attribution": "USTC评课社区",
+          "page_kind": "page"
+        },
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/19381/#review-95034",
+          "download_page": null,
+          "download_url": "https://icourse.club/uploads/files/a041408c5df4a015f4cf8817e140a440ea6b9bc8.png",
+          "access": "public",
+          "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
+          "attribution": "USTC评课社区",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "c1de46eb64d26eacd73ca61c2f1a0c8e6226a0d755c98d34b61750efc22d3514",
+            "bytes": 176085,
+            "checked_at": "2026-12-12"
+          }
         }
       ],
-      "verified_at": "2026-11-19"
+      "verified_at": "2026-12-12"
     }
   ],
   "sources": {
     "ustc-teacher-pages": "USTC 教师个人主页（staff/faculty）",
-    "gh-calvino-elon-mnist": "Calvino-Elon/MINIST-and-camera-based-written-number-recognition"
+    "icourse-club": "USTC 评课社区"
   }
 }

@@ -24,7 +24,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2017-2026；单元格：2020；文件：2020appliedstochmid.pdf；文本层编码不可读；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2017-2026；单元格：2020；文件：2020appliedstochmid.pdf；文本层编码不可读；已读全1页；2026-12-12 核对数学试卷站 ProbStat / 应用随机过程（数院） · 2017-2026 行「期中考试」的文件链接与授课教师栏（翟建梁），不据此认定命题人。"
       },
       "locations": [
         {
@@ -43,7 +43,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-math3006-2016-final-40e0f6",
@@ -60,7 +60,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2016；单元格：2016；文件：2016appliedstochfinal.pdf；无文本层（扫描件）；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2016；单元格：2016；文件：2016appliedstochfinal.pdf；无文本层（扫描件）；已读全1页；2026-12-12 核对数学试卷站 ProbStat / 应用随机过程（数院） · 2016 行「期末考试」的文件链接与授课教师栏（王冉），不据此认定命题人。"
       },
       "locations": [
         {
@@ -79,7 +79,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     }
   ],
   "sources": {

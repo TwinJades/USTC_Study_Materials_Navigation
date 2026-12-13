@@ -9,6 +9,40 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "intake-AI3002-changshuoshen-2025fall-hw",
+      "type": "homework",
+      "title": "人工智能与机器学习基础 书面作业 HW0—HW3（2025 秋）",
+      "authors": [
+        "ChangshuoShen"
+      ],
+      "notes": "课程仓库 HWs 目录：HW0 环境配置文档与测试脚本，HW1—HW3 的 PDF 与 LaTeX 源文件；README 列明各次作业主题与截止日期。",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [],
+        "offering_year": 2025,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall/tree/main/HWs",
+        "note": "README 自述为「人工智能与机器学习基础」课程仓库，仓库名含 AI3002 与 25fall；HW1.pdf 首页标题「人工智能与机器学习基础 2025-HW1」（2025 年 9 月）；HW0、HW2、HW3 未逐份打开；仓库标 Apache-2.0，仅覆盖仓库自有内容；未核实有作业标答。"
+      },
+      "locations": [
+        {
+          "source_id": "gh-changshuoshen-ustc-ai3002-25fall",
+          "page_url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall/tree/main/HWs",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "GitHub 公开仓库，仓库标 Apache-2.0；该许可不覆盖第三方素材，仅导航原页面，不转存文件。",
+          "attribution": "GitHub 用户 ChangshuoShen",
+          "page_kind": "directory"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
       "id": "intake-login-AI3002-9fe53369a038945d",
       "type": "study",
       "title": "人工智能与机器学习基础 课程笔记",
@@ -36,6 +70,40 @@
         }
       ],
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "intake-AI3002-changshuoshen-2025fall-labs",
+      "type": "study",
+      "title": "人工智能与机器学习基础 实验 LAB1—LAB3 说明与起始代码（2025 秋）",
+      "authors": [
+        "ChangshuoShen"
+      ],
+      "notes": "课程仓库 LABs 目录：LAB1 线性模型、LAB2 无监督学习、LAB3 监督学习（决策树与集成学习）的说明文档、数据与起始代码。",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [],
+        "offering_year": 2025,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall/tree/main/LABs",
+        "note": "README 实验表列 LAB1—LAB3 主题与 2025 年 10—12 月截止日期；已打开 LAB1/README.md 与文件树，未见学生解答；仓库标 Apache-2.0，仅覆盖仓库自有内容。"
+      },
+      "locations": [
+        {
+          "source_id": "gh-changshuoshen-ustc-ai3002-25fall",
+          "page_url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall/tree/main/LABs",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "GitHub 公开仓库，仓库标 Apache-2.0；该许可不覆盖第三方素材，仅导航原页面，不转存文件。",
+          "attribution": "GitHub 用户 ChangshuoShen",
+          "page_kind": "directory"
+        }
+      ],
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-AI3002-88dd5560bf0297aa",
@@ -131,6 +199,40 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "intake-AI3002-changshuoshen-2025fall-final-project",
+      "type": "projects",
+      "title": "人工智能与机器学习基础 强化学习大作业（五子棋，2025 秋）",
+      "authors": [
+        "ChangshuoShen"
+      ],
+      "notes": "课程仓库 LABs/Final-Project 目录：任务说明 PDF、经典强化学习 Warm-up 与五子棋对弈评测框架；是任务要求，不是学生作品或标答。",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [],
+        "offering_year": 2025,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall/tree/main/LABs/Final-Project",
+        "note": "final-project.pdf 首页标题「人工智能与机器学习基础 AI3002-25Fall Final Project」（2025 年 12 月 23 日），含 Warm-up 与深度强化学习主任务；与已收 xinchengo/autoresearch-gomoku 为不同仓库，不合并；未核实有标答。"
+      },
+      "locations": [
+        {
+          "source_id": "gh-changshuoshen-ustc-ai3002-25fall",
+          "page_url": "https://github.com/ChangshuoShen/USTC-AI3002-25fall/tree/main/LABs/Final-Project",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "GitHub 公开仓库，仓库标 Apache-2.0；该许可不覆盖第三方素材，仅导航原页面，不转存文件。",
+          "attribution": "GitHub 用户 ChangshuoShen",
+          "page_kind": "directory"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
       "id": "intake-AI3002-d1b220ec5fd68f81",
       "type": "projects",
       "title": "人工智能与机器学习基础 五子棋大作业（强化学习智能体）",
@@ -163,6 +265,7 @@
     }
   ],
   "sources": {
+    "gh-changshuoshen-ustc-ai3002-25fall": "ChangshuoShen/USTC-AI3002-25fall",
     "icourse-club": "USTC 评课社区",
     "gh-wanglulu-aiml26": "Wanglulu114514/ResourceforAIML26",
     "gh-xinchengo-autoresearch-gomoku": "xinchengo/autoresearch-gomoku"

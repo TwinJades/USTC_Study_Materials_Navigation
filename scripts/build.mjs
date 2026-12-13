@@ -196,6 +196,9 @@ function projectResource(resource) {
     coverage: {
       years: [...(resource.coverage?.years ?? [])],
       academic_years: [...(resource.coverage?.academic_years ?? [])],
+      ...(resource.coverage?.offering_year != null
+        ? { offering_year: resource.coverage.offering_year }
+        : {}),
       exam_kind: resource.coverage?.exam_kind ?? null,
       exam_form: resource.coverage?.exam_form ?? null,
       has_solutions: resource.coverage?.has_solutions ?? null,

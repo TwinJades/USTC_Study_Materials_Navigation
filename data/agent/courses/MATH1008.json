@@ -421,7 +421,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2017；单元格：期末；文件：2017MAB3final.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2017；单元格：期末；文件：2017MAB3final.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验；2026-12-12 核对数学试卷站 Services / 数学分析B3 · 2017 行「期末考试」的文件链接与授课教师栏（许斌），不据此认定命题人。"
       },
       "locations": [
         {
@@ -440,7 +440,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-math1008-2016-final-e2e9fa",
@@ -457,7 +457,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2016；单元格：期末；文件：2016MAB3final.pdf；文本层编码不可读；抽读前3页（共9页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2016；单元格：期末；文件：2016MAB3final.pdf；文本层编码不可读；抽读前3页（共9页），全文未逐页核验；2026-12-12 核对数学试卷站 Services / 数学分析B3 · 2016 行「期末考试」的文件链接与授课教师栏（许斌），不据此认定命题人。"
       },
       "locations": [
         {
@@ -476,7 +476,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-math1006-exams-b933f7",

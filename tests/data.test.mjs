@@ -582,7 +582,12 @@ test('mergeExactMirrors 课程归属不同不合', () => {
 
 test('mergeExactMirrors 同 SHA 但 coverage 年份/卷型/解答矛盾时拒绝合并并报告', () => {
   const sha = 'd'.repeat(64);
-  const patches = [{ years: [2021] }, { exam_kind: 'midterm' }, { has_solutions: true }];
+  const patches = [
+    { years: [2021] },
+    { offering_year: 2021 },
+    { exam_kind: 'midterm' },
+    { has_solutions: true },
+  ];
   for (const [index, patch] of patches.entries()) {
     const first = makeResource({ id: `conf-a-${index}` });
     const second = makeResource({
@@ -928,6 +933,30 @@ test('学年区间只接受 YYYY-YYYY 且不折算公历年', () => {
   assert.match(messages(validateRepository(duplicate)), /学年重复/);
 });
 
+test('开课年可选，只接受 1900—2100 的整数，未知时省略', () => {
+  const data = validData();
+  data.resources = [
+    makeResource({
+      type: 'exams',
+      coverage: { ...makeResource().coverage, years: [2025], offering_year: 2024 },
+    }),
+  ];
+  const result = validateRepository(data);
+  assert.equal(result.errors.length, 0, messages(result));
+
+  for (const value of ['2024', 2024.5, 1899, 2101, null]) {
+    const invalid = validData();
+    invalid.resources = [
+      makeResource({ coverage: { ...makeResource().coverage, offering_year: value } }),
+    ];
+    assert.match(
+      messages(validateRepository(invalid)),
+      /开课年必须是 1900—2100 的整数/,
+      String(value),
+    );
+  }
+});
+
 test('page_kind 可选，缺省为 page，非法值报错', () => {
   assert.deepEqual([...LOCATION_PAGE_KINDS], ['directory', 'file', 'page']);
   assert.equal(normalizePageKind(undefined), 'page');
@@ -1002,6 +1031,7 @@ test('catalog 下发五类枚举、学年与显式位置类型', () => {
       title: '课堂小测',
       coverage: plainCoverage({
         academic_years: ['2025-2026'],
+        offering_year: 2026,
         exam_kind: 'quiz',
         exam_form: 'unknown',
       }),
@@ -1017,6 +1047,7 @@ test('catalog 下发五类枚举、学年与显式位置类型', () => {
   assert.equal(exam.locations[0].page_kind, 'directory');
   const quiz = course.resources.find((resource) => resource.id === 'res-quiz');
   assert.deepEqual(quiz.coverage.academic_years, ['2025-2026']);
+  assert.equal(quiz.coverage.offering_year, 2026);
 });
 
 /* ------------------------------------------------------------------ */
