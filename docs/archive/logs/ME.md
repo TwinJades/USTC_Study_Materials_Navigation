@@ -1,0 +1,1144 @@
+# 检索记录 · ME
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 209 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/ME.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/24302/#review-95165>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2012
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/22598/#review-95169>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2013
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/23694/#review-85066>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。ME3008 精密机械设计手写课堂笔记（机构自由度与运动副分析），已脱敏水印，非出版教材。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3008
+- 2026-11-19 · 评课社区 · 重复或镜像 · <https://icourse.club/course/25793/#review-105672>
+  - 查询：核对两个原帖的同一附件
+  - 检查范围：当前匿名课程页均可定位原帖；两边附件完整字节相同。
+  - 说明：完整 SHA-256 与字节数相同；出处未确认，正式导航只保留原有优先入口。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24828/#review-91294>
+  - 查询：理论力学 答案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 重复或镜像 · <https://icourse.club/course/24828/#review-91294>
+  - 查询：相同文件的入口优先级
+  - 检查范围：完整文件字节数及 SHA-256 相同；成员集合完整，未改变课程归属。
+  - 说明：移除并列重复入口 intake-login-ME2006-4193b33071651d1d；原始出处未确认。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25793/#review-105672>
+  - 查询：理论力学 答案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23690/#review-97971>
+  - 查询：原帖附件正文取样
+  - 检查范围：复用匿名原帖定位证据；检查完整附件和前两页或前两张幻灯片文本。
+  - 说明：已核验本资料 6/6 个附件的完整字节及各件前两页 PDF 文本或前两张幻灯片文本；取样支持课程及现有资料类别，不代表逐页核验。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23690/#review-97971>
+  - 查询：理论力学B：学习资料（6 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22076/#review-83592>
+  - 查询：材料力学A：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2010
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25801/#review-101081>
+  - 查询：工程材料试卷
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2015
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21953/#review-100708>
+  - 查询：材料力学B：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/2636/#review-41556>
+  - 查询：振动理论及应用（第 5 版）课后答案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4011
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/12737/#review-54537>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 20 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 20 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：not_course_material_or_generic_page；review_image_not_study_material；copyright_textbook_or_book
+  - 来源 ID：icourse-club
+  - 课程代码：ME1501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/12737/#review-54537>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 2 条；结果 reviewed。
+  - 来源 ID：icourse-club、gh-michaelfw-robogame-epsilon、gh-deagle-blackstar-robogame
+  - 课程代码：ME1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 15 条候选，覆盖 5 个课程页、8 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 12 条、登录占位/无法匿名核验受阻 3 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2005
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/23690/#review-97971>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25797/#review-101034>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ME2009
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22075/#review-94793>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ME2010
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22075/#review-94777>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2010
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22084/#review-85303>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ME2011
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25319/#review-95119>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_access_unconfirmed；anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：ME2011
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24302/#review-95165>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：ME2012
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：ME2013
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/2206/#review-71938>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：unidentified_file_url_only；unidentified_generic_name
+  - 来源 ID：icourse-club
+  - 课程代码：ME2015
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25801/#review-101081>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：ME2015
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21953/#review-100708>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22387/#review-91719>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频、社交平台或工具站点，非稳定可检索的独立学习材料；附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：ME2503
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 2 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 2 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3007
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/23694/#review-85066>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3008
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/2636/#review-41556>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：ME4011
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME1501 机器人设计与制作
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23004/>
+  - 查询：ME1501 机器人设计与制作 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME150101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME1501
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机器人设计与制作 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME1504 现代汽车与文化
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME1504
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20167/>
+  - 查询：ME1504 现代汽车与文化 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME150401；点评数4；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME1504
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：现代汽车与文化 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME1504
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME1901 节能减排创新实践
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25848/>
+  - 查询：ME1901 节能减排创新实践 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME190101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME1901
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：节能减排创新实践 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME1901
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2001 机械设计与制造综合实验I
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22758/>
+  - 查询：ME2001 机械设计与制造综合实验I 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选6；页面课程号ME200101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2001
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机械设计与制造综合实验I USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2002 机械设计与制造综合实验II
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20374/>
+  - 查询：ME2002 机械设计与制造综合实验II 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME200201；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2002
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机械设计与制造综合实验II USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2003 测控技术及仪器综合实验I
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20375/>
+  - 查询：ME2003 测控技术及仪器综合实验I 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME200301；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2003
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：测控技术及仪器综合实验I USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2004 测控技术及仪器综合实验II
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20376/>
+  - 查询：ME2004 测控技术及仪器综合实验II 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME200401；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2004
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：测控技术及仪器综合实验II USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2005 机械设计基础I
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21993/>
+  - 查询：ME2005 机械设计基础I 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选6；页面课程号ME200503；点评数6；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2005
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机械设计基础I USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2006 理论力学B
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23690/>
+  - 查询：ME2006 理论力学B 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选6；页面课程号ME200601；点评数5；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2006
+- 2026-11-18 · 公开网页 · 待核验 · <https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/li-lun-li-xue.md>
+  - 查询：理论力学B USTC 课程资料
+  - 检查范围：USTC课程资料簿llms.txt目录+同名课程页正文；通用搜索引擎同期受阻
+  - 说明：课程资料簿有《理论力学》页，但未确认官方代码/课程号；仅候选，不发布为正式资源。
+  - 来源 ID：ustcguide-gitbook
+  - 课程代码：ME2006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2007 工程力学实验
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24297/>
+  - 查询：ME2007 工程力学实验 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME200701；点评数4；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2007
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：工程力学实验 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2008 应用化学基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25315/>
+  - 查询：ME2008 应用化学基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME200801；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2008
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：应用化学基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2008
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2009 实验力学基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21949/>
+  - 查询：ME2009 实验力学基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME200901；点评数5；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2009
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：实验力学基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2009
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2010 材料力学A
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22077/>
+  - 查询：ME2010 材料力学A 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选6；页面课程号ME201004；点评数4；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2010
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：材料力学A USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2010
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2011 电工电子技术基础I
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24300/>
+  - 查询：ME2011 电工电子技术基础I 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选6；页面课程号ME201102；点评数6；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2011
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：电工电子技术基础I USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2011
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2012 工程计算方法
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25320/>
+  - 查询：ME2012 工程计算方法 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选6；页面课程号ME201202；点评数5；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2012
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：工程计算方法 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2012
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2013 统计热力学
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22598/>
+  - 查询：ME2013 统计热力学 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME201301；点评数15；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2013
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：统计热力学 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2013
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2014 电工电子技术基础II
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22600/>
+  - 查询：ME2014 电工电子技术基础II 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME201401；点评数18；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2014
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：电工电子技术基础II USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2014
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2015 工程材料及成型技术基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2015
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25801/>
+  - 查询：ME2015 工程材料及成型技术基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME201501；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2015
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：工程材料及成型技术基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2015
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2016 生产实习A
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2016
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/10566/>
+  - 查询：ME2016 生产实习A 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME201602；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2016
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：生产实习A USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2016
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2017 机器人学基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2017
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27122/>
+  - 查询：ME2017 机器人学基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME201701；点评数1；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2017
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机器人学基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2017
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2501 材料力学B
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21953/>
+  - 查询：ME2501 材料力学B 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME250101；点评数6；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2501
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：材料力学B USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME2503 先进制造实践
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME2503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27123/>
+  - 查询：ME2503 先进制造实践 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME250301；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME2503
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：先进制造实践 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME2503
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3001 传热学A
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23692/>
+  - 查询：ME3001 传热学A 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选5；页面课程号ME300101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3001
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：传热学A USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3002 燃烧学A
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26430/>
+  - 查询：ME3002 燃烧学A 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME300201；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3002
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：燃烧学A USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3003 火灾学基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24305/>
+  - 查询：ME3003 火灾学基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME300301；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3003
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：火灾学基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3004 计算热物理(1)
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25323/>
+  - 查询：ME3004 计算热物理(1) 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME300401；点评数3；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3004
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：计算热物理(1) USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3005 燃烧学B
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25324/>
+  - 查询：ME3005 燃烧学B 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME300501；点评数3；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3005
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：燃烧学B USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3006 工程光学I
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24308/>
+  - 查询：ME3006 工程光学I 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME300601；点评数9；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3006
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：工程光学I USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3007 动力学与控制
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24831/>
+  - 查询：ME3007 动力学与控制 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME300701；点评数7；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3007
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：动力学与控制 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3008 机械设计基础II
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23694/>
+  - 查询：ME3008 机械设计基础II 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME300801；点评数3；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3008
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机械设计基础II USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3008
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3009 机械设计基础III
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24309/>
+  - 查询：ME3009 机械设计基础III 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME300901；点评数5；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3009
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机械设计基础III USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3009
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3010 仪器电路及系统
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/389/>
+  - 查询：ME3010 仪器电路及系统 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME301001；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3010
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：仪器电路及系统 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3010
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3011 机械制造技术基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25327/>
+  - 查询：ME3011 机械制造技术基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME301101；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3011
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机械制造技术基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3011
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME3013 机器人传感与控制综合实验I
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME3013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27125/>
+  - 查询：ME3013 机器人传感与控制综合实验I 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME301301；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME3013
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机器人传感与控制综合实验I USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME3013
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4001 湍流基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24832/>
+  - 查询：ME4001 湍流基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME400101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4001
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：湍流基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4002 航空航天概论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24833/>
+  - 查询：ME4002 航空航天概论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME400201；点评数1；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4002
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：航空航天概论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4003 连续介质力学概论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27126/>
+  - 查询：ME4003 连续介质力学概论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME400301；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4003
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：连续介质力学概论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4004 应急管理概论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23696/>
+  - 查询：ME4004 应急管理概论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME400401；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4004
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：应急管理概论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4005 工业防火与防爆
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24310/>
+  - 查询：ME4005 工业防火与防爆 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME400501；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4005
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：工业防火与防爆 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4006 火灾调查与事故分析
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24311/>
+  - 查询：ME4006 火灾调查与事故分析 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME400601；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4006
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：火灾调查与事故分析 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4007 热灾害实验诊断方法
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24834/>
+  - 查询：ME4007 热灾害实验诊断方法 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME400701；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4007
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：热灾害实验诊断方法 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4008 安全检测技术
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24835/>
+  - 查询：ME4008 安全检测技术 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME400801；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4008
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：安全检测技术 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4008
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4009 基础力学进阶
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24312/>
+  - 查询：ME4009 基础力学进阶 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选5；页面课程号ME400902；点评数3；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4009
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：基础力学进阶 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4009
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4011 振动理论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/2636/>
+  - 查询：ME4011 振动理论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME401101；点评数5；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4011
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：振动理论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4011
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4012 材料科学基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24836/>
+  - 查询：ME4012 材料科学基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选5；页面课程号ME401201；点评数6；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4012
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：材料科学基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4012
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4013 渗流力学
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25329/>
+  - 查询：ME4013 渗流力学 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME401301；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4013
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：渗流力学 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4013
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4014 爆炸力学基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24837/>
+  - 查询：ME4014 爆炸力学基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME401401；点评数1；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4014
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：爆炸力学基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4014
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4016 机电控制系统设计及实践
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4016
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25330/>
+  - 查询：ME4016 机电控制系统设计及实践 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选3；页面课程号ME401601；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4016
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：机电控制系统设计及实践 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4016
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4017 制冷原理与设备
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4017
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24314/>
+  - 查询：ME4017 制冷原理与设备 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME401701；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4017
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：制冷原理与设备 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4017
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4019 新能源材料与器件
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4019
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25332/>
+  - 查询：ME4019 新能源材料与器件 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME401901；点评数1；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4019
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：新能源材料与器件 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4019
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4020 黏性流体力学
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4020
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24315/>
+  - 查询：ME4020 黏性流体力学 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号ME402001；点评数1；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4020
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：黏性流体力学 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4020
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4021 测控系统设计及实践
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4021
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24839/>
+  - 查询：ME4021 测控系统设计及实践 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号ME402101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4021
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：测控系统设计及实践 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4021
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4022 太阳能热利用技术原理
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4022
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25333/>
+  - 查询：ME4022 太阳能热利用技术原理 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME402201；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4022
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：太阳能热利用技术原理 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4022
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4024 热超材料基础
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4024
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26568/>
+  - 查询：ME4024 热超材料基础 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME402401；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4024
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：热超材料基础 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4024
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4025 航空发动机原理
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4025
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27128/>
+  - 查询：ME4025 航空发动机原理 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME402501；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4025
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：航空发动机原理 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4025
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4031 数智力学
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4031
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26435/>
+  - 查询：ME4031 数智力学 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME403101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4031
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：数智力学 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4031
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4034 航空航天热物理基础与应用
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4034
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27294/>
+  - 查询：ME4034 航空航天热物理基础与应用 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME403401；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4034
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：航空航天热物理基础与应用 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4034
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4502 工程流体力学
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23697/>
+  - 查询：ME4502 工程流体力学 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME450201；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4502
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：工程流体力学 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4502
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：ME4701 力学工程问题
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：ME4701
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26015/>
+  - 查询：ME4701 力学工程问题 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号ME470101；点评数3；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：ME4701
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：力学工程问题 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：ME4701
+- 2026-11-18 · 公开网页 · 已查看 · <https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/li-lun-li-xue.md>
+  - 查询：理论力学B USTC 课程资料
+  - 检查范围：打开USTC课程资料簿理论力学页正文，核对课程代码/资料内容
+  - 说明：页面为物理学院理论力学教材/讲义，未标ME2006；同名候选不正式。
+  - 来源 ID：ustcguide-gitbook
+  - 课程代码：ME2006

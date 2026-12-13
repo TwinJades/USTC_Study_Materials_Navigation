@@ -1,0 +1,224 @@
+# 检索记录 · INEE
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 40 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/INEE.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 1 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1505
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19478/#review-103962>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1506
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 3 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 3 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1507
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22578/#review-71043>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名访问目标需要登录、验证或反爬拦截（平台限制），未能核对正文；按规则不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1509
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%95%86%E4%B8%9A%E8%AE%A1%E5%88%92%E4%B8%8E%E5%88%9B%E4%B8%9A%E5%AE%9E%E6%88%98%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："商业计划与创业实战" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E6%80%9D%E7%BB%B4%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："设计创新思维" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1505
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："设计创新实践 I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1506
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："设计创新实践 II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1507
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%88%9B%E4%B8%9A%E4%BC%9A%E8%AE%A1%E4%B8%8E%E8%B4%A2%E5%8A%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："创业会计与财务" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1509
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E6%B3%95%E5%BE%8B%E5%AE%9E%E5%8A%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："创新创业法律实务" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1510
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E5%9B%A2%E9%98%9F%E7%AE%A1%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："创新创业团队管理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1512
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E5%8F%91%E5%B1%95%E4%B8%8E%E8%A7%84%E5%88%92%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："职业生涯发展与规划" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1513
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8F%8C%E5%88%9B%E8%A1%A8%E8%BE%BE%E4%B8%8E%E6%B2%9F%E9%80%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："双创表达与沟通" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1515
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BB%8E%E7%A7%91%E6%8A%80%E5%88%9B%E6%96%B0%E5%88%B0%E5%88%9B%E4%B8%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："从科技创新到创业" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1516
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8A%80%E6%9C%AF%E5%95%86%E4%B8%9A%E5%8C%96%E5%B8%B8%E8%AF%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："技术商业化常识" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1517
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%88%9B%E8%B5%B7%E6%AD%A5--%E4%BB%8E%E5%88%9B%E6%84%8F%E5%88%B0%E5%88%9B%E4%B8%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科创起步--从创意到创业" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：INEE1518
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%95%86%E4%B8%9A%E8%AE%A1%E5%88%92%E4%B8%8E%E5%88%9B%E4%B8%9A%E5%AE%9E%E6%88%98>
+  - 查询：商业计划与创业实战
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：商业计划与创业实战（https://icourse.club/course/20546/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E6%80%9D%E7%BB%B4>
+  - 查询：设计创新思维
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：设计创新思维（李卫平, 宋怡, 陈志波...）（https://icourse.club/course/19477/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1505
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20I>
+  - 查询：设计创新实践 I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：设计创新实践 I（陈志波, 李斌）（https://icourse.club/course/20903/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1506
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20II>
+  - 查询：设计创新实践 II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：设计创新实践 II（李斌）（https://icourse.club/course/21336/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1507
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%88%9B%E4%B8%9A%E4%BC%9A%E8%AE%A1%E4%B8%8E%E8%B4%A2%E5%8A%A1>
+  - 查询：创业会计与财务
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：创业会计与财务（朱宗瑞）（https://icourse.club/course/22578/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1509
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E6%B3%95%E5%BE%8B%E5%AE%9E%E5%8A%A1>
+  - 查询：创新创业法律实务
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：创新创业法律实务（孙森）（https://icourse.club/course/20904/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1510
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E5%9B%A2%E9%98%9F%E7%AE%A1%E7%90%86>
+  - 查询：创新创业团队管理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：创新创业团队管理（朱宁）（https://icourse.club/course/20906/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1512
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E5%8F%91%E5%B1%95%E4%B8%8E%E8%A7%84%E5%88%92>
+  - 查询：职业生涯发展与规划
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：职业生涯发展与规划（沈克祥）（https://icourse.club/course/20907/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1513
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8F%8C%E5%88%9B%E8%A1%A8%E8%BE%BE%E4%B8%8E%E6%B2%9F%E9%80%9A>
+  - 查询：双创表达与沟通
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：双创表达与沟通（赵媚）（https://icourse.club/course/21338/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1515
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BB%8E%E7%A7%91%E6%8A%80%E5%88%9B%E6%96%B0%E5%88%B0%E5%88%9B%E4%B8%9A>
+  - 查询：从科技创新到创业
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：从科技创新到创业（赵征）（https://icourse.club/course/24254/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1516
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8A%80%E6%9C%AF%E5%95%86%E4%B8%9A%E5%8C%96%E5%B8%B8%E8%AF%86>
+  - 查询：技术商业化常识
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：技术商业化常识（彭小宝, 张学和, 赵树良）（https://icourse.club/course/26394/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1517
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%88%9B%E8%B5%B7%E6%AD%A5--%E4%BB%8E%E5%88%9B%E6%84%8F%E5%88%B0%E5%88%9B%E4%B8%9A>
+  - 查询：科创起步--从创意到创业
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科创起步--从创意到创业（李津徽）（https://icourse.club/course/26395/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1518
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E5%95%86%E4%B8%9A%E8%AE%A1%E5%88%92%E4%B8%8E%E5%88%9B%E4%B8%9A%E5%AE%9E%E6%88%98%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：商业计划与创业实战 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：商业计划与创业实战 - USTC（https://sie.ustc.edu.cn/2021/0225/c25035a474127/page.htm），页面课名与官方课名一致（未标注课程号）。
+  - 课程代码：INEE1501
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E6%80%9D%E7%BB%B4%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：设计创新思维 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/90923.htm）。
+  - 课程代码：INEE1505
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：设计创新实践 I 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：设计创新实践 I（陈志波, 李斌） - USTC评课社区（https://icourse.club/course/20903/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：INEE1506
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E8%AE%BE%E8%AE%A1%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：设计创新实践 II 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/sections/173576）。
+  - 课程代码：INEE1507
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%88%9B%E4%B8%9A%E4%BC%9A%E8%AE%A1%E4%B8%8E%E8%B4%A2%E5%8A%A1%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：创业会计与财务 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/sections/172001）。
+  - 课程代码：INEE1509
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E6%B3%95%E5%BE%8B%E5%AE%9E%E5%8A%A1%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：创新创业法律实务 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/sections/142740）。
+  - 课程代码：INEE1510
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%88%9B%E6%96%B0%E5%88%9B%E4%B8%9A%E5%9B%A2%E9%98%9F%E7%AE%A1%E7%90%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：创新创业团队管理 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://cxcy.ustc.edu.cn/seeding/sign-up-user/login）。
+  - 课程代码：INEE1512
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E8%81%8C%E4%B8%9A%E7%94%9F%E6%B6%AF%E5%8F%91%E5%B1%95%E4%B8%8E%E8%A7%84%E5%88%92%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：职业生涯发展与规划 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://smile.ustc.edu.cn/index/info/3927）。
+  - 课程代码：INEE1513
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%8F%8C%E5%88%9B%E8%A1%A8%E8%BE%BE%E4%B8%8E%E6%B2%9F%E9%80%9A%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：双创表达与沟通 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://sie.ustc.edu.cn/2026/0511/c23907a737576/page.htm）。
+  - 课程代码：INEE1515
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E4%BB%8E%E7%A7%91%E6%8A%80%E5%88%9B%E6%96%B0%E5%88%B0%E5%88%9B%E4%B8%9A%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：从科技创新到创业 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://sie.ustc.edu.cn/main.htm）。
+  - 课程代码：INEE1516
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E6%8A%80%E6%9C%AF%E5%95%86%E4%B8%9A%E5%8C%96%E5%B8%B8%E8%AF%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：技术商业化常识 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：技术商业化常识（https://sie.ustc.edu.cn/2026/0520/c25035a741226/page.htm），页面课名与官方课名一致（未标注课程号）。
+  - 课程代码：INEE1517
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%A7%91%E5%88%9B%E8%B5%B7%E6%AD%A5--%E4%BB%8E%E5%88%9B%E6%84%8F%E5%88%B0%E5%88%9B%E4%B8%9A%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：科创起步--从创意到创业 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/courses/146756）。
+  - 课程代码：INEE1518

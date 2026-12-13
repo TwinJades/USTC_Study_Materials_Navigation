@@ -1,0 +1,366 @@
+# 检索记录 · CHEM
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 65 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/CHEM.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/26643/#review-102411>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3002
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/24162/#review-102773>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。第 1 页页眉题为“化学动力学基础”，含势能面示意图与基元反应速率方程笔记；第 2-4 页为反应级数、半衰期、平均寿命、零级表面反应及对峙、平行、连续反应与稳态近似手写笔记。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/4612/#review-91401>
+  - 查询：生活中的化学科普实验：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM1501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26643/#review-101843>
+  - 查询：回忆版试卷
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 10 条候选，覆盖 1 个课程页、5 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 6 条、登录占位/无法匿名核验受阻 4 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM1501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24677/#review-87395>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM1505
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24160/#review-97088>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2001M
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 9 条候选，覆盖 1 个课程页、3 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 9 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2801
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/26643/#review-101843>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24162/#review-102773>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24162/#review-102773>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22509/#review-93063>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 2 条；结果 reviewed。 主要理由：原点评在公开正文中说明配图为当年期末试题，2 张图片匿名可见；解答未随附。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4004
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26003/#review-96871>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：个人照片或无关图片，不是学习资料；成绩/分数/分布截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM1505
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM2001M
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM2501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM2801
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM2802
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM3001
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/dasWalpurgis/USTC/tree/main/%E5%88%86%E5%AD%90%E5%85%89%E8%B0%B1%E5%AD%A6>
+  - 查询：完整文件树匹配 + GitHub 仓库检索 USTC 化学
+  - 检查范围：仓库完整文件树（recursive，未截断）中课程目录/README 归属核对
+  - 说明：命中 dasWalpurgis/USTC（化学系、化学物理系课程资料），已登记对应资料。
+  - 来源 ID：chembio-daswalpurgis
+  - 课程代码：CHEM3002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/dasWalpurgis/USTC/tree/main/%E5%8C%96%E5%AD%A6%E5%8A%A8%E5%8A%9B%E5%AD%A6>
+  - 查询：完整文件树匹配 + GitHub 仓库检索 USTC 化学
+  - 检查范围：仓库完整文件树（recursive，未截断）中课程目录/README 归属核对
+  - 说明：命中 dasWalpurgis/USTC（化学系、化学物理系课程资料），已登记对应资料。
+  - 来源 ID：chembio-daswalpurgis
+  - 课程代码：CHEM3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM4001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM4004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM4006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM4007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：CHEM4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21785/>
+  - 查询：icourse.club 搜索：生活中的化学科普实验
+  - 检查范围：课程页页头（课程号 CHEM150101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM150101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26315/>
+  - 查询：icourse.club 搜索：化学与健康
+  - 检查范围：课程页页头（课程号 CHEM150201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM150201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22003/>
+  - 查询：icourse.club 搜索：厨房化学
+  - 检查范围：课程页页头（课程号 CHEM150501、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM150501）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM1505
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/13718/>
+  - 查询：icourse.club 搜索：化学实验安全知识
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2001M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22504/>
+  - 查询：icourse.club 搜索：工程化学
+  - 检查范围：课程页页头（课程号 CHEM250101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM250101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26318/>
+  - 查询：icourse.club 搜索：科技写作与学术表达
+  - 检查范围：课程页页头（课程号 CHEM280103、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM280103）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2801
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26321/>
+  - 查询：icourse.club 搜索：学科文献阅读与分析
+  - 检查范围：课程页页头（课程号 CHEM280203、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM280203）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2802
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26001/>
+  - 查询：icourse.club 搜索：催化化学
+  - 检查范围：课程页页头（课程号 CHEM300101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM300101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22505/>
+  - 查询：icourse.club 搜索：分子光谱学基础
+  - 检查范围：课程页页头（课程号 CHEM300201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM300201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22506/>
+  - 查询：icourse.club 搜索：化学动力学基础
+  - 检查范围：课程页页头（课程号 CHEM300301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM300301）；点评附件 1 个，其中 1 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3003
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/10473/>
+  - 查询：icourse.club 搜索：应用电化学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22507/>
+  - 查询：icourse.club 搜索：生物无机化学原理
+  - 检查范围：课程页页头（课程号 CHEM400101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM400101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22509/>
+  - 查询：icourse.club 搜索：金属有机化学导论
+  - 检查范围：课程页页头（课程号 CHEM400401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM400401）；点评附件 1 个，其中 0 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26003/>
+  - 查询：icourse.club 搜索：物理化学III(A)
+  - 检查范围：课程页页头（课程号 CHEM400601、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM400601）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25166/>
+  - 查询：icourse.club 搜索：量子计算化学
+  - 检查范围：课程页页头（课程号 CHEM400701、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM400701）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26929/>
+  - 查询：icourse.club 搜索：智能谱学与物质科学研究
+  - 检查范围：课程页页头（课程号 CHEM400801、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 CHEM400801）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM4008
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.cnmooc.org/portal/course/3154/20162.mooc>
+  - 查询：化学实验安全知识 MOOC（cnmooc）
+  - 检查范围：cec 安全知识页给出的慕课链接，shell 与浏览器均尝试打开
+  - 说明：cnmooc.org 连接被重置（shell ECONNRESET；浏览器 ERR_CONNECTION_CLOSED），未能确认慕课页面内容，不收录。
+  - 课程代码：CHEM2001M
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://icourse.club/uploads/files/89caee469413c17ea4b267a5dc70faec6f4>
+  - 查询："生活中的化学科普实验" 中科大
+  - 检查范围：按条件命中的唯一结果为评课社区附件直链，打开核实是否可读
+  - 说明：唯一符合域名且标题含课名的结果是评课社区附件直链，打开返回 HTTP 404，资料文件已不可用；其余为中学化学科普与社会培训页。
+  - 课程代码：CHEM1501
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/1047/>
+  - 查询："化学与健康" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「化学与健康（李光水, 汪志勇）」，页内课程号 CHEM150201、7.7 分 23 人评价含课程点评与培养方案引用。
+  - 课程代码：CHEM1502
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/23511/>
+  - 查询："厨房化学" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「厨房化学（张国庆, 方思敏, 王钰熙...）」，10.0 分 1 人评价，含课程点评。
+  - 课程代码：CHEM1505
+- 2026-11-18 · 公开网页 · 已查看 · <https://mooc.course.ustc.edu.cn/course/419670000002479.html>
+  - 查询："化学实验安全知识" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开中国科大 MOOC 平台课程页：学院中国科学技术大学/化学与材料科学学院，Serial No. CHEM2001M，主讲冯红艳，含课程章节入口。
+  - 课程代码：CHEM2001M
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E5%B7%A5%E7%A8%8B%E5%8C%96%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："工程化学" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：CHEM2501
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/26317/>
+  - 查询："科技写作与学术表达" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「科技写作与学术表达（李兴亚）」，4.2 分 4 人评价，含课程点评。
+  - 课程代码：CHEM2801
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E5%AD%A6%E7%A7%91%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB%E4%B8%8E%E5%88%86%E6%9E%90%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："学科文献阅读与分析" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：CHEM2802
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E5%82%AC%E5%8C%96%E5%8C%96%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："催化化学" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：CHEM3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22505/>
+  - 查询："分子光谱学基础" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「分子光谱学基础（李全新）」，8.0 分 1 人评价，含课程点评。
+  - 课程代码：CHEM3002
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22506/>
+  - 查询："化学动力学基础" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「化学动力学基础（张群）」，8.6 分 5 人评价，含课程点评。
+  - 课程代码：CHEM3003
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E5%BA%94%E7%94%A8%E7%94%B5%E5%8C%96%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："应用电化学" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：CHEM3004
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22507/>
+  - 查询："生物无机化学原理" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「生物无机化学原理（刘扬中）」，9.7 分 3 人评价，含课程点评。
+  - 课程代码：CHEM4001
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22509/>
+  - 查询："金属有机化学导论" 中科大
+  - 检查范围：Bing 搜索结果前 10 条标题与链接（web_search 各 provider 均 429，改用浏览器 Bing 实检），并打开该页核实标题/课程号/教师
+  - 说明：打开 USTC评课社区课程页，标题「金属有机化学导论（王中夏）」，8.2 分 8 人评价，含课程点评。
+  - 课程代码：CHEM4004
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%89%A9%E7%90%86%E5%8C%96%E5%AD%A6III(A)%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："物理化学III(A)" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：CHEM4006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://news.ustc.edu.cn/info/1055/85775.htm>
+  - 查询："量子计算化学" 中科大
+  - 检查范围：打开最贴近的一条结果（校新闻网）核实是否为该课页面
+  - 说明：前10条为校新闻网『量子计算化学菁致讲习班成功举办』报道、胡伟教师主页的量子智能计算化学实验室、评课社区《应用量子化学（陈东明）》等，均非本课程页，别无可核实的本校《量子计算化学》课程资料。
+  - 课程代码：CHEM4007
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/26929/>
+  - 查询："智能谱学与物质科学研究" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『智能谱学与物质科学研究（胡伟） - USTC评课社区』，含评课社区点评。
+  - 课程代码：CHEM4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/13718/>
+  - 查询：icourse.club 搜索：化学实验安全知识
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM2001M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/10473/>
+  - 查询：icourse.club 搜索：应用电化学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：CHEM3004

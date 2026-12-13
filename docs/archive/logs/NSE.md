@@ -1,0 +1,445 @@
+# 检索记录 · NSE
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 81 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/NSE.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/18700/#review-83993>
+  - 查询：反应堆物理复习笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/18700/#review-83993>
+  - 查询：反应堆物理：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25763/#review-98352>
+  - 查询：加速器理论基础：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4009
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22626/#review-96076>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：泛视频链接，非课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：NSE2002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18700/#review-72649>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3006
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/18700/#review-83993>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3006
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22629/#review-83601>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3009
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4009
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%A7%E7%A7%91%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%89%8D%E6%B2%BF%E8%AE%B2%E5%9D%9B%20USTC&type=repositories>
+  - 查询：大科学工程前沿讲坛 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26463/>
+  - 查询：大科学工程前沿讲坛
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 5 条；打开课程页 大科学工程前沿讲坛（郑坚, 刘树彬, 兰涛...），附件标题 0 个（下载需登录），外链 2 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE2001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%A7%E7%A7%91%E5%AD%A6%E5%B7%A5%E7%A8%8B%E5%89%8D%E6%B2%BF%E8%AE%B2%E5%9D%9B%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："大科学工程前沿讲坛" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：如何在抖音电脑端发布视频-百度经验; 抖音商品卡是什么？如何玩? - 知乎; 抖音如何不用手机号注册账号-百度经验
+  - 课程代码：NSE2001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E4%BC%A0%E7%83%AD%E5%AD%A6B%20USTC&type=repositories>
+  - 查询：传热学B USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22626/>
+  - 查询：传热学B
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 传热学B（郭赟），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE2002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%BC%A0%E7%83%AD%E5%AD%A6B%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："传热学B" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：图书馆 - 长沙理工大学; Unified identity authenticatio; 数字资源-图书馆 - 长沙理工大学
+  - 课程代码：NSE2002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%BE%90%E5%B0%84%E9%98%B2%E6%8A%A4%20USTC&type=repositories>
+  - 查询：辐射防护 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/9421/>
+  - 查询：辐射防护
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 6 条；打开课程页 辐射防护，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%BE%90%E5%B0%84%E9%98%B2%E6%8A%A4%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："辐射防护" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：辐射（能量在空间中的传播方式）_百度百科; 辐射（美国Interplay公司于1997年推出的角色扮演末; 辐射 第一季 (豆瓣)
+  - 课程代码：NSE3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B7%A5%E7%A8%8B%E7%89%A9%E7%90%86%E5%8F%8A%E5%85%B6%E6%96%B9%E6%B3%95%E6%A6%82%E8%AE%BA%20USTC&type=repositories>
+  - 查询：工程物理及其方法概论 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21955/>
+  - 查询：工程物理及其方法概论
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 4 条；打开课程页 工程物理及其方法概论（孙喆），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B7%A5%E7%A8%8B%E7%89%A9%E7%90%86%E5%8F%8A%E5%85%B6%E6%96%B9%E6%B3%95%E6%A6%82%E8%AE%BA%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："工程物理及其方法概论" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark VPN 官网 2026 — 无限设备、顶; Surfshark下载 - 安全高效的VPN服务体验; Surfshark VPN 中文官网
+  - 课程代码：NSE3002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%8F%8D%E5%BA%94%E5%A0%86%E7%89%A9%E7%90%86%20USTC&type=repositories>
+  - 查询：反应堆物理 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/9423/>
+  - 查询：反应堆物理
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 7 条；打开课程页 反应堆物理，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8F%8D%E5%BA%94%E5%A0%86%E7%89%A9%E7%90%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："反应堆物理" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：反应时间测试 \| Human Benchmark; 反应速度测试 - A Real Me; Human Benchmark - Reaction Tim
+  - 课程代码：NSE3006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%8E%A5%E5%8F%A3%20USTC&type=repositories>
+  - 查询：嵌入式系统与接口 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26464/>
+  - 查询：嵌入式系统与接口
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 4 条；打开课程页 嵌入式系统与接口（李锋），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%8E%A5%E5%8F%A3%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："嵌入式系统与接口" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：登录 - Google 账号; google mail; 登录 - Google 账号
+  - 课程代码：NSE3007
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%8E%A5%E5%8F%A3%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：嵌入式系统与接口实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22628/>
+  - 查询：嵌入式系统与接口实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 嵌入式系统与接口实验（陈留国），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F%E4%B8%8E%E6%8E%A5%E5%8F%A3%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："嵌入式系统与接口实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：为什么openai发布的七百余个数学结果许多都依赖于高阶项 ; 怎么看 OpenAI 的 NS 数学证明被发现其实没遵循 S; 如何评价 OpenAI 称推翻困扰数学界近 80 年的「平面
+  - 课程代码：NSE3008
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B7%A5%E7%A8%8B%E7%89%A9%E7%90%86%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：工程物理专业基础实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22629/>
+  - 查询：工程物理专业基础实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 工程物理专业基础实验（周海洋, 汪海, 孙玄...），附件标题 1 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3009
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/22629/>
+  - 查询：工程物理专业基础实验
+  - 检查范围：课程页附件标题 1 个；下载链接为 #（需登录）
+  - 说明：附件需登录，未核验卷面/年份/解答：工程物理实验报告.rar
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B7%A5%E7%A8%8B%E7%89%A9%E7%90%86%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："工程物理专业基础实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：全国大学生职业规划大赛; 全国大学生职业规划大赛; 全国大学生职业规划大赛 - chsi.com.cn
+  - 课程代码：NSE3009
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%8A%A0%E9%80%9F%E5%99%A8%E6%A6%82%E8%AE%BA%20USTC&type=repositories>
+  - 查询：加速器概论 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23731/>
+  - 查询：加速器概论
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 加速器概论（罗箐），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8A%A0%E9%80%9F%E5%99%A8%E6%A6%82%E8%AE%BA%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："加速器概论" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark: my account; Surfshark VPN - 在 Windows 上下載並; App installation – Surfshark C
+  - 课程代码：NSE3010
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%A0%B8%E5%B7%A5%E7%A8%8B%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：核工程基础实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23732/>
+  - 查询：核工程基础实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 核工程基础实验（李远杰, 李佳），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3011
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%A0%B8%E5%B7%A5%E7%A8%8B%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："核工程基础实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：
+  - 课程代码：NSE3011
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%BE%90%E5%B0%84%E4%B8%8E%E6%94%BE%E5%B0%84%E5%88%86%E6%9E%90%E5%8C%96%E5%AD%A6%20USTC&type=repositories>
+  - 查询：辐射与放射分析化学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE3013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27186/>
+  - 查询：辐射与放射分析化学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 辐射与放射分析化学（苗庆庆, 叶亚楠），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE3013
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%BE%90%E5%B0%84%E4%B8%8E%E6%94%BE%E5%B0%84%E5%88%86%E6%9E%90%E5%8C%96%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："辐射与放射分析化学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：辐射（能量在空间中的传播方式）_百度百科; 辐射（美国Interplay公司于1997年推出的角色扮演末; 辐射 第一季 (豆瓣)
+  - 课程代码：NSE3013
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%A0%B8%E5%B7%A5%E7%A8%8B%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%89%8D%E6%B2%BF%20USTC&type=repositories>
+  - 查询：核工程与技术前沿 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24359/>
+  - 查询：核工程与技术前沿
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 核工程与技术前沿（陈红丽, 彭蕾, 叶民友...），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%A0%B8%E5%B7%A5%E7%A8%8B%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%89%8D%E6%B2%BF%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："核工程与技术前沿" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：美之嶋惠理作品集 \| 高清日本AV女优影片 \| JavPla; 美之岛惠理番号作品列表 \| TheActorBase 演员资; 美之島惠理 SODSTAR作品 · 番号档案库
+  - 课程代码：NSE4003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%8E%B0%E4%BB%A3X%E5%85%89%E7%89%A9%E7%90%86%E5%8E%9F%E7%90%86%20USTC&type=repositories>
+  - 查询：现代X光物理原理 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25381/>
+  - 查询：现代X光物理原理
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 现代X光物理原理（黄宁东），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%B0%E4%BB%A3X%E5%85%89%E7%89%A9%E7%90%86%E5%8E%9F%E7%90%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："现代X光物理原理" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark: Secure VPN service ; 大陆vpn surfshark：2026年在中国依然可用吗？; Surfshark Vpn 在中国好用吗？2026 实测体验
+  - 课程代码：NSE4006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E6%95%B0%E5%80%BC%E6%A8%A1%E6%8B%9F%20USTC&type=repositories>
+  - 查询：等离子体数值模拟 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23733/>
+  - 查询：等离子体数值模拟
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 等离子体数值模拟（刘健, 刘子奚），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E6%95%B0%E5%80%BC%E6%A8%A1%E6%8B%9F%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："等离子体数值模拟" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Suno \| AI 音乐生成器; Suno \| AI Music Generator; Suno AI 音乐创作平台 — 人声克隆与自定义模型 \|
+  - 课程代码：NSE4007
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%85%89%E5%AD%90%E7%A7%91%E5%AD%A6%E5%89%8D%E6%B2%BF%E8%BF%9B%E5%B1%95%20USTC&type=repositories>
+  - 查询：光子科学前沿进展 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24883/>
+  - 查询：光子科学前沿进展
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 光子科学前沿进展（姚涛, 姜政），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%85%89%E5%AD%90%E7%A7%91%E5%AD%A6%E5%89%8D%E6%B2%BF%E8%BF%9B%E5%B1%95%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："光子科学前沿进展" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：2027年，金砖峰会将在中国举办！从厦门到新德里，分量有 .; 2027年金砖“中国年”标志性峰会成果清单（推演） ——基于; 新德里金砖峰会已落幕，2027年中国接棒主场，世界格局 ..
+  - 课程代码：NSE4008
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%8A%A0%E9%80%9F%E5%99%A8%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：加速器理论基础 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23735/>
+  - 查询：加速器理论基础
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 加速器理论基础（徐卫, 李伟伟），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8A%A0%E9%80%9F%E5%99%A8%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："加速器理论基础" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：《我的世界》官网-全新视界 探索无限; 我的世界创造者计划 -《我的世界》中国版; 认识开发者平台 \| 我的世界开发者官网
+  - 课程代码：NSE4009
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%BA%B3%E7%B1%B3%E7%A7%91%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF%20USTC&type=repositories>
+  - 查询：纳米科学与技术 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23736/>
+  - 查询：纳米科学与技术
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 纳米科学与技术（宋礼, 龙冉），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%BA%B3%E7%B1%B3%E7%A7%91%E5%AD%A6%E4%B8%8E%E6%8A%80%E6%9C%AF%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："纳米科学与技术" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Google Chrome 网络浏览器; Google Chrome - The Fast & Sec; Google Chrome – Download the f
+  - 课程代码：NSE4010
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%8E%A2%E6%B5%8B%E5%99%A8%E5%8E%9F%E7%90%86%20USTC&type=repositories>
+  - 查询：探测器原理 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25858/>
+  - 查询：探测器原理
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 探测器原理（孙喆, 邹崇文），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4011
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%8E%A2%E6%B5%8B%E5%99%A8%E5%8E%9F%E7%90%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："探测器原理" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark靠谱吗？说说我的亲身使用经历！【Surfs; Surfshark：我的账户; Surfshark VPN - Windows官方下载 \|
+  - 课程代码：NSE4011
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%94%BE%E5%B0%84%E5%88%86%E6%9E%90%E5%8C%96%E5%AD%A6%20USTC&type=repositories>
+  - 查询：放射分析化学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23740/>
+  - 查询：放射分析化学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 放射分析化学（苗庆庆），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4014
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%94%BE%E5%B0%84%E5%88%86%E6%9E%90%E5%8C%96%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："放射分析化学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：向日葵远程控制-Sunlogin remotecontrol; 贝锐向日葵-简单好用的远程控制软件\|远程控制桌面连接\|远程 ; ‎向日葵远程控制-桌面协助软件アプリ - App Store
+  - 课程代码：NSE4014
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%94%BE%E5%B0%84%E4%B8%8E%E8%BE%90%E5%B0%84%E5%8C%96%E5%AD%A6%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：放射与辐射化学实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4015
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24360/>
+  - 查询：放射与辐射化学实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 放射与辐射化学实验（林铭章, 马骏），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4015
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%94%BE%E5%B0%84%E4%B8%8E%E8%BE%90%E5%B0%84%E5%8C%96%E5%AD%A6%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："放射与辐射化学实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Home \| Archive of Our Own; Home \| Archive of Our Own; Home \| Archive of Our Own
+  - 课程代码：NSE4015
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%94%BE%E5%B0%84%E6%80%A7%E8%8D%AF%E7%89%A9%E5%8C%96%E5%AD%A6%20USTC&type=repositories>
+  - 查询：放射性药物化学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4018
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24362/>
+  - 查询：放射性药物化学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 放射性药物化学（苗庆庆），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4018
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%94%BE%E5%B0%84%E6%80%A7%E8%8D%AF%E7%89%A9%E5%8C%96%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："放射性药物化学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Codex \| Parceiro de programaçã; Codex for Open Source \| OpenAI; ChatGPT、Codex、API における生物学・サイバー
+  - 课程代码：NSE4018
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%A7%91%E5%AD%A6%E4%BB%AA%E5%99%A8%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：科学仪器实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4019
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23742/>
+  - 查询：科学仪器实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 5 条；打开课程页 科学仪器实验（孙喆, 徐卫, 王敏），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4019
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%A7%91%E5%AD%A6%E4%BB%AA%E5%99%A8%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："科学仪器实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark 评测：它有什么好处吗？目前最通用的 VP; 大陆vpn surfshark：2026年在中国依然可用吗？; Surfshark VPN - Windows官方下载 \|
+  - 课程代码：NSE4019
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B0%84%E9%A2%91%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：射频技术基础 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4020
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25382/>
+  - 查询：射频技术基础
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 射频技术基础（韦业龙, 庞健），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4020
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B0%84%E9%A2%91%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："射频技术基础" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：西汉S形龙形玉佩-徐州博物馆（徐州汉画像石艺术馆）; 西汉S形龙形玉佩-徐州博物馆（徐州汉画像石艺术馆）; 龙形玉佩-徐州博物馆（徐州汉画像石艺术馆）
+  - 课程代码：NSE4020
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%85%88%E8%BF%9B%E5%85%89%E6%BA%90%E5%AE%9E%E9%AA%8C%E6%96%B9%E6%B3%95%20USTC&type=repositories>
+  - 查询：先进光源实验方法 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：NSE4021
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25859/>
+  - 查询：先进光源实验方法
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 先进光源实验方法（刘庆华, 郑旭升），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：NSE4021
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%85%88%E8%BF%9B%E5%85%89%E6%BA%90%E5%AE%9E%E9%AA%8C%E6%96%B9%E6%B3%95%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："先进光源实验方法" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：花都影视网 — Yandex: found 16 thous; 花都影视 - 经典与新作在线观看及观影指南推荐; 花都影视\|免费在线观看最新热门电影电视剧综艺动漫高清资源
+  - 课程代码：NSE4021

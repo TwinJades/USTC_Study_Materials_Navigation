@@ -1,0 +1,377 @@
+# 检索记录 · ENVS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 69 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/ENVS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23561/#review-100628>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material；not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS1501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20055/#review-92646>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3008
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3009
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS3010
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4008
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4010
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4012
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4013
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%8E%AF%E5%A2%83&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 环境 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：ENVS4014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23561/>
+  - 查询：icourse.club 搜索：漫谈双碳科技
+  - 检查范围：课程页页头（课程号 ENVS150101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS150101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20055/>
+  - 查询：icourse.club 搜索：环境科学与工程导论
+  - 检查范围：课程页页头（课程号 ENVS300101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3001
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/4348/>
+  - 查询：icourse.club 搜索：环境微生物学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23562/>
+  - 查询：icourse.club 搜索：环境化学原理
+  - 检查范围：课程页页头（课程号 ENVS300301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21927/>
+  - 查询：icourse.club 搜索：环境地学
+  - 检查范围：课程页页头（课程号 ENVS300401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22526/>
+  - 查询：icourse.club 搜索：环境监测
+  - 检查范围：课程页页头（课程号 ENVS300501、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300501）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23197/>
+  - 查询：icourse.club 搜索：环境综合实验(上)
+  - 检查范围：课程页页头（课程号 ENVS300701、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300701）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23092/>
+  - 查询：icourse.club 搜索：环境综合实验(下)
+  - 检查范围：课程页页头（课程号 ENVS300801、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300801）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22985/>
+  - 查询：icourse.club 搜索：环境科学与工程讲座
+  - 检查范围：课程页页头（课程号 ENVS300901、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS300901）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24471/>
+  - 查询：icourse.club 搜索：环境创新实践
+  - 检查范围：课程页页头（课程号 ENVS301001、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS301001）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24472/>
+  - 查询：icourse.club 搜索：环境认知实习
+  - 检查范围：课程页页头（课程号 ENVS400101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24473/>
+  - 查询：icourse.club 搜索：环境专业实习
+  - 检查范围：课程页页头（课程号 ENVS400201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21930/>
+  - 查询：icourse.club 搜索：环境遥感
+  - 检查范围：课程页页头（课程号 ENVS400301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22528/>
+  - 查询：icourse.club 搜索：水处理工程
+  - 检查范围：课程页页头（课程号 ENVS400401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22529/>
+  - 查询：icourse.club 搜索：环境生态学原理
+  - 检查范围：课程页页头（课程号 ENVS400501、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400501）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22530/>
+  - 查询：icourse.club 搜索：大气污染控制工程
+  - 检查范围：课程页页头（课程号 ENVS400601、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400601）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22531/>
+  - 查询：icourse.club 搜索：环境毒理学
+  - 检查范围：课程页页头（课程号 ENVS400701、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400701）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22532/>
+  - 查询：icourse.club 搜索：环境影响评价
+  - 检查范围：课程页页头（课程号 ENVS400801、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS400801）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23563/>
+  - 查询：icourse.club 搜索：固废处理与处置工程
+  - 检查范围：课程页页头（课程号 ENVS401001、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS401001）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23565/>
+  - 查询：icourse.club 搜索：环境工程设计基础
+  - 检查范围：课程页页头（课程号 ENVS401201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS401201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23566/>
+  - 查询：icourse.club 搜索：土壤污染与修复技术
+  - 检查范围：课程页页头（课程号 ENVS401301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS401301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25234/>
+  - 查询：icourse.club 搜索：环境工程制图
+  - 检查范围：课程页页头（课程号 ENVS401401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 ENVS401401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS4014
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/23561/>
+  - 查询："漫谈双碳科技" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『漫谈双碳科技（刘江涛） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：ENVS1501
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境科学与工程导论" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 环境科学与工程导论——赵景联 徐浩 主编--机械工业出版社 (www.cmpedu.com)；环境科学与工程导论—智慧树网 (coursehome.zhihuishu.com)；环境科学与工程导论 - 读书网\|dushu.com (www.dushu.com)，无本校该课资料页。
+  - 课程代码：ENVS3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://faculty.ustc.edu.cn/zhurenbin/zh_CN/yjfx/175337/content/1619.htm>
+  - 查询："环境微生物学" 中科大
+  - 检查范围：打开最贴近的一条结果页并核实其内容
+  - 说明：页面标题『中国科学技术大学 朱仁斌--中文主页-- 极端环境微生物学』。该页不是该课课程资料页。
+  - 课程代码：ENVS3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%8C%96%E5%AD%A6%E5%8E%9F%E7%90%86%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境化学原理" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 环境化学（环境科学中的学科分支）_百度百科 (baike.baidu.com)；2026中科大环境科学与工程系推免全流程攻略与导师联系 ... (www.houbaoyan.cn)；Advanced Environmental Chemistry-Sch (www.tsinghua.edu.cn)，无本校该课资料页。
+  - 课程代码：ENVS3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%9C%B0%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境地学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 环境地学导论 - CRE (cre.ucas.ac.cn)；中国科技大学的环境科学怎么样? - 知乎 (www.zhihu.com)；环境地学导论 (academic.hep.com.cn)，无本校该课资料页。
+  - 课程代码：ENVS3004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://env.ustc.edu.cn/2018/1207/c9572a362248/page.htm>
+  - 查询："环境监测" 中科大
+  - 检查范围：打开最贴近的一条结果页并核实其内容
+  - 说明：页面标题『中科大环光学院院长魏复盛院士获首届环境监测终身成就奖』。该页不是该课课程资料页。
+  - 课程代码：ENVS3005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%28%E4%B8%8A%29%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境综合实验(上)" 中科大
+  - 检查范围：查看该查询 Bing 结果页，页面只显示无结果提示
+  - 说明：Bing 对该精确短语查询提示『没有与此相关的结果』，无任何条目可核实。
+  - 课程代码：ENVS3007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%28%E4%B8%8B%29%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境综合实验(下)" 中科大
+  - 检查范围：查看该查询 Bing 结果页，页面只显示无结果提示
+  - 说明：Bing 对该精确短语查询提示『没有与此相关的结果』，无任何条目可核实。
+  - 课程代码：ENVS3008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%B7%A5%E7%A8%8B%E8%AE%B2%E5%BA%A7%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境科学与工程讲座" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 学术报告 \| 中山大学环境科学与工程学院 (sese.sysu.edu.cn)；学术报告 (Seminars)_北京大学环境科学与工程学院 (cese.pku.edu.cn)；【讲座预告】Wiley 学术期刊论文发表（环境科学与工程） (research.buct.edu.cn)，无本校该课资料页。
+  - 课程代码：ENVS3009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境创新实践" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 关于中校区“创新实践基地”预约系统开放的通知 : 中国科学 ... (www.teach.ustc.edu.cn)；关于第五届全国大学生市政环境类创新实践能力大赛中国科学 ... (www.ustc.edu.cn)；第八届全国大学生市政环境 AI+创新实践能力大赛 (m.saikr.com)，无本校该课资料页。
+  - 课程代码：ENVS3010
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/24027/>
+  - 查询："环境认知实习" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『环境认知实习（袁丽） - USTC评课社区』，含评课社区点评。
+  - 课程代码：ENVS4001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E4%B8%93%E4%B8%9A%E5%AE%9E%E4%B9%A0%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境专业实习" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 环境专业在读本科生，暑假能找什么实习呢? - 知乎 (www.zhihu.com)；「环境工程实习生招聘信息」-BOSS直聘 (www.zhipin.com)；「北京环境专业实习生招聘信息」-BOSS直聘 (www.zhipin.com)，无本校该课资料页。
+  - 课程代码：ENVS4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E9%81%A5%E6%84%9F%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境遥感" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 刘诚教授团队成果荣获国家科技重大专项“高分辨率对地观测 ... (news.ustc.edu.cn)；中国科大在大气污染立体遥感数据的人工智能解析领域取得 ... (ses.ustc.edu.cn)；刘诚----先进环境装备与污染防治技术全国重点实验室 (sklaet.gig.ac.cn)，无本校该课资料页。
+  - 课程代码：ENVS4003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%B0%B4%E5%A4%84%E7%90%86%E5%B7%A5%E7%A8%8B%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："水处理工程" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 水处理工程-物化技术（自主模式）-学堂在线-精品中文慕课 ... (v1-www.xuetangx.com)；水处理工程技术 (mooc1.chaoxing.com)；水处理工程-生化技术（自主模式）-学堂在线-精品中文慕课 ... (v1-www.xuetangx.com)，无本校该课资料页。
+  - 课程代码：ENVS4004
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22529/>
+  - 查询："环境生态学原理" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『环境生态学原理（花正双） - USTC评课社区』，含评课社区点评。
+  - 课程代码：ENVS4005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%A7%E6%B0%94%E6%B1%A1%E6%9F%93%E6%8E%A7%E5%88%B6%E5%B7%A5%E7%A8%8B%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："大气污染控制工程" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 Engineering Design for Air Pollution (www.tsinghua.edu.cn)；大气污染控制工程（第四版） - hep.com.cn (xuanshu.hep.com.cn)；《大气污染控制工程》课程教学大纲-大气探测实验教学示范中心 (aslab.cuit.edu.cn)，无本校该课资料页。
+  - 课程代码：ENVS4006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E6%AF%92%E7%90%86%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境毒理学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 课程大纲-教务系统 - UCAS (jwba.ucas.ac.cn)；课程大纲-教务系统 - UCAS (jwba.ucas.ac.cn)；中科大环境毒理学课件02环境毒理学的基本原理-4污染物的 ... (max.book118.com)，无本校该课资料页。
+  - 课程代码：ENVS4007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%BD%B1%E5%93%8D%E8%AF%84%E4%BB%B7%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境影响评价" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中科大环境影响评价期末复习 - 豆丁网 (www.docin.com)；安徽省立医院（中国科大附一院）滨湖院区项目环境影响评价 ... (www.ahslyy.com.cn)；安徽省生态环境厅关于中国科学技术大学新增一台低能自屏蔽 ... (sthjt.ah.gov.cn)，无本校该课资料页。
+  - 课程代码：ENVS4008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9B%BA%E5%BA%9F%E5%A4%84%E7%90%86%E4%B8%8E%E5%A4%84%E7%BD%AE%E5%B7%A5%E7%A8%8B%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："固废处理与处置工程" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 浙江大学吴东雷教授来我院作专题报告-生态环境研究院 - ZUST (iees.zust.edu.cn)；环境资源工程系师资队伍简介 (hjzygc.fdzcxy.edu.cn)；关于“上海市污染地块土壤和地下水调查评估、治理修复项目 ... (sthj.sh.gov.cn)，无本校该课资料页。
+  - 课程代码：ENVS4010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%B7%A5%E7%A8%8B%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境工程设计基础" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 环境工程设计基础 (xuanshu.hep.com.cn)；环境工程设计基础 (mooc1.chaoxing.com)；环境工程设计基础 (mooc1.chaoxing.com)，无本校该课资料页。
+  - 课程代码：ENVS4012
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%9F%E5%A3%A4%E6%B1%A1%E6%9F%93%E4%B8%8E%E4%BF%AE%E5%A4%8D%E6%8A%80%E6%9C%AF%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："土壤污染与修复技术" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 《土壤污染与修复》课程教学大纲(2020 版) (www.agri.sjtu.edu.cn)；中国土壤污染与修复科技研究进展和展望 (pedologica.issas.ac.cn)；土壤污染修复技术（土壤污染修复技术）_百度百科 (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：ENVS4013
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："环境工程制图" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 环境工程制图与CAD (mooc1.chaoxing.com)；环境工程制图 (mooc1.chaoxing.com)；环境工程制图与CAD_南通科技职业学院 - 中国大学MOOC(慕课) (www.icourse163.org)，无本校该课资料页。
+  - 课程代码：ENVS4014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/4348/>
+  - 查询：icourse.club 搜索：环境微生物学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：ENVS3002

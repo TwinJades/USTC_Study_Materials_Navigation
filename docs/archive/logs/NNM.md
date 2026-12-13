@@ -1,0 +1,383 @@
+# 检索记录 · NNM
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 69 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/NNM.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20982/#review-72958>
+  - 查询：SwordGame 课程设计程序（Windows）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20982/#review-81931>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料；泛视频链接，非课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交；匿名请求无法读取（403/连接失败/需脚本或登录才能列目录），未确认公开内容
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22VR%2FAR%2FMR%E6%8A%80%E6%9C%AF%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BA%94%E7%94%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："VR/AR/MR技术创意设计与应用" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BD%91%E7%BB%9C%E7%9B%B4%E6%92%AD%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："网络直播理论与实践" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM1503
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%AA%92%E4%BB%8B%E7%BB%8F%E6%B5%8E%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："媒介经济学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%BA%E9%99%85%E4%BC%A0%E6%92%AD%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："人际传播学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%96%B0%E5%AA%92%E4%BD%93%E4%B8%8E%E7%BD%91%E7%BB%9C%E4%BC%A0%E6%92%AD%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："新媒体与网络传播" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%BA%E6%9C%BA%E4%BA%A4%E4%BA%92%E4%BC%A0%E6%92%AD%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："人机交互传播" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2004
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BC%A0%E6%92%AD%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："传播学研究方法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2005
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BD%91%E7%BB%9C%E7%A4%BE%E4%BC%9A%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："网络社会学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2006
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BD%91%E7%BB%9C%E7%BC%96%E8%BE%91%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："网络编辑" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2007
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%96%B0%E5%AA%92%E4%BD%93%E5%B9%BF%E5%91%8A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："新媒体广告" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2008
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%93%E4%B8%9A%E5%86%99%E4%BD%9C%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："专业写作" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2009
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E4%BC%97%E4%BC%A0%E6%92%AD%E7%90%86%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大众传播理论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2010
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%96%B0%E5%AA%92%E4%BD%93%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："新媒体大数据分析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM2012
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%AA%92%E4%BD%93%EF%BC%9AVR%2FAR%2FMR%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："沉浸式媒体：VR/AR/MR" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%88%9B%E6%96%B0%E5%AA%92%E4%BD%93%E8%AE%BE%E8%AE%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："创新媒体设计" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AE%A1%E7%AE%97%E4%BC%A0%E6%92%AD%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："计算传播学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E4%BC%A0%E6%92%AD%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学传播导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E5%AD%97%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E7%BB%8F%E8%90%A5%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数字创意设计与经营" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM3005
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BE%AE%E7%94%B5%E5%BD%B1%E5%88%9B%E6%84%8F%E4%B8%8E%E5%88%B6%E4%BD%9C%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："微电影创意与制作" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM4001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%91%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："可视化设计与开发" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BD%91%E7%BB%9C%E5%85%AC%E5%85%B1%E5%85%B3%E7%B3%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："网络公共关系" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM4003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%A4%E4%BA%92%E5%BC%8F%E5%8F%99%E4%BA%8B%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："交互式叙事" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：NNM4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=VR%2FAR%2FMR%E6%8A%80%E6%9C%AF%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BA%94%E7%94%A8>
+  - 查询：VR/AR/MR技术创意设计与应用
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：VR/AR/MR技术创意设计与应用（张燕翔）（https://icourse.club/course/20982/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E7%9B%B4%E6%92%AD%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：网络直播理论与实践
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：网络直播理论与实践（席正）（https://icourse.club/course/23726/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%AA%92%E4%BB%8B%E7%BB%8F%E6%B5%8E%E5%AD%A6>
+  - 查询：媒介经济学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：媒介经济学（李林子）（https://icourse.club/course/2026/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E9%99%85%E4%BC%A0%E6%92%AD%E5%AD%A6>
+  - 查询：人际传播学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：人际传播学（方刚）（https://icourse.club/course/20983/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%96%B0%E5%AA%92%E4%BD%93%E4%B8%8E%E7%BD%91%E7%BB%9C%E4%BC%A0%E6%92%AD>
+  - 查询：新媒体与网络传播
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：新媒体与网络传播（周荣庭）（https://icourse.club/course/22765/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E6%9C%BA%E4%BA%A4%E4%BA%92%E4%BC%A0%E6%92%AD>
+  - 查询：人机交互传播
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：人机交互传播（周慎）（https://icourse.club/course/21361/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BC%A0%E6%92%AD%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95>
+  - 查询：传播学研究方法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：传播学研究方法（林爱兵）（https://icourse.club/course/21362/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E7%A4%BE%E4%BC%9A%E5%AD%A6>
+  - 查询：网络社会学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：网络社会学（祝秀丽）（https://icourse.club/course/21363/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E7%BC%96%E8%BE%91>
+  - 查询：网络编辑
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：网络编辑（于全夫）（https://icourse.club/course/21834/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%96%B0%E5%AA%92%E4%BD%93%E5%B9%BF%E5%91%8A>
+  - 查询：新媒体广告
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：新媒体广告（韦琳）（https://icourse.club/course/21836/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%93%E4%B8%9A%E5%86%99%E4%BD%9C>
+  - 查询：专业写作
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：专业写作（徐奇智）（https://icourse.club/course/21837/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E4%BC%97%E4%BC%A0%E6%92%AD%E7%90%86%E8%AE%BA>
+  - 查询：大众传播理论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大众传播理论（方刚）（https://icourse.club/course/21835/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%96%B0%E5%AA%92%E4%BD%93%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90>
+  - 查询：新媒体大数据分析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：新媒体大数据分析（黄振亚, 朱孟潇）（https://icourse.club/course/23727/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%AA%92%E4%BD%93%EF%BC%9AVR%2FAR%2FMR>
+  - 查询：沉浸式媒体：VR/AR/MR
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：沉浸式媒体：VR/AR/MR（张燕翔）（https://icourse.club/course/21364/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%88%9B%E6%96%B0%E5%AA%92%E4%BD%93%E8%AE%BE%E8%AE%A1>
+  - 查询：创新媒体设计
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：创新媒体设计（谢栋）（https://icourse.club/course/22018/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E4%BC%A0%E6%92%AD%E5%AD%A6>
+  - 查询：计算传播学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：计算传播学（褚建勋, 朱孟潇, 纪娇娇）（https://icourse.club/course/22621/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E4%BC%A0%E6%92%AD%E5%AF%BC%E8%AE%BA>
+  - 查询：科学传播导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学传播导论（于全夫）（https://icourse.club/course/25378/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E5%AD%97%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E7%BB%8F%E8%90%A5>
+  - 查询：数字创意设计与经营
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数字创意设计与经营（周荣庭）（https://icourse.club/course/22623/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BE%AE%E7%94%B5%E5%BD%B1%E5%88%9B%E6%84%8F%E4%B8%8E%E5%88%B6%E4%BD%9C>
+  - 查询：微电影创意与制作
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：微电影创意与制作（黄雯）（https://icourse.club/course/13744/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%91>
+  - 查询：可视化设计与开发
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：可视化设计与开发（马子颂）（https://icourse.club/course/21838/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E5%85%AC%E5%85%B1%E5%85%B3%E7%B3%BB>
+  - 查询：网络公共关系
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：网络公共关系（韦琳）（https://icourse.club/course/22624/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%A4%E4%BA%92%E5%BC%8F%E5%8F%99%E4%BA%8B>
+  - 查询：交互式叙事
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：交互式叙事（祝秀丽, 张燕翔）（https://icourse.club/course/23729/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：NNM4005
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=VR/AR/MR%E6%8A%80%E6%9C%AF%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BA%94%E7%94%A8%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：VR/AR/MR技术创意设计与应用 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：VR/AR/MR技术创意设计与应用（张燕翔）（https://icourse.club/course/20982/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1501
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%BD%91%E7%BB%9C%E7%9B%B4%E6%92%AD%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：网络直播理论与实践 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：网络直播理论与实践（席正）（https://icourse.club/course/23726/?sort_by=score_desc），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM1503
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%AA%92%E4%BB%8B%E7%BB%8F%E6%B5%8E%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：媒介经济学 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-51.html）。
+  - 课程代码：NNM2001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BA%BA%E9%99%85%E4%BC%A0%E6%92%AD%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：人际传播学 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1047/28486.htm）。
+  - 课程代码：NNM2002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%96%B0%E5%AA%92%E4%BD%93%E4%B8%8E%E7%BD%91%E7%BB%9C%E4%BC%A0%E6%92%AD%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：新媒体与网络传播 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://yz1.ustc.edu.cn/deplist_102.htm）。
+  - 课程代码：NNM2003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BA%BA%E6%9C%BA%E4%BA%A4%E4%BA%92%E4%BC%A0%E6%92%AD%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：人机交互传播 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/zybxgd/info/1005/1202.htm）。
+  - 课程代码：NNM2004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BC%A0%E6%92%AD%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：传播学研究方法 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://yz1.ustc.edu.cn/deplist_102.htm）。
+  - 课程代码：NNM2005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%BD%91%E7%BB%9C%E7%A4%BE%E4%BC%9A%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：网络社会学 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/FANTIANLONG/en/yjfx/1024997/content/6377.htm）。
+  - 课程代码：NNM2006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%BD%91%E7%BB%9C%E7%BC%96%E8%BE%91%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：网络编辑 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/51601.htm）。
+  - 课程代码：NNM2007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%96%B0%E5%AA%92%E4%BD%93%E5%B9%BF%E5%91%8A%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：新媒体广告 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://xcb.ustc.edu.cn/__local/A/90/1A/6344D5EFC7D4D2A9057BAB8C780_75418123_AB1）。
+  - 课程代码：NNM2008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%B8%93%E4%B8%9A%E5%86%99%E4%BD%9C%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：专业写作 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://staff.ustc.edu.cn/~xujm/others01.htm）。
+  - 课程代码：NNM2009
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%A4%A7%E4%BC%97%E4%BC%A0%E6%92%AD%E7%90%86%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：大众传播理论 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：大众传播理论（方刚）（https://icourse.club/course/21835/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM2010
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%96%B0%E5%AA%92%E4%BD%93%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：新媒体大数据分析 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：新媒体大数据分析（http://staff.ustc.edu.cn/~huangzhy/Course/files/NNM2025/3.5.pdf），页面课名与官方课名一致（未标注课程号）。
+  - 课程代码：NNM2012
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%B2%89%E6%B5%B8%E5%BC%8F%E5%AA%92%E4%BD%93%EF%BC%9AVR/AR/MR%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：沉浸式媒体：VR/AR/MR 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：沉浸式媒体：VR/AR/MR（张燕翔）（https://icourse.club/course/21364/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%88%9B%E6%96%B0%E5%AA%92%E4%BD%93%E8%AE%BE%E8%AE%A1%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：创新媒体设计 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/notice/notice-info/20444.html/attachment/%E5%88%9B）。
+  - 课程代码：NNM3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%AE%A1%E7%AE%97%E4%BC%A0%E6%92%AD%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：计算传播学 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/94432.htm）。
+  - 课程代码：NNM3003
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%A7%91%E5%AD%A6%E4%BC%A0%E6%92%AD%E5%AF%BC%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：科学传播导论 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：科学传播导论（于全夫）（https://icourse.club/course/25378/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM3004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%95%B0%E5%AD%97%E5%88%9B%E6%84%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E7%BB%8F%E8%90%A5%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数字创意设计与经营 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://catalog.ustc.edu.cn/program/001）。
+  - 课程代码：NNM3005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%BE%AE%E7%94%B5%E5%BD%B1%E5%88%9B%E6%84%8F%E4%B8%8E%E5%88%B6%E4%BD%9C%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：微电影创意与制作 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/huangwen/zh_CN/skxx/193330/content/1412.htm）。
+  - 课程代码：NNM4001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%8F%AF%E8%A7%86%E5%8C%96%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%91%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：可视化设计与开发 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/lihaodong/zh_CN/zdylm/1011672/list/index.htm）。
+  - 课程代码：NNM4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%BD%91%E7%BB%9C%E5%85%AC%E5%85%B1%E5%85%B3%E7%B3%BB%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：网络公共关系 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://wlt.ustc.edu.cn/cgi-bin/ip）。
+  - 课程代码：NNM4003
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E4%BA%A4%E4%BA%92%E5%BC%8F%E5%8F%99%E4%BA%8B%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：交互式叙事 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：交互式叙事（祝秀丽, 张燕翔）（https://icourse.club/course/23729/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：NNM4005

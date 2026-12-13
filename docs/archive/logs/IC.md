@@ -1,0 +1,115 @@
+# 检索记录 · IC
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 20 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/IC.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25013/#review-88761>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：IC1901
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23656/#review-98129>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：外部仓库未在现有来源契约登记，或仅为工具/组织主页，未收录；外链非具体公开学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：IC2701
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：IC1901 芯片科技概论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：IC1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25013/>
+  - 查询：IC1901 芯片科技概论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号IC190101；点评数13；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：IC1901
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：芯片科技概论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：IC1901
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：IC2701 集成电路科技导论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：IC2701
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23656/>
+  - 查询：IC2701 集成电路科技导论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选2；页面课程号IC270101；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：IC2701
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：集成电路科技导论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：IC2701
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：IC3001 半导体材料与物理
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：IC3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23657/>
+  - 查询：IC3001 半导体材料与物理 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选4；页面课程号IC300101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：IC3001
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：半导体材料与物理 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：IC3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：IC4001 集成电路自动化设计
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：IC4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23658/>
+  - 查询：IC4001 集成电路自动化设计 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号IC400101；点评数0；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：IC4001
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：集成电路自动化设计 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：IC4001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：IC4002 智能系统与接口技术
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：IC4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/19019/>
+  - 查询：IC4002 智能系统与接口技术 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号IC400201；点评数2；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：IC4002
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：智能系统与接口技术 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：IC4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：IC4003 集成电路制造设备导论
+  - 检查范围：13个USTC课程仓库完整git tree逐路径匹配（合计28337条路径）+ topic:ustc/ustc-course仓库检索
+  - 说明：未命中精确官方课名/代码目录；未发现可用增量仓库；不宣称全网无资料。
+  - 课程代码：IC4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27069/>
+  - 查询：IC4003 集成电路制造设备导论 评课社区
+  - 检查范围：按课程号搜索评课社区；打开首个匹配课程页，核对课程号/教师，检查课程主页与附件入口
+  - 说明：候选1；页面课程号IC400301；点评数1；课程主页暂无；附件未发现。
+  - 来源 ID：icourse-club
+  - 课程代码：IC4003
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：集成电路制造设备导论 USTC 课程资料/教师主页
+  - 检查范围：USTC课程资料簿llms.txt目录精确/别名检索；Bing/DDG/Brave/校教师主页/教务处检索同日均受阻
+  - 说明：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+  - 课程代码：IC4003
