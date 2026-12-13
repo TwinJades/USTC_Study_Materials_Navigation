@@ -103,6 +103,7 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 - 文件取样摘要对象格式为 `{sha256, bytes, checked_at}`：`sha256` 须为原始文件完整字节的 64 位小写十六进制值，`bytes` 为正整数，`checked_at` 为 `YYYY-MM-DD`；链接变更时须同步删除或重采。可选字段 `locations[].file_snapshot` 用于 `access: "public"` 且有 `download_url` 的条目；`locations[].attachment_snapshots` 为按 `sha256` 升序去重的非空数组，仅用于 `icourse-club` 需登录原帖（`access: "login"`、`page_kind: "page"`、无 `download_url / download_page / file_snapshot / role`、`page_url` 匹配 `https://icourse.club/course/<id>/#review-<id>`）。两者均仅在详情页详细模式展示。
 - 作业、习题与小测可选 `exercise_source`（仅写已核实出处）。明确对应、免登录的解答可用 `locations[].role: "solution"`（仅限 `type: "homework"` 且 `access: "public"`），与题面合并为一条资料，同时仍须保留不带该角色的主入口。详情页两种模式均显示配套解答，监控照常检查其 URL。
 - `coverage.years` 仅写已确认公历年份；可选 `coverage.academic_years` 用 ASCII `YYYY-YYYY` 记录学年（结束年为开始年 + 1），仅知学年时保持 `years: []`。
+- `verified_at` 记录最近一次实际核对原站或资料原件的日期。仅根据已有记录补录开课年、整理字段或改写说明时保留原日期，在 `coverage.note` 注明依据。
 - 可选 `coverage.offering_year` 是已核实的开课公历年（1900–2100 的整数）。2024 秋在 2025 年 1 月考试仍为 2024。仅知学年、学期有争议或涵盖多个开课年的资料不填；MCP 的 `year` 只匹配开课年，不使用考试年份代替。
 - 去重规则：仅当完整文件 SHA-256 相同且课程、类型与覆盖信息一致时由 `mergeExactMirrors` 合并去重（不同字节的题面、答案与补页分别保留或作为配套入口）。来源优先级依次为集中目录 / 成套仓库 / 专题站、有证据的一手入口、聚合站（如 `feixu`、数理往年试卷站、`guch8017/USTC_CS_EXAM`）。
 - 工具、空壳、无增量镜像与受阻项仅入检索记录；校验与构建均拒绝引用 `tool / stub` 来源的正式资料。
