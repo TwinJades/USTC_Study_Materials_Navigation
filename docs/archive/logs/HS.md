@@ -1,0 +1,2180 @@
+# 检索记录 · HS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 392 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/HS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20896/#review-84222>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 doc_text.txt:1-25。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1504
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20896/#review-89127>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 doc_text.txt:1-46。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1504
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/24780/#review-88593>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1521
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/3263/#review-104073>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1528
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/24242/#review-88248>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1531
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/1785/#review-99596>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。DOCX 全文共 401 段、10 张药物总结表（19,461 字符），首行即“大学生健康教育”，包含全课程核心知识点与重点标记。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1536
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/19690/#review-95029>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1577M
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20899/#review-93210>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。7页 HS1581 课程专题论文 PDF，探讨西方表观遗传学与中医五运六气理论融合，无个人隐私或出版信息。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1581
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/21813/#review-102738>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1593
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/21813/#review-102761>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1593
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/22564/#review-91406>
+  - 查询：评课原帖附件正文取样
+  - 检查范围：核验匿名原帖、完整文件字节和正文取样。
+  - 说明：7 页 PDF，取样第 1–4 页：第 1 页文本 900 字符检出课程码 HS1611，第 2 页 862 字符含「期末」「考试」，第 3 页 1,124、第 4 页 1,159 字符；年份字样 2018、2019（另有 1969 疑 OCR 噪声）并存，未定年；未逐页核对，未检出答案。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1611
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/23652/#review-73744>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 doc_text (258行)/image1.jpeg/image2.jpeg/image3.jpeg。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1634
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/24789/#review-93041>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 member_1:p1/member_2:p1-2/member_3:p1/zip_listing (4/4)。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1653
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%85%AC%E5%85%B1%E4%BA%8B%E5%8A%A1/%E6%9C%9F%E6%9C%AB%E4%BD%9C%E4%B8%9A.docx>
+  - 查询：期末作业.docx（作业要求）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：hum-HS1648-homework-duxiaoyang。
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：HS1648
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8A/%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%85%AC%E5%85%B1%E4%BA%8B%E5%8A%A1/%E8%AF%BE%E7%A8%8B%E5%B0%8F%E4%BD%9C%E4%B8%9A.docx>
+  - 查询：课程小作业.docx（作业要求）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：hum-HS1648-homework-duxiaoyang。
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：HS1648
+- 2026-11-19 · 评课社区 · 待核验 · <https://icourse.club/course/24253/>
+  - 查询：评课社区：生活中的公共事务（尚虎平）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：评课页仅作为课程归属证据，不是新资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1648
+- 2026-11-19 · GitHub · 待核验 · <https://github.com/dasWalpurgis/USTC/tree/main/%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%A7%A3%E8%AF%BB>
+  - 查询：Op.159（压缩图片后）.pdf（18 页学生作品）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：课程论文且已有记录，不增含个人标识的文件级入口
+  - 来源 ID：chembio-daswalpurgis
+  - 课程代码：HS1528
+- 2026-11-19 · GitHub · 待核验 · <https://github.com/dasWalpurgis/USTC/tree/main/%E4%BA%A4%E5%93%8D%E4%B9%90%E8%B5%8F%E6%9E%90>
+  - 查询：Op.147.pdf（17 页学生作品）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：课程论文且已有记录，不增含个人标识的文件级入口
+  - 来源 ID：chembio-daswalpurgis
+  - 课程代码：HS1551
+- 2026-11-19 · GitHub · 待核验 · <https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/3-%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6>
+  - 查询：社会心理学期末论文《嫉妒心理的调查与思考》
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：已有记录，正文含学生学号
+  - 来源 ID：gh-li-qi-lin
+  - 课程代码：HS1534
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/19460/#review-49089>
+  - 查询：经济与社会 直播课文档（2022-04-21）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1509M
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/229/#review-86254>
+  - 查询：中国文化·第九讲：佛教文化课件
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1519
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25265/#review-92859>
+  - 查询：25春大学生心理学01_绪论
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1531
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/5056/#review-34460>
+  - 查询：社会心理学 2021 春课件包
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1534
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21335/#review-50445>
+  - 查询：中国纸墨笔砚课程笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1590
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21813/#review-91948>
+  - 查询：西方文明史 大作业
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1593
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24243/#review-103039>
+  - 查询：化学印染资料
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1606
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24243/#review-96783>
+  - 查询：化学扎染课程展示（学生作业）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1606
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22564/#review-105223>
+  - 查询：当我们谈论科学时：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1611
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24787/#review-93767>
+  - 查询：西方音乐通史 课堂展示：拉赫玛尼诺夫第二协奏曲
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1651
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24787/#review-92936>
+  - 查询：西方音乐通史：实验与项目（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1651
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24787/#review-93767>
+  - 查询：西方音乐通史 课程笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1651
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20896/#review-89127>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：HS1504
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1509M
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19460/#review-27343>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1509M
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19465/#review-69177>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1514M
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/19465/#review-97929>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：HS1514M
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19468/#review-55446>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1517
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/229/#review-86254>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1519
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/229/#review-32966>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1519
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18372/#review-38191>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：站点首页、个人主页或院系介绍等通用页面，未提供该课具体学习内容。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1521
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/18372/#review-38191>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1521
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18062/#review-34835>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频、社交平台或工具站点，非稳定可检索的独立学习材料；图片为成绩、截图或板书照片，未证明是独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1523
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/18066/#review-96552>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：HS1524
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18066/#review-85846>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material；not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：HS1524
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/3263/#review-40369>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：图片为成绩、截图或板书照片，未证明是独立学习材料；视频、社交平台或工具站点，非稳定可检索的独立学习材料；外部仓库未在现有来源契约登记，或仅为工具/组织主页，未收录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1528
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/3263/#review-104073>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：HS1528
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25265/#review-92859>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 14 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 14 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交；匿名访问失败（超时/连接错误/验证页），无法核对内容；目标返回 403 或人机验证，匿名无法核对
+  - 来源 ID：icourse-club
+  - 课程代码：HS1531
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25265/#review-92859>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 31 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 31 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：成绩/分数/分布截图，不是学习资料；网页/聊天/软件界面截图，不是学习资料；单页课件/板书截图，非独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1531
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/1781/#review-34586>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：单页课件/板书截图，非独立学习材料；网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1532
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/5056/#review-88393>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1534
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/5056/#review-34460>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1534
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 3 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 2 条、登录占位/无法匿名核验受阻 1 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1536
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/13746/#review-50031>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：copyright_textbook_or_book
+  - 来源 ID：icourse-club
+  - 课程代码：HS1538
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/3264/#review-47784>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：dead_link_or_generic_page；review_image_fragment_not_standalone_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1547
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/6040/#review-96550>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1548
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/6040/#review-88665>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频或录播页面，不构成可独立检索的学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1548
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/13745/#review-47936>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1549
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/294/#review-89765>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1551
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/294/#review-103942>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。；视频/音频或录播页面，非独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1551
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 2 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 2 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1559
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20135/#review-44363>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：网盘分享/校内云盘，匿名无法核对内容与权限
+  - 来源 ID：icourse-club
+  - 课程代码：HS1560
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20135/#review-46896>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 11 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 11 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：B 站专栏文章，非学习材料；站点首页，非具体材料；单页课件/板书截图，非独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1560
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20136/#review-79267>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 18 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 18 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容；图片为成绩、截图或板书照片，未证明是独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1561
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26380/#review-101771>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1566
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19690/#review-95997>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容；图片为成绩、截图或板书照片，未证明是独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1577M
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/19690/#review-95029>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：HS1577M
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20899/#review-88227>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1581
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1581
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20901/#review-58824>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1583
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20902/#review-42496>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 18 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 18 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频/频道页面，非独立学习材料；个人照片或无关图片，不是学习资料；网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1584
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25736/#review-97428>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容；外链非具体公开学习材料；教务/图书馆页面或政策说明，非课程学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1585M
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 1 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1587
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21335/#review-62914>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：泛视频链接，非课程独立学习材料；评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1590
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1590
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21813/#review-102731>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1593
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 5 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 5 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1593
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21944/#review-86032>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1594
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21944/#review-85844>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名访问目标需要登录、验证或反爬拦截（平台限制），未能核对正文；按规则不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1594
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22560/#review-69217>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 21 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 21 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：图片为成绩、截图或板书照片，未证明是独立学习材料；附件仅有哈希文件名，公开上下文不足以确认具体内容；视频、社交平台或工具站点，非稳定可检索的独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1606
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24243/#review-96783>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：HS1606
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22563/#review-95813>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1610M
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22564/#review-103209>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1611
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22564/#review-105223>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：试卷/笔记片段截图，未构成可独立使用的完整材料；网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1611
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22565/#review-84560>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1612
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22573/#review-78884>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material；not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：HS1620
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22576/#review-91438>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1623
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24783/#review-106084>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：HS1624
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23647/#review-99799>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1629
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23651/#review-91487>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：HS1633
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1634
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24245/#review-83426>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 blocked。 主要理由：目标返回 403 或人机验证，匿名无法核对；匿名访问失败（超时/连接错误/验证页），无法核对内容；公众号页面需验证，匿名无法核对
+  - 来源 ID：icourse-club
+  - 课程代码：HS1639
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24245/#review-83426>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：官方课程目录页，非学习资料；论文页面，非课程材料；单页课件/板书截图，非独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1639
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24252/#review-84550>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1647
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24784/#review-104750>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：HS1648
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24784/#review-91600>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：微博主页，需访客验证且非课程材料；视频/频道页面，非独立学习材料；成绩/分数/分布截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1648
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24787/#review-92936>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1651
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24787/#review-88429>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 11 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 11 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material；review_image_fragment_not_standalone_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1651
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24789/#review-87471>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：单页课件/板书截图，非独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1653
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24789/#review-93041>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交；公众号页面需验证，匿名无法核对
+  - 来源 ID：icourse-club
+  - 课程代码：HS1653
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25268/#review-93813>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：试卷/笔记片段截图，未构成可独立使用的完整材料
+  - 来源 ID：icourse-club
+  - 课程代码：HS1658
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26038/#review-100733>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS1665
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26384/#review-102956>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。；社交平台账号页，非课程学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1668
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26388/#review-102816>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1672
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20114/#review-96580>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：dead_link_or_generic_page；review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：HS2002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%89%BA%E6%9C%AF%E5%AE%9E%E8%B7%B5%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："艺术实践" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%8A%80%E8%80%83%E5%8F%A4%E6%A6%82%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科技考古概论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1504
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E7%B2%BE%E7%A5%9E%E4%B8%8E%E7%A7%91%E5%AD%A6%E6%96%B9%E6%B3%95%E7%9A%84%E8%B5%B7%E6%BA%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学精神与科学方法的起源" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1505
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%A4%BE%E4%BC%9A%EF%BC%9A%E5%A6%82%E4%BD%95%E7%94%A8%E5%86%B3%E7%AD%96%E6%80%9D%E7%BB%B4%E6%B4%9E%E5%AF%9F%E7%94%9F%E6%B4%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："经济与社会：如何用决策思维洞察生活" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1509M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%80%BB%E8%BE%91%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："逻辑学导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1514M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A1%A8%E8%BE%BE%E6%8A%80%E5%B7%A7%E4%B8%8E%E6%9C%97%E8%AF%B5%E8%89%BA%E6%9C%AF%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："表达技巧与朗诵艺术" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1517
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E6%96%87%E5%8C%96%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国文化史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1519
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E7%AE%80%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："生命科学简史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1520
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："天文学史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1521
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E4%B9%8B%E7%BE%8E%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学之美" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1523
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%89%A9%E7%90%86%E5%AD%A6%E6%80%9D%E6%83%B3%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："物理学思想史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1524
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%A7%A3%E8%AF%BB(%E5%8F%8C%E8%AF%AD%E8%AF%BE%E7%A8%8B)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："日本社会文化解读(双语课程)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1528
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%BF%83%E7%90%86%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学生心理学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1531
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%BA%A4%E5%BE%80%E8%AE%AD%E7%BB%83%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学生交往训练" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1532
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："社会心理学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：公开仓库文件树已见本课路径：li-qi-lin/USTC-Course-Materials-Sharing:3-社会心理学；li-qi-lin/USTC-Course-Materials-Sharing:3-社会心理学/~$心理调查与思考-期末论文（late）(1).docx；li-qi-lin/USTC-Course-Materials-Sharing:3-社会心理学/~WRL3049.tmp
+  - 课程代码：HS1534
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%81%A5%E5%BA%B7%E6%95%99%E8%82%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学生健康教育" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1536
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A5%BF%E6%96%B9%E7%A4%BE%E4%BC%9A%E6%80%9D%E6%83%B3%E7%AE%80%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："西方社会思想简史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1538
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%9F%8E%E5%B8%82%E4%B8%8E%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："城市与文化遗产" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1540M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%97%A5%E6%9C%AC%E7%BE%8E%E6%9C%AF%E5%AF%BC%E8%A7%88%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："日本美术导览" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1547
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A5%BF%E6%96%B9%E6%B2%B9%E7%94%BB%E8%89%BA%E6%9C%AF%E8%B5%8F%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："西方油画艺术赏析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1548
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E5%AE%A1%E7%BE%8E%E6%96%87%E5%8C%96%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国审美文化" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1549
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BB%98%E7%94%BB%E5%9F%BA%E7%A1%80(%E7%B4%A0%E6%8F%8F)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："绘画基础(素描)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1550
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E4%BA%A4%E5%93%8D%E4%B9%90%E8%B5%8F%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："交响乐赏析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：公开仓库文件树已见本课路径：15172658790/Blog:人文社科类/交响乐赏析；15172658790/Blog:人文社科类/交响乐赏析/PB15111604_金泽文_波莱罗赏析.docx；15172658790/Blog:人文社科类/交响乐赏析/PB15111604_金泽文_波莱罗赏析.pdf
+  - 课程代码：HS1551
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%89%B2%E5%BD%A9%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："色彩基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1553G
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%AD%8C%E5%94%B1%E8%89%BA%E6%9C%AF%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："歌唱艺术" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1554
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%98%8E%E6%9C%AB%E6%B8%85%E5%88%9D%E7%9A%84%E5%A4%A9%E6%96%87%E5%AD%A6%E9%9D%A9%E5%91%BD%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："明末清初的天文学革命" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1557
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%83%85%E7%BB%AA%E7%AE%A1%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学生情绪管理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1559
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E7%94%B5%E5%BD%B1%E9%9F%B3%E4%B9%90%E8%89%BA%E6%9C%AF%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："电影音乐艺术" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19 个公开课程仓库文件树 + 仓库 LuckytoeUSTC/the-last-emperor-film-music 的 README 与递归文件树
+  - 说明：仓库 LuckytoeUSTC/the-last-emperor-film-music 的 README 自述“分享电影音乐艺术课程的展示材料”；已核对文件树（展示 PPT/讲稿与课程讲义）。
+  - 来源 ID：github-luckytoe-film-music
+  - 课程代码：HS1560
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%B2%B9%E7%94%BB%E6%8A%80%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："油画技法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1561
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%8A%80%E6%9C%AF%E4%BC%A6%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："人工智能与技术伦理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1566
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%94%9F%E5%91%BD%E4%BC%A6%E7%90%86%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："生命伦理学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1568
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%AC%A7%E6%B4%B2%E6%96%87%E6%98%8E%E7%9A%84%E7%8E%B0%E4%BB%A3%E5%8E%86%E7%A8%8B%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："欧洲文明的现代历程" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1577M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E6%95%99%E8%82%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学生国家安全教育" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1580M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E5%8C%BB%E5%AD%A6%E6%80%9D%E6%83%B3%E4%B8%8E%E6%96%87%E5%8C%96%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国传统医学思想与文化" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1581
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%99%B6%E7%93%B7%E6%96%87%E5%8C%96%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："陶瓷文化史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1583
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E5%BD%93%E4%BB%A3%E7%A7%91%E6%8A%80%E8%89%BA%E6%9C%AF%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："当代科技艺术" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：公开仓库文件树已见本课路径：duxiaoyang-creator/USTC-Course-Materials:大二上/当代科技艺术；duxiaoyang-creator/USTC-Course-Materials:大二上/当代科技艺术/098410-01.pdf；duxiaoyang-creator/USTC-Course-Materials:大二上/当代科技艺术/1986_Art_Show_Catalog.pdf
+  - 课程代码：HS1584
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%96%B0%E9%9D%92%E5%B9%B4%C2%B7%E4%B9%A0%E5%85%9A%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："新青年·习党史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1585M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%A6%86%E7%AA%A5%E4%B8%96%E7%95%8C%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："馆窥世界史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1587
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E5%85%83%E5%AE%87%E5%AE%99%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："元宇宙导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19 个公开课程仓库文件树 + 仓库 hehaha68/USTC_2022Spring_An-introduction-to-Metaverse 的 README 与递归文件树
+  - 说明：仓库 hehaha68/USTC_2022Spring_An-introduction-to-Metaverse 的 README 自述“USTC 2022春《元宇宙导论》课程资源”；已核对文件树（11 个文件：大作业作品图与报告 PDF）。
+  - 来源 ID：github-hehaha68-metaverse
+  - 课程代码：HS1589
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E7%BA%B8%E5%A2%A8%E7%AC%94%E7%A0%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国纸墨笔砚" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1590
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E7%B2%BE%E7%A5%9E%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学精神" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1591
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%93%B2%E5%AD%A6%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学与哲学史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1592
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A5%BF%E6%96%B9%E6%96%87%E6%98%8E%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："西方文明史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1593
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%89%A9%E7%90%86%E5%AD%A6%E7%AE%80%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："物理学简史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1594
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BE%8B%E8%AF%B4%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："例说知识产权" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1595
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%88%8F%E5%89%A7%E6%B8%B8%E6%88%8F%E4%B8%8E%E8%A1%A8%E6%BC%94%E4%BD%93%E9%AA%8C%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："戏剧游戏与表演体验" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1597
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E6%91%84%E5%BD%B1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学摄影" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1605
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8C%96%E5%AD%A6%E4%B8%8E%E8%89%BA%E6%9C%AF-%E6%89%8B%E5%B7%A5%E5%8D%B0%E6%9F%93%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："化学与艺术-手工印染" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1606
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%90%88%E5%94%B1%E6%8C%87%E6%8C%A5%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："合唱指挥基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1608
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E8%AF%97%E8%AF%8D%E4%B8%AD%E7%9A%84%E5%93%81%E6%A0%BC%E4%B8%8E%E4%BF%AE%E5%85%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国古典诗词中的品格与修养" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1610M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BD%93%E6%88%91%E4%BB%AC%E8%B0%88%E8%AE%BA%E7%A7%91%E5%AD%A6%E6%97%B6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："当我们谈论科学时" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1611
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%AC%A7%E9%98%B3%E8%AF%A2%E6%A5%B7%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："欧阳询楷书技法训练" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1612
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%94%9F%E7%89%A9%E4%B9%8B%E7%BE%8E%E2%80%94%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%E8%83%8C%E5%90%8E%E7%9A%84%E7%94%9F%E7%89%A9%E5%AD%A6%E9%80%BB%E8%BE%91%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："生物之美—视觉设计背后的生物学逻辑" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1616
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%92%A2%E7%90%B4%E6%BC%94%E5%A5%8F%E5%85%A5%E9%97%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："钢琴演奏入门" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1620
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E3%80%8A%E8%AE%BA%E8%AF%AD%E3%80%8B%E5%AF%BC%E8%AF%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："《论语》导读" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1621
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%85%83%E7%B4%A0%E5%91%A8%E6%9C%9F%E8%A1%A8%E9%87%8C%E7%9A%84%E8%80%83%E5%8F%A4%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："元素周期表里的考古学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1623
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8C%96%E5%AD%A6%E7%AE%80%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："化学简史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1624
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%82%B9%E4%BA%AE%E7%A7%91%E6%8A%80%E6%A0%91%E4%B8%A4%E5%8D%83%E5%B9%B4%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："点亮科技树两千年" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1625
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E6%8A%80%E6%9C%AF%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国技术史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1626
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%8E%8B%E7%BE%B2%E4%B9%8B%E8%A1%8C%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："王羲之行书技法训练" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1629
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A3%B0%E4%B9%90%E6%BC%94%E5%94%B1%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："声乐演唱基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1632
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%B0%91%E6%97%8F%E7%AE%A1%E5%BC%A6%E4%B9%90%E8%89%BA%E6%9C%AF%E7%9A%84%E7%A7%91%E5%AD%A6%E3%80%81%E6%96%87%E5%8C%96%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："民族管弦乐艺术的科学、文化与实践" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1633
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%AE%8B%E4%BB%A3%E7%BE%8E%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："宋代美学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1634
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BD%93%E4%BB%A3%E8%89%BA%E6%9C%AF%E5%B1%95%E8%A7%88%E4%B8%8E%E7%AD%96%E5%B1%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："当代艺术展览与策展" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1635
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%8E%B0%E4%BB%A3%E8%88%9E%E5%9F%BA%E7%A1%80%E8%AE%AD%E7%BB%83%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："现代舞基础训练" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1636
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%85%88%E7%A7%A6%E5%84%92%E5%AE%B6%E7%9A%84%E6%80%9D%E6%83%B3%E4%B8%96%E7%95%8C%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："先秦儒家的思想世界" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1637
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%80%83%E5%8F%A4%E4%B8%8E%E6%96%87%E7%89%A9%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："考古与文物" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1638
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AF%AD%E8%A8%80%E7%A7%91%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："语言科学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1639
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E7%9A%84%E7%A9%BA%E9%97%B4%E8%89%BA%E6%9C%AF%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："《红楼梦》的空间艺术" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1641M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%80%9F%E5%86%99%E6%8A%80%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："速写技法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1647
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%85%AC%E5%85%B1%E4%BA%8B%E5%8A%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："生活中的公共事务" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：公开仓库文件树已见本课路径：duxiaoyang-creator/USTC-Course-Materials:大二上/生活中的公共事务；duxiaoyang-creator/USTC-Course-Materials:大二上/生活中的公共事务/1_内参范文五篇.docx；duxiaoyang-creator/USTC-Course-Materials:大二上/生活中的公共事务/9517502e5cc54eb9a7370b6c32d77ec8.pdf
+  - 课程代码：HS1648
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E4%B9%A6%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国书法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1649
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A7%86%E8%A7%89%E6%B2%9F%E9%80%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："视觉沟通" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1650
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A5%BF%E6%96%B9%E9%9F%B3%E4%B9%90%E9%80%9A%E5%8F%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："西方音乐通史" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1651
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%80%A0%E7%89%A9%E4%BD%93%E9%AA%8C%E4%B8%8E%E5%88%9B%E6%96%B0%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："造物体验与创新" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1652
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%9F%B3%E4%B9%90%E6%9D%A5%E4%BF%A1%E2%80%94%E2%80%94%E8%B5%B0%E8%BF%9B%E4%BA%A4%E5%93%8D%E4%B8%96%E7%95%8C%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："音乐来信——走进交响世界" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1653
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%8A%80%E4%BC%A6%E7%90%86%E9%97%AE%E9%A2%98%E5%88%9D%E6%8E%A2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科技伦理问题初探" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1654
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%B7%A5%E7%A8%8B%E4%BC%A6%E7%90%86%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："工程伦理导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1657
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A1%AC%E7%AC%94%E6%A5%B7%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："硬笔楷书技法训练" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1658
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："古希腊文明" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1660M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%8D%8E%E4%BC%A0%E7%BB%9F%E6%96%87%E5%8C%96%E4%B8%8E%E4%BA%BA%E7%94%9F%E4%BF%AE%E5%85%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中华传统文化与人生修养" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1662M
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%96%87%E7%89%A9%E4%B8%8E%E7%A7%91%E6%8A%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："文物与科技" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1664
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%94%9F%E7%89%A9%E5%AD%A6%E4%B9%8B%E7%BE%8E%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："生物学之美" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1665
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%89%BA%E6%9C%AF%E4%B8%8E%E8%AE%BE%E8%AE%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："人工智能艺术与设计" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1666
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%92%A2%E7%90%B4%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："钢琴零基础入门" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1667
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%9F%B3%E4%B9%90%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："音乐基础理论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1668
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8B%89%E7%8F%AD%E8%88%9E%E8%B0%B1%E5%AE%9E%E8%B7%B5%E5%85%A5%E9%97%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："拉班舞谱实践入门" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1669
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%8E%B0%E5%BD%93%E4%BB%A3%E8%88%9E%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："现当代舞理论与实践" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1670
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E8%88%9E%E7%BB%8F%E5%85%B8%E4%BD%9C%E5%93%81%E9%89%B4%E8%B5%8F%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国古典舞经典作品鉴赏" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1671
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%94%B5%E5%BD%B1%E4%B8%AD%E7%9A%84%E7%A7%91%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："电影中的科学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1672
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E7%9A%84%E4%BF%A1%E5%BF%B5%E4%B8%8E%E5%BE%81%E7%A8%8B%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："中国科学家的信念与征程" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1673
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E5%AD%97%E5%85%AC%E5%85%B1%E6%B2%BB%E7%90%86%E4%B8%8E%E5%85%AC%E5%85%B1%E6%94%BF%E7%AD%96%E5%B8%B8%E8%AF%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数字公共治理与公共政策常识" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1674
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%85%AC%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E5%A4%84%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："公文写作与处理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1675
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22AI%E4%B8%8E%E6%9C%AA%E6%9D%A5%E9%9F%B3%E4%B9%90%E5%AE%9E%E9%AA%8C%E5%AE%A4%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："AI与未来音乐实验室" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS1676
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E3%80%81%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学、技术与工程导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%8A%80%E5%86%99%E4%BD%9C%E4%B8%8E%E8%A1%A8%E8%BE%BE%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科技写作与表达" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：HS2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%89%BA%E6%9C%AF%E5%AE%9E%E8%B7%B5>
+  - 查询：艺术实践
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：艺术实践（https://icourse.club/course/27062/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%8A%80%E8%80%83%E5%8F%A4%E6%A6%82%E8%AE%BA>
+  - 查询：科技考古概论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科技考古概论（秦颖）（https://icourse.club/course/19457/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1504
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E7%B2%BE%E7%A5%9E%E4%B8%8E%E7%A7%91%E5%AD%A6%E6%96%B9%E6%B3%95%E7%9A%84%E8%B5%B7%E6%BA%90>
+  - 查询：科学精神与科学方法的起源
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学精神与科学方法的起源（https://icourse.club/course/19914/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1505
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%A4%BE%E4%BC%9A%EF%BC%9A%E5%A6%82%E4%BD%95%E7%94%A8%E5%86%B3%E7%AD%96%E6%80%9D%E7%BB%B4%E6%B4%9E%E5%AF%9F%E7%94%9F%E6%B4%BB>
+  - 查询：经济与社会：如何用决策思维洞察生活
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：经济与社会：如何用决策思维洞察生活（慕课教师）（https://icourse.club/course/19460/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1509M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%80%BB%E8%BE%91%E5%AD%A6%E5%AF%BC%E8%AE%BA>
+  - 查询：逻辑学导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：逻辑学导论（慕课教师）（https://icourse.club/course/19465/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1514M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A1%A8%E8%BE%BE%E6%8A%80%E5%B7%A7%E4%B8%8E%E6%9C%97%E8%AF%B5%E8%89%BA%E6%9C%AF>
+  - 查询：表达技巧与朗诵艺术
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：表达技巧与朗诵艺术（姜立安）（https://icourse.club/course/19468/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1517
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E6%96%87%E5%8C%96%E5%8F%B2>
+  - 查询：中国文化史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国文化史（付邦红）（https://icourse.club/course/229/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1519
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E7%AE%80%E5%8F%B2>
+  - 查询：生命科学简史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：生命科学简史（https://icourse.club/course/22742/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1520
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2>
+  - 查询：天文学史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：天文学史（钮卫星）（https://icourse.club/course/18372/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1521
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E4%B9%8B%E7%BE%8E>
+  - 查询：科学之美
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学之美（梁琰）（https://icourse.club/course/18062/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1523
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%89%A9%E7%90%86%E5%AD%A6%E6%80%9D%E6%83%B3%E5%8F%B2>
+  - 查询：物理学思想史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：物理学思想史（龚明）（https://icourse.club/course/18066/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1524
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%A7%A3%E8%AF%BB(%E5%8F%8C%E8%AF%AD%E8%AF%BE%E7%A8%8B)>
+  - 查询：日本社会文化解读(双语课程)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：日本社会文化解读(双语课程)（https://icourse.club/course/19928/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1528
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%BF%83%E7%90%86%E5%AD%A6>
+  - 查询：大学生心理学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学生心理学（林志成）（https://icourse.club/course/24242/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1531
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%BA%A4%E5%BE%80%E8%AE%AD%E7%BB%83>
+  - 查询：大学生交往训练
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学生交往训练（孔燕）（https://icourse.club/course/1783/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1532
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6>
+  - 查询：社会心理学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：社会心理学（杨映秋）（https://icourse.club/course/5056/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1534
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%81%A5%E5%BA%B7%E6%95%99%E8%82%B2>
+  - 查询：大学生健康教育
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学生健康教育（https://icourse.club/course/9864/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1536
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A5%BF%E6%96%B9%E7%A4%BE%E4%BC%9A%E6%80%9D%E6%83%B3%E7%AE%80%E5%8F%B2>
+  - 查询：西方社会思想简史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：西方社会思想简史（姚德薇）（https://icourse.club/course/13746/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1538
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%9F%8E%E5%B8%82%E4%B8%8E%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7>
+  - 查询：城市与文化遗产
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：城市与文化遗产（https://icourse.club/course/14473/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1540M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%97%A5%E6%9C%AC%E7%BE%8E%E6%9C%AF%E5%AF%BC%E8%A7%88>
+  - 查询：日本美术导览
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：日本美术导览（https://icourse.club/course/19936/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1547
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A5%BF%E6%96%B9%E6%B2%B9%E7%94%BB%E8%89%BA%E6%9C%AF%E8%B5%8F%E6%9E%90>
+  - 查询：西方油画艺术赏析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：西方油画艺术赏析（郭浩）（https://icourse.club/course/6040/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1548
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E5%AE%A1%E7%BE%8E%E6%96%87%E5%8C%96>
+  - 查询：中国审美文化
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国审美文化（https://icourse.club/course/18699/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1549
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BB%98%E7%94%BB%E5%9F%BA%E7%A1%80(%E7%B4%A0%E6%8F%8F)>
+  - 查询：绘画基础(素描)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：绘画基础(素描)（https://icourse.club/course/9429/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1550
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%A4%E5%93%8D%E4%B9%90%E8%B5%8F%E6%9E%90>
+  - 查询：交响乐赏析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：交响乐赏析（https://icourse.club/course/9430/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1551
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%89%B2%E5%BD%A9%E5%9F%BA%E7%A1%80>
+  - 查询：色彩基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：色彩基础（方浩）（https://icourse.club/course/24781/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1553G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%AD%8C%E5%94%B1%E8%89%BA%E6%9C%AF>
+  - 查询：歌唱艺术
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：歌唱艺术（https://icourse.club/course/9434/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1554
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%98%8E%E6%9C%AB%E6%B8%85%E5%88%9D%E7%9A%84%E5%A4%A9%E6%96%87%E5%AD%A6%E9%9D%A9%E5%91%BD>
+  - 查询：明末清初的天文学革命
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：明末清初的天文学革命（https://icourse.club/course/20540/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1557
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%83%85%E7%BB%AA%E7%AE%A1%E7%90%86>
+  - 查询：大学生情绪管理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学生情绪管理（徐晓飞）（https://icourse.club/course/20134/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1559
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%B5%E5%BD%B1%E9%9F%B3%E4%B9%90%E8%89%BA%E6%9C%AF>
+  - 查询：电影音乐艺术
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：电影音乐艺术（王伟华, 邵可人）（https://icourse.club/course/24540/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1560
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B2%B9%E7%94%BB%E6%8A%80%E6%B3%95>
+  - 查询：油画技法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：油画技法（郭浩）（https://icourse.club/course/20136/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1561
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%8A%80%E6%9C%AF%E4%BC%A6%E7%90%86>
+  - 查询：人工智能与技术伦理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：人工智能与技术伦理（https://icourse.club/course/20543/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1566
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%9F%E5%91%BD%E4%BC%A6%E7%90%86%E5%AD%A6>
+  - 查询：生命伦理学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：生命伦理学（王高峰）（https://icourse.club/course/21330/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1568
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%AC%A7%E6%B4%B2%E6%96%87%E6%98%8E%E7%9A%84%E7%8E%B0%E4%BB%A3%E5%8E%86%E7%A8%8B>
+  - 查询：欧洲文明的现代历程
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：欧洲文明的现代历程（慕课教师）（https://icourse.club/course/19690/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1577M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E6%95%99%E8%82%B2>
+  - 查询：大学生国家安全教育
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学生国家安全教育（https://icourse.club/course/27064/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1580M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E5%8C%BB%E5%AD%A6%E6%80%9D%E6%83%B3%E4%B8%8E%E6%96%87%E5%8C%96>
+  - 查询：中国传统医学思想与文化
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国传统医学思想与文化（https://icourse.club/course/21167/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1581
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%99%B6%E7%93%B7%E6%96%87%E5%8C%96%E5%8F%B2>
+  - 查询：陶瓷文化史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：陶瓷文化史（朱剑）（https://icourse.club/course/20901/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1583
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BD%93%E4%BB%A3%E7%A7%91%E6%8A%80%E8%89%BA%E6%9C%AF>
+  - 查询：当代科技艺术
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：当代科技艺术（张燕翔）（https://icourse.club/course/20902/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1584
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%96%B0%E9%9D%92%E5%B9%B4%C2%B7%E4%B9%A0%E5%85%9A%E5%8F%B2>
+  - 查询：新青年·习党史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：新青年·习党史（https://icourse.club/course/21169/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1585M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%A6%86%E7%AA%A5%E4%B8%96%E7%95%8C%E5%8F%B2>
+  - 查询：馆窥世界史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：馆窥世界史（https://icourse.club/course/22125/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1587
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%85%83%E5%AE%87%E5%AE%99%E5%AF%BC%E8%AE%BA>
+  - 查询：元宇宙导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：元宇宙导论（张燕翔）（https://icourse.club/course/21334/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1589
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E7%BA%B8%E5%A2%A8%E7%AC%94%E7%A0%9A>
+  - 查询：中国纸墨笔砚
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国纸墨笔砚（汤书昆, 钱斌, 陈彪）（https://icourse.club/course/21335/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1590
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E7%B2%BE%E7%A5%9E>
+  - 查询：科学精神
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学精神（石云里, 袁岚峰, 罗毅）（https://icourse.club/course/20342/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1591
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%93%B2%E5%AD%A6%E5%8F%B2>
+  - 查询：科学与哲学史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学与哲学史（张贵红）（https://icourse.club/course/21812/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1592
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A5%BF%E6%96%B9%E6%96%87%E6%98%8E%E5%8F%B2>
+  - 查询：西方文明史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：西方文明史（吕凌峰）（https://icourse.club/course/21813/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1593
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%89%A9%E7%90%86%E5%AD%A6%E7%AE%80%E5%8F%B2>
+  - 查询：物理学简史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：物理学简史（丁兆君）（https://icourse.club/course/21944/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1594
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BE%8B%E8%AF%B4%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83>
+  - 查询：例说知识产权
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：例说知识产权（卜英浩）（https://icourse.club/course/21956/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1595
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%88%8F%E5%89%A7%E6%B8%B8%E6%88%8F%E4%B8%8E%E8%A1%A8%E6%BC%94%E4%BD%93%E9%AA%8C>
+  - 查询：戏剧游戏与表演体验
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：戏剧游戏与表演体验（陈蓓蕾）（https://icourse.club/course/22061/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1597
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E6%91%84%E5%BD%B1>
+  - 查询：科学摄影
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学摄影（梁琰）（https://icourse.club/course/22559/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1605
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8C%96%E5%AD%A6%E4%B8%8E%E8%89%BA%E6%9C%AF-%E6%89%8B%E5%B7%A5%E5%8D%B0%E6%9F%93>
+  - 查询：化学与艺术-手工印染
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：化学与艺术-手工印染（黄微, 周敏, 周姣）（https://icourse.club/course/24243/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1606
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%90%88%E5%94%B1%E6%8C%87%E6%8C%A5%E5%9F%BA%E7%A1%80>
+  - 查询：合唱指挥基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：合唱指挥基础（王一凡）（https://icourse.club/course/22561/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1608
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E8%AF%97%E8%AF%8D%E4%B8%AD%E7%9A%84%E5%93%81%E6%A0%BC%E4%B8%8E%E4%BF%AE%E5%85%BB>
+  - 查询：中国古典诗词中的品格与修养
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国古典诗词中的品格与修养（慕课教师）（https://icourse.club/course/22563/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1610M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BD%93%E6%88%91%E4%BB%AC%E8%B0%88%E8%AE%BA%E7%A7%91%E5%AD%A6%E6%97%B6>
+  - 查询：当我们谈论科学时
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：当我们谈论科学时（王程韡）（https://icourse.club/course/22564/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1611
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%AC%A7%E9%98%B3%E8%AF%A2%E6%A5%B7%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83>
+  - 查询：欧阳询楷书技法训练
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：欧阳询楷书技法训练（王晓荣）（https://icourse.club/course/22565/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1612
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%9F%E7%89%A9%E4%B9%8B%E7%BE%8E%E2%80%94%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%E8%83%8C%E5%90%8E%E7%9A%84%E7%94%9F%E7%89%A9%E5%AD%A6%E9%80%BB%E8%BE%91>
+  - 查询：生物之美—视觉设计背后的生物学逻辑
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：生物之美—视觉设计背后的生物学逻辑（李旭, 陶霏霏）（https://icourse.club/course/22569/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1616
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%92%A2%E7%90%B4%E6%BC%94%E5%A5%8F%E5%85%A5%E9%97%A8>
+  - 查询：钢琴演奏入门
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：钢琴演奏入门（刘中阳）（https://icourse.club/course/22573/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1620
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E3%80%8A%E8%AE%BA%E8%AF%AD%E3%80%8B%E5%AF%BC%E8%AF%BB>
+  - 查询：《论语》导读
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：《论语》导读（黄鹤）（https://icourse.club/course/25765/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1621
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%85%83%E7%B4%A0%E5%91%A8%E6%9C%9F%E8%A1%A8%E9%87%8C%E7%9A%84%E8%80%83%E5%8F%A4%E5%AD%A6>
+  - 查询：元素周期表里的考古学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：元素周期表里的考古学（范安川）（https://icourse.club/course/22576/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1623
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8C%96%E5%AD%A6%E7%AE%80%E5%8F%B2>
+  - 查询：化学简史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：化学简史（刘锐, 陈彪）（https://icourse.club/course/24783/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1624
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%82%B9%E4%BA%AE%E7%A7%91%E6%8A%80%E6%A0%91%E4%B8%A4%E5%8D%83%E5%B9%B4>
+  - 查询：点亮科技树两千年
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：点亮科技树两千年（王安轶）（https://icourse.club/course/23643/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1625
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E6%8A%80%E6%9C%AF%E5%8F%B2>
+  - 查询：中国技术史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国技术史（孙洪庆）（https://icourse.club/course/23644/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1626
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%8E%8B%E7%BE%B2%E4%B9%8B%E8%A1%8C%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83>
+  - 查询：王羲之行书技法训练
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：王羲之行书技法训练（王晓荣）（https://icourse.club/course/23647/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1629
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A3%B0%E4%B9%90%E6%BC%94%E5%94%B1%E5%9F%BA%E7%A1%80>
+  - 查询：声乐演唱基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：声乐演唱基础（朱晓慧）（https://icourse.club/course/23650/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1632
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B0%91%E6%97%8F%E7%AE%A1%E5%BC%A6%E4%B9%90%E8%89%BA%E6%9C%AF%E7%9A%84%E7%A7%91%E5%AD%A6%E3%80%81%E6%96%87%E5%8C%96%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：民族管弦乐艺术的科学、文化与实践
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：民族管弦乐艺术的科学、文化与实践（刘桂琳）（https://icourse.club/course/23651/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1633
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%AE%8B%E4%BB%A3%E7%BE%8E%E5%AD%A6>
+  - 查询：宋代美学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：宋代美学（李辰辰）（https://icourse.club/course/23652/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1634
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BD%93%E4%BB%A3%E8%89%BA%E6%9C%AF%E5%B1%95%E8%A7%88%E4%B8%8E%E7%AD%96%E5%B1%95>
+  - 查询：当代艺术展览与策展
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：当代艺术展览与策展（孙越）（https://icourse.club/course/23653/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1635
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%8E%B0%E4%BB%A3%E8%88%9E%E5%9F%BA%E7%A1%80%E8%AE%AD%E7%BB%83>
+  - 查询：现代舞基础训练
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：现代舞基础训练（郑植）（https://icourse.club/course/23654/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1636
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%85%88%E7%A7%A6%E5%84%92%E5%AE%B6%E7%9A%84%E6%80%9D%E6%83%B3%E4%B8%96%E7%95%8C>
+  - 查询：先秦儒家的思想世界
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：先秦儒家的思想世界（朱浩浩）（https://icourse.club/course/23655/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1637
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%80%83%E5%8F%A4%E4%B8%8E%E6%96%87%E7%89%A9>
+  - 查询：考古与文物
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：考古与文物（张兴香）（https://icourse.club/course/24244/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1638
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AF%AD%E8%A8%80%E7%A7%91%E5%AD%A6>
+  - 查询：语言科学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：语言科学（袁家宏）（https://icourse.club/course/24245/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1639
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E7%9A%84%E7%A9%BA%E9%97%B4%E8%89%BA%E6%9C%AF>
+  - 查询：《红楼梦》的空间艺术
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：《红楼梦》的空间艺术（慕课教师）（https://icourse.club/course/24247/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1641M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%80%9F%E5%86%99%E6%8A%80%E6%B3%95>
+  - 查询：速写技法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：速写技法（郭浩）（https://icourse.club/course/24252/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1647
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%85%AC%E5%85%B1%E4%BA%8B%E5%8A%A1>
+  - 查询：生活中的公共事务
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：生活中的公共事务（尚虎平）（https://icourse.club/course/24253/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1648
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E4%B9%A6%E6%B3%95>
+  - 查询：中国书法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国书法（肖丽, 衣雪峰）（https://icourse.club/course/24785/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1649
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A7%86%E8%A7%89%E6%B2%9F%E9%80%9A>
+  - 查询：视觉沟通
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：视觉沟通（李义娜）（https://icourse.club/course/24786/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1650
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A5%BF%E6%96%B9%E9%9F%B3%E4%B9%90%E9%80%9A%E5%8F%B2>
+  - 查询：西方音乐通史
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：西方音乐通史（邵可人）（https://icourse.club/course/24787/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1651
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%80%A0%E7%89%A9%E4%BD%93%E9%AA%8C%E4%B8%8E%E5%88%9B%E6%96%B0>
+  - 查询：造物体验与创新
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：造物体验与创新（叶回春）（https://icourse.club/course/24788/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1652
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%9F%B3%E4%B9%90%E6%9D%A5%E4%BF%A1%E2%80%94%E2%80%94%E8%B5%B0%E8%BF%9B%E4%BA%A4%E5%93%8D%E4%B8%96%E7%95%8C>
+  - 查询：音乐来信——走进交响世界
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：音乐来信——走进交响世界（邵可人）（https://icourse.club/course/24789/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1653
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%8A%80%E4%BC%A6%E7%90%86%E9%97%AE%E9%A2%98%E5%88%9D%E6%8E%A2>
+  - 查询：科技伦理问题初探
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科技伦理问题初探（王高峰）（https://icourse.club/course/24790/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1654
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%B7%A5%E7%A8%8B%E4%BC%A6%E7%90%86%E5%AF%BC%E8%AE%BA>
+  - 查询：工程伦理导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：工程伦理导论（李文忠）（https://icourse.club/course/25267/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1657
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A1%AC%E7%AC%94%E6%A5%B7%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83>
+  - 查询：硬笔楷书技法训练
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：硬笔楷书技法训练（王晓荣）（https://icourse.club/course/25268/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1658
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E>
+  - 查询：古希腊文明
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：古希腊文明（慕课教师）（https://icourse.club/course/26054/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1660M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%8D%8E%E4%BC%A0%E7%BB%9F%E6%96%87%E5%8C%96%E4%B8%8E%E4%BA%BA%E7%94%9F%E4%BF%AE%E5%85%BB>
+  - 查询：中华传统文化与人生修养
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中华传统文化与人生修养（慕课教师）（https://icourse.club/course/26055/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1662M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%96%87%E7%89%A9%E4%B8%8E%E7%A7%91%E6%8A%80>
+  - 查询：文物与科技
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：文物与科技（马啸）（https://icourse.club/course/26031/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1664
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%9F%E7%89%A9%E5%AD%A6%E4%B9%8B%E7%BE%8E>
+  - 查询：生物学之美
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：生物学之美（刘锐）（https://icourse.club/course/26038/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1665
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%89%BA%E6%9C%AF%E4%B8%8E%E8%AE%BE%E8%AE%A1>
+  - 查询：人工智能艺术与设计
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：人工智能艺术与设计（张燕翔）（https://icourse.club/course/26109/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1666
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%92%A2%E7%90%B4%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8>
+  - 查询：钢琴零基础入门
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：钢琴零基础入门（邵可人）（https://icourse.club/course/26383/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1667
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%9F%B3%E4%B9%90%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA>
+  - 查询：音乐基础理论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：音乐基础理论（邵可人）（https://icourse.club/course/26384/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1668
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8B%89%E7%8F%AD%E8%88%9E%E8%B0%B1%E5%AE%9E%E8%B7%B5%E5%85%A5%E9%97%A8>
+  - 查询：拉班舞谱实践入门
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：拉班舞谱实践入门（张翊琳）（https://icourse.club/course/26385/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1669
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%8E%B0%E5%BD%93%E4%BB%A3%E8%88%9E%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：现当代舞理论与实践
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：现当代舞理论与实践（张翊琳）（https://icourse.club/course/26386/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1670
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E8%88%9E%E7%BB%8F%E5%85%B8%E4%BD%9C%E5%93%81%E9%89%B4%E8%B5%8F>
+  - 查询：中国古典舞经典作品鉴赏
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国古典舞经典作品鉴赏（张翊琳）（https://icourse.club/course/26387/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1671
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%B5%E5%BD%B1%E4%B8%AD%E7%9A%84%E7%A7%91%E5%AD%A6>
+  - 查询：电影中的科学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：电影中的科学（刘欢）（https://icourse.club/course/26388/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1672
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E7%9A%84%E4%BF%A1%E5%BF%B5%E4%B8%8E%E5%BE%81%E7%A8%8B>
+  - 查询：中国科学家的信念与征程
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：中国科学家的信念与征程（付邦红, 丁兆君, 刘锐...）（https://icourse.club/course/26389/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1673
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E5%AD%97%E5%85%AC%E5%85%B1%E6%B2%BB%E7%90%86%E4%B8%8E%E5%85%AC%E5%85%B1%E6%94%BF%E7%AD%96%E5%B8%B8%E8%AF%86>
+  - 查询：数字公共治理与公共政策常识
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数字公共治理与公共政策常识（彭小宝, 高亮, 赵树良...）（https://icourse.club/course/26390/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1674
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%85%AC%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E5%A4%84%E7%90%86>
+  - 查询：公文写作与处理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：公文写作与处理（黄大庆）（https://icourse.club/course/820/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1675
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=AI%E4%B8%8E%E6%9C%AA%E6%9D%A5%E9%9F%B3%E4%B9%90%E5%AE%9E%E9%AA%8C%E5%AE%A4>
+  - 查询：AI与未来音乐实验室
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：AI与未来音乐实验室（赵若灿）（https://icourse.club/course/27067/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS1676
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E3%80%81%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA>
+  - 查询：科学、技术与工程导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学、技术与工程导论（姜洪源）（https://icourse.club/course/19469/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%8A%80%E5%86%99%E4%BD%9C%E4%B8%8E%E8%A1%A8%E8%BE%BE>
+  - 查询：科技写作与表达
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科技写作与表达（刘东）（https://icourse.club/course/26393/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：HS2002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E8%89%BA%E6%9C%AF%E5%AE%9E%E8%B7%B5%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：艺术实践 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://www.teach.ustc.edu.cn/?attachment_id=17964 有同名内容，但未标本课课程号 HS1003，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1003
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E6%8A%80%E8%80%83%E5%8F%A4%E6%A6%82%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科技考古概论 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：科技考古概论（罗武宏, 张兴香） - USTC评课社区（https://icourse.club/course/20896/?sort_by=upvote&rating=5）
+  - 课程代码：HS1504
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E5%AD%A6%E7%B2%BE%E7%A5%9E%E4%B8%8E%E7%A7%91%E5%AD%A6%E6%96%B9%E6%B3%95%E7%9A%84%E8%B5%B7%E6%BA%90%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科学精神与科学方法的起源 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：科学精神与科学方法的起源 (HS1505.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/165364）
+  - 课程代码：HS1505
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%BB%8F%E6%B5%8E%E4%B8%8E%E7%A4%BE%E4%BC%9A%EF%BC%9A%E5%A6%82%E4%BD%95%E7%94%A8%E5%86%B3%E7%AD%96%E6%80%9D%E7%BB%B4%E6%B4%9E%E5%AF%9F%E7%94%9F%E6%B4%BB%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 经济与社会：如何用决策思维洞察生活 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：经济与社会：如何用决策思维洞察生活（慕课教师） - USTC评课社区（https://icourse.club/course/19460/?sort_by=score）
+  - 课程代码：HS1509M
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E9%80%BB%E8%BE%91%E5%AD%A6%E5%AF%BC%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：逻辑学导论 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：逻辑学导论（慕课教师） - USTC评课社区（https://icourse.club/course/19465/），正文含精确课名（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1514M
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E8%A1%A8%E8%BE%BE%E6%8A%80%E5%B7%A7%E4%B8%8E%E6%9C%97%E8%AF%B5%E8%89%BA%E6%9C%AF%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：表达技巧与朗诵艺术 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://arts.ustc.edu.cn/jyjx/list2.htm 有同名内容，但未标本课课程号 HS1517，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1517
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E6%96%87%E5%8C%96%E5%8F%B2%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：中国文化史 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://mirrors.ustc.edu.cn/help/pypi.html）。
+  - 课程代码：HS1519
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E7%AE%80%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 生命科学简史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：生命科学简史（刘锐） - USTC评课社区（https://icourse.club/course/18371/?sort_by=pubtime_desc）
+  - 课程代码：HS1520
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 天文学史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：天文学史（钮卫星, 靳志佳） - USTC评课社区（https://icourse.club/course/24780/）
+  - 课程代码：HS1521
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E5%AD%A6%E4%B9%8B%E7%BE%8E%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科学之美 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：科学之美 (HS1523.02) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/131697）
+  - 课程代码：HS1523
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%89%A9%E7%90%86%E5%AD%A6%E6%80%9D%E6%83%B3%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 物理学思想史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：物理学思想史 (HS1524.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/152711）
+  - 课程代码：HS1524
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%97%A5%E6%9C%AC%E7%A4%BE%E4%BC%9A%E6%96%87%E5%8C%96%E8%A7%A3%E8%AF%BB(%E5%8F%8C%E8%AF%AD%E8%AF%BE%E7%A8%8B)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 日本社会文化解读(双语课程) 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：日本社会文化解读 (双语课程)（小森阳子） - USTC评课社区（https://icourse.club/course/3263/）
+  - 课程代码：HS1528
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%BF%83%E7%90%86%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：大学生心理学 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://psy.ustc.edu.cn/yyzx/list.htm 有同名内容，但未标本课课程号 HS1531，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1531
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%BA%A4%E5%BE%80%E8%AE%AD%E7%BB%83%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 大学生交往训练 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：大学生交往训练 (HS1532.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/135589）
+  - 课程代码：HS1532
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A4%BE%E4%BC%9A%E5%BF%83%E7%90%86%E5%AD%A6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 社会心理学 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：社会心理学（杨映秋） - USTC评课社区（https://icourse.club/course/5056/）
+  - 课程代码：HS1534
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%81%A5%E5%BA%B7%E6%95%99%E8%82%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 大学生健康教育 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：大学生健康教育 (HS1536.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/77982）
+  - 课程代码：HS1536
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E8%A5%BF%E6%96%B9%E7%A4%BE%E4%BC%9A%E6%80%9D%E6%83%B3%E7%AE%80%E5%8F%B2%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：西方社会思想简史 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：西方社会思想简史（姚德薇） - USTC评课社区（https://icourse.club/course/13746/），正文含精确课名（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1538
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%9F%8E%E5%B8%82%E4%B8%8E%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：城市与文化遗产 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/14473/ 显示课程号 hs1540m022021，与本课 HS1540M 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：HS1540M
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%97%A5%E6%9C%AC%E7%BE%8E%E6%9C%AF%E5%AF%BC%E8%A7%88%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 日本美术导览 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：日本美术导览（小森阳子） - USTC评课社区（https://icourse.club/course/3264/）
+  - 课程代码：HS1547
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%A5%BF%E6%96%B9%E6%B2%B9%E7%94%BB%E8%89%BA%E6%9C%AF%E8%B5%8F%E6%9E%90%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 西方油画艺术赏析 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：西方油画艺术赏析 (HS1548.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/80809）
+  - 课程代码：HS1548
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E5%AE%A1%E7%BE%8E%E6%96%87%E5%8C%96%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：中国审美文化 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://life-ustc.tiankaima.dev/catalog/sections/125042 有同名内容，但未标本课课程号 HS1549，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1549
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%BB%98%E7%94%BB%E5%9F%BA%E7%A1%80(%E7%B4%A0%E6%8F%8F)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 绘画基础(素描) 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：绘画基础 (素描) (HS1550) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/courses/15568）
+  - 课程代码：HS1550
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%BA%A4%E5%93%8D%E4%B9%90%E8%B5%8F%E6%9E%90%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 交响乐赏析 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：交响乐赏析（汪源） - USTC评课社区（https://icourse.club/course/294/?sort_by=upvote&rating=1）
+  - 课程代码：HS1551
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E8%89%B2%E5%BD%A9%E5%9F%BA%E7%A1%80%20%E8%AF%BE%E7%A8%8B>
+  - 查询：色彩基础 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/24781/ 显示课程号 hs1553g012026，与本课 HS1553G 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：HS1553G
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%AD%8C%E5%94%B1%E8%89%BA%E6%9C%AF%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 歌唱艺术 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：歌唱艺术 (HS1554.02) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/131972）
+  - 课程代码：HS1554
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%98%8E%E6%9C%AB%E6%B8%85%E5%88%9D%E7%9A%84%E5%A4%A9%E6%96%87%E5%AD%A6%E9%9D%A9%E5%91%BD%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 明末清初的天文学革命 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：明末清初的天文学革命（褚龙飞） - USTC评课社区（https://icourse.club/course/20341/?sort_by=upvote&term=20232）
+  - 课程代码：HS1557
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%83%85%E7%BB%AA%E7%AE%A1%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 大学生情绪管理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：大学生情绪管理（徐晓飞） - USTC评课社区（https://icourse.club/course/20134/?sort_by=upvote&rating=4）
+  - 课程代码：HS1559
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%94%B5%E5%BD%B1%E9%9F%B3%E4%B9%90%E8%89%BA%E6%9C%AF%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 电影音乐艺术 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：电影音乐艺术（王伟华） - USTC评课社区（https://icourse.club/course/20135/?sort_by=upvote&rating=1）
+  - 课程代码：HS1560
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E6%B2%B9%E7%94%BB%E6%8A%80%E6%B3%95%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：油画技法 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：油画技法 - USTC（https://arts.ustc.edu.cn/2022/0727/c31155a563544/page.htm），正文含精确课名（未标注课程号）。
+  - 课程代码：HS1561
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%8A%80%E6%9C%AF%E4%BC%A6%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 人工智能与技术伦理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：人工智能与技术伦理（陈小平, 刘贵全, 张贵红） - USTC评课社区（https://icourse.club/course/23641/?sort_by=pubtime）
+  - 课程代码：HS1566
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%94%9F%E5%91%BD%E4%BC%A6%E7%90%86%E5%AD%A6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 生命伦理学 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：生命伦理学 (HS1568.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/161426）
+  - 课程代码：HS1568
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%AC%A7%E6%B4%B2%E6%96%87%E6%98%8E%E7%9A%84%E7%8E%B0%E4%BB%A3%E5%8E%86%E7%A8%8B%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 欧洲文明的现代历程 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：欧洲文明的现代历程（慕课教师） - USTC评课社区（https://icourse.club/course/19690/?sort_by=upvote&rating=5）
+  - 课程代码：HS1577M
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E6%95%99%E8%82%B2%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：大学生国家安全教育 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/52798.htm）。
+  - 课程代码：HS1580M
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E5%8C%BB%E5%AD%A6%E6%80%9D%E6%83%B3%E4%B8%8E%E6%96%87%E5%8C%96%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 中国传统医学思想与文化 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：中国传统医学思想与文化 - mooc.course.ustc.edu.cn（https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000001684.html?edit=false）
+  - 课程代码：HS1581
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E9%99%B6%E7%93%B7%E6%96%87%E5%8C%96%E5%8F%B2%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：陶瓷文化史 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：陶瓷文化史（朱剑） - USTC评课社区（https://icourse.club/course/20901/），正文含精确课名（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1583
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%BD%93%E4%BB%A3%E7%A7%91%E6%8A%80%E8%89%BA%E6%9C%AF%20%E8%AF%BE%E7%A8%8B>
+  - 查询：当代科技艺术 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://arts.ustc.edu.cn/2022/0727/c31155a563542/page.htm 有同名内容，但未标本课课程号 HS1584，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1584
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E6%96%B0%E9%9D%92%E5%B9%B4%C2%B7%E4%B9%A0%E5%85%9A%E5%8F%B2%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：新青年·习党史 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：新青年·习党史（https://mooc.course.ustc.edu.cn/course/419670000003395.html），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：ustc-mooc
+  - 课程代码：HS1585M
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E9%A6%86%E7%AA%A5%E4%B8%96%E7%95%8C%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 馆窥世界史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：馆窥世界史 (HS1587.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/142702）
+  - 课程代码：HS1587
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E5%85%83%E5%AE%87%E5%AE%99%E5%AF%BC%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：元宇宙导论 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：元宇宙导论（张燕翔） - USTC评课社区（https://icourse.club/course/21334/?sort_by=score），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1589
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%B8%AD%E5%9B%BD%E7%BA%B8%E5%A2%A8%E7%AC%94%E7%A0%9A%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 中国纸墨笔砚 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：中国纸墨笔砚 (HS1590.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/159169）
+  - 课程代码：HS1590
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%A7%91%E5%AD%A6%E7%B2%BE%E7%A5%9E%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：科学精神 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/77397.htm）。
+  - 课程代码：HS1591
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%93%B2%E5%AD%A6%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科学与哲学史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：科学与哲学史 (HS1592.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/148582）
+  - 课程代码：HS1592
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E8%A5%BF%E6%96%B9%E6%96%87%E6%98%8E%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：西方文明史 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/6038/ 显示课程号 024x63012009，与本课 HS1593 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：HS1593
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%89%A9%E7%90%86%E5%AD%A6%E7%AE%80%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 物理学简史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：物理学简史 (HS1594.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/171742）
+  - 课程代码：HS1594
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E4%BE%8B%E8%AF%B4%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：例说知识产权 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/sections/142336）。
+  - 课程代码：HS1595
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E6%88%8F%E5%89%A7%E6%B8%B8%E6%88%8F%E4%B8%8E%E8%A1%A8%E6%BC%94%E4%BD%93%E9%AA%8C%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：戏剧游戏与表演体验 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/sections/180713）。
+  - 课程代码：HS1597
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E5%AD%A6%E6%91%84%E5%BD%B1%20%E8%AF%BE%E7%A8%8B>
+  - 查询：科学摄影 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://lmmr.ustc.edu.cn/systj/list.htm 有同名内容，但未标本课课程号 HS1605，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1605
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%8C%96%E5%AD%A6%E4%B8%8E%E8%89%BA%E6%9C%AF-%E6%89%8B%E5%B7%A5%E5%8D%B0%E6%9F%93%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 化学与艺术-手工印染 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：化学与艺术-手工印染（黄微, 周敏, 王建） - USTC评课社区（https://icourse.club/course/22560/）
+  - 课程代码：HS1606
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%90%88%E5%94%B1%E6%8C%87%E6%8C%A5%E5%9F%BA%E7%A1%80%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 合唱指挥基础 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：合唱指挥基础（王一凡, 特邀教师） - USTC评课社区（https://icourse.club/course/23109/）
+  - 课程代码：HS1608
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E8%AF%97%E8%AF%8D%E4%B8%AD%E7%9A%84%E5%93%81%E6%A0%BC%E4%B8%8E%E4%BF%AE%E5%85%BB%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 中国古典诗词中的品格与修养 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：中国古典诗词中的品格与修养（慕课教师） - USTC评课社区（https://icourse.club/course/22563/?sort_by=upvote&rating=3）
+  - 课程代码：HS1610M
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%BD%93%E6%88%91%E4%BB%AC%E8%B0%88%E8%AE%BA%E7%A7%91%E5%AD%A6%E6%97%B6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 当我们谈论科学时 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：当我们谈论科学时 (HS1611.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/153664）
+  - 课程代码：HS1611
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%AC%A7%E9%98%B3%E8%AF%A2%E6%A5%B7%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 欧阳询楷书技法训练 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：欧阳询楷书技法训练（王晓荣） - USTC评课社区（https://icourse.club/course/22565/?sort_by=upvote&term=20231）
+  - 课程代码：HS1612
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E7%94%9F%E7%89%A9%E4%B9%8B%E7%BE%8E%E2%80%94%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%E8%83%8C%E5%90%8E%E7%9A%84%E7%94%9F%E7%89%A9%E5%AD%A6%E9%80%BB%E8%BE%91%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：生物之美—视觉设计背后的生物学逻辑 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：（https://icourse.club/course/22569/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1616
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E9%92%A2%E7%90%B4%E6%BC%94%E5%A5%8F%E5%85%A5%E9%97%A8%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 钢琴演奏入门 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：钢琴演奏入门（刘中阳） - USTC评课社区（https://icourse.club/course/22573/?sort_by=upvote&rating=2）
+  - 课程代码：HS1620
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E3%80%8A%E8%AE%BA%E8%AF%AD%E3%80%8B%E5%AF%BC%E8%AF%BB%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 《论语》导读 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：《论语》导读（方贤绪） - USTC评课社区（https://icourse.club/course/22574/）
+  - 课程代码：HS1621
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%85%83%E7%B4%A0%E5%91%A8%E6%9C%9F%E8%A1%A8%E9%87%8C%E7%9A%84%E8%80%83%E5%8F%A4%E5%AD%A6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：元素周期表里的考古学 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/22576/ 显示课程号 hs1623012026，与本课 HS1623 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：HS1623
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%8C%96%E5%AD%A6%E7%AE%80%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 化学简史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：化学简史（吴又进, 陈彪） - USTC评课社区（https://icourse.club/course/22577/）
+  - 课程代码：HS1624
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E7%82%B9%E4%BA%AE%E7%A7%91%E6%8A%80%E6%A0%91%E4%B8%A4%E5%8D%83%E5%B9%B4%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：点亮科技树两千年 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：点亮科技树两千年（王安轶） - USTC评课社区（https://icourse.club/course/23643/?sort_by=upvote&term=20241），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1625
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E4%B8%AD%E5%9B%BD%E6%8A%80%E6%9C%AF%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 中国技术史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1626
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%8E%8B%E7%BE%B2%E4%B9%8B%E8%A1%8C%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 王羲之行书技法训练 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：王羲之行书技法训练（王晓荣） - USTC评课社区（https://icourse.club/course/23647/?sort_by=upvote&term=20231）
+  - 课程代码：HS1629
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%A3%B0%E4%B9%90%E6%BC%94%E5%94%B1%E5%9F%BA%E7%A1%80%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 声乐演唱基础 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1632
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%B0%91%E6%97%8F%E7%AE%A1%E5%BC%A6%E4%B9%90%E8%89%BA%E6%9C%AF%E7%9A%84%E7%A7%91%E5%AD%A6%E3%80%81%E6%96%87%E5%8C%96%E4%B8%8E%E5%AE%9E%E8%B7%B5%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 民族管弦乐艺术的科学、文化与实践 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：民族管弦乐艺术的科学、文化与实践（刘桂琳） - USTC评课社区（https://icourse.club/course/23651/?sort_by=upvote&rating=4）
+  - 课程代码：HS1633
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%AE%8B%E4%BB%A3%E7%BE%8E%E5%AD%A6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 宋代美学 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：宋代美学（李辰辰） - USTC评课社区（https://icourse.club/course/23652/?sort_by=upvote&rating=4）
+  - 课程代码：HS1634
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%BD%93%E4%BB%A3%E8%89%BA%E6%9C%AF%E5%B1%95%E8%A7%88%E4%B8%8E%E7%AD%96%E5%B1%95%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 当代艺术展览与策展 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：当代艺术展览与策展 (HS1635.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/180700）
+  - 课程代码：HS1635
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%8E%B0%E4%BB%A3%E8%88%9E%E5%9F%BA%E7%A1%80%E8%AE%AD%E7%BB%83%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 现代舞基础训练 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1636
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%85%88%E7%A7%A6%E5%84%92%E5%AE%B6%E7%9A%84%E6%80%9D%E6%83%B3%E4%B8%96%E7%95%8C%20%E8%AF%BE%E7%A8%8B>
+  - 查询：先秦儒家的思想世界 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/23926/ 显示课程号 hs1637012023，与本课 HS1637 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：HS1637
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%80%83%E5%8F%A4%E4%B8%8E%E6%96%87%E7%89%A9%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 考古与文物 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：考古与文物（张兴香） - USTC评课社区（https://icourse.club/course/24244/）
+  - 课程代码：HS1638
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%AF%AD%E8%A8%80%E7%A7%91%E5%AD%A6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 语言科学 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：语言科学（袁家宏） - USTC评课社区（https://icourse.club/course/24245/）
+  - 课程代码：HS1639
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E7%9A%84%E7%A9%BA%E9%97%B4%E8%89%BA%E6%9C%AF%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 《红楼梦》的空间艺术 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：《红楼梦》的空间艺术（慕课教师） - USTC评课社区（https://icourse.club/course/24247/）
+  - 课程代码：HS1641M
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E9%80%9F%E5%86%99%E6%8A%80%E6%B3%95%20%E8%AF%BE%E7%A8%8B>
+  - 查询：速写技法 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://arts.ustc.edu.cn/2026/1110/c31153a759134/page.htm 有同名内容，但未标本课课程号 HS1647，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：HS1647
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%94%9F%E6%B4%BB%E4%B8%AD%E7%9A%84%E5%85%AC%E5%85%B1%E4%BA%8B%E5%8A%A1%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 生活中的公共事务 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：生活中的公共事务（王善勇, 尚虎平, 万亮） - USTC评课社区（https://icourse.club/course/24784/?sort_by=upvote）
+  - 课程代码：HS1648
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E4%B8%AD%E5%9B%BD%E4%B9%A6%E6%B3%95%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 中国书法 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1649
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E8%A7%86%E8%A7%89%E6%B2%9F%E9%80%9A%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 视觉沟通 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1650
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E8%A5%BF%E6%96%B9%E9%9F%B3%E4%B9%90%E9%80%9A%E5%8F%B2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 西方音乐通史 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1651
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E9%80%A0%E7%89%A9%E4%BD%93%E9%AA%8C%E4%B8%8E%E5%88%9B%E6%96%B0%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 造物体验与创新 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：造物体验与创新 (HS1652.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/165357）
+  - 课程代码：HS1652
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E9%9F%B3%E4%B9%90%E6%9D%A5%E4%BF%A1%E2%80%94%E2%80%94%E8%B5%B0%E8%BF%9B%E4%BA%A4%E5%93%8D%E4%B8%96%E7%95%8C%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 音乐来信——走进交响世界 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1653
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E6%8A%80%E4%BC%A6%E7%90%86%E9%97%AE%E9%A2%98%E5%88%9D%E6%8E%A2%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科技伦理问题初探 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：科技伦理问题初探 - mooc.course.ustc.edu.cn（https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000003303.html）
+  - 课程代码：HS1654
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%B7%A5%E7%A8%8B%E4%BC%A6%E7%90%86%E5%AF%BC%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 工程伦理导论 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：工程伦理导论（李文忠, 朱伟） - USTC评课社区（https://icourse.club/course/26382/）
+  - 课程代码：HS1657
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%A1%AC%E7%AC%94%E6%A5%B7%E4%B9%A6%E6%8A%80%E6%B3%95%E8%AE%AD%E7%BB%83%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 硬笔楷书技法训练 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1658
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%8F%A4%E5%B8%8C%E8%85%8A%E6%96%87%E6%98%8E%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：古希腊文明 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1660M
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E4%B8%AD%E5%8D%8E%E4%BC%A0%E7%BB%9F%E6%96%87%E5%8C%96%E4%B8%8E%E4%BA%BA%E7%94%9F%E4%BF%AE%E5%85%BB%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：中华传统文化与人生修养 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：（https://icourse.club/course/26055/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1662M
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%96%87%E7%89%A9%E4%B8%8E%E7%A7%91%E6%8A%80%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 文物与科技 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：文物与科技（马啸） - USTC评课社区（https://icourse.club/course/26031/?sort_by=upvote&rating=5）
+  - 课程代码：HS1664
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%94%9F%E7%89%A9%E5%AD%A6%E4%B9%8B%E7%BE%8E%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 生物学之美 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1665
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%89%BA%E6%9C%AF%E4%B8%8E%E8%AE%BE%E8%AE%A1%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：人工智能艺术与设计 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://saids.ustc.edu.cn/main.htm）。
+  - 课程代码：HS1666
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E9%92%A2%E7%90%B4%E9%9B%B6%E5%9F%BA%E7%A1%80%E5%85%A5%E9%97%A8%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 钢琴零基础入门 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：HS1667
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E9%9F%B3%E4%B9%90%E5%9F%BA%E7%A1%80%E7%90%86%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 音乐基础理论 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：音乐基础理论（邵可人） - USTC评课社区（https://icourse.club/course/26384/?sort_by=pubtime_desc）
+  - 课程代码：HS1668
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E6%8B%89%E7%8F%AD%E8%88%9E%E8%B0%B1%E5%AE%9E%E8%B7%B5%E5%85%A5%E9%97%A8%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：拉班舞谱实践入门 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：拉班舞谱实践入门（张翊琳） - USTC评课社区（https://icourse.club/course/26385/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1669
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%8E%B0%E5%BD%93%E4%BB%A3%E8%88%9E%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E8%B7%B5%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：现当代舞理论与实践 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://arts.ustc.edu.cn/2025/1217/c31166a716452/page.htm）。
+  - 课程代码：HS1670
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E8%88%9E%E7%BB%8F%E5%85%B8%E4%BD%9C%E5%93%81%E9%89%B4%E8%B5%8F%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：中国古典舞经典作品鉴赏 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：中国古典舞经典作品鉴赏（张翊琳） - USTC评课社区（https://icourse.club/course/26387/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1671
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E7%94%B5%E5%BD%B1%E4%B8%AD%E7%9A%84%E7%A7%91%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：电影中的科学 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：（https://icourse.club/course/26388/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：HS1672
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E5%AE%B6%E7%9A%84%E4%BF%A1%E5%BF%B5%E4%B8%8E%E5%BE%81%E7%A8%8B%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：中国科学家的信念与征程 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://hsta.ustc.edu.cn/2016/0805/c2771a21845/page.htm）。
+  - 课程代码：HS1673
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E6%95%B0%E5%AD%97%E5%85%AC%E5%85%B1%E6%B2%BB%E7%90%86%E4%B8%8E%E5%85%AC%E5%85%B1%E6%94%BF%E7%AD%96%E5%B8%B8%E8%AF%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：数字公共治理与公共政策常识 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://sppm.ustc.edu.cn/main.htm）。
+  - 课程代码：HS1674
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%85%AC%E6%96%87%E5%86%99%E4%BD%9C%E4%B8%8E%E5%A4%84%E7%90%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：公文写作与处理 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/88447.htm）。
+  - 课程代码：HS1675
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=AI%E4%B8%8E%E6%9C%AA%E6%9D%A5%E9%9F%B3%E4%B9%90%E5%AE%9E%E9%AA%8C%E5%AE%A4%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：AI与未来音乐实验室 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://set.ustc.edu.cn/main.htm）。
+  - 课程代码：HS1676
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%A7%91%E5%AD%A6%E3%80%81%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%AF%BC%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：科学、技术与工程导论 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1047/84847.htm）。
+  - 课程代码：HS2001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%A7%91%E6%8A%80%E5%86%99%E4%BD%9C%E4%B8%8E%E8%A1%A8%E8%BE%BE%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：科技写作与表达 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://life-ustc.tiankaima.dev/catalog/sections/132222）。
+  - 课程代码：HS2002

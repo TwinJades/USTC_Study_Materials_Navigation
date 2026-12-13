@@ -8,6 +8,7 @@ repo=$base/repo
 releases=$base/releases
 service=yexi-bookshelf.service
 port=${YEXI_VLAB_PORT:-8080}
+max_drop=${YEXI_VLAB_MAX_DROP_PERCENT:-10}
 export PATH="$HOME/.local/bin:$PATH"
 
 mkdir -p "$releases" "$base/shared"
@@ -83,28 +84,30 @@ if [[ ! -d $release ]]; then
   git -C "$repo" archive "$main" | tar -x -C "$staging/tree"
   git -C "$repo" cat-file blob "$monitor" >"$staging/tree/data/monitoring.json"
   if [[ -n $traffic ]]; then cp -- "$traffic" "$staging/tree/data/traffic.local.json"; fi
-  (
-    cd "$staging/tree"
-    npm run validate -- --strict-research --require-monitoring
-    YEXI_SELF_HOSTED=1 npm run build
-  )
+  if ! (
+    cd "$staging/tree" &&
+      npm run validate -- --strict-research --require-monitoring &&
+      YEXI_SELF_HOSTED=1 npm run build
+  ); then
+    printf '校验或构建失败，保留旧版本。\n' >&2
+    exit 1
+  fi
   mv -T "$staging/tree" "$release"
 fi
 
 activating=1
 switch_current "$release"
 systemctl --user restart "$service"
-for ((attempt=0; attempt<15; attempt++)); do
-  if curl --fail --silent --max-time 2 --output /dev/null "http://127.0.0.1:$port/"; then
-    activating=0
-    break
-  fi
-  sleep 1
-done
-if (( activating )); then
-  printf '新版本未通过 HTTP 检查，恢复旧版本。\n' >&2
+# 发布后冒烟检查：首页、核心资源、课程索引、带 + 课号、Agent 目录与课程计数。
+# 任何一项失败都由 cleanup 恢复旧版本并重启服务，不让异常版本继续对外服务。
+smoke=$release/scripts/lib/monitor-smoke.mjs
+smoke_args=(--origin "http://127.0.0.1:$port" --dist "$release/dist" --max-drop-percent "$max_drop")
+if [[ -n $previous && -d $previous/dist ]]; then smoke_args+=(--previous-dist "$previous/dist"); fi
+if ! node "$smoke" "${smoke_args[@]}"; then
+  printf '新版本未通过冒烟检查，恢复旧版本。\n' >&2
   exit 1
 fi
+activating=0
 printf '已部署 %s。\n' "${release##*/}"
 
 # 仅清理本脚本生成的发布目录，保留当前和上一个版本。

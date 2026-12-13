@@ -39,6 +39,7 @@ import { classifyHealth, HEALTH_EVIDENCE_LABELS } from './health-evidence.mjs';
 const HEALTH_NOW = Date.now();
 const STORAGE_KEY_INDEX_STATUS = 'ustc-course-nav.index.status';
 const STORAGE_KEY_INDEX_SEARCH = 'ustc-course-nav.index.search';
+const STORAGE_KEY_INDEX_POSITION = 'ustc-course-nav.index.position';
 const DEFAULT_INDEX_STATUS = 'with';
 const PERSISTED_INDEX_STATUSES = ['all', 'with', 'without'];
 const STORAGE_KEY_COURSE_ONLY_SOLUTION = 'ustc-course-nav.course.only-solution';
@@ -88,12 +89,37 @@ function saveIndexSearch(search) {
 
 function applySavedIndexBackLinks() {
   const savedSearch = readSavedIndexSearch();
-  if (!savedSearch) return;
   for (const link of document.querySelectorAll(
     '.breadcrumb a[href="./"], #not-found a[href="./"]',
   )) {
     link.href = `./${savedSearch}`;
+    link.addEventListener('click', () => {
+      try {
+        // 只有面包屑返回才复用目录位置；点击站名仍从首页开始。
+        const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY_INDEX_POSITION));
+        if (saved?.search === savedSearch) {
+          sessionStorage.setItem(
+            STORAGE_KEY_INDEX_POSITION,
+            JSON.stringify({ ...saved, returning: true }),
+          );
+        }
+      } catch {
+        // 存储不可用时仍按链接返回。
+      }
+    });
   }
+}
+
+function indexPosition() {
+  let position = history.state?.catalog;
+  try {
+    const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY_INDEX_POSITION));
+    sessionStorage.removeItem(STORAGE_KEY_INDEX_POSITION);
+    if (saved?.returning && saved.search === location.search) position ??= saved;
+  } catch {
+    // 浏览器原生后退仍能使用该历史项的位置。
+  }
+  return position;
 }
 
 function resourceHasSolution(resource) {
@@ -225,6 +251,10 @@ function showLoadError(message) {
   const errorBox = document.getElementById('load-error');
   if (!errorBox) return;
   errorBox.textContent = message;
+  const retry = el('button', 'secondary', '重新加载');
+  retry.type = 'button';
+  retry.addEventListener('click', () => location.reload());
+  errorBox.append(' ', retry);
   errorBox.hidden = false;
   const status = document.getElementById('result-status');
   if (status) status.textContent = '加载失败';
@@ -325,8 +355,9 @@ function initIndex(catalog) {
   populateSelect(typeSelect, '全部类型', resourceTypeItems(catalog.resource_types));
   buildTagOptions();
 
-  let page = 1;
   const initialParams = new URLSearchParams(location.search);
+  const position = indexPosition();
+  let page = Number(initialParams.get('page')) || 1;
   const { filters: initial, hasExplicitStatus: hasInitialExplicitStatus } =
     resolveIndexFilters(initialParams);
   let currentFilters = initial;
@@ -342,14 +373,17 @@ function initIndex(catalog) {
           ? DEFAULT_INDEX_STATUS
           : '',
     }).toString();
-    history.replaceState(null, '', url);
+    if (page > 1) url.searchParams.set('page', page);
+    history.replaceState(history.state, '', url);
   }
   saveIndexSearch(location.search);
   const hasInitialUrlFilters =
     hasInitialExplicitStatus || serializeFilters({ ...initial, status: 'all' }).toString() !== '';
   const isInitiallyDetailed = document.body.dataset.mode === 'detailed';
   document.body.dataset.hero =
-    !hasInitialUrlFilters && !isInitiallyDetailed ? 'centered' : 'expanded';
+    !hasInitialUrlFilters && !isInitiallyDetailed && !position && page === 1
+      ? 'centered'
+      : 'expanded';
 
   if (heroPulse && heroPulseText) {
     const { courses: courseTotal, with_resources: withTotal, resources: resTotal } = catalog.counts;
@@ -398,6 +432,18 @@ function initIndex(catalog) {
   });
 
   render(initial, { sync: false });
+  if (position) window.scrollTo({ top: position.y, behavior: 'instant' });
+  courseList.addEventListener('click', (event) => {
+    if (!event.target.closest('a.course-link') || event.ctrlKey || event.metaKey || event.shiftKey)
+      return;
+    const catalog = { search: location.search, y: window.scrollY };
+    history.replaceState({ catalog }, '');
+    try {
+      sessionStorage.setItem(STORAGE_KEY_INDEX_POSITION, JSON.stringify(catalog));
+    } catch {
+      // 浏览器后退不依赖 sessionStorage。
+    }
+  });
 
   let debounceTimer = 0;
 
@@ -450,6 +496,10 @@ function initIndex(catalog) {
   if (heroBrowseAll) {
     heroBrowseAll.addEventListener('click', () => {
       expandHero();
+      const all = { ...currentFilters, status: 'all' };
+      applyControls(all);
+      page = 1;
+      render(all);
       if (resultsHeading) resultsHeading.focus();
     });
   }
@@ -464,8 +514,18 @@ function initIndex(catalog) {
     });
   }
 
+  let composing = false;
+  qInput.addEventListener('compositionstart', () => {
+    composing = true;
+    window.clearTimeout(debounceTimer);
+  });
+  qInput.addEventListener('compositionend', () => {
+    composing = false;
+    scheduleSearch();
+  });
   form.addEventListener('submit', (event) => {
     event.preventDefault();
+    if (composing) return;
     expandHero();
     window.clearTimeout(debounceTimer);
     page = 1;
@@ -490,6 +550,7 @@ function initIndex(catalog) {
   });
 
   form.addEventListener('change', (event) => {
+    if (event.target === qInput) return;
     if (event.target === yearSelect && typeSelect.value !== 'exams') return;
     window.clearTimeout(debounceTimer);
     if (event.target === typeSelect) yearSelect.value = 'all';
@@ -503,15 +564,18 @@ function initIndex(catalog) {
     render(filters, { sync: true });
   });
 
-  qInput.addEventListener('input', () => {
-    expandHero();
-    syncSearchWrapState();
+  function scheduleSearch() {
     window.clearTimeout(debounceTimer);
     debounceTimer = window.setTimeout(() => {
       page = 1;
-      const filters = readFilters();
-      render(filters, { sync: true });
+      render(readFilters());
     }, 250);
+  }
+
+  qInput.addEventListener('input', (event) => {
+    expandHero();
+    syncSearchWrapState();
+    if (!composing && !event.isComposing) scheduleSearch();
   });
 
   if (clearSearchButton) {
@@ -533,12 +597,17 @@ function initIndex(catalog) {
   }
 
   window.addEventListener('popstate', () => {
-    page = 1;
+    window.clearTimeout(debounceTimer);
+    page = Number(new URLSearchParams(location.search).get('page')) || 1;
     saveIndexSearch(location.search);
     const { filters, hasExplicitStatus } = resolveIndexFilters(
       new URLSearchParams(location.search),
     );
-    if (hasExplicitStatus || serializeFilters({ ...filters, status: 'all' }).toString() !== '') {
+    if (
+      page > 1 ||
+      hasExplicitStatus ||
+      serializeFilters({ ...filters, status: 'all' }).toString() !== ''
+    ) {
       expandHero({ animate: false });
     }
     applyControls(filters);
@@ -562,7 +631,7 @@ function initIndex(catalog) {
         page = 1;
         applyControls(nextFilters);
         yearSelect.value = nextFilters.year;
-        render(nextFilters, { sync: false });
+        render(nextFilters);
       }
     }
   });
@@ -572,7 +641,7 @@ function initIndex(catalog) {
 
   function changePage(delta) {
     page += delta;
-    render(currentFilters ?? initial, { sync: false });
+    render(currentFilters);
     if (resultsHeading) resultsHeading.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
@@ -784,6 +853,7 @@ function initIndex(catalog) {
       const params = serializeFilters(filters, undefined, {
         defaultStatus: savedStatus === DEFAULT_INDEX_STATUS ? DEFAULT_INDEX_STATUS : '',
       });
+      if (page > 1) params.set('page', String(page));
       const url = new URL(location.href);
       url.search = params.toString();
       if (push) history.pushState(null, '', url);
@@ -1012,7 +1082,7 @@ function initCoursePage(catalog, code) {
   const showSolFilter = hasSol && hasNoSol;
   const showOpenFilter = hasOpen && hasClosed;
   const filterState = {
-    onlySolution: showSolFilter ? readBoolPref(STORAGE_KEY_COURSE_ONLY_SOLUTION, true) : false,
+    onlySolution: showSolFilter && readBoolPref(STORAGE_KEY_COURSE_ONLY_SOLUTION, false),
     onlyOpen: showOpenFilter ? readBoolPref(STORAGE_KEY_COURSE_ONLY_OPEN, false) : false,
   };
 
@@ -1236,6 +1306,7 @@ function renderResource(resource, labels) {
           locations: resource.locations.filter((location) => location.role !== 'solution'),
         }
       : resource,
+    labels.links,
   );
   const markers = [...resourceMarkers(resource, { examForm: labels.examForm })];
   const access = plan.compact
@@ -1589,7 +1660,7 @@ main().catch((error) => {
   console.error(error);
   if (document.body.dataset.hero === 'centered') document.body.dataset.hero = 'expanded';
   showLoadError(
-    `${document.body.dataset.page === 'course' ? '课程详情' : '课程目录'}加载失败，请刷新页面重试；如仍打不开，可先查看来源与致谢。`,
+    `${document.body.dataset.page === 'course' ? '课程详情' : '课程目录'}加载失败，请检查网络后重试。`,
   );
   const noResults = document.getElementById('no-results');
   if (noResults) noResults.hidden = true;

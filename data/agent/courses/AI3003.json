@@ -9,6 +9,40 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "intake-AI3003-advancedguide-2026spring",
+      "type": "study",
+      "title": "深度学习基础 课程经验与实验作业概览（2026 春，进阶指南）",
+      "authors": [
+        "Wanglulu"
+      ],
+      "notes": "人工智能与数据科学学院本科进阶指南「大二春季学期 · 深度学习基础（专业核心）」页；课程经验与考核概览，不是官方任务书。",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [],
+        "offering_year": 2026,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://advancedguideforsds.gitbook.io/advancedguide/pei-yang-fang-an-jie-xi/da-er-chun-ji-xue-qi/shen-du-xue-xi-ji-chu-zhuan-ye-he-xin",
+        "note": "页面署名 Wanglulu，课程简介与官方 AI3003 简介一致；写明 2026 春两个平行课堂（冯福利、王文杰 / 何向南）、5 次实验、股票预测大作业与书面作业，无考试；与评课社区课程页 26300（AI300302，何向南）及其列出的冯福利、王文杰班相符。未含实验参数、原题附件或标答。"
+      },
+      "locations": [
+        {
+          "source_id": "advancedguide-sds-gitbook",
+          "page_url": "https://advancedguideforsds.gitbook.io/advancedguide/pei-yang-fang-an-jie-xi/da-er-chun-ji-xue-qi/shen-du-xue-xi-ji-chu-zhuan-ye-he-xin",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开指南页面，未见再分发许可；仅作原页导航。",
+          "attribution": "Wanglulu · 中国科学技术大学人工智能与数据科学学院本科进阶指南",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
       "id": "intake-AI3003-bf0792d702dd6821",
       "type": "projects",
       "title": "深度学习基础 大作业：模型实现与报告（点评作者作品）",
@@ -68,6 +102,7 @@
     }
   ],
   "sources": {
+    "advancedguide-sds-gitbook": "中国科学技术大学人工智能与数据科学学院本科进阶指南（GitBook）",
     "gh-cbyybc-deeplearning": "cbyybc/deeplearning（深度学习大作业）",
     "icourse-club": "USTC 评课社区"
   }

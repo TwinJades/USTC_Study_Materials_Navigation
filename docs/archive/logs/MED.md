@@ -1,0 +1,697 @@
+# 检索记录 · MED
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 127 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/MED.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/21356/#review-93829>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对新增登录位置原帖锚点；整件 SHA-256 与字节数实测。同帖其他附件：已核验 doc_text.txt（14,454 字符）及内嵌解剖示意图 PNG，内容为系统解剖学与临床疾病全课复习重点整理，无出版社/ISBN 或个人隐私。与既有条目 chembio-MED1502-notes 同课程页吻合，以 companion 挂接。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1502
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/14252/#review-50558>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 按理由所述成员/正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/14252/#review-36643>
+  - 查询：生理学 复习
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20381/#review-58160>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：MED1501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20381/#review-58160>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：MED1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21356/#review-45574>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1502
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25335/#review-96722>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1503G
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26040/#review-97062>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1505
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/14252/#review-36643>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：MED2003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6%20%E8%AF%BE%E7%A8%8B%20in%3Areadme&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 课程 in:readme + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED1503G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED1504
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED1505
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED1506
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2007
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED2008
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3009
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3010
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3011
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3012
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3013
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3014
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3015
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3016
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3017
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3019
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3020
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3022
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3024
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3025
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3026
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3027
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3028
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3029
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3030
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3031
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3032
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：MED3033
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20381/>
+  - 查询：icourse.club 搜索：生物微机电系统概论
+  - 检查范围：课程页页头（课程号 MED150101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED150101）；点评附件 1 个，其中 0 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21356/>
+  - 查询：icourse.club 搜索：人体结构、功能与疾病
+  - 检查范围：课程页页头（课程号 MED150201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED150201）；点评附件 6 个，其中 1 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25335/>
+  - 查询：icourse.club 搜索：源于动物的人类疫病
+  - 检查范围：课程页页头（课程号 MED1503G01、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED1503G01）；点评附件 1 个，其中 0 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1503G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25336/>
+  - 查询：icourse.club 搜索：工作器官-人体生理实验
+  - 检查范围：课程页页头（课程号 MED150401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED150401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1504
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26040/>
+  - 查询：icourse.club 搜索：生理与健康
+  - 检查范围：课程页页头（课程号 MED150501、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED150501）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1505
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26437/>
+  - 查询：icourse.club 搜索：美食时代的代价：肥胖、免疫与现代健康
+  - 检查范围：课程页页头（课程号 MED150601、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED150601）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED1506
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24844/>
+  - 查询：icourse.club 搜索：病理生理学
+  - 检查范围：课程页页头（课程号 MED200101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED200101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2001
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/10114/>
+  - 查询：icourse.club 搜索：药理学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/9758/>
+  - 查询：icourse.club 搜索：生理学
+  - 检查范围：课程页页头（课程号 008108、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 008108）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22605/>
+  - 查询：icourse.club 搜索：医学生物化学
+  - 检查范围：课程页页头（课程号 MED200401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED200401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23702/>
+  - 查询：icourse.club 搜索：医学分子生物学
+  - 检查范围：课程页页头（课程号 MED200501、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED200501）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2005
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/19052/>
+  - 查询：icourse.club 搜索：预防医学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2006
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/24691/>
+  - 查询：icourse.club 搜索：医学统计学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26439/>
+  - 查询：icourse.club 搜索：医患沟通
+  - 检查范围：课程页页头（课程号 MED200801、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED200801）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2008
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/19060/>
+  - 查询：icourse.club 搜索：麻醉学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23707/>
+  - 查询：icourse.club 搜索：急诊医学
+  - 检查范围：课程页页头（课程号 MED301001、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED301001）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22086/>
+  - 查询：icourse.club 搜索：神经系统疾病
+  - 检查范围：课程页页头（课程号 MED301101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED301101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23709/>
+  - 查询：icourse.club 搜索：泌尿系统疾病
+  - 检查范围：课程页页头（课程号 MED301201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED301201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26440/>
+  - 查询：icourse.club 搜索：妇产科学
+  - 检查范围：课程页页头（课程号 MED301301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED301301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26441/>
+  - 查询：icourse.club 搜索：口腔科学
+  - 检查范围：课程页页头（课程号 MED301401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED301401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3014
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/19062/>
+  - 查询：icourse.club 搜索：眼科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3015
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/19065/>
+  - 查询：icourse.club 搜索：耳鼻咽喉头颈外科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3016
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/20239/>
+  - 查询：icourse.club 搜索：皮肤性病学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3017
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26445/>
+  - 查询：icourse.club 搜索：诊断学
+  - 检查范围：课程页页头（课程号 MED301901、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED301901）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3019
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26446/>
+  - 查询：icourse.club 搜索：外科学总论
+  - 检查范围：课程页页头（课程号 MED302001、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED302001）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3020
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26447/>
+  - 查询：icourse.club 搜索：儿科学
+  - 检查范围：课程页页头（课程号 MED302201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED302201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3022
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26448/>
+  - 查询：icourse.club 搜索：精神病学
+  - 检查范围：课程页页头（课程号 MED302401、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED302401）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3024
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25602/>
+  - 查询：icourse.club 搜索：临床实习
+  - 检查范围：课程页页头（课程号 MED302501、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED302501）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3025
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/22089/>
+  - 查询：icourse.club 搜索：内科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3026
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/23704/>
+  - 查询：icourse.club 搜索：外科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3027
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/20240/>
+  - 查询：icourse.club 搜索：传染病学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3028
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26450/>
+  - 查询：icourse.club 搜索：医学影像学
+  - 检查范围：课程页页头（课程号 MED302901、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED302901）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3029
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26451/>
+  - 查询：icourse.club 搜索：中医学
+  - 检查范围：课程页页头（课程号 MED303001、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED303001）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3030
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21491/>
+  - 查询：icourse.club 搜索：全科医学
+  - 检查范围：课程页页头（课程号 MED303101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED303101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3031
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25603/>
+  - 查询：icourse.club 搜索：早期临床接触Ⅰ
+  - 检查范围：课程页页头（课程号 MED303201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED303201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3032
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25604/>
+  - 查询：icourse.club 搜索：早期临床接触Ⅱ
+  - 检查范围：课程页页头（课程号 MED303301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 MED303301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3033
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/20381/>
+  - 查询："生物微机电系统概论" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『生物微机电系统概论（赵刚, 丁卫平） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：MED1501
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/21356/>
+  - 查询："人体结构、功能与疾病" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『人体结构、功能与疾病（焦轶） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：MED1502
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/25335/>
+  - 查询："源于动物的人类疫病" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『源于动物的人类疫病（计永胜） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：MED1503G
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/25336/>
+  - 查询："工作器官-人体生理实验" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『工作器官-人体生理实验（胡媛萍） - USTC评课社区』，含评课社区点评。
+  - 课程代码：MED1504
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%94%9F%E7%90%86%E4%B8%8E%E5%81%A5%E5%BA%B7%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生理与健康" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 人体生理功能与健康_四川大学_中国大学MOOC (慕课) (www.icourse163.org)；人体生理与健康 - 中国大学MOOC(慕课) (www.icourse163.org)；【生物】第四单元 人体生理与健康 (一)知识点汇总-2024 ... (wenku.baidu.com)，无本校该课资料页。
+  - 课程代码：MED1505
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%BE%8E%E9%A3%9F%E6%97%B6%E4%BB%A3%E7%9A%84%E4%BB%A3%E4%BB%B7%EF%BC%9A%E8%82%A5%E8%83%96%E3%80%81%E5%85%8D%E7%96%AB%E4%B8%8E%E7%8E%B0%E4%BB%A3%E5%81%A5%E5%BA%B7%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："美食时代的代价：肥胖、免疫与现代健康" 中科大
+  - 检查范围：查看该查询 Bing 结果页，页面给出少量推荐词但无结果条目
+  - 说明：Bing 对该长标题精确短语查询无结果条目，仅列出热门推荐词，无可核实页面。
+  - 课程代码：MED1506
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%97%85%E7%90%86%E7%94%9F%E7%90%86%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："病理生理学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学病理学与病理生理学_中科大病理学与病理 ... (www.eduei.com)；病理生理学 - tjmu.edu.cn (jcyxy.tjmu.edu.cn)；吴海波 - USTC (lcyx.ustc.edu.cn)，无本校该课资料页。
+  - 课程代码：MED2001
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/5081/>
+  - 查询："药理学" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『神经药理学与毒理学（汪铭, 陈聚涛） - USTC评课社区』，含评课社区点评。
+  - 课程代码：MED2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000001972.html>
+  - 查询："生理学" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『生理学』，课程号008108，主讲汪铭，开课单位生命科学学院，含课程章节目录。
+  - 课程代码：MED2003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8C%BB%E5%AD%A6%E7%94%9F%E7%89%A9%E5%8C%96%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："医学生物化学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 医学生物化学_山东大学_中国大学MOOC (慕课) (www.icourse163.org)；医学生物化学_山东大学_中国大学MOOC (慕课) (www.icourse163.org)；教学工作 - 结构生物化学实验室 - USTC (czlab.ustc.edu.cn)，无本校该课资料页。
+  - 课程代码：MED2004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8C%BB%E5%AD%A6%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："医学分子生物学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 医学分子生物学杂志 - Magtech (tjqk.magtech.com.cn)；医学分子生物学杂志 (cjournal.hep.com.cn)；医学分子生物学杂志 (cjournal.hep.com.cn)，无本校该课资料页。
+  - 课程代码：MED2005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E9%A2%84%E9%98%B2%E5%8C%BB%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："预防医学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学公共卫生研究院 (iphs.ustc.edu.cn)；中国科学技术大学 包巍--中文主页--首页 - USTC (faculty.ustc.edu.cn)；预防医学_专业洞察_学职平台 (xz.chsi.com.cn)，无本校该课资料页。
+  - 课程代码：MED2006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8C%BB%E5%AD%A6%E7%BB%9F%E8%AE%A1%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："医学统计学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 医学统计学_中山大学_中国大学MOOC (慕课) (www.icourse163.org)；医学统计学_中山大学_中国大学MOOC (慕课) (www.icourse163.org)；医学统计学- (C)-2026春季 (mooc1.chaoxing.com)，无本校该课资料页。
+  - 课程代码：MED2007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8C%BB%E6%82%A3%E6%B2%9F%E9%80%9A%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："医患沟通" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 “医”路“童”行迎六一，阳光沟通暖童心——中国科大附一院 ... (www.ahslyy.com.cn)；郑州科大男科医院：用心倾听用爱沟通 搭建诚信医患桥梁 (www.sohu.com)；医患沟通技能学_中南大学_中国大学MOOC (慕课) (www.icourse163.org)，无本校该课资料页。
+  - 课程代码：MED2008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E9%BA%BB%E9%86%89%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："麻醉学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 王胜 - USTC (lcyx.ustc.edu.cn)；李娟 - USTC (lcyx.ustc.edu.cn)；王胜（中国科学技术大学附属第一医院麻醉科主任医师，教授 ... (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：MED3009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%80%A5%E8%AF%8A%E5%8C%BB%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："急诊医学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学附属第一医院（安徽省立医院） (www.ahslyy.com.cn)；中国科学技术大学附属第一医院（安徽省立医院）南区急诊 ... (health.baidu.com)；临床医学院 - USTC (lcyx.ustc.edu.cn)，无本校该课资料页。
+  - 课程代码：MED3010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%A5%9E%E7%BB%8F%E7%B3%BB%E7%BB%9F%E7%96%BE%E7%97%85%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："神经系统疾病" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 Home \| 神经系统疾病全国重点实验室 (sklnsd.hkust.edu.hk)；History \| 神经系统疾病全国重点实验室 (sklnsd.hkust.edu.hk)；神经系统疾病全国重点实验室_百度百科 (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：MED3011
+- 2026-11-18 · 公开网页 · 已查看 · <https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000002405.html?edit=false&articleId=19183>
+  - 查询："泌尿系统疾病" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『泌尿系统疾病』，课程号MED3012，主讲沈洲，开课单位生命科学与医学部，含课程章节目录，含教材/资料条目。
+  - 课程代码：MED3012
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A6%87%E4%BA%A7%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："妇产科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 吴丽敏 - USTC (lcyx.ustc.edu.cn)；妇产科 (www.ahslyy.com.cn)；郑圣霞 - USTC (lcyx.ustc.edu.cn)，无本校该课资料页。
+  - 课程代码：MED3013
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8F%A3%E8%85%94%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："口腔科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 口腔科学I—智慧树网 (coursehome.zhihuishu.com)；口腔科学—智慧树网 (coursehome.zhihuishu.com)；口腔科学 (book.sciencereading.cn)，无本校该课资料页。
+  - 课程代码：MED3014
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%9C%BC%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："眼科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中科大眼科哪个医生好？陈莺/温跃春/柯根杰/董凯/刘才远全 ... (www.ainatec.com)；个人主页 - 中国科学技术大学 - 导师遴选系统 (dslx.ustc.edu.cn)；Vision Research Laboratory (vision.ustc.edu.cn)，无本校该课资料页。
+  - 课程代码：MED3015
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%80%B3%E9%BC%BB%E5%92%BD%E5%96%89%E5%A4%B4%E9%A2%88%E5%A4%96%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："耳鼻咽喉头颈外科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 耳鼻咽喉头颈外科学全21集华中科技大学视频教程_高清 ... (v.qq.com)；中国科学技术大学附属第一医院（安徽省立医院） (www.ahslyy.com.cn)；耳鼻咽喉头颈外科学（第10版）_百度百科 (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：MED3016
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%9A%AE%E8%82%A4%E6%80%A7%E7%97%85%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："皮肤性病学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 皮肤性病学_华中科技大学_中国大学MOOC (慕课) (www.icourse163.org)；唐隽 - USTC (lcyx.ustc.edu.cn)；【华科大金课】陶娟：皮肤性病学-华中科技大学新闻网 (news.hust.edu.cn)，无本校该课资料页。
+  - 课程代码：MED3017
+- 2026-11-18 · 公开网页 · 已查看 · <https://mooc.course.ustc.edu.cn/course/419670000002224.html>
+  - 查询："诊断学" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『实验诊断学』，课程号23080002，主讲郑维威，开课单位附属第一医院，含课程章节目录。
+  - 课程代码：MED3019
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%96%E7%A7%91%E5%AD%A6%E6%80%BB%E8%AE%BA%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："外科学总论" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 外科学总论 (mooc1.chaoxing.com)；外科学总论（Ⅱ） (mooc1.chaoxing.com)；外科学总论 (wisdomh5.zhihuishu.com)，无本校该课资料页。
+  - 课程代码：MED3020
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%84%BF%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："儿科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 儿科学（第2版）（2017年中国科学技术大学出版社出版的 ... (baike.baidu.com)；儿科学 (中国科学技术大学十四五规划教材) (www.yuntaigo.com)；2026年儿科学专业大学排名-中国大学排行榜 (www.cnur.com)，无本校该课资料页。
+  - 课程代码：MED3022
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%B2%BE%E7%A5%9E%E7%97%85%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："精神病学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 科研特色-中国科学技术大学 (www.ustc.edu.cn)；精神病学_中南大学_中国大学MOOC (慕课) (www.icourse163.org)；精神病学 (mooc1.chaoxing.com)，无本校该课资料页。
+  - 课程代码：MED3024
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%B8%B4%E5%BA%8A%E5%AE%9E%E4%B9%A0%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："临床实习" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 临床医学院 (lcyx.ustc.edu.cn)；临床医学（5年，临床医学英才班） (zsb.ustc.edu.cn)；临床实习 - BMS Database (bms-zju.github.io)，无本校该课资料页。
+  - 课程代码：MED3025
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%86%85%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："内科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 内科学_华中科技大学_中国大学MOOC (慕课) (www.icourse163.org)；科室人员 - USTC (hospital.ustc.edu.cn)；内科学（第10版）_百度百科 (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：MED3026
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%96%E7%A7%91%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："外科学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学 刘连新--中文主页--首页 - USTC (faculty.ustc.edu.cn)；华中科技大学-外科学 (www.tjh.com.cn)；外科学（2019年华中科技大学出版社出版的图书）_百度百科 (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：MED3027
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%BC%A0%E6%9F%93%E7%97%85%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："传染病学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学公共卫生研究院 (iphs.ustc.edu.cn)；《传染病学》完整版电子书 - 医学百科 - 医学百科 (www.yixue.com)；国家重点学科——内科学 (传染病) (www.cmm.zju.edu.cn)，无本校该课资料页。
+  - 课程代码：MED3028
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8C%BB%E5%AD%A6%E5%BD%B1%E5%83%8F%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："医学影像学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学 医学影像中心--医学影像中心--研究方向 ... (institution.ustc.edu.cn)；中国科学技术大学 医学影像中心--医学影像中心--中心概况 ... (institution.ustc.edu.cn)；医学影像信息学—智慧树网 (coursehome.zhihuishu.com)，无本校该课资料页。
+  - 课程代码：MED3029
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%B8%AD%E5%8C%BB%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："中医学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国科学技术大学中医学_中科大中医学同等学力申硕-在职 ... (www.eduei.com)；中科医云 \| 中国科学技术大学图书馆 (lib.ustc.edu.cn)；中国中医科学院大学_百度百科 (baike.baidu.com)，无本校该课资料页。
+  - 课程代码：MED3030
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%85%A8%E7%A7%91%E5%8C%BB%E5%AD%A6%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："全科医学" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 中国全科医学 (www.chinagp.net)；中国科学技术大学附属第一医院（安徽省立医院） (www.ahslyy.com.cn)；中国全科医学 (chinagp.net)，无本校该课资料页。
+  - 课程代码：MED3031
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/25603/>
+  - 查询："早期临床接触Ⅰ" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『早期临床接触Ⅰ - USTC评课社区』，含评课社区点评。
+  - 课程代码：MED3032
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/25604/>
+  - 查询："早期临床接触Ⅱ" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『早期临床接触Ⅱ - USTC评课社区』，含评课社区点评。
+  - 课程代码：MED3033
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/10114/>
+  - 查询：icourse.club 搜索：药理学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/19052/>
+  - 查询：icourse.club 搜索：预防医学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24691/>
+  - 查询：icourse.club 搜索：医学统计学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED2007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/19060/>
+  - 查询：icourse.club 搜索：麻醉学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/19062/>
+  - 查询：icourse.club 搜索：眼科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3015
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/19065/>
+  - 查询：icourse.club 搜索：耳鼻咽喉头颈外科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3016
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20239/>
+  - 查询：icourse.club 搜索：皮肤性病学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3017
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22089/>
+  - 查询：icourse.club 搜索：内科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3026
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23704/>
+  - 查询：icourse.club 搜索：外科学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3027
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20240/>
+  - 查询：icourse.club 搜索：传染病学
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：MED3028

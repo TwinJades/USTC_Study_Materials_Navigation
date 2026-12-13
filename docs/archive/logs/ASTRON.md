@@ -1,0 +1,71 @@
+# 检索记录 · ASTRON
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 11 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/ASTRON.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/26307/#review-103149>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对新增登录位置原帖锚点；整件 SHA-256 与字节数实测。同帖其他附件：9 页 PPTX 包含 20 道选择题解答、恒星演化与哈勃定律/宇宙膨胀简答题解答，确认属 ASTRON1501 课程模拟复习幻灯片且无个人隐私，挂靠至同帖既有 study 条目并补全快照。
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/1979/#review-6958>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点；核对附件完整 SHA-256 与字节数。
+  - 说明：16 页 PDF，取样前两段：第 1 段 425 字符含课程码 ASTRON1501 与「复习」，第 2 段 381 字符为正文；附件标题为「复习资料」；仅取样前页、未逐页核读全文；附件需登录后访问。
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26307/#review-103149>
+  - 查询：天体物理概观：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22490/#review-85289>
+  - 查询：天体物理概观 2024 春期末试卷
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22490/#review-69392>
+  - 查询：天体物理概观 2023 春期末试卷
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/1979/#review-6958>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/1979/#review-20639>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material；not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%A9%E4%BD%93%E7%89%A9%E7%90%86%E6%A6%82%E8%A7%82%20USTC&type=repositories>
+  - 查询：天体物理概观 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ASTRON1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22490/>
+  - 查询：天体物理概观
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 天体物理概观（孔旭），附件标题 2 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/22490/>
+  - 查询：天体物理概观
+  - 检查范围：课程页附件标题 2 个；下载链接为 #（需登录）
+  - 说明：附件需登录，未核验卷面/年份/解答：天体物理概观2024春期末.pdf；天体物理概观23年春期末.docx
+  - 来源 ID：icourse-club
+  - 课程代码：ASTRON1501
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%A9%E4%BD%93%E7%89%A9%E7%90%86%E6%A6%82%E8%A7%82%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："天体物理概观" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark：我的账户; Surfshark：我的账户; Surfshark VPN - Wikipedia
+  - 课程代码：ASTRON1501

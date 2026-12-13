@@ -19,11 +19,12 @@
           2022
         ],
         "academic_years": [],
+        "offering_year": 2022,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2021；文件：2022Fregressionfinal.pdf；完整文件 SHA-256 8edde2f712bf74c9…，176395 字节；最终年份取 2022（链接标签 2022秋；卷面 2023.2.24 属该学期）"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2021；文件：2022Fregressionfinal.pdf；完整文件 SHA-256 8edde2f712bf74c9…，176395 字节；最终年份取 2022（链接标签 2022秋；卷面 2023.2.24 属该学期）；2026-12-12 核对数学试卷站 ProbStat / 回归分析（管院统计系） · 2021-24秋 行「期末考试」的文件链接与授课教师栏（杨亚宁），不据此认定命题人。"
       },
       "locations": [
         {
@@ -42,7 +43,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017146-2021-final-2021sregressionfinal",
@@ -59,7 +60,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2021；文件：2021Sregressionfinal.pdf；完整文件 SHA-256 1e7c8055f8d4f0d2…，597795 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2021；文件：2021Sregressionfinal.pdf；完整文件 SHA-256 1e7c8055f8d4f0d2…，597795 字节；2026-12-12 核对数学试卷站 ProbStat / 回归分析（管院统计系） · 2021-24秋 行「期末考试」的文件链接与授课教师栏（杨亚宁），不据此认定命题人。"
       },
       "locations": [
         {
@@ -78,7 +79,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-017146-3a6530c2cb416167",

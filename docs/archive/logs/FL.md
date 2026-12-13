@@ -1,0 +1,812 @@
+# 检索记录 · FL
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 145 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/FL.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/19192/#review-26294>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 按理由所述成员/正文。doc_strings.txt 提取出“Topics for Discussion”下 6 道英语交流讨论题及参考新闻链接，内容涵盖 2021 新年贺词、English Communication 课观影讨论、USTC 校史馆参观、校园科技日、合肥迁址 50 周年宣传册及科学精神讨论。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1003
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20082/#review-35132>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4/5/6/7/8。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1008
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/21302/#review-50078>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1008
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/22110/#review-55134>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4/5/6/7/8。第 1-8 页含 L4 Reading & Writing 封面、议程、4 道词汇测验题与答案及 2022 秋季背景讨论引导，未标开课年份。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1105A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21299/#review-68990>
+  - 查询：英语交流II 课内口语考试材料
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/19200/#review-90131>
+  - 查询：英语读写I 词汇复习
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1005
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20079/#review-104883>
+  - 查询：英语读写II：学习资料（4 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/19210/#review-88339>
+  - 查询：英语交流进阶I Semester Overview
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1007
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/19213/#review-75731>
+  - 查询：英语读写进阶I：学习资料（6 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1010
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20085/#review-50086>
+  - 查询：英语读写进阶 II 期末题型说明
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1011
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20085/#review-104801>
+  - 查询：英语读写进阶 II 第 5 讲课件（essentials）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1011
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22110/#review-55134>
+  - 查询：学术英语读写 composition hw
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1105A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/2545/#review-98206>
+  - 查询：德国语言与文化(初级)：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1506
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/2542/#review-85252>
+  - 查询：德语练习
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1507
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/2542/#review-85252>
+  - 查询：德语2024春笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1507
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19192/#review-26294>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。；纪录片下载站页面，非课程学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/19192/#review-26294>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25242/#review-92547>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 26 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 26 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料；配图为 48×47 的 GIF 表情，非独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1004
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：FL1004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/19205/#review-89272>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 8 条；结果 reviewed。 主要理由：原点评在公开正文中列出本学期阅读策略内容并附配图，4 张图片匿名可见。；原点评在公开正文中以图号标注阅读写作方法、课文讲解与课程总结配图，4 张图片匿名可见。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1005
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19205/#review-89272>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 20 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 20 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料；站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1005
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：FL1005
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20076/#review-87098>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1006
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20079/#review-104883>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 5 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 5 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。；匿名请求被站点拒绝或无法连接（4xx/验证/限流/404），未能核对内容。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1006
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22069/#review-74728>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：图片为成绩、截图或板书照片，未证明是独立学习材料；附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：FL1007
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/19210/#review-88339>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：FL1007
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20082/#review-35132>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：FL1008
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25243/#review-93407>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 19 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 19 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频、社交平台或工具站点，非稳定可检索的独立学习材料；外链非具体公开学习材料；附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：FL1008
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 11 条候选，覆盖 5 个课程页、8 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 11 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1009
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19213/#review-78811>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。；新闻门户文章，非课程学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1010
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/19213/#review-75731>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1010
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 13 条候选，覆盖 1 个课程页、3 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 11 条、登录占位/无法匿名核验受阻 2 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1011
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/12474/#review-59743>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：图片为成绩、截图或板书照片，未证明是独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1100
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/13600/#review-5617>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：主页/人物页/书目页，无具体学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1102A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18776/#review-44469>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1102B
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/6421/#review-106540>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名请求被站点拒绝或无法连接（4xx/验证/限流/404），未能核对内容。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1103A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/6421/#review-106540>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：站点首页、个人主页或院系介绍等通用页面，未提供该课具体学习内容。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1103A
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22110/#review-55134>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1105A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25647/#review-99107>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：FL1106A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21789/#review-92898>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容；图片为成绩、截图或板书照片，未证明是独立学习材料；视频、社交平台或工具站点，非稳定可检索的独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1110A
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20091/#review-38542>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案；匿名访问被重置或需校园网/登录，未能核验公开内容
+  - 来源 ID：icourse-club
+  - 课程代码：FL1110A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21810/#review-83880>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：FL1115A
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/19218/#review-32582>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：页面要求登录或校园网权限，匿名请求无法核对正文，按规则不转交链接。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：FL1506
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/2545/#review-40642>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：FL1506
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 2 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 0 条、登录占位/无法匿名核验受阻 2 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1507
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%ADI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："基础英语I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%ADII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："基础英语II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语交流I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语交流II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1004
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语读写I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1005
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语读写II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1006
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语交流进阶I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1007
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语交流进阶II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1008
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6III%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语交流进阶III" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1009
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语读写进阶I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1010
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语读写进阶II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1011
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%BB%BC%E5%90%88%E8%8B%B1%E8%AF%AD%EF%BC%88%E5%85%8D%E4%BF%AE%EF%BC%89%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学综合英语（免修）" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1012
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学英语交流" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1013
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学英语交流进阶" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1014
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学英语读写" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1015
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学英语读写进阶" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1016
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科普英语交流" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1017
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学英语" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1100
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科普英语交流A" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1102A
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81B%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科普英语交流B" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1102B
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B7%A8%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："跨文化交流" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1103A
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："学术英语读写" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1105A
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%89%B9%E5%88%A4%E6%80%A7%E6%80%9D%E7%BB%B4%E4%B8%8E%E8%8B%B1%E8%AF%AD%E6%B2%9F%E9%80%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："批判性思维与英语沟通" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1106A
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E6%96%87%E5%8C%96%E4%B8%8E%E6%B2%9F%E9%80%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语文化与沟通" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1110A
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%AB%98%E7%BA%A7%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："高级英语口语" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1115A
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科普英语交流进阶" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1117
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A5%BF%E5%8D%97%E8%81%94%E5%A4%A7%E8%8B%B1%E6%96%87%E5%AF%BC%E8%AF%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："西南联大英文导读" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%B2%9F%E9%80%9A(%E5%9F%BA%E7%A1%80)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语口语沟通(基础)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%B2%9F%E9%80%9A(%E4%B8%AD%E7%BA%A7)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："英语口语沟通(中级)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1503
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BE%B7%E5%9B%BD%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E5%88%9D%E7%BA%A7)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："德国语言与文化(初级)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1506
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BE%B7%E5%9B%BD%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E4%B8%AD%E7%BA%A7)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："德国语言与文化(中级)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1507
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%8E%B0%E4%BB%A3%E6%97%A5%E6%9C%AC%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E5%88%9D%E7%BA%A7)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："现代日本语言与文化(初级)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1508
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BD%A0%E5%A5%BD%E6%97%A5%E6%9C%AC%E8%AF%AD%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："你好日本语" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FL1514
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%ADI>
+  - 查询：基础英语I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：基础英语I（https://icourse.club/course/20796/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%ADII>
+  - 查询：基础英语II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：基础英语II（https://icourse.club/course/9918/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81I>
+  - 查询：英语交流I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语交流I（方晶）（https://icourse.club/course/20800/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81II>
+  - 查询：英语交流II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语交流II（谢鲤丞）（https://icourse.club/course/25242/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99I>
+  - 查询：英语读写I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语读写I（https://icourse.club/course/19202/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99II>
+  - 查询：英语读写II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语读写II（柳青）（https://icourse.club/course/22539/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6I>
+  - 查询：英语交流进阶I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语交流进阶I（https://icourse.club/course/19212/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6II>
+  - 查询：英语交流进阶II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语交流进阶II（谢鲤丞）（https://icourse.club/course/26363/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6III>
+  - 查询：英语交流进阶III
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语交流进阶III（Matthew Bell）（https://icourse.club/course/27005/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6I>
+  - 查询：英语读写进阶I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语读写进阶I（陈澄）（https://icourse.club/course/19214/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6II>
+  - 查询：英语读写进阶II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语读写进阶II（陈澄）（https://icourse.club/course/20086/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%BB%BC%E5%90%88%E8%8B%B1%E8%AF%AD%EF%BC%88%E5%85%8D%E4%BF%AE%EF%BC%89>
+  - 查询：大学综合英语（免修）
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学综合英语（免修）（https://icourse.club/course/26538/）；匿名页未见公开附件，附件需登录。页面课程号 fl1012012025 与本课 FL1012 一致。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81>
+  - 查询：大学英语交流
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学英语交流（汪滔）（https://icourse.club/course/27007/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1013
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6>
+  - 查询：大学英语交流进阶
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学英语交流进阶（Beata Drewnowska）（https://icourse.club/course/26546/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99>
+  - 查询：大学英语读写
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学英语读写（https://icourse.club/course/26664/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1015
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6>
+  - 查询：大学英语读写进阶
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学英语读写进阶（龚伟峰）（https://icourse.club/course/26369/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1016
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81>
+  - 查询：科普英语交流
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科普英语交流（陈静）（https://icourse.club/course/27010/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1017
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD>
+  - 查询：大学英语
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学英语（https://icourse.club/course/9248/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1100
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81A>
+  - 查询：科普英语交流A
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科普英语交流A（https://icourse.club/course/20813/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1102A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81B>
+  - 查询：科普英语交流B
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科普英语交流B（https://icourse.club/course/20814/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1102B
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B7%A8%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81>
+  - 查询：跨文化交流
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：跨文化交流（https://icourse.club/course/21555/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1103A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99>
+  - 查询：学术英语读写
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：学术英语读写（https://icourse.club/course/22055/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1105A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%89%B9%E5%88%A4%E6%80%A7%E6%80%9D%E7%BB%B4%E4%B8%8E%E8%8B%B1%E8%AF%AD%E6%B2%9F%E9%80%9A>
+  - 查询：批判性思维与英语沟通
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：批判性思维与英语沟通（David Garcia）（https://icourse.club/course/19217/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1106A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E6%96%87%E5%8C%96%E4%B8%8E%E6%B2%9F%E9%80%9A>
+  - 查询：英语文化与沟通
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语文化与沟通（Thomas Xiao）（https://icourse.club/course/20578/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1110A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%AB%98%E7%BA%A7%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD>
+  - 查询：高级英语口语
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：高级英语口语（Sonny Kohet）（https://icourse.club/course/21794/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1115A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6>
+  - 查询：科普英语交流进阶
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科普英语交流进阶（龚伟峰）（https://icourse.club/course/27012/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1117
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A5%BF%E5%8D%97%E8%81%94%E5%A4%A7%E8%8B%B1%E6%96%87%E5%AF%BC%E8%AF%BB>
+  - 查询：西南联大英文导读
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：西南联大英文导读（任晓涛）（https://icourse.club/course/19218/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%B2%9F%E9%80%9A(%E5%9F%BA%E7%A1%80)>
+  - 查询：英语口语沟通(基础)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语口语沟通(基础)（https://icourse.club/course/23198/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%B2%9F%E9%80%9A(%E4%B8%AD%E7%BA%A7)>
+  - 查询：英语口语沟通(中级)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：英语口语沟通（中级）（周俊兰）（https://icourse.club/course/20827/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BE%B7%E5%9B%BD%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E5%88%9D%E7%BA%A7)>
+  - 查询：德国语言与文化(初级)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：德国语言与文化(初级)（https://icourse.club/course/9257/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1506
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BE%B7%E5%9B%BD%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E4%B8%AD%E7%BA%A7)>
+  - 查询：德国语言与文化(中级)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：德国语言与文化(中级)（https://icourse.club/course/9258/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1507
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%8E%B0%E4%BB%A3%E6%97%A5%E6%9C%AC%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E5%88%9D%E7%BA%A7)>
+  - 查询：现代日本语言与文化(初级)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：现代日本语言与文化(初级)（https://icourse.club/course/22054/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1508
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BD%A0%E5%A5%BD%E6%97%A5%E6%9C%AC%E8%AF%AD>
+  - 查询：你好日本语
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：你好日本语（https://icourse.club/course/24983/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FL1514
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%ADI%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 基础英语I 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：基础英语I（范小红） - USTC评课社区（https://icourse.club/course/14134/）
+  - 课程代码：FL1001
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%9F%BA%E7%A1%80%E8%8B%B1%E8%AF%ADII%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 基础英语II 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：基础英语II（管琳） - USTC评课社区（https://icourse.club/course/1603/）
+  - 课程代码：FL1002
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81I%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语交流I 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语交流I（汪滔） - USTC评课社区（https://icourse.club/course/19197/）
+  - 课程代码：FL1003
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81II%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语交流II 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语交流II（方晶） - USTC评课社区（https://icourse.club/course/21297/）
+  - 课程代码：FL1004
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99I%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语读写I 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语读写I（管琛） - USTC评课社区（https://icourse.club/course/19200/）
+  - 课程代码：FL1005
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99II%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语读写II 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语读写II - mooc.course.ustc.edu.cn（https://mooc.course.ustc.edu.cn/course/419670000003035.html）
+  - 课程代码：FL1006
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6I%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语交流进阶I 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语交流进阶I (FL1007.03) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/127230）
+  - 课程代码：FL1007
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6II%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语交流进阶II 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语交流进阶II（龚伟峰） - USTC评课社区（https://icourse.club/course/25243/）
+  - 课程代码：FL1008
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6III%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语交流进阶III 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语交流进阶III（Donald Rogers） - USTC评课社区（https://icourse.club/course/20808/）
+  - 课程代码：FL1009
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6I%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语读写进阶I 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语读写进阶I - mooc.course.ustc.edu.cn（https://mooc.course.ustc.edu.cn/course/419670000002518.html）
+  - 课程代码：FL1010
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6II%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语读写进阶II 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语读写进阶II - mooc.course.ustc.edu.cn（https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000002631.html?edit=false&articleId=20985）
+  - 课程代码：FL1011
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E7%BB%BC%E5%90%88%E8%8B%B1%E8%AF%AD%EF%BC%88%E5%85%8D%E4%BF%AE%EF%BC%89%20%E8%AF%BE%E7%A8%8B>
+  - 查询：大学综合英语（免修） 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/26538/ 显示课程号 fl1012012025，与本课 FL1012 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：FL1012
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%20%E8%AF%BE%E7%A8%8B>
+  - 查询：大学英语交流 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://life-ustc.tiankaima.dev/catalog/courses/146576 有同名内容，但未标本课课程号 FL1013，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：FL1013
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 大学英语交流进阶 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：大学英语交流进阶（David Garcia） - USTC评课社区（https://icourse.club/course/26548/）
+  - 课程代码：FL1014
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：大学英语读写 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://mooc.course.ustc.edu.cn/course/419670000002331.html）。
+  - 课程代码：FL1015
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%E8%BF%9B%E9%98%B6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 大学英语读写进阶 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：大学英语读写进阶（范小红） - USTC评课社区（https://icourse.club/course/26368/）
+  - 课程代码：FL1016
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：科普英语交流 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://mooc.course.ustc.edu.cn/course/419670000003646.html 有同名内容，但未标本课课程号 FL1017，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：FL1017
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%A4%A7%E5%AD%A6%E8%8B%B1%E8%AF%AD%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：大学英语 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://le.ustc.edu.cn/main.htm 有同名内容，但未标本课课程号 FL1100，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：FL1100
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81A%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：科普英语交流A 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://mooc.course.ustc.edu.cn/course/419670000003646.html）。
+  - 课程代码：FL1102A
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81B%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科普英语交流B 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：科普英语交流B (FL1102B.04) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/124902）
+  - 课程代码：FL1102B
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%B7%A8%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 跨文化交流 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：跨文化交流 - USTC（https://mooc.course.ustc.edu.cn/course/419670000002565.html）
+  - 课程代码：FL1103A
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E8%AF%BB%E5%86%99%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 学术英语读写 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：学术英语读写（Thomas Yifang Xiao） - USTC评课社区（https://icourse.club/course/22110/）
+  - 课程代码：FL1105A
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%89%B9%E5%88%A4%E6%80%A7%E6%80%9D%E7%BB%B4%E4%B8%8E%E8%8B%B1%E8%AF%AD%E6%B2%9F%E9%80%9A%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 批判性思维与英语沟通 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：批判性思维与英语沟通（张曼君, Salah Salmi） - USTC评课社区（https://icourse.club/course/26551/）
+  - 课程代码：FL1106A
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E6%96%87%E5%8C%96%E4%B8%8E%E6%B2%9F%E9%80%9A%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语文化与沟通 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语文化与沟通（Jessica Strutz） - USTC评课社区（https://icourse.club/course/23573/）
+  - 课程代码：FL1110A
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E9%AB%98%E7%BA%A7%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 高级英语口语 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：高级英语口语（Sonny Kohet） - USTC评课社区（https://icourse.club/course/21794/）
+  - 课程代码：FL1115A
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E6%99%AE%E8%8B%B1%E8%AF%AD%E4%BA%A4%E6%B5%81%E8%BF%9B%E9%98%B6%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科普英语交流进阶 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：FL1117
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%E8%A5%BF%E5%8D%97%E8%81%94%E5%A4%A7%E8%8B%B1%E6%96%87%E5%AF%BC%E8%AF%BB%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：西南联大英文导读 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：西南联大英文导读（任晓涛） - USTC评课社区（https://icourse.club/course/19218/），正文含精确课名（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：FL1501
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%B2%9F%E9%80%9A(%E5%9F%BA%E7%A1%80)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语口语沟通(基础) 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语口语沟通 (基础) (FL1502.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/129416）
+  - 课程代码：FL1502
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%8B%B1%E8%AF%AD%E5%8F%A3%E8%AF%AD%E6%B2%9F%E9%80%9A(%E4%B8%AD%E7%BA%A7)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 英语口语沟通(中级) 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：英语口语沟通 (中级)（Samuel GIBSON） - USTC评课社区（https://icourse.club/course/26372/）
+  - 课程代码：FL1503
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%BE%B7%E5%9B%BD%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E5%88%9D%E7%BA%A7)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：德国语言与文化(初级) 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://mooc.course.ustc.edu.cn/course/419670000002827.html 有同名内容，但未标本课课程号 FL1506，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：FL1506
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%BE%B7%E5%9B%BD%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E4%B8%AD%E7%BA%A7)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 德国语言与文化(中级) 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：德国语言与文化 (中级)（徐筱春） - USTC评课社区（https://icourse.club/course/2542/）
+  - 课程代码：FL1507
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%8E%B0%E4%BB%A3%E6%97%A5%E6%9C%AC%E8%AF%AD%E8%A8%80%E4%B8%8E%E6%96%87%E5%8C%96(%E5%88%9D%E7%BA%A7)%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 现代日本语言与文化(初级) 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：现代日本语言与文化 (初级) (FL1508.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/165594）
+  - 课程代码：FL1508
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%BD%A0%E5%A5%BD%E6%97%A5%E6%9C%AC%E8%AF%AD%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 你好日本语 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：你好日本语 - USTC评课社区（https://icourse.club/course/24983/）
+  - 课程代码：FL1514

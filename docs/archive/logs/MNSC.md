@@ -1,0 +1,484 @@
+# 检索记录 · MNSC
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 88 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/MNSC.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21360/#review-71219>
+  - 查询：数据分析编程基础
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3008
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21358/#review-68439>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC2003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22618/#review-103878>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：unidentified_archive
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3007
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21360/#review-71219>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3008
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E6%8D%AE%E4%B9%8B%E7%BE%8E%EF%BC%9A%E6%95%B0%E6%8D%AE%E9%A9%B1%E5%8A%A8%E7%9A%84%E5%86%B3%E7%AD%96%E4%B8%8E%E5%88%9B%E6%96%B0%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数据之美：数据驱动的决策与创新" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%AE%A1%E7%90%86%E9%80%BB%E8%BE%91%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："管理逻辑" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：搜索命中可能相关的 USTC 课程仓库，未在文件树确证本课：allowan/USTC-107-let-ai-think-of-one 复核结论：仅为疑似相关仓库/同名目录，未取到可归属本课的代码或精确课名路径，本轮不作本课结果。
+  - 课程代码：MNSC1503
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%9C%AA%E6%9D%A5%E5%9F%8E%E5%B8%82%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："未来城市" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC1504
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A4%BE%E4%BC%9A%E7%B3%BB%E7%BB%9F%E8%BF%90%E4%BD%9C%EF%BC%9A%E7%BB%84%E7%BB%87%E4%B8%8E%E5%8D%9A%E5%BC%88%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："社会系统运作：组织与博弈" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC1505
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E6%99%BA%E6%97%B6%E4%BB%A3%E7%9A%84%E6%89%B9%E5%88%A4%E6%80%A7%E6%80%9D%E7%BB%B4%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数智时代的批判性思维" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC1506
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E4%B8%8E%E8%BF%90%E4%BD%9C%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："应急管理与运作" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC1901
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8D%9A%E5%BC%88%E8%AE%BA%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："博弈论基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：搜索命中可能相关的 USTC 课程仓库，未在文件树确证本课：VinciZhu/AIDS-USTC 复核结论：仅为疑似相关仓库/同名目录，未取到可归属本课的代码或精确课名路径，本轮不作本课结果。
+  - 课程代码：MNSC2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%BF%90%E7%AD%B9%E5%AD%A6I%EF%BC%9A%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："运筹学I：基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC2002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%BF%90%E7%AD%B9%E5%AD%A6II%EF%BC%9A%E5%BA%94%E7%94%A8%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%96%B9%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："运筹学II：应用模型与方法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC2003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%BF%90%E8%90%A5%E7%AE%A1%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："运营管理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%AE%A1%E7%90%86%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："管理学导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%BF%90%E7%AD%B9%E5%AD%A6III%EF%BC%9A%E9%AB%98%E7%BA%A7%E7%AE%97%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："运筹学III：高级算法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%A1%8C%E4%B8%BA%E7%BB%8F%E6%B5%8E%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："行为经济学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%E3%80%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："系统分析、设计与实践" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3006
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%95%86%E4%B8%9A%E5%AE%9E%E9%AA%8C%E4%B8%8E%E7%AD%96%E7%95%A5%E6%A8%A1%E6%8B%9F%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："商业实验与策略模拟" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3007
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数据分析编程基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3008
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%99%BA%E8%83%BD%E5%88%86%E6%9E%90%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大数据智能分析理论与方法" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3009
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%99%BA%E8%83%BD%E4%BC%98%E5%8C%96%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："智能优化系统分析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3010
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95%E4%B8%8E%E5%BA%94%E7%94%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大数据管理方法与应用" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3011
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E5%AD%97%E7%BB%8F%E6%B5%8E%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数字经济" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC3014
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："信息系统项目管理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E5%88%86%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："社交媒体分析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4004
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E5%AD%97%E5%8C%96%E6%88%98%E7%95%A5%E4%B8%8E%E5%88%9B%E6%96%B0%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数字化战略与创新" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4005
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%95%86%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%BA%94%E7%94%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："商务数据分析与应用" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4006
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BE%9B%E5%BA%94%E9%93%BE%E9%87%91%E8%9E%8DA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："供应链金融A" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4007
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22AI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8E%9F%E7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："AI大模型原理与应用" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4008
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："数据安全" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：搜索命中可能相关的 USTC 课程仓库，未在文件树确证本课：USTC-DataSecurity2021/CP-ABE-CloudDataSystem, kirsh1/ustc-timetable 复核结论：仅为疑似相关仓库/同名目录，未取到可归属本课的代码或精确课名路径，本轮不作本课结果。
+  - 课程代码：MNSC4009
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E4%B8%8E%E5%86%B3%E7%AD%96%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："市场分析与决策" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：MNSC4010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E4%B9%8B%E7%BE%8E%EF%BC%9A%E6%95%B0%E6%8D%AE%E9%A9%B1%E5%8A%A8%E7%9A%84%E5%86%B3%E7%AD%96%E4%B8%8E%E5%88%9B%E6%96%B0>
+  - 查询：数据之美：数据驱动的决策与创新
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数据之美：数据驱动的决策与创新（余玉刚）（https://icourse.club/course/25354/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AE%A1%E7%90%86%E9%80%BB%E8%BE%91>
+  - 查询：管理逻辑
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：管理逻辑（郭晓龙）（https://icourse.club/course/25355/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%9C%AA%E6%9D%A5%E5%9F%8E%E5%B8%82>
+  - 查询：未来城市
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：未来城市（朱宁）（https://icourse.club/course/26032/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1504
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A4%BE%E4%BC%9A%E7%B3%BB%E7%BB%9F%E8%BF%90%E4%BD%9C%EF%BC%9A%E7%BB%84%E7%BB%87%E4%B8%8E%E5%8D%9A%E5%BC%88>
+  - 查询：社会系统运作：组织与博弈
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：社会系统运作：组织与博弈（郭晓龙）（https://icourse.club/course/27140/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1505
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%99%BA%E6%97%B6%E4%BB%A3%E7%9A%84%E6%89%B9%E5%88%A4%E6%80%A7%E6%80%9D%E7%BB%B4>
+  - 查询：数智时代的批判性思维
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数智时代的批判性思维（秦进）（https://icourse.club/course/27141/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1506
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E4%B8%8E%E8%BF%90%E4%BD%9C>
+  - 查询：应急管理与运作
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：应急管理与运作（王熹徽）（https://icourse.club/course/24857/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8D%9A%E5%BC%88%E8%AE%BA%E5%9F%BA%E7%A1%80>
+  - 查询：博弈论基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：博弈论基础（杜少甫）（https://icourse.club/course/21357/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%BF%90%E7%AD%B9%E5%AD%A6I%EF%BC%9A%E5%9F%BA%E7%A1%80>
+  - 查询：运筹学I：基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：运筹学I：基础（郭晓龙）（https://icourse.club/course/20972/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%BF%90%E7%AD%B9%E5%AD%A6II%EF%BC%9A%E5%BA%94%E7%94%A8%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%96%B9%E6%B3%95>
+  - 查询：运筹学II：应用模型与方法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：运筹学II：应用模型与方法（刘林冬）（https://icourse.club/course/21358/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC2003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%BF%90%E8%90%A5%E7%AE%A1%E7%90%86>
+  - 查询：运营管理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：运营管理（https://icourse.club/course/23957/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AE%A1%E7%90%86%E5%AD%A6%E5%AF%BC%E8%AE%BA>
+  - 查询：管理学导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：管理学导论（刘和福, 王熹徽）（https://icourse.club/course/21828/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%BF%90%E7%AD%B9%E5%AD%A6III%EF%BC%9A%E9%AB%98%E7%BA%A7%E7%AE%97%E6%B3%95>
+  - 查询：运筹学III：高级算法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：运筹学III：高级算法（逯兰, 朱龑）（https://icourse.club/course/26455/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%A1%8C%E4%B8%BA%E7%BB%8F%E6%B5%8E%E5%AD%A6>
+  - 查询：行为经济学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：行为经济学（杨锋）（https://icourse.club/course/21359/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%E3%80%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：系统分析、设计与实践
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：系统分析、设计与实践（秦进）（https://icourse.club/course/22617/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%95%86%E4%B8%9A%E5%AE%9E%E9%AA%8C%E4%B8%8E%E7%AD%96%E7%95%A5%E6%A8%A1%E6%8B%9F>
+  - 查询：商业实验与策略模拟
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：商业实验与策略模拟（查勇）（https://icourse.club/course/22618/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80>
+  - 查询：数据分析编程基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数据分析编程基础（许传永）（https://icourse.club/course/21360/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%99%BA%E8%83%BD%E5%88%86%E6%9E%90%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95>
+  - 查询：大数据智能分析理论与方法
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大数据智能分析理论与方法（李宜福）（https://icourse.club/course/26456/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%99%BA%E8%83%BD%E4%BC%98%E5%8C%96%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90>
+  - 查询：智能优化系统分析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：智能优化系统分析（朱宁）（https://icourse.club/course/26457/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95%E4%B8%8E%E5%BA%94%E7%94%A8>
+  - 查询：大数据管理方法与应用
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大数据管理方法与应用（刘建伟）（https://icourse.club/course/27143/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E5%AD%97%E7%BB%8F%E6%B5%8E>
+  - 查询：数字经济
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数字经济（吴杰, 姬翔, 李明珺）（https://icourse.club/course/27144/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86>
+  - 查询：信息系统项目管理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：信息系统项目管理（刘和福）（https://icourse.club/course/22619/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E5%88%86%E6%9E%90>
+  - 查询：社交媒体分析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：社交媒体分析（沈晓蓓）（https://icourse.club/course/22620/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E5%AD%97%E5%8C%96%E6%88%98%E7%95%A5%E4%B8%8E%E5%88%9B%E6%96%B0>
+  - 查询：数字化战略与创新
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数字化战略与创新（黄茜, 史烨）（https://icourse.club/course/23716/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%95%86%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%BA%94%E7%94%A8>
+  - 查询：商务数据分析与应用
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：商务数据分析与应用（https://icourse.club/course/24858/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BE%9B%E5%BA%94%E9%93%BE%E9%87%91%E8%9E%8DA>
+  - 查询：供应链金融A
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：供应链金融A（郭晓龙）（https://icourse.club/course/25359/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8E%9F%E7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8>
+  - 查询：AI大模型原理与应用
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：AI大模型原理与应用（叶强, 高超越）（https://icourse.club/course/27146/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8>
+  - 查询：数据安全
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：数据安全（刘昊鑫）（https://icourse.club/course/26459/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E4%B8%8E%E5%86%B3%E7%AD%96>
+  - 查询：市场分析与决策
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：市场分析与决策（焦文宇）（https://icourse.club/course/26460/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4010
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%95%B0%E6%8D%AE%E4%B9%8B%E7%BE%8E%EF%BC%9A%E6%95%B0%E6%8D%AE%E9%A9%B1%E5%8A%A8%E7%9A%84%E5%86%B3%E7%AD%96%E4%B8%8E%E5%88%9B%E6%96%B0%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数据之美：数据驱动的决策与创新 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：数据之美：数据驱动的决策与创新（余玉刚）（https://icourse.club/course/25354/?sort_by=upvote&rating=2），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC1502
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%AE%A1%E7%90%86%E9%80%BB%E8%BE%91%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：管理逻辑 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/fengfeng/zh_CN/index.htm）。
+  - 课程代码：MNSC1503
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%9C%AA%E6%9D%A5%E5%9F%8E%E5%B8%82%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：未来城市 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：MNSC1504
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%A4%BE%E4%BC%9A%E7%B3%BB%E7%BB%9F%E8%BF%90%E4%BD%9C%EF%BC%9A%E7%BB%84%E7%BB%87%E4%B8%8E%E5%8D%9A%E5%BC%88%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：社会系统运作：组织与博弈 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-tc-290.html）。
+  - 课程代码：MNSC1505
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%95%B0%E6%99%BA%E6%97%B6%E4%BB%A3%E7%9A%84%E6%89%B9%E5%88%A4%E6%80%A7%E6%80%9D%E7%BB%B4%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数智时代的批判性思维 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-tc-72.html）。
+  - 课程代码：MNSC1506
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E4%B8%8E%E8%BF%90%E4%BD%9C%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：应急管理与运作 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-tc-152.html）。
+  - 课程代码：MNSC1901
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%8D%9A%E5%BC%88%E8%AE%BA%E5%9F%BA%E7%A1%80%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：博弈论基础 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/dushaofu/en/skxx/29162/content/1790.htm）。
+  - 课程代码：MNSC2001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%BF%90%E7%AD%B9%E5%AD%A6I%EF%BC%9A%E5%9F%BA%E7%A1%80%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：运筹学I：基础 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://home.ustc.edu.cn/~pscgylotti/source/OR_2021.pdf）。
+  - 课程代码：MNSC2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E8%BF%90%E7%AD%B9%E5%AD%A6II%EF%BC%9A%E5%BA%94%E7%94%A8%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%96%B9%E6%B3%95%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：运筹学II：应用模型与方法 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：运筹学II：应用模型与方法（https://team.ustc.edu.cn/ORGroup/zh_CN/skxx/661626/content/2805.htm），页面课名与官方课名一致（未标注课程号）。
+  - 课程代码：MNSC2003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%BF%90%E8%90%A5%E7%AE%A1%E7%90%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：运营管理 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/teacher-2-6.html）。
+  - 课程代码：MNSC3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%AE%A1%E7%90%86%E5%AD%A6%E5%AF%BC%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：管理学导论 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：管理学导论（张瑞稳, 刘和福, 王熹徽...）（https://icourse.club/course/20974/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E8%BF%90%E7%AD%B9%E5%AD%A6III%EF%BC%9A%E9%AB%98%E7%BA%A7%E7%AE%97%E6%B3%95%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：运筹学III：高级算法 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：运筹学III：高级算法（逯兰, 朱龑）（https://icourse.club/course/26455/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%A1%8C%E4%B8%BA%E7%BB%8F%E6%B5%8E%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：行为经济学 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://bs.ustc.edu.cn/chinese/profile-tc-42.html）。
+  - 课程代码：MNSC3004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%E3%80%81%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：系统分析、设计与实践 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://home.ustc.edu.cn/~zgma/alg/）。
+  - 课程代码：MNSC3006
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%95%86%E4%B8%9A%E5%AE%9E%E9%AA%8C%E4%B8%8E%E7%AD%96%E7%95%A5%E6%A8%A1%E6%8B%9F%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：商业实验与策略模拟 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：商业实验与策略模拟（查勇）（https://icourse.club/course/22618/?sort_by=upvote&term=20252），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC3007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数据分析编程基础 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://staff.ustc.edu.cn/~ypb/）。
+  - 课程代码：MNSC3008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%A4%A7%E6%95%B0%E6%8D%AE%E6%99%BA%E8%83%BD%E5%88%86%E6%9E%90%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：大数据智能分析理论与方法 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-tc-1999.html）。
+  - 课程代码：MNSC3009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%99%BA%E8%83%BD%E4%BC%98%E5%8C%96%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：智能优化系统分析 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://staff.ustc.edu.cn/~binli/IOM.htm）。
+  - 课程代码：MNSC3010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E6%96%B9%E6%B3%95%E4%B8%8E%E5%BA%94%E7%94%A8%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：大数据管理方法与应用 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-2653.html）。
+  - 课程代码：MNSC3011
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%95%B0%E5%AD%97%E7%BB%8F%E6%B5%8E%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数字经济 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://team.ustc.edu.cn/ORGroup/zh_CN/index.htm）。
+  - 课程代码：MNSC3014
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：信息系统项目管理 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://pms.cmet.ustc.edu.cn/）。
+  - 课程代码：MNSC4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93%E5%88%86%E6%9E%90%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：社交媒体分析 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://just.ustc.edu.cn/cn/article/cstr/32290.14.JUSTC-2021-0145）。
+  - 课程代码：MNSC4004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%95%B0%E5%AD%97%E5%8C%96%E6%88%98%E7%95%A5%E4%B8%8E%E5%88%9B%E6%96%B0%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数字化战略与创新 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-tc-379.html）。
+  - 课程代码：MNSC4005
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%95%86%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%BA%94%E7%94%A8%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：商务数据分析与应用 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：商务数据分析与应用（https://icourse.club/course/24858/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：MNSC4006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BE%9B%E5%BA%94%E9%93%BE%E9%87%91%E8%9E%8DA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：供应链金融A 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/zhouchuiri/en/kyxm/108223/content/7401.htm）。
+  - 课程代码：MNSC4007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=AI%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8E%9F%E7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：AI大模型原理与应用 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-tc-2096.html）。
+  - 课程代码：MNSC4008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：数据安全 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/81562.htm）。
+  - 课程代码：MNSC4009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E4%B8%8E%E5%86%B3%E7%AD%96%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：市场分析与决策 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://bs.ustc.edu.cn/chinese/profile-300.html）。
+  - 课程代码：MNSC4010

@@ -1,0 +1,488 @@
+# 检索记录 · ESS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 88 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/ESS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21291/#review-84298>
+  - 查询：21 世纪地球科学研究的十大科学问题（科学网）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1509
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22015/#review-62345>
+  - 查询：地球和空间科学基础 笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2006
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23569/#review-91407>
+  - 查询：航天电子电路设计：学习资料（13 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23094/#review-78812>
+  - 查询：航天器轨道动力学 课程复习课件
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24722/#review-91056>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1505
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25237/#review-105769>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 18 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 18 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1507
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21291/#review-84298>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1509
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20058/#review-63936>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1510
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24212/#review-88637>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1512
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24213/#review-86302>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 16 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 16 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1513
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24978/#review-98750>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 5 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 5 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1515
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22015/#review-105901>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2006
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22015/#review-90992>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2006
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/23569/#review-91407>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 14 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 14 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/23094/#review-78812>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23094/#review-78812>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：copyright_textbook_or_book；review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%AA%E9%98%B3%E7%B3%BB%E7%9A%84%E5%BD%A2%E6%88%90%E5%92%8C%E6%BC%94%E5%8C%96%20USTC&type=repositories>
+  - 查询：太阳系的形成和演化 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/14040/>
+  - 查询：太阳系的形成和演化
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 太阳系的形成和演化（秦礼萍），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1503
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%AA%E9%98%B3%E7%B3%BB%E7%9A%84%E5%BD%A2%E6%88%90%E5%92%8C%E6%BC%94%E5%8C%96%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："太阳系的形成和演化" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：搜狗输入法小米版-小米应用商店; 搜狗输入法 - Windows官方下载 \| 微软应用商店 \|; 搜狗输入法 - 首页
+  - 课程代码：ESS1503
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%9E%81%E7%AB%AF%E8%87%AA%E7%84%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E7%9A%84%E8%87%AA%E6%88%91%E4%BF%9D%E6%8A%A4%20USTC&type=repositories>
+  - 查询：极端自然条件下的自我保护 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1504G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25236/>
+  - 查询：极端自然条件下的自我保护
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 极端自然条件下的自我保护（陈出新），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1504G
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%9E%81%E7%AB%AF%E8%87%AA%E7%84%B6%E6%9D%A1%E4%BB%B6%E4%B8%8B%E7%9A%84%E8%87%AA%E6%88%91%E4%BF%9D%E6%8A%A4%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："极端自然条件下的自我保护" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：第三方服务管理制度_百度文库; 第三方服务管理制度_百度文库; 第三方服务管理制度_百度文库
+  - 课程代码：ESS1504G
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%8F%A0%E5%AE%9D%E7%8E%89%E7%9F%B3%E9%89%B4%E8%B5%8F%20USTC&type=repositories>
+  - 查询：珠宝玉石鉴赏 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1505
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/4506/>
+  - 查询：珠宝玉石鉴赏
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 珠宝玉石鉴赏（冯敏），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1505
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8F%A0%E5%AE%9D%E7%8E%89%E7%9F%B3%E9%89%B4%E8%B5%8F%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："珠宝玉石鉴赏" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：The Backrooms - Wikipedia; 后室中文数据库 - The Backrooms; Fandom后室中文Wiki-Backrooms Wiki:
+  - 课程代码：ESS1505
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E6%8E%A2%E7%B4%A2%E4%B8%8E%E9%87%8E%E5%A4%96%E8%80%83%E5%AF%9FI%20USTC&type=repositories>
+  - 查询：地球探索与野外考察I USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1506
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22016/>
+  - 查询：地球探索与野外考察I
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 10 条；打开课程页 地球探索与野外考察I（马明），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1506
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E6%8E%A2%E7%B4%A2%E4%B8%8E%E9%87%8E%E5%A4%96%E8%80%83%E5%AF%9FI%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球探索与野外考察I" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：向日葵远程桌面连接的步骤详解_百度知道; 局域网远程桌面控制软件推荐-贝锐官网; 向日葵远程控制电脑版官方下载地址怎么选：认准贝锐官方 ...
+  - 课程代码：ESS1506
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E6%8E%A2%E7%B4%A2%E4%B8%8E%E9%87%8E%E5%A4%96%E8%80%83%E5%AF%9FII%20USTC&type=repositories>
+  - 查询：地球探索与野外考察II USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1507
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21757/>
+  - 查询：地球探索与野外考察II
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 5 条；打开课程页 地球探索与野外考察II，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1507
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E6%8E%A2%E7%B4%A2%E4%B8%8E%E9%87%8E%E5%A4%96%E8%80%83%E5%AF%9FII%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球探索与野外考察II" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：日剧《我是大哥大》里有哪些彩蛋？ - 知乎; 如何评价滨边美波？ - 知乎; 如何评价网传的渡边美波17岁时和王思聪的关系? - 知乎
+  - 课程代码：ESS1507
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%89%A9%E7%90%86%E4%B8%8E%E5%9C%B0%E7%90%83%E6%BC%94%E5%8C%96%20USTC&type=repositories>
+  - 查询：地球物理与地球演化 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1509
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20057/>
+  - 查询：地球物理与地球演化
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 地球物理与地球演化（黄金水），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1509
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%89%A9%E7%90%86%E4%B8%8E%E5%9C%B0%E7%90%83%E6%BC%94%E5%8C%96%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球物理与地球演化" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：向日葵官网网页端入口 向日葵远程控制网页版安全登录-PHP ; 贝锐向日葵; sunlogin向日葵官网 — Yandex: found
+  - 课程代码：ESS1509
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%AE%87%E5%AE%99%E5%AE%9C%E5%B1%85%E6%80%A7%EF%BC%9A%E8%A1%8C%E6%98%9F%E6%8F%AD%E7%A7%98%20USTC&type=repositories>
+  - 查询：宇宙宜居性：行星揭秘 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1510
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20058/>
+  - 查询：宇宙宜居性：行星揭秘
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 宇宙宜居性：行星揭秘（毛竹, 冷伟），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1510
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%AE%87%E5%AE%99%E5%AE%9C%E5%B1%85%E6%80%A7%EF%BC%9A%E8%A1%8C%E6%98%9F%E6%8F%AD%E7%A7%98%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："宇宙宜居性：行星揭秘" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：心理与认知科学学院; 周宁宁 \| 中山大学肿瘤防治中心 - SYSUCC; 周宁宁
+  - 课程代码：ESS1510
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%9C%80%E7%BE%8E%E7%9A%84%E7%84%B0%E7%81%AB%EF%BC%9A%E7%81%AB%E5%B1%B1%E8%A7%A3%E5%AF%86%20USTC&type=repositories>
+  - 查询：最美的焰火：火山解密 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1511
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20793/>
+  - 查询：最美的焰火：火山解密
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 最美的焰火：火山解密（郭璇），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1511
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%9C%80%E7%BE%8E%E7%9A%84%E7%84%B0%E7%81%AB%EF%BC%9A%E7%81%AB%E5%B1%B1%E8%A7%A3%E5%AF%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："最美的焰火：火山解密" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：暴喵修复匠 - Windows官方下载 \| 微软应用商店 \|; 暴喵官网｜修复匠、变声器与 AI 管家; 暴喵修复匠 一键修复DirectX、DLL、运行库等常见问题
+  - 课程代码：ESS1511
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%8D%97%E6%9E%81%EF%BC%9A%E4%BB%8E%E6%8E%A2%E9%99%A9%E5%88%B0%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%20USTC&type=repositories>
+  - 查询：南极：从探险到科学研究 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1512
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24212/>
+  - 查询：南极：从探险到科学研究
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 南极：从探险到科学研究（刘晓东, 耿雷），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1512
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8D%97%E6%9E%81%EF%BC%9A%E4%BB%8E%E6%8E%A2%E9%99%A9%E5%88%B0%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："南极：从探险到科学研究" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：搜狗输入法; 搜狗输入法-官网; 搜狗细胞词库_词库下载_词典_输入法字典
+  - 课程代码：ESS1512
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%B0%94%E8%B1%A1%E4%B8%8E%E6%91%84%E5%BD%B1%20USTC&type=repositories>
+  - 查询：气象与摄影 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1513
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24213/>
+  - 查询：气象与摄影
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 气象与摄影（傅云飞），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1513
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%B0%94%E8%B1%A1%E4%B8%8E%E6%91%84%E5%BD%B1%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："气象与摄影" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：账号登录; 向日葵远程控制指南-CSDN博客; 向日葵远程控制 - 小米应用商店
+  - 课程代码：ESS1513
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%8E%A2%E7%A7%98%E5%8D%8E%E5%A4%8F%E5%90%8D%E5%B1%B1%20USTC&type=repositories>
+  - 查询：探秘华夏名山 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS1515
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24978/>
+  - 查询：探秘华夏名山
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 探秘华夏名山（盛英明），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS1515
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%8E%A2%E7%A7%98%E5%8D%8E%E5%A4%8F%E5%90%8D%E5%B1%B1%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："探秘华夏名山" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Yandex — fast Internet search; Yandex; yandex search — Yandex: found
+  - 课程代码：ESS1515
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E5%92%8C%E7%A9%BA%E9%97%B4%E7%A7%91%E5%AD%A6%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：地球和空间科学基础 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS2006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22015/>
+  - 查询：地球和空间科学基础
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 地球和空间科学基础（黄金水, 陈伊翔, 陆高鹏），附件标题 2 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2006
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/22015/>
+  - 查询：地球和空间科学基础
+  - 检查范围：课程页附件标题 2 个；下载链接为 #（需登录）
+  - 说明：附件需登录，未核验卷面/年份/解答：风阻尼器在高楼抗震中的运用.docx；地概笔记.docx
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E5%92%8C%E7%A9%BA%E9%97%B4%E7%A7%91%E5%AD%A6%E5%9F%BA%E7%A1%80%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球和空间科学基础" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：通过 JSON 或 YAML 文件导入插件; 发布到微信客服; 扣子 Coze - 字节跳动旗下职场AI伙伴扣子与一站式AI
+  - 课程代码：ESS2006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA-%E5%A4%A7%E6%B0%94%E6%B5%B7%E6%B4%8B%20USTC&type=repositories>
+  - 查询：地球科学概论-大气海洋 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS2008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24215/>
+  - 查询：地球科学概论-大气海洋
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 地球科学概论-大气海洋（周任君, 陆高鹏），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA-%E5%A4%A7%E6%B0%94%E6%B5%B7%E6%B4%8B%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球科学概论-大气海洋" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：高德地图怎么开行程单 - 百度经验; 高德地图怎么组队导航 怎么用高德地图组队出行-百度经验; 最新高德导航车机版 v7.5.0.600082的使用心得
+  - 课程代码：ESS2008
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA-%E7%A9%BA%E9%97%B4%E7%A7%91%E5%AD%A6%20USTC&type=repositories>
+  - 查询：地球科学概论-空间科学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS2009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24216/>
+  - 查询：地球科学概论-空间科学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 地球科学概论-空间科学（郭静楠），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2009
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA-%E7%A9%BA%E9%97%B4%E7%A7%91%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球科学概论-空间科学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：本轮检索已看；其中疑似相关 1 条，另记 candidate，未确认资源
+  - 课程代码：ESS2009
+- 2026-11-18 · 公开网页 · 待核验 · <https://github.com/Hello-SimpleAI/chatgpt-comparison-detection>
+  - 查询："地球科学概论-空间科学" 中科大 课程
+  - 检查范围：Bing 结果中的疑似 USTC 页面，仅看标题/URL，未打开
+  - 说明：疑似相关 1 条，例：ChatGPT-Comparison-Detection Project - GitHub；未打开核验
+  - 课程代码：ESS2009
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA-%E5%9C%B0%E7%90%83%E7%B3%BB%E7%BB%9F%20USTC&type=repositories>
+  - 查询：地球科学概论-地球系统 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS2010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25239/>
+  - 查询：地球科学概论-地球系统
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 地球科学概论-地球系统（谢智），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS2010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AE%BA-%E5%9C%B0%E7%90%83%E7%B3%BB%E7%BB%9F%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球科学概论-地球系统" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：過去のChatGPTの請求書はどこで確認できますか？ - O; 学術研究者向け ChatGPT - OpenAI Help ; Image prompting \| OpenAI API
+  - 课程代码：ESS2010
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%A9%BA%E9%97%B4%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E6%8E%A2%E6%B5%8B%E6%8A%80%E6%9C%AF%20USTC&type=repositories>
+  - 查询：空间等离子体探测技术 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22535/>
+  - 查询：空间等离子体探测技术
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 空间等离子体探测技术（李毅人），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%A9%BA%E9%97%B4%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E6%8E%A2%E6%B5%8B%E6%8A%80%E6%9C%AF%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："空间等离子体探测技术" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Discord Update: August 11, 202; Announcing Discord’s Social SD; discordapp.com
+  - 课程代码：ESS3002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：地球系统基础实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22998/>
+  - 查询：地球系统基础实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 地球系统基础实习（谢智），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%B3%BB%E7%BB%9F%E5%9F%BA%E7%A1%80%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球系统基础实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Google; Google; Google
+  - 课程代码：ESS3003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：地球物理基础实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24475/>
+  - 查询：地球物理基础实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 地球物理基础实习（许效华, 王文忠），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS3004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球物理基础实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark VPN - Windows官方下载 \| ; shark-china.com; ‎《Surfshark VPN - 翻牆加速器 - 網路隱私
+  - 课程代码：ESS3004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%A9%BA%E9%97%B4%E6%8E%A2%E6%B5%8B%E8%87%AA%E4%B8%BB%E6%80%A7%E8%AE%BE%E8%AE%A1%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：空间探测自主性设计实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23568/>
+  - 查询：空间探测自主性设计实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 空间探测自主性设计实验（刘宇），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%A9%BA%E9%97%B4%E6%8E%A2%E6%B5%8B%E8%87%AA%E4%B8%BB%E6%80%A7%E8%AE%BE%E8%AE%A1%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："空间探测自主性设计实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：如何使用Surfshark翻牆？Surfshark VPN ; Surfshark VPN Review - All You; ‎《Surfshark VPN - 翻牆加速器 - 網路隱私
+  - 课程代码：ESS4001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%88%AA%E5%A4%A9%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1%20USTC&type=repositories>
+  - 查询：航天电子电路设计 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23569/>
+  - 查询：航天电子电路设计
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 航天电子电路设计（郝新军），附件标题 13 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4002
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/23569/>
+  - 查询：航天电子电路设计
+  - 检查范围：课程页附件标题 13 个；下载链接为 #（需登录）
+  - 说明：附件需登录，未核验卷面/年份/解答：航天电子电路设计_01 .pdf；航天电子电路设计_02 .pdf；航天电子电路设计_03-04.pdf；航天电子电路设计_05.pdf；航天电子电路设计_06.pdf；航天电子电路设计_07.pdf
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%88%AA%E5%A4%A9%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："航天电子电路设计" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：搜狗输入法明文配置劫持CVE-2026-120422 - 栋; 新增皮肤商城、闪光语录，快来鸿蒙版搜狗输入法解锁你的 ...; 搜狗拼音离线安装包.zip_搜狗输入法离线版,输入法离线安装
+  - 课程代码：ESS4002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%88%AA%E5%A4%A9%E5%99%A8%E8%BD%A8%E9%81%93%E5%8A%A8%E5%8A%9B%E5%AD%A6%20USTC&type=repositories>
+  - 查询：航天器轨道动力学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22536/>
+  - 查询：航天器轨道动力学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 航天器轨道动力学（雷久侯），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%88%AA%E5%A4%A9%E5%99%A8%E8%BD%A8%E9%81%93%E5%8A%A8%E5%8A%9B%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："航天器轨道动力学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：搜狗输入法开放平台-首页; ‎搜狗输入法-语音变声斗图表情 App - App Stor; 搜狗输入法官方下载｜Windows、Mac及移动端全平台正版
+  - 课程代码：ESS4004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%99%AE%E9%80%9A%E5%9C%B0%E8%B4%A8%E5%AD%A6%E9%87%8E%E5%A4%96%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：普通地质学野外实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/10613/>
+  - 查询：普通地质学野外实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 10 条；打开课程页 普通地质学野外实习，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%99%AE%E9%80%9A%E5%9C%B0%E8%B4%A8%E5%AD%A6%E9%87%8E%E5%A4%96%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："普通地质学野外实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Download DeepSeek; DeepSeek \| 深度求索AI大模型 - DeepSee; 下载 DeepSeek 应用 \| Download Deep
+  - 课程代码：ESS4005
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E7%B3%BB%E7%BB%9F%E9%87%8E%E5%A4%96%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：地球系统野外综合实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ESS4702
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25597/>
+  - 查询：地球系统野外综合实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 地球系统野外综合实习（邓正宾, 潘路, 盛一笑），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ESS4702
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%B3%BB%E7%BB%9F%E9%87%8E%E5%A4%96%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球系统野外综合实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：通过教育部认证的海外留学学历如何在学信网档案中进行展示？; 学信网客服怎么联系 - 百度经验; 怎样找到学信网毕业照片的原图？ - 知乎
+  - 课程代码：ESS4702

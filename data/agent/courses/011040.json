@@ -361,11 +361,12 @@
           2020
         ],
         "academic_years": [],
+        "offering_year": 2020,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AMCM/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AMCM/；表头列：期末考试；行年份：2015；文件：2020GTfinal.pdf；完整文件 SHA-256 ae15b480568dd3b1…，59952 字节；最终年份取 2020（目录页链接标签 2020；卷面 2020 秋）"
+        "note": "课程目录页：https://ustcmathexam.github.io/AMCM/；表头列：期末考试；行年份：2015；文件：2020GTfinal.pdf；完整文件 SHA-256 ae15b480568dd3b1…，59952 字节；最终年份取 2020（目录页链接标签 2020；卷面 2020 秋）；2026-12-12 核对数学试卷站 AMCM / 图论（数院本研贯通课程） · 2015-2022 行「期末考试」的文件链接与授课教师栏（侯新民），不据此认定命题人。"
       },
       "locations": [
         {
@@ -384,7 +385,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "computing-exam-guch-011040-gt2020f-pdf",

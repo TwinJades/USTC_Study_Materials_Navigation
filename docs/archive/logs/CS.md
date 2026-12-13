@@ -1,0 +1,1484 @@
+# 检索记录 · CS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 258 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/CS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-12-12 · 评课社区 · 已查看 · <https://icourse.club/course/25195/#review-93764>
+  - 查询：#59 并行计算A 2025 春期末回忆点评核对
+  - 检查范围：课程页 25195 的课程号、教师与学期；review-93764 全文（无附件、无配图）
+  - 说明：登记 1 条 2025 春期末回忆版（不完整，未附答案）；与已收 2026 春回忆（guch8017 仓库）不是同一份。同页另有 2026 春点评含回忆，本轮不在 #59 范围，未登记。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4025
+- 2026-11-30 · 公开网页 · 已查看 · <https://git.ustc.edu.cn/ray-lei/ustc_ca2020_lab/-/raw/master/README.md>
+  - 查询：#19 2020 年计算机体系结构实验
+  - 检查范围：README、Lab1 实验 PDF、周学海 2020 春教师课页（011135.01）、2020 夏季学期教务通知、现有 CS4014 课程页及 2019 实验版本。
+  - 说明：README 开头称夏季、致谢称春季，五次发布在 3–5 月，早于教务公布的 6 月 22 日夏季开学；仅标 2020 年。周老师班与实验 40% 的线索支持归 CS4014；不挂荣誉班。
+  - 来源 ID：ustcgit-ray-ca2020-lab
+  - 课程代码：CS4014
+- 2026-11-25 · GitHub · 已查看 · <https://github.com/tree127/ustc-ics-midterm-2025>
+  - 查询：#16 计算系统概论A 2025 秋期中学生回忆版
+  - 检查范围：投递说明、公开 README、10 页 PDF 及现有 CS1002A 期中入口。
+  - 说明：卷首明确 2025 秋期中回忆版；README 指明 CS1002A，部分题目数值未还原，无解答。原站文件已取样。
+  - 来源 ID：gh-tree127-ics-midterm-2025
+  - 课程代码：CS1002A
+- 2026-11-23 · 公开网页 · 已查看 · <https://faculty.ustc.edu.cn/huangwenchao/zh_CN/skxx/995892/content/2943.htm>
+  - 查询：形式化方法导引：2026 春课件（黄文超）
+  - 检查范围：教师授课信息确认本科课号；抽读 2026 春课件第 0 章与 SAT 求解阅读版。
+  - 说明：登记公开原站入口；仅链接，不转载文件。
+  - 来源 ID：ustc-huangwenchao-fm
+  - 课程代码：CS4005
+- 2026-11-21 · GitHub · 已查看 · <https://github.com/DDNdles/USTC-Question-Bank/releases/tag/v0.3.0>
+  - 查询：DDNdles/USTC-Question-Bank v0.3.0 CS1003 & PHYS1001A
+  - 检查范围：courses/{CS1003,PHYS1001A}/{meta.json,taxonomy.json,questions.jsonl}, courses/PHYS1001A/assets/*.webp, manifest.json (v0.3.0), NOTICE.md
+  - 说明：仓库 v0.3.0 新增计算机程序设计（CS1003，1,533 题，31 个知识点节点）与力学A（PHYS1001A，253 题，46 个知识点节点，86 题含 91 张灰度优化 WebP 配图）；已核对两课 meta.json、taxonomy.json、questions.jsonl 与 Release v0.3.0 SQLite 产物，并同步其余 4 门课的 download_page 至 v0.3.0。
+  - 来源 ID：gh-ddndles-ustc-question-bank
+  - 课程代码：CS1003、PHYS1001A
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/25828/#review-103950>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对新增登录位置原帖锚点；整件 SHA-256 与字节数实测。同帖其他附件：逐题比对本件第 1–2 页与库内 computing-exam-feixu-cs1003-2020-2（2020-2021 学年第一学期考试试卷 A 卷）第 1 页：本件页首明确标注“《计算机程序设计》2020-2021 学年第一学期期末考试 A 卷 详细参考答案与解析”，第 2 页单选题第 1–6 题解析与参考卷第 1 页单选题第 1–6 题逐题对应，确认本件为该场考试的配套详细解析版本（companion），故 attach 至 computing-exam-feixu-cs1003-2020-2。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/25828/#review-103950>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对新增登录位置原帖锚点；整件 SHA-256 与字节数实测。同帖其他附件：逐题比对本件第 1–2 页与库内 computing-exam-feixu-cs1003-2021（《计算机程序设计》2021 年春季补考试卷）第 1 页：本件页首明确标注“《计算机程序设计》2021 年春季补考试卷 详细参考答案与解析”，第 1–2 页选择题解析与参考卷第 1 页及后续题序完全对应，确认本件为该场考试的配套详细解析版本（companion），故 attach 至 computing-exam-feixu-cs1003-2021。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20776/#review-88115>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对新增登录位置原帖锚点；整件 SHA-256 与字节数实测。同帖其他附件：第 1–3 页 PNG 及文本确认：该 4 页 PDF 为《计算系统概论A》（LC-3 架构）中英文术语与教材页码对照索引表，属实质性辅助学习参考资料，非商业出版教材，作为同帖 #review-88115 既有学习资料条目 intake-login-CS1002A-921d3551e00725f4 附件挂接。 同帖其他附件：第 1–3 页 PNG 及文本确认：该 6 页 PDF 为 CS1002A 数字逻辑章节整理笔记（R-S Latch、Gated D Latch、Master/Slave D Flip-Flop 电路与时序分析），非商业教材，无个人隐私，挂接至同帖既有条目 intake-login-CS1002A-921d3551e00725f4。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/25828/#review-103950>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/22510/#review-104342>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20047/#review-46127>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 zip_listing.txt/数字图像处理与分析-第九章-目标表达概述.png。压缩包包含第 1–10 章课程思维导图 PNG，抽样清晰确认属于 CS4001 课程总结资料，无个人隐私。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4001
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20049/#review-68067>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 doc_text.txt/image1.png/image2.png/image8.png。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/13533/#review-23943>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4012
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Kobe972/ustc_course_plus/blob/main/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80/%E4%BD%9C%E4%B8%9A%E7%AD%94%E6%A1%88/2.24%E4%BD%9C%E4%B8%9A%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf>
+  - 查询：数理逻辑基础 第一次作业参考答案（2.24）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：computing-homework-gh-ustc-course-plus-cs2002。
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS2002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Kobe972/ustc_course_plus/blob/main/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80/%E4%BD%9C%E4%B8%9A%E7%AD%94%E6%A1%88/3.3%E4%BD%9C%E4%B8%9A%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf>
+  - 查询：数理逻辑基础 第二次作业参考答案（3.3）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：computing-homework-gh-ustc-course-plus-cs2002。
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS2002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Kobe972/ustc_course_plus/blob/main/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80/%E4%BD%9C%E4%B8%9A%E7%AD%94%E6%A1%88/hw5%E4%BD%9C%E4%B8%9A%E5%8F%8D%E9%A6%88.pdf>
+  - 查询：hw5 作业反馈（逐题提示）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：computing-homework-gh-ustc-course-plus-cs2002。
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS2002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Kobe972/ustc_course_plus/blob/main/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80/%E4%B9%A0%E9%A2%98%E8%AF%BE/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91_%E4%B9%A0%E9%A2%98%E8%AF%BE%E4%BA%8C_%E6%80%9D%E8%80%83%E9%A2%98_%E7%AD%94%E6%A1%88.pdf>
+  - 查询：习题课二思考题及答案
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：computing-homework-gh-ustc-course-plus-cs2002。
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS2002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Kobe972/ustc_course_plus/blob/main/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/HW-answers%E6%9C%80%E6%96%B0%E7%89%88.pdf>
+  - 查询：运筹学基础 作业答案（47 页，Hw1 起）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：computing-homework-gh-ustc-course-plus-cs4012。
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS4012
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20777/#review-57251>
+  - 查询：计算系统概论A：实验与项目（6 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20776/#review-88115>
+  - 查询：计算系统概论A：试题与解析（4 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20777/#review-42132>
+  - 查询：2021 midterm重点
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20776/#review-88115>
+  - 查询：计算系统概论A：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20776/#review-42538>
+  - 查询：LCS 2021 作业与实验包
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20777/#review-57251>
+  - 查询：计算系统概论A：作业与习题（6 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20777/#review-42132>
+  - 查询：期末考试
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25828/#review-103950>
+  - 查询：计算机程序设计：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26056/#review-98576>
+  - 查询：计算机程序设计试题集及答案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25828/#review-103950>
+  - 查询：计算机程序设计复习用测试题（2025 版）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25853/#review-101251>
+  - 查询：计算机程序设计：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25853/#review-101251>
+  - 查询：计算机程序设计期末上机习题课
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25853/#review-101251>
+  - 查询：计算机程序设计复习用测试题（2025 版，另一帖）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25885/#review-96896>
+  - 查询：计算机程序设计(L)：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003L
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25885/#review-96896>
+  - 查询：计算机程序设计(L)：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003L
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20039/#review-72303>
+  - 查询：往年课件
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1507
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24186/#review-104000>
+  - 查询：数理逻辑基础 真题合集（压缩包）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24186/#review-104000>
+  - 查询：数理逻辑基础 直接证明专题
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24187/#review-86300>
+  - 查询：数理逻辑基础 直接证明处理思路
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26652/#review-103053>
+  - 查询：期末机考
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26020/#review-100082>
+  - 查询：图论随笔
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2701
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25194/#review-93443>
+  - 查询：2025年组成原理期末考试回忆版
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS3001H
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20049/#review-96447>
+  - 查询：区块链技术与应用 速查表
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20049/#review-88027>
+  - 查询：区块链技术与应用 以太坊专题
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20049/#review-33084>
+  - 查询：区块链技术与应用 期末大抄
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20049/#review-102670>
+  - 查询：区块链技术与应用 2026 大抄
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/6099/#review-66592>
+  - 查询：计算机体系结构：学习资料（5 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4014
+- 2026-11-19 · GitHub · 重复或镜像 · <https://github.com/USTC-Resource/USTC-Course/tree/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3/codes>
+  - 查询：旧库历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 1 条候选；有效或补入口 1 条；结果 duplicate。 主要理由：既有目录条目已覆盖（5 文件核对一致）；无新增。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS1502
+- 2026-11-19 · GitHub · 重复或镜像 · <https://github.com/USTC-Resource/USTC-Course/tree/master/Java%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%9F%BA%E7%A1%80/notes>
+  - 查询：旧库历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 1 条候选；有效或补入口 1 条；结果 duplicate。 主要理由：既有课程 study 条目已覆盖 notes 目录；补 Java 复习提纲 PDF 文件级入口。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS1505
+- 2026-11-19 · GitHub · 重复或镜像 · <https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/notes>
+  - 查询：旧库历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 3 条候选；有效或补入口 1 条；结果 duplicate。 主要理由：既有 CS2002 study 条目已覆盖 notes 目录；补助教笔记 3 章加 3 份考试/笔记 PDF 文件级入口。；既有条目已登记该固定 commit 下同名文件入口，本轮复核无新增
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS2002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/codes>
+  - 查询：旧库历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：system-L 命题逻辑证明脚本，README 说明实现与用法；数理逻辑目录已按既有 notes/exams 条目归 CS2002（目录级）；codes 目录无既有条目覆盖。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS2002
+- 2026-11-19 · GitHub · 重复或镜像 · <https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/codes>
+  - 查询：旧库历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 1 条候选；有效或补入口 1 条；结果 duplicate。 主要理由：既有目录条目已覆盖（24 文件核对一致）；无新增。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS2502A
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/23536/#review-98848>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 46 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 46 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名访问失败（超时/连接错误/验证页），无法核对内容；点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交；校内网盘分享，匿名无法核对内容与访问权限
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23536/#review-101654>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 12 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 12 条候选；有效或补入口 12 条；结果 reviewed。 主要理由：公开页面匿名可访问并已核对内容。；公开点评内嵌图片，匿名可取并核对内容。
+  - 来源 ID：icourse-club、gh-erkamuzuncayir-ics-solutions、gh-hwp-lab-ustc-courses-data、ustc-ics-course、gh-kz25t-2022ics、git-ustc-flurry-ics、gh-zzx6869-ics-2021、gh-ics01-23-site、gh-ics-fa22-site、gh-wanglulu-ics-labs、gh-hehaha68-ics-2020
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 重复或镜像 · <https://icourse.club/course/20777/#review-54084>
+  - 查询：评课包历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 duplicate。 主要理由：与已收录的 KZ25T/2022ics 为同一套 2022 秋课程资料的 GitLab 镜像，不重复计；与同一入口的首条候选重复（同页/同文件）。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23536/#review-100386>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 56 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 56 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：成绩/分数/分布截图，不是学习资料；试卷/笔记片段截图，未构成可独立使用的完整材料；他校（南京大学）ICS 课程实验指导，非本课程材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 待核验 · <https://icourse.club/course/23536/#review-98865>
+  - 查询：评课包历史资料逐条复核（candidate）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 candidate。 主要理由：评课附件未见匿名原点评/评论字面链接，仅可取性不足以证明公开，移出最终提案；缺少原页内容或归属核验证据，移出最终提案
+  - 来源 ID：icourse-club、ustc-ics-course、gh-ics01-23-site、gh-ics-fa22-site
+  - 课程代码：CS1002A
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25828/#review-103950>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 12 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 12 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25885/#review-96896>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003L
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/6246/#review-87231>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容；视频、社交平台或工具站点，非稳定可检索的独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS1502
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/6246/#review-143>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名访问被重置或需校园网/登录，未能核验公开内容
+  - 来源 ID：icourse-club
+  - 课程代码：CS1502
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/13717/#review-36556>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：dead_link_or_generic_page；review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：CS1504
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/14421/#review-14439>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。
+  - 来源 ID：icourse-club、gh-sqrtizhang-ustc
+  - 课程代码：CS1507
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20039/#review-52986>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：CS1507
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20039/#review-72303>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：CS1507
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 1 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1508
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20044/#review-36551>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。
+  - 来源 ID：icourse-club、gh-zzx6869-python-design
+  - 课程代码：CS1514
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20044/#review-36551>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名请求被站点拒绝或无法连接（4xx/验证/限流/404），未能核对内容。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1514
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20778/#review-41858>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。；页面要求登录或校园网权限，匿名请求无法核对正文，按规则不转交链接。
+  - 来源 ID：icourse-club
+  - 课程代码：CS1515
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21278/#review-65006>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 2 条；结果 reviewed。 主要理由：原点评公开说明复习笔记等资料位于该仓库目录，匿名可访问；仅登记目录入口。；原点评公开列出该仓库的数理逻辑课程资料目录，匿名可访问；仅登记目录入口。
+  - 来源 ID：icourse-club、gh-wloner0809-curriculum、eng-github-melmaphother
+  - 课程代码：CS2002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22510/#review-92145>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 15 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 15 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料；站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料；主页/人物页/书目页，无具体学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26652/#review-103053>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：原点评公开列出课程主页作为资料入口，页面标题与课程一致。
+  - 来源 ID：icourse-club、ustc-isp-site
+  - 课程代码：CS2003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CS2003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26652/#review-105878>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料；站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS2003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CS2502A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25192/#review-96409>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料；泛视频链接，非课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS2502A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25971/#review-101669>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：原点评公开附该仓库数据结构目录，匿名可访问；仅登记目录入口。
+  - 来源 ID：icourse-club、gh-hwp-lab-courses
+  - 课程代码：CS2502A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26020/#review-100082>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：copyright_book_or_solution_manual；review_image_fragment_not_standalone_material；copyright_textbook_or_book
+  - 来源 ID：icourse-club
+  - 课程代码：CS2701
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/26020/#review-100082>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2701
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 8 条候选，覆盖 2 个课程页、6 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 2 条、判非资料或重复 3 条、登录占位/无法匿名核验受阻 3 条；未使用包内直链反查。
+  - 来源 ID：icourse-club、gh-zhenyu-bo-codh-2024、gh-wloner0809-ustc-curriculum-resource
+  - 课程代码：CS3001H
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 2 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 2 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：CS3002H
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 3 条候选，覆盖 1 个课程页、3 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 2 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4001
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20048/#review-61866>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：在线工具、软件下载或平台文档，非课程学习材料。；OpenGL 工程模板仓库，非课程学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20049/#review-96447>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交；网盘分享/校内云盘，匿名无法核对内容与权限；页面要求浏览器验证，匿名无法核对
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20049/#review-33084>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：跨课程综合资料仓库根，未指向具体材料；个人博客文章，非课程材料；播客页面，非课程材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20498/#review-94175>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。；新闻报道或评论文章，非课程学习资料。；视频或录播页面，不构成可独立检索的学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4005
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21280/#review-52126>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。
+  - 来源 ID：icourse-club、gh-catoverflow-robdd
+  - 课程代码：CS4005
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20780/#review-57379>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：通用 Spring Boot 示例仓库，非本课程材料。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4008
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21281/#review-52454>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CS4009
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22514/#review-96941>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：公开页面匿名可访问并已核对内容。
+  - 来源 ID：icourse-club、gh-siriuspaul-experiment-codes
+  - 课程代码：CS4009
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21281/#review-63634>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：试卷/笔记片段截图，未构成可独立使用的完整材料；网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：CS4009
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21950/#review-74781>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_access_unconfirmed
+  - 来源 ID：icourse-club
+  - 课程代码：CS4010
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/13533/#review-24500>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：CS4012
+- 2026-11-19 · 评课社区 · 重复或镜像 · <https://icourse.club/course/13533/#review-53010>
+  - 查询：评课包历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 duplicate。 主要理由：同一目录已由既有条目收录，重复
+  - 来源 ID：icourse-club
+  - 课程代码：CS4012
+- 2026-11-19 · 评课社区 · 待核验 · <https://icourse.club/course/13533/#review-32873>
+  - 查询：评课包历史资料逐条复核（candidate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 candidate。 主要理由：缺少原页内容或归属核验证据，移出最终提案
+  - 来源 ID：icourse-club、home-pscgylotti
+  - 课程代码：CS4012
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/13533/#review-32873>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：公开页面匿名可访问并已核对内容。
+  - 来源 ID：icourse-club、home-pscgylotti
+  - 课程代码：CS4012
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/13533/#review-32796>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：成绩/分数/分布截图，不是学习资料；网页/聊天/软件界面截图，不是学习资料；目标链接失效（404）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4012
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/6099/#review-13661>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 3 条；结果 reviewed。 主要理由：匿名回查原点评可见，目标公开可达，内容与课程相符。
+  - 来源 ID：icourse-club、gh-summer-summer-ca-lab、gh-oyyko-ustc-ca、gh-jackiez1412-ca2023
+  - 课程代码：CS4014
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/6099/#review-4844>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：书目/出版社或书目检索页，非权利方公开免费全文，不收录。；逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。；匿名访问返回 404，或为重复的项目演示页，无法作为材料入口。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4014
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/6099/#review-4844>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 8 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 8 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名访问目标需要登录、验证或反爬拦截（平台限制），未能核对正文；按规则不公开该链接。；原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：CS4014
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25777/#review-97095>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：copyright_textbook_or_book
+  - 来源 ID：icourse-club
+  - 课程代码：CS4018
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/25777/#review-97095>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_access_unconfirmed
+  - 来源 ID：icourse-club
+  - 课程代码：CS4018
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24700/#review-87725>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：外部仓库未在现有来源契约登记，或仅为工具/组织主页，未收录
+  - 来源 ID：icourse-club
+  - 课程代码：CS4019
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21122/#review-82925>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：匿名请求返回 404，链接已失效
+  - 来源 ID：icourse-club
+  - 课程代码：CS4023
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18027/#review-91724>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 14 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 14 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：书目、付费或非权利方公开的整书，按规则不收；外部仓库未在现有来源契约登记，或仅为工具/组织主页，未收录；视频、社交平台或工具站点，非稳定可检索的独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：CS4024
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25196/#review-103279>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：CS4026
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 6 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 2 条、判非资料或重复 4 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club、gh-magichear-machine-learning、gh-shirakawasanae-mnist-intro
+  - 课程代码：CS4027
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25198/#review-96545>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 5 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 5 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：外部仓库未在现有来源契约登记，或仅为工具/组织主页，未收录；附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：CS4028
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/27273/#review-105884>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：CS4029
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26022/#review-100438>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：CS4031
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21229/#review-46554>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料；评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：CS4033
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BAA%20USTC&type=repositories>
+  - 查询：计算系统概论A USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Wloner0809/ustc-course-resource
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-wloner0809
+  - 课程代码：CS1002A
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%20USTC&type=repositories>
+  - 查询：计算机程序设计 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 duxiaoyang-creator/USTC-Course-Materials
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：CS1003
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1(L)%20USTC&type=repositories>
+  - 查询：计算机程序设计(L) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 duxiaoyang-creator/USTC-Course-Materials
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：CS1003L
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3%20USTC&type=repositories>
+  - 查询：计算机系统详解 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 USTC-Resource/USTC-Course
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E9%87%8F%E5%8C%96%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%EF%BC%9A%E4%BB%8E%E7%90%86%E8%AE%BA%E5%88%B0%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：量化金融工程：从理论到实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS1504
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=Java%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：Java软件开发基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 USTC-Resource/USTC-Course
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS1505
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=Python%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：Python与深度学习基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS1507
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=Matlab%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%20USTC&type=repositories>
+  - 查询：Matlab编程及其应用 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS1508
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E9%9D%A2%E5%90%91%E4%BA%A4%E5%8F%89%E5%AD%A6%E7%A7%91%E7%9A%84Python%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E8%B7%A8%E5%AD%A6%E7%A7%91%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：面向交叉学科的Python程序设计与跨学科实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS1514
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=Python%E7%A7%91%E5%AD%A6%E8%AE%A1%E7%AE%97%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：Python科学计算基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS1515
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E7%A8%8B%E5%BA%8F%E8%B0%83%E8%AF%95%E6%96%B9%E6%B3%95%20USTC&type=repositories>
+  - 查询：程序调试方法 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS1519
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：数理逻辑基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Kobe972/ustc_course_plus、Wloner0809/ustc-course-resource
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 2 个
+  - 来源 ID：gh-kobe972、gh-wloner0809
+  - 课程代码：CS2002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E7%B3%BB%E7%BB%9F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：系统程序设计基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（repository search，仅第一页）已查看
+  - 说明：检索到候选仓库 USTC-ISP/ustc-isp.github.io，未逐一核验其课程归属，未登记为正式资源
+  - 课程代码：CS2003
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84A%20USTC&type=repositories>
+  - 查询：数据结构A USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 USTC-CS-Course-Resource/USTC-CS-Resources、USTC-Resource/USTC-Course、duxiaoyang-creator/USTC-Course-Materials
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-ustc-cs-resources、gh-ustc-resource、eng-github-duxiaoyang-materials、gh-15172658790-blog、eng-github-ustcwpz-cs、gh-kobe972、gh-wloner0809、gh-guidongnan
+  - 课程代码：CS2502A
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84B%20USTC&type=repositories>
+  - 查询：数据结构B USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 USTC-CS-Course-Resource/USTC-CS-Resources、USTC-Resource/USTC-Course、duxiaoyang-creator/USTC-Course-Materials
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-ustc-cs-resources、gh-ustc-resource、eng-github-duxiaoyang-materials、gh-15172658790-blog、eng-github-ustcwpz-cs、gh-kobe972、gh-wloner0809、gh-guidongnan
+  - 课程代码：CS2502B
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E5%9B%BE%E8%AE%BA(H)%20USTC&type=repositories>
+  - 查询：图论(H) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog
+  - 课程代码：CS2701
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86(H)%20USTC&type=repositories>
+  - 查询：计算机组成原理(H) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 ustcwpz/USTC-CS-Courses-Resource、USTC-Resource/USTC-Course、15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：eng-github-ustcwpz-cs、gh-ustc-resource、gh-15172658790-blog、gh-kobe972、eng-github-melmaphother
+  - 课程代码：CS3001H
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84(H)%20USTC&type=repositories>
+  - 查询：计算机体系结构(H) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog
+  - 课程代码：CS3002H
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86(H)%20USTC&type=repositories>
+  - 查询：编译原理(H) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Wloner0809/ustc-course-resource、Melmaphother/ustc-course-resources
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 1 个
+  - 来源 ID：gh-wloner0809、eng-github-melmaphother
+  - 课程代码：CS3003H
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80(H)%20USTC&type=repositories>
+  - 查询：算法基础(H) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog、ustcwpz/USTC-CS-Courses-Resource、Melmaphother/ustc-course-resources
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog、eng-github-ustcwpz-cs、eng-github-melmaphother、gh-ustc-resource、gh-wloner0809、gh-guidongnan、gh-kobe972
+  - 课程代码：CS3701
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86%E4%B8%8E%E5%88%86%E6%9E%90%20USTC&type=repositories>
+  - 查询：数字图像处理与分析 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（repository search，仅第一页）已查看
+  - 说明：检索到候选仓库 hyjwpk/USTC_2022_Digital-Image-Processing-and-Analysis、Alpha-Girl/DI2021_labs，未逐一核验其课程归属，未登记为正式资源
+  - 课程代码：CS4001
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E7%90%86%E8%AE%BA%E5%92%8C%E5%BA%94%E7%94%A8%20USTC&type=repositories>
+  - 查询：计算机图形学理论和应用 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（repository search，仅第一页）已查看
+  - 说明：检索到候选仓库 hyjwpk/Cloth-Simulation、hyjwpk/USTC_2022_Computer-Graphics-Theory-and-Application，未逐一核验其课程归属，未登记为正式资源
+  - 课程代码：CS4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%BA%94%E7%94%A8%20USTC&type=repositories>
+  - 查询：区块链技术与应用 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4004
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%96%B9%E6%B3%95%E5%AF%BC%E5%BC%95%20USTC&type=repositories>
+  - 查询：形式化方法导引 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Kobe972/ustc_course_plus
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 2 个
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS4005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：软件工程实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4008
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：程序设计进阶与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Wloner0809/ustc-course-resource
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-wloner0809
+  - 课程代码：CS4009
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%BA%94%E7%94%A8%20USTC&type=repositories>
+  - 查询：数理逻辑进阶与应用 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4010
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E7%AE%97%E6%B3%95%E5%8D%9A%E5%BC%88%E8%AE%BA%20USTC&type=repositories>
+  - 查询：算法博弈论 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4011
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：运筹学基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Kobe972/ustc_course_plus、ustcwpz/USTC-CS-Courses-Resource、15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 1 个
+  - 来源 ID：gh-kobe972、eng-github-ustcwpz-cs、gh-15172658790-blog、gh-ustc-cs-resources
+  - 课程代码：CS4012
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84%20USTC&type=repositories>
+  - 查询：计算机体系结构 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog
+  - 课程代码：CS4014
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%9C%80%E4%BC%98%E5%8C%96%E5%AF%BC%E8%AE%BA(%E8%8B%B1)%20USTC&type=repositories>
+  - 查询：最优化导论(英) USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4017e
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%20USTC&type=repositories>
+  - 查询：量子计算与机器学习 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4018
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：计算系统综合实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4019
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA%20USTC&type=repositories>
+  - 查询：数据科学导论 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog
+  - 课程代码：CS4023
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E9%9D%A2%E5%90%91%E7%A7%91%E5%AD%A6%E9%97%AE%E9%A2%98%E6%B1%82%E8%A7%A3%E7%9A%84%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：面向科学问题求解的编程实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4024
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E5%B9%B6%E8%A1%8C%E8%AE%A1%E7%AE%97A%20USTC&type=repositories>
+  - 查询：并行计算A USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog
+  - 课程代码：CS4025
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：计算机安全原理与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4026
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8%20USTC&type=repositories>
+  - 查询：人工智能安全 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4027
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：深度学习原理与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4028
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E5%B9%B3%E5%8F%B0%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：国产算力平台创新实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4029
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E5%AF%BC%E8%AE%BA%20USTC&type=repositories>
+  - 查询：智能计算系统导论 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：CS4030
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96%20USTC&type=repositories>
+  - 查询：智能计算软件优化 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4031
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%20USTC&type=repositories>
+  - 查询：面向对象程序设计 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4032
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E7%BD%91%E7%BB%9C%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：网络系统实验 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 Kobe972/ustc_course_plus
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-kobe972
+  - 课程代码：CS4033
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%20USTC&type=repositories>
+  - 查询：微型计算机原理 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 来源 ID：gh-15172658790-blog
+  - 课程代码：CS4501
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：微型计算机原理实验 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：CS4502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BAA>
+  - 查询：计算系统概论A
+  - 检查范围：搜索页返回 4 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 4 条
+  - 说明：同名课程页：计算系统概论A（陈俊仕）、计算系统概论A（张辉）、计算系统概论A（安虹）、计算系统概论A（苗付友）；icourse-nos 证据 3 页：https://icourse.club/course/23536/；https://icourse.club/course/20776/；https://icourse.club/course/20775/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1002A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1>
+  - 查询：计算机程序设计
+  - 检查范围：搜索页返回 10 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 10 条
+  - 说明：同名课程页：计算机程序设计（吴锋）、计算机程序设计（盛捷）、计算机程序设计（郑重）、计算机程序设计（谭立湘）；icourse-nos 证据 3 页：https://icourse.club/course/25890/；https://icourse.club/course/25827/；https://icourse.club/course/26056/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1(L)>
+  - 查询：计算机程序设计(L)
+  - 检查范围：搜索页返回 5 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 4 条
+  - 说明：同名课程页：计算机程序设计(L)（唐建）、计算机程序设计(L)（苏觉）、计算机程序设计(L)（李玉虎）、计算机程序设计(L)（吴文涛）；icourse-nos 证据 3 页：https://icourse.club/course/25885/；https://icourse.club/course/25886/；https://icourse.club/course/25888/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1003L
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3>
+  - 查询：计算机系统详解
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：计算机系统详解（吴俊敏）；icourse-nos 证据 1 页：https://icourse.club/course/6246/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%87%8F%E5%8C%96%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%EF%BC%9A%E4%BB%8E%E7%90%86%E8%AE%BA%E5%88%B0%E5%AE%9E%E8%B7%B5>
+  - 查询：量化金融工程：从理论到实践
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：量化金融工程：从理论到实践（邢凯）；icourse-nos 证据 1 页：https://icourse.club/course/13717/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1504
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=Java%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%9F%BA%E7%A1%80>
+  - 查询：Java软件开发基础
+  - 检查范围：搜索页返回 6 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 6 条
+  - 说明：同名课程页：Java软件开发基础、Java软件开发基础（龚伟）、Java软件开发基础（龚伟, 王雄）、Java软件开发基础（龚伟, 曹晨红）；icourse-nos 证据 3 页：https://icourse.club/course/22120/；https://icourse.club/course/21845/；https://icourse.club/course/26336/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1505
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=Python%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80>
+  - 查询：Python与深度学习基础
+  - 检查范围：搜索页返回 5 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 5 条
+  - 说明：同名课程页：Python与深度学习基础（傅雪阳, 翟伟）、Python与深度学习基础（傅雪阳, 刘嘉威）、Python与深度学习基础（熊志伟, 张越一）、Python与深度学习基础（熊志伟, 张越一, 郑歆慰）；icourse-nos 证据 3 页：https://icourse.club/course/26337/；https://icourse.club/course/25186/；https://icourse.club/course/23820/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1507
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=Matlab%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8>
+  - 查询：Matlab编程及其应用
+  - 检查范围：搜索页返回 5 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 5 条
+  - 说明：同名课程页：Matlab编程及其应用（陆伟）、Matlab编程及其应用（黄诺）、Matlab编程及其应用（刘勇）、Matlab编程及其应用（宋彦）；icourse-nos 证据 3 页：https://icourse.club/course/163/；https://icourse.club/course/25187/；https://icourse.club/course/26338/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1508
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%9D%A2%E5%90%91%E4%BA%A4%E5%8F%89%E5%AD%A6%E7%A7%91%E7%9A%84Python%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E8%B7%A8%E5%AD%A6%E7%A7%91%E5%AE%9E%E8%B7%B5>
+  - 查询：面向交叉学科的Python程序设计与跨学科实践
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：面向交叉学科的Python程序设计与跨学科实践（邢凯）；icourse-nos 证据 1 页：https://icourse.club/course/20044/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1514
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=Python%E7%A7%91%E5%AD%A6%E8%AE%A1%E7%AE%97%E5%9F%BA%E7%A1%80>
+  - 查询：Python科学计算基础
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：Python科学计算基础（罗奇鸣）；icourse-nos 证据 1 页：https://icourse.club/course/20778/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1515
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A8%8B%E5%BA%8F%E8%B0%83%E8%AF%95%E6%96%B9%E6%B3%95>
+  - 查询：程序调试方法
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：程序调试方法（徐伟）；icourse-nos 证据 1 页：https://icourse.club/course/25847/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS1519
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80>
+  - 查询：数理逻辑基础
+  - 检查范围：搜索页返回 5 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 5 条
+  - 说明：同名课程页：数理逻辑基础（许杨）、数理逻辑基础（周熠）、数理逻辑基础（侯嘉慧）、数理逻辑基础（许杨, 刘建春）；icourse-nos 证据 3 页：https://icourse.club/course/22510/；https://icourse.club/course/25191/；https://icourse.club/course/24186/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%B3%BB%E7%BB%9F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80>
+  - 查询：系统程序设计基础
+  - 检查范围：搜索页返回 5 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 5 条
+  - 说明：同名课程页：系统程序设计基础（徐伟）、系统程序设计基础（徐伟, 吴锋）、系统程序设计基础（吴锋, 王志强）、系统程序设计基础（马建辉, 王志强）；icourse-nos 证据 3 页：https://icourse.club/course/26340/；https://icourse.club/course/26651/；https://icourse.club/course/26339/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS2003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84A>
+  - 查询：数据结构A
+  - 检查范围：搜索页返回 10 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 9 条
+  - 说明：同名课程页：数据结构A（李金龙）、数据结构A（张辉）、数据结构A（万寿红）、数据结构A（马建辉）；icourse-nos 证据 3 页：https://icourse.club/course/25971/；https://icourse.club/course/26341/；https://icourse.club/course/25795/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS2502A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84B>
+  - 查询：数据结构B
+  - 检查范围：搜索页返回 2 条同名课程，实际打开 2 个课程页读取课程号/教师；名称完全匹配 2 条
+  - 说明：同名课程页：数据结构B（袁平波）、数据结构B（袁平波, 刘勇）；icourse-nos 证据 2 页：https://icourse.club/course/26342/；https://icourse.club/course/25193/；课程号前缀匹配 2/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS2502B
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%9B%BE%E8%AE%BA(H)>
+  - 查询：图论(H)
+  - 检查范围：搜索页返回 8 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：图论(H)（彭攀）；icourse-nos 证据 3 页：https://icourse.club/course/23936/；https://icourse.club/course/26072/；https://icourse.club/course/1461/；课程号前缀匹配 0/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS2701
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86(H)>
+  - 查询：计算机组成原理(H)
+  - 检查范围：搜索页返回 3 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 3 条
+  - 说明：同名课程页：计算机组成原理(H)（王超）、计算机组成原理(H)（宫磊, 王超）、计算机组成原理(H)（张俊霞, 卢建良, 王超）；icourse-nos 证据 3 页：https://icourse.club/course/22512/；https://icourse.club/course/21279/；https://icourse.club/course/25194/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS3001H
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84(H)>
+  - 查询：计算机体系结构(H)
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：计算机体系结构(H)（闫宇博, 张燕咏）；icourse-nos 证据 1 页：https://icourse.club/course/22513/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS3002H
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86(H)>
+  - 查询：编译原理(H)
+  - 检查范围：搜索页返回 4 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：编译原理(H)（张昱）；icourse-nos 证据 3 页：https://icourse.club/course/23538/；https://icourse.club/course/5785/；https://icourse.club/course/10367/；课程号前缀匹配 1/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS3003H
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80(H)>
+  - 查询：算法基础(H)
+  - 检查范围：搜索页返回 2 条同名课程，实际打开 2 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：算法基础(H)（陈雪）；icourse-nos 证据 2 页：https://icourse.club/course/12818/；https://icourse.club/course/26962/；课程号前缀匹配 1/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS3701
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86%E4%B8%8E%E5%88%86%E6%9E%90>
+  - 查询：数字图像处理与分析
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：数字图像处理与分析（万寿红）；icourse-nos 证据 1 页：https://icourse.club/course/20047/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E7%90%86%E8%AE%BA%E5%92%8C%E5%BA%94%E7%94%A8>
+  - 查询：计算机图形学理论和应用
+  - 检查范围：搜索页返回 2 条同名课程，实际打开 2 个课程页读取课程号/教师；名称完全匹配 2 条
+  - 说明：同名课程页：计算机图形学理论和应用、计算机图形学理论和应用（董兰芳）；icourse-nos 证据 2 页：https://icourse.club/course/22121/；https://icourse.club/course/20048/；课程号前缀匹配 2/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%BA%94%E7%94%A8>
+  - 查询：区块链技术与应用
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：区块链技术与应用（李京）；icourse-nos 证据 1 页：https://icourse.club/course/20049/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%96%B9%E6%B3%95%E5%AF%BC%E5%BC%95>
+  - 查询：形式化方法导引
+  - 检查范围：搜索页返回 3 条同名课程；名称完全匹配 3 条
+  - 说明：同名课程页：形式化方法导引（黄文超）、形式化方法导引（熊焰, 黄文超）、形式化方法导引（熊焰, 黄文超, 解围）；icourse-nos 证据 3 页：https://icourse.club/course/20050/；https://icourse.club/course/20498/；https://icourse.club/course/21280/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5>
+  - 查询：软件工程实践
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条
+  - 说明：同名课程页：软件工程实践（丁箐）、软件工程实践（汪炀）；icourse-nos 证据 2 页：https://icourse.club/course/23539/；https://icourse.club/course/20780/；课程号前缀匹配 2/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：程序设计进阶与实践
+  - 检查范围：搜索页返回 3 条同名课程；名称完全匹配 3 条
+  - 说明：同名课程页：程序设计进阶与实践（周颢）、程序设计进阶与实践（孙广中）、程序设计进阶与实践（丁箐）；icourse-nos 证据 3 页：https://icourse.club/course/24189/；https://icourse.club/course/21281/；https://icourse.club/course/22514/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%BA%94%E7%94%A8>
+  - 查询：数理逻辑进阶与应用
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：数理逻辑进阶与应用（刘贵全）；icourse-nos 证据 1 页：https://icourse.club/course/21950/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AE%97%E6%B3%95%E5%8D%9A%E5%BC%88%E8%AE%BA>
+  - 查询：算法博弈论
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：算法博弈论（黄章进）；icourse-nos 证据 1 页：https://icourse.club/course/23540/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4011
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80>
+  - 查询：运筹学基础
+  - 检查范围：搜索页返回 10 条同名课程；名称完全匹配 10 条
+  - 说明：同名课程页：运筹学基础、运筹学基础（熊军林）、运筹学基础（任开新）、运筹学基础（李金龙）；icourse-nos 证据 3 页：https://icourse.club/course/10155/；https://icourse.club/course/6511/；https://icourse.club/course/6509/；课程号前缀匹配 0/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84>
+  - 查询：计算机体系结构
+  - 检查范围：搜索页返回 9 条同名课程；名称完全匹配 5 条
+  - 说明：同名课程页：计算机体系结构、计算机体系结构（张燕咏）、计算机体系结构（闫宇博, 张燕咏）、计算机体系结构（周学海）；icourse-nos 证据 3 页：https://icourse.club/course/9178/；https://icourse.club/course/19998/；https://icourse.club/course/18022/；课程号前缀匹配 0/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4014
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%9C%80%E4%BC%98%E5%8C%96%E5%AF%BC%E8%AE%BA(%E8%8B%B1)>
+  - 查询：最优化导论(英)
+  - 检查范围：搜索页返回 1 条同名课程；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：搜索结果为同名课程但未打开课程页；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：CS4017e
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0>
+  - 查询：量子计算与机器学习
+  - 检查范围：搜索页返回 4 条同名课程；名称完全匹配 4 条
+  - 说明：同名课程页：量子计算与机器学习（杨威）、量子计算与机器学习（杨威, 石震波）、量子计算与机器学习（杨威, 苏兆锋）、量子计算与机器学习（杨威, 跨区同步教学）；icourse-nos 证据 3 页：https://icourse.club/course/21846/；https://icourse.club/course/25777/；https://icourse.club/course/20779/；课程号前缀匹配 2/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4018
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5>
+  - 查询：计算系统综合实践
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：计算系统综合实践（卢建良）；icourse-nos 证据 1 页：https://icourse.club/course/24700/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4019
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA>
+  - 查询：数据科学导论
+  - 检查范围：搜索页返回 4 条同名课程；名称完全匹配 4 条
+  - 说明：同名课程页：数据科学导论（陈恩红）、数据科学导论（刘淇）、数据科学导论（陈恩红, 刘淇）、数据科学导论（陈恩红, 黄振亚）；icourse-nos 证据 3 页：https://icourse.club/course/13322/；https://icourse.club/course/18420/；https://icourse.club/course/13634/；课程号前缀匹配 0/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4023
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%9D%A2%E5%90%91%E7%A7%91%E5%AD%A6%E9%97%AE%E9%A2%98%E6%B1%82%E8%A7%A3%E7%9A%84%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5>
+  - 查询：面向科学问题求解的编程实践
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：面向科学问题求解的编程实践（孙广中）；icourse-nos 证据 1 页：https://icourse.club/course/18027/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4024
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%B9%B6%E8%A1%8C%E8%AE%A1%E7%AE%97A>
+  - 查询：并行计算A
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：并行计算A（孙经纬）；icourse-nos 证据 2 页：https://icourse.club/course/25195/；https://icourse.club/course/13410/；课程号前缀匹配 1/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4025
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：计算机安全原理与实践
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：计算机安全原理与实践（曾凡平）；icourse-nos 证据 1 页：https://icourse.club/course/25196/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4026
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8>
+  - 查询：人工智能安全
+  - 检查范围：搜索页返回 4 条同名课程；名称完全匹配 4 条
+  - 说明：同名课程页：人工智能安全（黄虎）、人工智能安全（阮文杰）、人工智能安全（周文柏）、人工智能安全（俞能海, 周文柏）；icourse-nos 证据 3 页：https://icourse.club/course/26965/；https://icourse.club/course/25197/；https://icourse.club/course/23543/；课程号前缀匹配 1/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4027
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：深度学习原理与实践
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条
+  - 说明：同名课程页：深度学习原理与实践（王皓）、深度学习原理与实践（连德富）；icourse-nos 证据 2 页：https://icourse.club/course/26653/；https://icourse.club/course/25198/；课程号前缀匹配 2/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4028
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E5%B9%B3%E5%8F%B0%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5>
+  - 查询：国产算力平台创新实践
+  - 检查范围：搜索页返回 3 条同名课程；名称完全匹配 3 条
+  - 说明：同名课程页：国产算力平台创新实践、国产算力平台创新实践（张辉）、国产算力平台创新实践（张辉, 卢建良）；icourse-nos 证据 3 页：https://icourse.club/course/25595/；https://icourse.club/course/27273/；https://icourse.club/course/25716/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4029
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E5%AF%BC%E8%AE%BA>
+  - 查询：智能计算系统导论
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条
+  - 说明：同名课程页：智能计算系统导论（宫磊）；icourse-nos 证据 1 页：https://icourse.club/course/26021/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4030
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96>
+  - 查询：智能计算软件优化
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条
+  - 说明：同名课程页：智能计算软件优化（田晗）、智能计算软件优化（田晗, 张骏雪）；icourse-nos 证据 2 页：https://icourse.club/course/26963/；https://icourse.club/course/26022/；课程号前缀匹配 2/2，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4031
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1>
+  - 查询：面向对象程序设计
+  - 检查范围：搜索页返回 5 条同名课程；名称完全匹配 5 条
+  - 说明：同名课程页：面向对象程序设计（周颢）、面向对象程序设计（罗奇鸣）、面向对象程序设计（傅忠谦）、面向对象程序设计（马建辉）；icourse-nos 证据 3 页：https://icourse.club/course/6830/；https://icourse.club/course/26343/；https://icourse.club/course/6831/；课程号前缀匹配 1/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4032
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C>
+  - 查询：网络系统实验
+  - 检查范围：搜索页返回 3 条同名课程；名称完全匹配 3 条
+  - 说明：同名课程页：网络系统实验、网络系统实验（张信明）、网络系统实验（徐伟）；icourse-nos 证据 3 页：https://icourse.club/course/9965/；https://icourse.club/course/5824/；https://icourse.club/course/21229/；课程号前缀匹配 1/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4033
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86>
+  - 查询：微型计算机原理
+  - 检查范围：搜索页返回 4 条同名课程；名称完全匹配 3 条
+  - 说明：同名课程页：微型计算机原理（宋克柱, 武杰）、微型计算机原理（宋克柱, 武杰, 王进红）、微型计算机原理实验（杜先彬）；icourse-nos 证据 3 页：https://icourse.club/course/22515/；https://icourse.club/course/23082/；https://icourse.club/course/22516/；课程号前缀匹配 2/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：CS4501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C>
+  - 查询：微型计算机原理实验
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：微型计算机原理实验（杜先彬）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：CS4502
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/exams>
+  - 查询：数理逻辑 2017/2018 试卷正文核对
+  - 检查范围：读取两份 PDF 首页：2017 文件标题“2017 数理逻辑试卷回忆”且正文含“不记得了~”；2018 文件标题明确“2018春季学期数理逻辑期末试题（回忆版）”；卷面均无课程代码
+  - 说明：按目录归 CS2002 数理逻辑基础并注明卷面无代码；2017 kind=unknown、2018 kind=final，二者 form=recollection；目录级条目拆为两条。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS2002
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/Wloner0809/ustc-course-resource/tree/main/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80>
+  - 查询：Wloner 数理逻辑期末汇总与 guch 合集比对
+  - 检查范围：读取 Wloner 12 页 PDF 与 guch 8 页 PDF：两者均含 2017/2018/2020 春季期末三卷，文件字节不同、正文排版不同；未标回忆版
+  - 说明：guch 合集条目已覆盖同三年三卷，Wloner 文件不另建试题条目、不合并为镜像；Wloner 目录的 HW ans 未单列，避免与已有作业资源重复。
+  - 来源 ID：gh-wloner0809、eng-github-guch8017
+  - 课程代码：CS2002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/USTC-CS-Course-Resource/USTC-CS-Resources/blob/master/CS/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/2020%E6%98%A5%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80%E8%AF%95%E5%8D%B7.pdf>
+  - 查询：运筹学基础 2020 春 PDF 正文核对
+  - 检查范围：读取 PDF 首页“2020年春运筹学基础期末试卷／Hank Wang 回忆”
+  - 说明：定为 final/recollection/2020；目录级条目拆为单卷。
+  - 来源 ID：gh-ustc-cs-resources
+  - 课程代码：CS4012
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/USTC-Resource/USTC-Course/blob/master/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E7%B3%BB%E7%BB%9F/exams/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E7%B3%BB%E7%BB%9F%EF%BC%88B%EF%BC%89%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf>
+  - 查询：微机原理与系统（B）试卷课程归属核对
+  - 检查范围：读取 PDF 标题“2018年秋季学期《微机原理与系统（B）》期末试题”；官方四学期本科清单只有 CS4501 微型计算机原理，无“微机原理与系统”；同时检查 微机原理与系统/labs 与 notes，均同属该未确认课程目录
+  - 说明：课程名与（B）标记不足以证明同一课程，未挂 CS4501；目录级条目移除，保留候选记录。；labs 资源一并移除候选，不把同名近似课程挂 CS4501。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：CS4501
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DataStructure2022.md>
+  - 查询：数据结构 2022 秋回忆版课程代码核对
+  - 检查范围：读取 md：仅写“2022秋季学期期末考试回忆版”，无课程代码；guch README 仅标“数据结构 李金龙”；icourse 显示李金龙同时有 CS2502A（25971/26530）、旧码 011127（2915）与 210503（2929）三门
+  - 说明：无法确认 2022 秋卷属于 CS2502A、210070 或旧码 011127；不猜新旧代码继任关系，未发布为确认资源。
+  - 来源 ID：eng-github-guch8017、icourse-club
+  - 课程代码：CS2502A、210070
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BAA%22%20site%3Austc.edu.cn>
+  - 查询："计算系统概论A" site:ustc.edu.cn; "计算系统概论A" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算系统概论A USTC 课件」两查询；实际打开 www.teach.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 9 个 ustc/github 结果
+  - 课程代码：CS1002A
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%22%20site%3Austc.edu.cn>
+  - 查询："计算机程序设计" site:ustc.edu.cn; "计算机程序设计" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算机程序设计 USTC 课件」两查询；实际打开 staff.ustc.edu.cn、mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 6 个 ustc/github 结果
+  - 课程代码：CS1003
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1(L)%22%20site%3Austc.edu.cn>
+  - 查询："计算机程序设计(L)" site:ustc.edu.cn; "计算机程序设计(L)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算机程序设计(L) USTC 课件」两查询；实际打开 www.teach.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：CS1003L
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E8%AF%A6%E8%A7%A3%22%20site%3Austc.edu.cn>
+  - 查询："计算机系统详解" site:ustc.edu.cn; "计算机系统详解" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 2 个 ustc/github 链接（github.com），未逐一打开，未确认为资源
+  - 课程代码：CS1502
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E9%87%8F%E5%8C%96%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%EF%BC%9A%E4%BB%8E%E7%90%86%E8%AE%BA%E5%88%B0%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："量化金融工程：从理论到实践" site:ustc.edu.cn; "量化金融工程：从理论到实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS1504
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22Java%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："Java软件开发基础" site:ustc.edu.cn; "Java软件开发基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「Java软件开发基础 USTC 课件」两查询；实际打开 home.ustc.edu.cn 页面
+  - 说明：页面标题「刘佳薇的个人主页」，列出 4 个课件/讲义文件；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：CS1505
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22Python%E4%B8%8E%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："Python与深度学习基础" site:ustc.edu.cn; "Python与深度学习基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS1507
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22Matlab%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%85%B6%E5%BA%94%E7%94%A8%22%20site%3Austc.edu.cn>
+  - 查询："Matlab编程及其应用" site:ustc.edu.cn; "Matlab编程及其应用" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「Matlab编程及其应用 USTC 课件」两查询；实际打开 www.teach.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS1508
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E9%9D%A2%E5%90%91%E4%BA%A4%E5%8F%89%E5%AD%A6%E7%A7%91%E7%9A%84Python%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E8%B7%A8%E5%AD%A6%E7%A7%91%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："面向交叉学科的Python程序设计与跨学科实践" site:ustc.edu.cn; "面向交叉学科的Python程序设计与跨学科实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS1514
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22Python%E7%A7%91%E5%AD%A6%E8%AE%A1%E7%AE%97%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："Python科学计算基础" site:ustc.edu.cn; "Python科学计算基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「Python科学计算基础 USTC 课件」两查询；实际打开 home.ustc.edu.cn、www.teach.ustc.edu.cn 页面
+  - 说明：页面标题「我的笔记 - 苗桐畅的个人主页」，列出 17 个课件/讲义文件；搜索另命中 6 个 ustc/github 结果
+  - 课程代码：CS1515
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%A8%8B%E5%BA%8F%E8%B0%83%E8%AF%95%E6%96%B9%E6%B3%95%22%20site%3Austc.edu.cn>
+  - 查询："程序调试方法" site:ustc.edu.cn; "程序调试方法" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（micro.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：CS1519
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："数理逻辑基础" site:ustc.edu.cn; "数理逻辑基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「数理逻辑基础 USTC 课件」两查询；实际打开 home.ustc.edu.cn、staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 9 个 ustc/github 结果
+  - 课程代码：CS2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%B3%BB%E7%BB%9F%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："系统程序设计基础" site:ustc.edu.cn; "系统程序设计基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「系统程序设计基础 USTC 课件」两查询；实际打开 www.teach.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS2003
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84A%22%20site%3Austc.edu.cn>
+  - 查询："数据结构A" site:ustc.edu.cn; "数据结构A" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「数据结构A USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS2502A
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84B%22%20site%3Austc.edu.cn>
+  - 查询："数据结构B" site:ustc.edu.cn; "数据结构B" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「数据结构B USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「�γ���Դ」，列出 40 个课件/讲义文件；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS2502B
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%9B%BE%E8%AE%BA(H)%22%20site%3Austc.edu.cn>
+  - 查询："图论(H)" site:ustc.edu.cn; "图论(H)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「图论(H) USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「Pan Peng's Homepage」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：CS2701
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86(H)%22%20site%3Austc.edu.cn>
+  - 查询："计算机组成原理(H)" site:ustc.edu.cn; "计算机组成原理(H)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算机组成原理(H) USTC 课件」两查询；实际打开 soc.ustc.edu.cn、mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「CODH 2026」；搜索另命中 5 个 ustc/github 结果
+  - 课程代码：CS3001H
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84(H)%22%20site%3Austc.edu.cn>
+  - 查询："计算机体系结构(H)" site:ustc.edu.cn; "计算机体系结构(H)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算机体系结构(H) USTC 课件」两查询；实际打开 staff.ustc.edu.cn、soc.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 4 个 ustc/github 结果
+  - 课程代码：CS3002H
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86(H)%22%20site%3Austc.edu.cn>
+  - 查询："编译原理(H)" site:ustc.edu.cn; "编译原理(H)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「编译原理(H) USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS3003H
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80(H)%22%20site%3Austc.edu.cn>
+  - 查询："算法基础(H)" site:ustc.edu.cn; "算法基础(H)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「算法基础(H) USTC 课件」两查询；实际打开 staff.ustc.edu.cn、mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「��ӭ���ʡ��㷨�������γ̽�ѧ��ҳ」，列出 24 个课件/讲义文件；搜索另命中 3 个 ustc/github 结果
+  - 课程代码：CS3701
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86%E4%B8%8E%E5%88%86%E6%9E%90%22%20site%3Austc.edu.cn>
+  - 查询："数字图像处理与分析" site:ustc.edu.cn; "数字图像处理与分析" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS4001
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9B%BE%E5%BD%A2%E5%AD%A6%E7%90%86%E8%AE%BA%E5%92%8C%E5%BA%94%E7%94%A8%22%20site%3Austc.edu.cn>
+  - 查询："计算机图形学理论和应用" site:ustc.edu.cn; "计算机图形学理论和应用" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算机图形学理论和应用 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「刘利刚《计算机图形学》2025」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：CS4002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%BA%94%E7%94%A8%22%20site%3Austc.edu.cn>
+  - 查询："区块链技术与应用" site:ustc.edu.cn; "区块链技术与应用" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「区块链技术与应用 USTC 课件」两查询；实际打开 mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「区块链技术与应用」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS4004
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%96%B9%E6%B3%95%E5%AF%BC%E5%BC%95%22%20site%3Austc.edu.cn>
+  - 查询："形式化方法导引" site:ustc.edu.cn; "形式化方法导引" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「形式化方法导引 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 4 个 ustc/github 结果
+  - 课程代码：CS4005
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："软件工程实践" site:ustc.edu.cn; "软件工程实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 2 个 ustc/github 链接（educoder.ustc.edu.cn、gradschool.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：CS4008
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："程序设计进阶与实践" site:ustc.edu.cn; "程序设计进阶与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「程序设计进阶与实践 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「01117502 �������II」，列出 18 个课件/讲义文件；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS4009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91%E8%BF%9B%E9%98%B6%E4%B8%8E%E5%BA%94%E7%94%A8%22%20site%3Austc.edu.cn>
+  - 查询："数理逻辑进阶与应用" site:ustc.edu.cn; "数理逻辑进阶与应用" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS4010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%AE%97%E6%B3%95%E5%8D%9A%E5%BC%88%E8%AE%BA%22%20site%3Austc.edu.cn>
+  - 查询："算法博弈论" site:ustc.edu.cn; "算法博弈论" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS4011
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："运筹学基础" site:ustc.edu.cn; "运筹学基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「运筹学基础 USTC 课件」两查询；实际打开 mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「运筹学I：基础」；搜索另命中 4 个 ustc/github 结果
+  - 课程代码：CS4012
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BD%93%E7%B3%BB%E7%BB%93%E6%9E%84%22%20site%3Austc.edu.cn>
+  - 查询："计算机体系结构" site:ustc.edu.cn; "计算机体系结构" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算机体系结构 USTC 课件」两查询；实际打开 staff.ustc.edu.cn、soc.ustc.edu.cn 页面
+  - 说明：页面标题「USTC�������ϵ�ṹ�γ���ҳ」，列出 27 个课件/讲义文件；搜索另命中 3 个 ustc/github 结果
+  - 课程代码：CS4014
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%9C%80%E4%BC%98%E5%8C%96%E5%AF%BC%E8%AE%BA(%E8%8B%B1)%22%20site%3Austc.edu.cn>
+  - 查询："最优化导论(英)" site:ustc.edu.cn; "最优化导论(英)" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「最优化导论(英) USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：CS4017e
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%22%20site%3Austc.edu.cn>
+  - 查询："量子计算与机器学习" site:ustc.edu.cn; "量子计算与机器学习" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 2 个 ustc/github 链接（gradschool.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：CS4018
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："计算系统综合实践" site:ustc.edu.cn; "计算系统综合实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「计算系统综合实践 USTC 课件」两查询；实际打开 soc.ustc.edu.cn 页面
+  - 说明：页面标题「USTC CECS 2023」；搜索另命中 3 个 ustc/github 结果
+  - 课程代码：CS4019
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20site%3Austc.edu.cn>
+  - 查询："数据科学导论" site:ustc.edu.cn; "数据科学导论" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「数据科学导论 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 7 个 ustc/github 结果
+  - 课程代码：CS4023
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E9%9D%A2%E5%90%91%E7%A7%91%E5%AD%A6%E9%97%AE%E9%A2%98%E6%B1%82%E8%A7%A3%E7%9A%84%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："面向科学问题求解的编程实践" site:ustc.edu.cn; "面向科学问题求解的编程实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS4024
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%B9%B6%E8%A1%8C%E8%AE%A1%E7%AE%97A%22%20site%3Austc.edu.cn>
+  - 查询："并行计算A" site:ustc.edu.cn; "并行计算A" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（github.com），未逐一打开，未确认为资源
+  - 课程代码：CS4025
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AE%89%E5%85%A8%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："计算机安全原理与实践" site:ustc.edu.cn; "计算机安全原理与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS4026
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8%22%20site%3Austc.edu.cn>
+  - 查询："人工智能安全" site:ustc.edu.cn; "人工智能安全" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「人工智能安全 USTC 课件」两查询；实际打开 mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「人工智能安全」；搜索另命中 6 个 ustc/github 结果
+  - 课程代码：CS4027
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："深度学习原理与实践" site:ustc.edu.cn; "深度学习原理与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「深度学习原理与实践 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「什么是深度学习？（从函数逼近论的角度来理解）」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS4028
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%9B%BD%E4%BA%A7%E7%AE%97%E5%8A%9B%E5%B9%B3%E5%8F%B0%E5%88%9B%E6%96%B0%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："国产算力平台创新实践" site:ustc.edu.cn; "国产算力平台创新实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 3 个 ustc/github 链接（www.teach.ustc.edu.cn、ipb.ustc.edu.cn、news.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：CS4029
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E7%B3%BB%E7%BB%9F%E5%AF%BC%E8%AE%BA%22%20site%3Austc.edu.cn>
+  - 查询："智能计算系统导论" site:ustc.edu.cn; "智能计算系统导论" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（acsa.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：CS4030
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6%E4%BC%98%E5%8C%96%22%20site%3Austc.edu.cn>
+  - 查询："智能计算软件优化" site:ustc.edu.cn; "智能计算软件优化" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「智能计算软件优化 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「�γ����ƣ������Ż�����」；搜索另命中 3 个 ustc/github 结果
+  - 课程代码：CS4031
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%22%20site%3Austc.edu.cn>
+  - 查询："面向对象程序设计" site:ustc.edu.cn; "面向对象程序设计" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：CS4032
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%BD%91%E7%BB%9C%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C%22%20site%3Austc.edu.cn>
+  - 查询："网络系统实验" site:ustc.edu.cn; "网络系统实验" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「网络系统实验 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 4 个 ustc/github 结果
+  - 课程代码：CS4033
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%22%20site%3Austc.edu.cn>
+  - 查询："微型计算机原理" site:ustc.edu.cn; "微型计算机原理" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「微型计算机原理 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：CS4501
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%BE%AE%E5%9E%8B%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C%22%20site%3Austc.edu.cn>
+  - 查询："微型计算机原理实验" site:ustc.edu.cn; "微型计算机原理实验" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「微型计算机原理实验 USTC 课件」两查询；实际打开 staff.ustc.edu.cn、home.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：CS4502
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%802025%E6%9C%9F%E6%9C%AB-1.jpg>
+  - 查询：我的科大：/数学类/运筹学基础/运筹学基础2025期末-1.jpg
+  - 检查范围：公开文件页、卷头/目录或正文抽读。
+  - 说明：正式收录：mp-feixu-cs4012-exams-5d6354。
+  - 来源 ID：feixu-alist
+  - 课程代码：CS4012
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%802025%E6%9C%9F%E6%9C%AB-2.jpg>
+  - 查询：我的科大：/数学类/运筹学基础/运筹学基础2025期末-2.jpg
+  - 检查范围：公开文件页、卷头/目录或正文抽读。
+  - 说明：正式收录：mp-feixu-cs4012-exams-5d6354。
+  - 来源 ID：feixu-alist
+  - 课程代码：CS4012
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%802025%E6%9C%9F%E6%9C%AB-3.jpg>
+  - 查询：我的科大：/数学类/运筹学基础/运筹学基础2025期末-3.jpg
+  - 检查范围：公开文件页、卷头/目录或正文抽读。
+  - 说明：正式收录：mp-feixu-cs4012-exams-5d6354。
+  - 来源 ID：feixu-alist
+  - 课程代码：CS4012
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25970/#review-101531>
+  - 查询：旧索引：数据结构A/2025秋_数据结构A_期末题目回忆摘录.md
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：两条 2025 秋原始点评和教学班号均核实；新增零散回忆，未转载本地摘录。
+  - 来源 ID：icourse-club
+  - 课程代码：CS2502A
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ICS2023Mid.pdf>
+  - 查询：旧索引：ICSA/2023秋_计算系统概论A_期中试卷.pdf
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：8 页扫描件与仓库下载逐字节一致；课程和年份来自仓库单独标注，非卷头。
+  - 来源 ID：eng-github-guch8017
+  - 课程代码：CS1002A

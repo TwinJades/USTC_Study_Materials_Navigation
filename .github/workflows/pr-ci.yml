@@ -46,29 +46,55 @@ jobs:
           CHROME_PATH="$chrome_path" npm test -- --test-reporter=spec | tee "$RUNNER_TEMP/node-tests.log"
           grep -Fxq 'ℹ skipped 0' "$RUNNER_TEMP/node-tests.log"
 
+      - name: Run standalone MCP tests
+        # MCP 是独立安装的 stdio 服务：单独安装依赖并运行它自己的测试，不访问真实外网。
+        run: |
+          npm --prefix mcp ci
+          npm --prefix mcp test
+
       - name: Build static site
         run: npm run build
 
-      - name: Check generated course counts
+      - name: Check generated artifacts are committed
         shell: bash
         run: |
-          course_counts=data/agent/course-counts.json
-          node --input-type=module - "$course_counts" <<'NODE'
-          import { readFileSync } from 'node:fs';
+          # 离线构建（不载入巡检快照）不得改动已入库的确定性产物，也不允许留下未入库的生成文件。
+          # 监控与访问统计快照不入库，不在此列。
+          generated=(data/agent data/with-resources data/without-resources docs/sources-and-search.md docs/archive)
+          drift=$(git status --porcelain --untracked-files=all -- "${generated[@]}")
+          if [[ -n $drift ]]; then
+            printf '%s\n' "$drift"
+            echo "::error::Run npm run build and commit the generated data/agent, course partitions and docs."
+            exit 1
+          fi
 
-          const file = process.argv[2];
-          const contents = readFileSync(file, 'utf8');
-          const expected = JSON.stringify(JSON.parse(contents), null, 2) + '\n';
-          if (contents !== expected) {
-            console.error('::error file=' + file + '::The build must write two-space JSON with a final LF.');
-            process.exitCode = 1;
-          }
-          NODE
-          if ! git show "HEAD:$course_counts" | cmp -s - "$course_counts"; then
-            echo "::error file=$course_counts::Run npm run build and commit the generated course counts."
-            exit 1
-          fi
-          if ! cmp -s "$course_counts" "dist/$course_counts"; then
-            echo "::error file=$course_counts::The published course counts differ from the generated index."
-            exit 1
-          fi
+      - name: Check published course data
+        run: |
+          diff -qr data/agent dist/data/agent
+          node scripts/check-generated.mjs
+
+  # 只读的 PR 资料变更与高风险摘要：只读 git 对象，不评论、不贴标签、不改检查状态。
+  summary:
+    name: PR summary
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Check out the proposed merge with history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Summarize data changes and risk signals
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_LABELS: ${{ toJSON(github.event.pull_request.labels.*.name) }}
+        run: node scripts/pr-summary.mjs

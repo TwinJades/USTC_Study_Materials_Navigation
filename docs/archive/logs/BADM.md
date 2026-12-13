@@ -1,0 +1,233 @@
+# 检索记录 · BADM
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 42 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/BADM.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/ustcwpz/USTC-CS-Courses-Resource/tree/master/%E8%87%AA%E7%94%B1%E9%80%89%E4%BF%AE-%E7%BB%8F%E7%AE%A1%E7%B1%BB/%E4%BC%9A%E8%AE%A1%E5%AD%A6%E5%8E%9F%E7%90%86>
+  - 查询：会计学原理分章幻灯片与重点
+  - 检查范围：匿名访问 GitHub 目录页，返回 HTTP 200，确认显示目录清单。
+  - 说明：保留可复查的稳定入口，不登记临时签名。
+  - 来源 ID：eng-github-ustcwpz-cs
+  - 课程代码：BADM2003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24128/#review-83634>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：BADM1501
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26309/#review-103576>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：BADM1901
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%A7%91%E7%A0%94%E5%9B%A2%E9%98%9F%E7%AE%A1%E7%90%86%E6%B2%9F%E9%80%9A%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："大学生科研团队管理沟通" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E7%AE%A1%E7%90%86%E6%A6%82%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："知识产权管理概论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%A7%91%E5%AD%A6%E8%AE%A1%E9%87%8F%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："科学计量学导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM1901
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%BA%E7%B1%BB%E8%A1%8C%E4%B8%BA%E7%9A%84%E7%AE%A1%E7%90%86%E5%AD%A6%E5%8E%9F%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："人类行为的管理学原理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BA%BA%E7%B1%BB%E8%A1%8C%E4%B8%BA%E7%9A%84%E7%AE%A1%E7%90%86%E5%AD%A6%E5%8E%9F%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："人类行为的管理学原理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM2002
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E4%BC%9A%E8%AE%A1%E5%AD%A6%E5%8E%9F%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："会计学原理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：公开仓库文件树已见本课路径：15172658790/Blog:经管类/会计学原理；15172658790/Blog:经管类/会计学原理/slides；15172658790/Blog:经管类/会计学原理/slides/会计学汇总_6_slides_per_page.pdf
+  - 课程代码：BADM2003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%95%86%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："商业人工智能导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM2004
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："宏观经济学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：文件树见同名目录但存在同码多课，未确证归属：15172658790/Blog:经管类/宏观经济学；15172658790/Blog:经管类/宏观经济学/Ch0.导论.pdf；15172658790/Blog:经管类/宏观经济学/Ch1.国民收入核算.pdf 复核结论：仅为疑似相关仓库/同名目录，未取到可归属本课的代码或精确课名路径，本轮不作本课结果。
+  - 课程代码：BADM2007
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%AE%A1%E7%90%86%E5%AD%A6%E6%A6%82%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："管理学概论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM2008
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%B6%88%E8%B4%B9%E8%80%85%E5%BF%83%E7%90%86%E4%B8%8E%E8%A1%8C%E4%B8%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："消费者心理与行为" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8A%80%E6%9C%AF%E5%88%9B%E6%96%B0%E7%AE%A1%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："技术创新管理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%88%9B%E4%B8%9A%E7%AE%A1%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："创业管理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%88%9B%E4%B8%9A%E8%9E%8D%E8%B5%84%E4%B8%8E%E8%82%A1%E6%9D%83%E8%AE%BE%E8%AE%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："创业融资与股权设计" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：BADM4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%A7%91%E7%A0%94%E5%9B%A2%E9%98%9F%E7%AE%A1%E7%90%86%E6%B2%9F%E9%80%9A>
+  - 查询：大学生科研团队管理沟通
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：大学生科研团队管理沟通（徐毅）（https://icourse.club/course/24128/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E7%AE%A1%E7%90%86%E6%A6%82%E8%AE%BA>
+  - 查询：知识产权管理概论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：知识产权管理概论（崔志坚）（https://icourse.club/course/26308/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%A7%91%E5%AD%A6%E8%AE%A1%E9%87%8F%E5%AD%A6%E5%AF%BC%E8%AE%BA>
+  - 查询：科学计量学导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：科学计量学导论（吴强）（https://icourse.club/course/26309/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E7%B1%BB%E8%A1%8C%E4%B8%BA%E7%9A%84%E7%AE%A1%E7%90%86%E5%AD%A6%E5%8E%9F%E7%90%86>
+  - 查询：人类行为的管理学原理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：人类行为的管理学原理（杨锋）（https://icourse.club/course/25978/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E7%B1%BB%E8%A1%8C%E4%B8%BA%E7%9A%84%E7%AE%A1%E7%90%86%E5%AD%A6%E5%8E%9F%E7%90%86>
+  - 查询：人类行为的管理学原理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：人类行为的管理学原理（杨锋）（https://icourse.club/course/25978/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BC%9A%E8%AE%A1%E5%AD%A6%E5%8E%9F%E7%90%86>
+  - 查询：会计学原理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：会计学原理（梁鹏）（https://icourse.club/course/26895/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM2003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%95%86%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA>
+  - 查询：商业人工智能导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：商业人工智能导论（姜贺敏）（https://icourse.club/course/26896/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM2004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6>
+  - 查询：宏观经济学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：宏观经济学（吴遵）（https://icourse.club/course/2053/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM2007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AE%A1%E7%90%86%E5%AD%A6%E6%A6%82%E8%AE%BA>
+  - 查询：管理学概论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：管理学概论（https://icourse.club/course/9218/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM2008
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%BF%83%E7%90%86%E4%B8%8E%E8%A1%8C%E4%B8%BA>
+  - 查询：消费者心理与行为
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：消费者心理与行为（孔燕）（https://icourse.club/course/20723/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8A%80%E6%9C%AF%E5%88%9B%E6%96%B0%E7%AE%A1%E7%90%86>
+  - 查询：技术创新管理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：技术创新管理（https://icourse.club/course/9542/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%88%9B%E4%B8%9A%E7%AE%A1%E7%90%86>
+  - 查询：创业管理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：创业管理（https://icourse.club/course/9534/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%88%9B%E4%B8%9A%E8%9E%8D%E8%B5%84%E4%B8%8E%E8%82%A1%E6%9D%83%E8%AE%BE%E8%AE%A1>
+  - 查询：创业融资与股权设计
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：创业融资与股权设计（曹崇延）（https://icourse.club/course/22496/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：BADM4001
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%A7%91%E7%A0%94%E5%9B%A2%E9%98%9F%E7%AE%A1%E7%90%86%E6%B2%9F%E9%80%9A%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 大学生科研团队管理沟通 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：大学生科研团队管理沟通 (BADM1501) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/courses/145266）
+  - 课程代码：BADM1501
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E7%AE%A1%E7%90%86%E6%A6%82%E8%AE%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：知识产权管理概论 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://sppm.ustc.edu.cn/2025/1013/c29470a704348/page.htm）。
+  - 课程代码：BADM1502
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%A7%91%E5%AD%A6%E8%AE%A1%E9%87%8F%E5%AD%A6%E5%AF%BC%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 科学计量学导论 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：BADM1901
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E4%BA%BA%E7%B1%BB%E8%A1%8C%E4%B8%BA%E7%9A%84%E7%AE%A1%E7%90%86%E5%AD%A6%E5%8E%9F%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 人类行为的管理学原理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：BADM2001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E4%BA%BA%E7%B1%BB%E8%A1%8C%E4%B8%BA%E7%9A%84%E7%AE%A1%E7%90%86%E5%AD%A6%E5%8E%9F%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 人类行为的管理学原理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：BADM2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E4%BC%9A%E8%AE%A1%E5%AD%A6%E5%8E%9F%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 会计学原理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：会计学原理（梁鹏） - USTC评课社区（https://icourse.club/course/26895/）
+  - 课程代码：BADM2003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%95%86%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 商业人工智能导论 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：BADM2004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：宏观经济学 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/）。
+  - 课程代码：BADM2007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%AE%A1%E7%90%86%E5%AD%A6%E6%A6%82%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：管理学概论 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://life-ustc.tiankaima.dev/catalog/sections/105009 有同名内容，但未标本课课程号 BADM2008，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：BADM2008
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E6%B6%88%E8%B4%B9%E8%80%85%E5%BF%83%E7%90%86%E4%B8%8E%E8%A1%8C%E4%B8%BA%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：消费者心理与行为 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://life-ustc.tiankaima.dev/catalog/sections/179385 有同名内容，但未标本课课程号 BADM3001，无法确证归属（如同名多课）；本轮不作本课结果。
+  - 课程代码：BADM3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E6%8A%80%E6%9C%AF%E5%88%9B%E6%96%B0%E7%AE%A1%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 技术创新管理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：技术创新管理（崔志坚, 马步青） - USTC评课社区（https://icourse.club/course/21235/）
+  - 课程代码：BADM3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E5%88%9B%E4%B8%9A%E7%AE%A1%E7%90%86%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：创业管理 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://cxcy.ustc.edu.cn/seeding/sign-up-user/login）。
+  - 课程代码：BADM3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E5%88%9B%E4%B8%9A%E8%9E%8D%E8%B5%84%E4%B8%8E%E8%82%A1%E6%9D%83%E8%AE%BE%E8%AE%A1%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 创业融资与股权设计 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：BADM4001

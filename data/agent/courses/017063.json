@@ -405,7 +405,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/25111/#review-92610",
-        "note": "6 页中取样第 1–4 页：第 1 页含 017063 与「期末」；附件名标注「残卷」，卷面不完整；年份取自附件名。；同卷公开直链已补入（2023Sstatfinal.pdf，105034 字节，SHA-256 8bf827953b1cd0c8…）"
+        "note": "6 页中取样第 1–4 页：第 1 页含 017063 与「期末」；附件名标注「残卷」，卷面不完整；年份取自附件名。；同卷公开直链已补入（2023Sstatfinal.pdf，105034 字节，SHA-256 8bf827953b1cd0c8…）；2026-12-12 核对数学试卷站 ProbStat / 数理统计（管院统计系） · 2022-23春 行「期末考试」的文件链接与授课教师栏（张伟平），不据此认定命题人。"
       },
       "locations": [
         {
@@ -441,7 +441,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-20"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-017063-a7309d078b8e6158",
@@ -458,7 +458,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/25111/#review-92610",
-        "note": "全 2 页读取：第 1 页含 017063 与「期中」；附件名标注「残卷」，卷面不完整；年份取自附件名。；同卷公开直链已补入（2023Sstatmid.pdf，59740 字节，SHA-256 61909fe1a7f12e8a…）"
+        "note": "全 2 页读取：第 1 页含 017063 与「期中」；附件名标注「残卷」，卷面不完整；年份取自附件名。；同卷公开直链已补入（2023Sstatmid.pdf，59740 字节，SHA-256 61909fe1a7f12e8a…）；2026-12-12 核对数学试卷站 ProbStat / 数理统计（管院统计系） · 2022-23春 行「期中考试」的文件链接与授课教师栏（张伟平），不据此认定命题人。"
       },
       "locations": [
         {
@@ -494,7 +494,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-20"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017063-2021-midterm-2021sstatmid",
@@ -581,9 +581,9 @@
         "academic_years": [],
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://icourse.club/course/25111/#review-92610",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。2026-12-12 核对公开点评文字：原帖明确说明期末答案，不据此判定官方身份。 仅确认存在解答说明，未核对登录附件正文或完整性。"
       },
       "locations": [
         {
@@ -597,7 +597,7 @@
           "page_kind": "page"
         }
       ],
-      "verified_at": "2026-11-19"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-017063-bece7b381edf7491",

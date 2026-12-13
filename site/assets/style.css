@@ -615,7 +615,7 @@
     }
   }
 
-  @media (max-width: 24rem) {
+  @media (max-width: 26rem) {
     .header-inner {
       flex-wrap: wrap;
       gap: 4px 8px;
@@ -2967,28 +2967,6 @@
     font-variant-numeric: tabular-nums;
   }
 
-  .overview-list {
-    margin: 0 0 12px;
-    padding: 16px 20px 16px 34px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    color: var(--text-secondary);
-    font-size: 13.5px;
-    display: grid;
-    gap: 6px;
-  }
-
-  .mode-banner {
-    padding: 10px 14px;
-    background: var(--code-bg);
-    border: 1px solid var(--code-border);
-    border-radius: var(--radius-xs);
-    color: var(--code-text);
-    font-size: 13px;
-    font-weight: 550;
-  }
-
   .source-list {
     list-style: none;
     margin: 0;
@@ -3008,7 +2986,6 @@
 
   .source-entry,
   .log-entry,
-  .coverage-card,
   .health-card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -3016,27 +2993,6 @@
     padding: 16px 18px;
     min-inline-size: 0;
     overflow-wrap: anywhere;
-  }
-
-  .source-entry h3,
-  .log-entry h3,
-  .coverage-card h3 {
-    margin: 0 0 6px;
-    font-size: 15px;
-  }
-
-  .coverage-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
-    gap: 12px;
-    margin-block-start: 14px;
-  }
-
-  .coverage-card ul {
-    margin: 8px 0 0;
-    padding-inline-start: 18px;
-    font-size: 13px;
-    color: var(--text-secondary);
   }
 
   .meta-line {
@@ -3051,8 +3007,7 @@
     margin-inline-end: 12px;
   }
 
-  .log-entry ul,
-  .blocked-list {
+  .log-entry ul {
     margin: 6px 0 0;
     padding-inline-start: 20px;
     font-size: 13px;
@@ -3167,7 +3122,6 @@
     .course-hero,
     .stat-card,
     .source-entry,
-    .coverage-card,
     .check-pills .option:has(input:checked),
     .tag-option:has(input:checked) {
       border-color: CanvasText;

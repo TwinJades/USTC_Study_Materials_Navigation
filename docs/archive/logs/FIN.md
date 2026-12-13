@@ -1,0 +1,219 @@
+# 检索记录 · FIN
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 38 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/FIN.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20334/#review-94597>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 24作业答案/08-第八次作业参考答案 .pdf:1-2/24作业答案/09-第九次作业参考答案 .pdf:1-2/24作业答案/第一次作业参考答案.pdf:1-2/zip_listing。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20334/#review-60332>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 zip_listing/经济学基础思维导图/ch03.PNG/经济学基础思维导图/ch08.PNG/经济学基础思维导图/ch09.PNG。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20334/#review-94169>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/6343/#review-27681>
+  - 查询：REVISION
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1503
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20334/#review-94169>
+  - 查询：经济学基础 25春期末（回忆版）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21296/#review-50119>
+  - 查询：货币金融学 2022 复习课件
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN3002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 1 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1502
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/6343/#review-101348>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1503
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/6343/#review-27681>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1503
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20795/#review-101707>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1506
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20334/#review-101820>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：not_course_material_or_generic_page；review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20334/#review-85098>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 6 条；结果 reviewed。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20334/#review-60332>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21296/#review-50119>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：FIN3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："经济学导论" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FIN1501G
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AF%BA%E8%B4%9D%E5%B0%94%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%BB%8F%E5%85%B8%E9%80%89%E8%AF%BB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："诺贝尔经济学经典选读" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FIN1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%AF%81%E5%88%B8%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E5%8A%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："证券理论与实务" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FIN1503
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%BE%AE%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："微观经济学原理" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FIN1506
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22Python%20%E7%BB%8F%E6%B5%8E%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："Python 经济大数据分析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：搜索命中可能相关的 USTC 课程仓库，未在文件树确证本课：tolgerx/Python-Ecno-Bigdata-analyze 复核结论：仅为疑似相关仓库/同名目录，未取到可归属本课的代码或精确课名路径，本轮不作本课结果。
+  - 课程代码：FIN1901
+- 2026-11-18 · GitHub · 已查看 · <https://api.github.com/search/repositories?q=%22%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%9F%BA%E7%A1%80%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："经济学基础" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：公开仓库文件树已见本课路径：RachelK9790715/USTC_Finance_Minor:金融经济学基础；RachelK9790715/USTC_Finance_Minor:金融经济学基础/个人论文食用指南.docx；RachelK9790715/USTC_Finance_Minor:金融经济学基础/课后习题_题目版.pdf
+  - 课程代码：FIN2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%87%91%E8%9E%8D%E5%BB%BA%E6%A8%A1%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："金融建模" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FIN3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B4%A7%E5%B8%81%E9%87%91%E8%9E%8D%E5%AD%A6%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："货币金融学" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：FIN3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AF%BC%E8%AE%BA>
+  - 查询：经济学导论
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：经济学导论（郭新帅）（https://icourse.club/course/25240/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1501G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AF%BA%E8%B4%9D%E5%B0%94%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%BB%8F%E5%85%B8%E9%80%89%E8%AF%BB>
+  - 查询：诺贝尔经济学经典选读
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：诺贝尔经济学经典选读（https://icourse.club/course/9147/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%AF%81%E5%88%B8%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E5%8A%A1>
+  - 查询：证券理论与实务
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：证券理论与实务（王荣森）（https://icourse.club/course/6343/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%BE%AE%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86>
+  - 查询：微观经济学原理
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：微观经济学原理（李林子）（https://icourse.club/course/20795/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1506
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=Python%20%E7%BB%8F%E6%B5%8E%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90>
+  - 查询：Python 经济大数据分析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：Python 经济大数据分析（姚加权）（https://icourse.club/course/26360/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%9F%BA%E7%A1%80>
+  - 查询：经济学基础
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：经济学基础（郭新帅）（https://icourse.club/course/20334/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%87%91%E8%9E%8D%E5%BB%BA%E6%A8%A1>
+  - 查询：金融建模
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：金融建模（李勇）（https://icourse.club/course/22537/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B4%A7%E5%B8%81%E9%87%91%E8%9E%8D%E5%AD%A6>
+  - 查询：货币金融学
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：货币金融学（吴遵）（https://icourse.club/course/21296/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：FIN3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://search.yahoo.com/search?p=USTC%20%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AF%BC%E8%AE%BA%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 经济学导论 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：检索结果未见含精确课名的 USTC/评课社区/GitHub/GitLab 原页。
+  - 课程代码：FIN1501G
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%AF%BA%E8%B4%9D%E5%B0%94%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%BB%8F%E5%85%B8%E9%80%89%E8%AF%BB%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 诺贝尔经济学经典选读 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：诺贝尔经济学经典选读 (FIN1502.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/84727）
+  - 课程代码：FIN1502
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E8%AF%81%E5%88%B8%E7%90%86%E8%AE%BA%E4%B8%8E%E5%AE%9E%E5%8A%A1%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 证券理论与实务 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：证券理论与实务 (FIN1503.01) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/180477）
+  - 课程代码：FIN1503
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E5%BE%AE%E8%A7%82%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%8E%9F%E7%90%86%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 微观经济学原理 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：微观经济学原理 (FIN1506.02) - Life@USTC（https://life-ustc.tiankaima.dev/catalog/sections/171944）
+  - 课程代码：FIN1506
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20Python%20%E7%BB%8F%E6%B5%8E%E5%A4%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC Python 经济大数据分析 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：Python 经济大数据分析（姚加权） - USTC评课社区（https://icourse.club/course/26360/）
+  - 课程代码：FIN1901
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%9F%BA%E7%A1%80%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 经济学基础 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：经济学基础（郭新帅） - USTC评课社区（https://icourse.club/course/20334/?sort_by=upvote&rating=1）
+  - 课程代码：FIN2001
+- 2026-11-18 · 公开网页 · 已查看 · <https://search.yahoo.com/search?p=USTC%20%E9%87%91%E8%9E%8D%E5%BB%BA%E6%A8%A1%20%E8%AF%BE%E7%A8%8B>
+  - 查询：USTC 金融建模 课程
+  - 检查范围：Yahoo 搜索首页结果；命中 USTC/评课社区/GitHub/GitLab/课程页时打开核对正文
+  - 说明：命中并打开原页：金融建模（李勇） - USTC评课社区（https://icourse.club/course/22537/）
+  - 课程代码：FIN3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%E8%B4%A7%E5%B8%81%E9%87%91%E8%9E%8D%E5%AD%A6%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询：货币金融学 中科大
+  - 检查范围：Bing 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://yz.ustc.edu.cn/static/upload/article/ueditor/ce6a877c7c5146c8886e376fc8f）。
+  - 课程代码：FIN3002

@@ -1,0 +1,110 @@
+# 检索记录 · DS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 18 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/DS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/21283/#review-92690>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 2018-2019第二学期数据库系统及应用期末试卷+答案.pdf:1-2/2019-2020第二学期数据库系统及应用期末试卷.pdf:1-2/2023-2024第二学期数据库系统及应用期末试卷.pdf:1-2/zip_listing。
+  - 来源 ID：icourse-club
+  - 课程代码：DS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21283/#review-92690>
+  - 查询：数据库系统概论 实验一 SQL练习
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：DS2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20053/#review-93456>
+  - 查询：数据分析及实践：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：DS3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24511/#review-102091>
+  - 查询：数据分析及实践：学习资料（4 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：DS3001
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21283/#review-102215>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：DS2002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21283/#review-101747>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 12 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 12 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：dead_link_or_generic_page；review_image_not_study_material；not_course_material_or_admin_doc
+  - 来源 ID：icourse-club
+  - 课程代码：DS2002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：DS3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20053/#review-93456>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：原点评公开引用的课程主页，匿名可访问；仅登记课程页入口。
+  - 来源 ID：icourse-club、ustc-teacher-pages
+  - 课程代码：DS3001
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24511/#review-102091>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 50 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 50 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料；站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：DS3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA%20USTC&type=repositories>
+  - 查询：数据库系统概论 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：DS2002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%8F%8A%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：数据分析及实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 guidongnan/ustc_ds_undergraduate_course
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-guidongnan
+  - 课程代码：DS3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F%E5%8F%8A%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：大数据系统及综合实验 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：DS3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA>
+  - 查询：数据库系统概论
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：数据库系统概论（黄振亚）、数据库系统概论（黄振亚, 郝艳宾）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：DS2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%8F%8A%E5%AE%9E%E8%B7%B5>
+  - 查询：数据分析及实践
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：数据分析及实践（刘淇）、数据分析及实践（刘淇, 程明月）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：DS3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F%E5%8F%8A%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C>
+  - 查询：大数据系统及综合实验
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：大数据系统及综合实验（夏彦）、大数据系统及综合实验（马建辉）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：DS3002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA%22%20site%3Austc.edu.cn>
+  - 查询："数据库系统概论" site:ustc.edu.cn; "数据库系统概论" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「数据库系统概论 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：DS2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E5%8F%8A%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："数据分析及实践" site:ustc.edu.cn; "数据分析及实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「数据分析及实践 USTC 课件」两查询；实际打开 mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「数据分析及实践」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：DS3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%B3%BB%E7%BB%9F%E5%8F%8A%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C%22%20site%3Austc.edu.cn>
+  - 查询："大数据系统及综合实验" site:ustc.edu.cn; "大数据系统及综合实验" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「大数据系统及综合实验 USTC 课件」两查询；实际打开 soc.ustc.edu.cn 页面
+  - 说明：页面标题「实验介绍 - USTC CECS 2023」；搜索另命中 1 个 ustc/github 结果
+  - 课程代码：DS3002

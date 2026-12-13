@@ -53,9 +53,9 @@
         "academic_years": [],
         "exam_kind": "unknown",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2024%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/力学；2024力学B答案.pdf；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "目录：物理类/力学；2024力学B答案.pdf；文本层可读；抽读前3页（共4页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 23c24206341b6b8b171166d7227b4d9d7cba870e03e6eba1ec055a8c252a87a9，581196 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -69,7 +69,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-phys1001b-exams-8a8626",
@@ -153,9 +153,9 @@
         "academic_years": [],
         "exam_kind": "unknown",
         "exam_form": "original",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2022%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/力学；2022力学B答案.pdf；文本层可读；抽读前3页（共10页），全文未逐页核验"
+        "note": "目录：物理类/力学；2022力学B答案.pdf；文本层可读；抽读前3页（共10页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 10 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 15fb370be57cfb276ccde802a04ecb459ab5b037f4ff57d0a537c7169976f95a，1106137 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -169,7 +169,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-phys1001b-exams-3210c4",
@@ -184,9 +184,9 @@
         "academic_years": [],
         "exam_kind": "unknown",
         "exam_form": "original",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2021%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/力学；2021力学B答案.pdf；文本层可读；抽读前3页（共11页），全文未逐页核验"
+        "note": "目录：物理类/力学；2021力学B答案.pdf；文本层可读；抽读前3页（共11页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 11 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 bd8256501f2a7ae7aa4e36a25be121d6fc95a6622e20d9fdfc51ed746dcba046，625891 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -200,7 +200,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-phys1001b-exams-624979",
@@ -277,9 +277,9 @@
         "academic_years": [],
         "exam_kind": "unknown",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2020%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/力学；2020力学B答案.pdf；文本层可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "目录：物理类/力学；2020力学B答案.pdf；文本层可读；抽读前3页（共5页），全文未逐页核验；2026-12-12 核对原件已有 OCR 摘录（共 5 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 85d5bc9efe51ea88615ecd16ee20336f6e9235209000d4c70abadc95ea020f1d，744623 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -293,7 +293,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-phys1001b-exams-03eed3",

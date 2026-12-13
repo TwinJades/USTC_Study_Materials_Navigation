@@ -1,0 +1,939 @@
+# 检索记录 · PE
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 168 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/PE.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 17 条候选，覆盖 6 个课程页、6 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 17 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00001
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18230/#review-87227>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：PE00101
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/12875/#review-102793>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00102
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25984/#review-104314>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频、社交平台或工具站点，非稳定可检索的独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00106
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/12888/#review-85239>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：成绩/分数/分布截图，不是学习资料；网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00110
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24894/#review-103062>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：PE00114
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 1 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00118
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22635/#review-87878>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：站点首页/外部课程/工具/数据库/竞赛/论坛等，非本课程独立学习材料；评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00119
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/12898/#review-94313>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：新闻报道或评论文章，非课程学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00124
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 2 条候选，覆盖 2 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 2 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00127
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/12904/#review-96688>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00139
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/13150/#review-32078>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：not_course_material_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：PE00140
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23996/#review-98472>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：网页/聊天/软件界面截图，不是学习资料；视频/频道页面，非独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00141
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/19565/#review-45713>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：图片为成绩、截图或板书照片，未证明是独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00146
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24386/#review-94894>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00148
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21376/#review-98216>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00527
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21377/#review-94709>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：个人照片或无关图片，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：PE00528
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/23134/#review-89534>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：dead_link_or_generic_page
+  - 来源 ID：icourse-club
+  - 课程代码：PE00531
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25975/#review-102986>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：PE00532
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/3824/#review-56663>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名访问被重置或需校园网/登录，未能核验公开内容
+  - 来源 ID：icourse-club
+  - 课程代码：PE1502
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25756/#review-99487>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容；视频、社交平台或工具站点，非稳定可检索的独立学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：PE1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%9F%BA%E7%A1%80%E4%BD%93%E8%82%B2%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："基础体育" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00001
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%AF%AE%E7%90%83I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："篮球I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00101
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%AF%AE%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："篮球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00102
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8E%92%E7%90%83I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："排球I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00103
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8E%92%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："排球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00104
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B6%B3%E7%90%83I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："足球I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00105
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B6%B3%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："足球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00106
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B9%92%E4%B9%93%E7%90%83I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："乒乓球I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00107
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%B9%92%E4%B9%93%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："乒乓球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00108
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BE%BD%E6%AF%9B%E7%90%83I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："羽毛球I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00109
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BE%BD%E6%AF%9B%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："羽毛球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00110
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%81%A5%E7%BE%8EI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："健美I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00111
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%81%A5%E7%BE%8EII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："健美II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00112
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%81%A5%E7%BE%8E%E6%93%8DI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："健美操I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00113
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%81%A5%E7%BE%8E%E6%93%8DII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："健美操II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00114
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BD%91%E7%90%83I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："网球I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00115
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%BD%91%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："网球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00116
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%85%BB%E7%94%9F(1)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："养生(1)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00117
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%85%BB%E7%94%9F(2)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："养生(2)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00118
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BD%93%E9%80%82%E8%83%BDI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："体适能I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00119
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BD%93%E9%80%82%E8%83%BDII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："体适能II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00120
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%89%8B%E7%90%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："手球II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00122
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%87%8E%E5%A4%96%E7%94%9F%E5%AD%98II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："野外生存II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00124
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B7%86%E6%8B%B3%E9%81%93I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："跆拳道I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00125w
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B7%86%E6%8B%B3%E9%81%93II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："跆拳道II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00126w
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%B8%B8%E6%B3%B3%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："游泳" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：搜索命中可能相关的 USTC 课程仓库，未在文件树确证本课：windshadow233/USTC-Gym-Appointment, Chopong/USTC_health_report_auto, USTC-iVCSeminar-Team2/pages 复核结论：仅为疑似相关仓库/同名目录，未取到可归属本课的代码或精确课名路径，本轮不作本课结果。
+  - 课程代码：PE00127
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8B%B3%E5%87%BBI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："拳击I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00128w
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8B%B3%E5%87%BBII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："拳击II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00129w
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%A3%E6%89%93I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："散打I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00130w
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%95%A3%E6%89%93II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："散打II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00131w
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%91%9C%E4%BC%BDI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："瑜伽I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00132
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%91%9C%E4%BC%BDII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："瑜伽II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00133
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%8B%93%E5%B1%95%E8%AE%AD%E7%BB%83II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："拓展训练II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00139
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%AD%A6%E6%9C%AFI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："武术I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00140
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%AD%A6%E6%9C%AFII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："武术II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00141
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%87%AA%E5%8D%AB%E9%98%B2%E8%BA%AB%E6%9C%AFI%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："自卫防身术I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00145
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%87%AA%E5%8D%AB%E9%98%B2%E8%BA%AB%E6%9C%AFII%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："自卫防身术II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00146
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%BE%99%E7%8B%AE%E8%BF%90%E5%8A%A8I%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："龙狮运动I" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00148
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%BE%99%E7%8B%AE%E8%BF%90%E5%8A%A8II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："龙狮运动II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00149
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%8A%B1%E6%A0%B7%E6%BB%91%E5%86%B0II%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："花样滑冰II" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00155
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8C%B9%E5%85%8B%E7%90%83ll%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："匹克球ll" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00157
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%9E%81%E9%99%90%E9%A3%9E%E7%9B%98(%E4%B8%93%E8%AE%AD)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："极限飞盘(专训)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00527
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E9%87%8E%E6%88%98%E8%BF%90%E5%8A%A8(%E4%B8%93%E8%AE%AD)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："野战运动(专训)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00528
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%87%AA%E8%A1%8C%E8%BD%A6(%E4%B8%93%E8%AE%AD)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："自行车(专训)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00530
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E5%8F%B0%E7%90%83(%E4%B8%93%E8%AE%AD)%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："台球(专训)" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00531
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E8%B6%8A%E9%87%8E%E6%BB%91%E9%9B%AA%EF%BC%88%E4%B8%93%E8%AE%AD%EF%BC%89%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："越野滑雪（专训）" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE00532
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E4%BC%A0%E7%BB%9F%E5%81%A5%E8%BA%AB%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："传统健身" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E6%A1%A5%E7%89%8C%E5%9F%BA%E7%A1%80%E8%AE%B2%E5%BA%A7%E4%B8%8E%E6%8A%80%E5%B7%A7%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："桥牌基础讲座与技巧" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories?q=%22%E7%AF%AE%E7%90%83%E6%96%87%E5%8C%96%E4%B8%8E%E7%BB%8F%E5%85%B8%E6%AF%94%E8%B5%9B%E8%B5%8F%E6%9E%90%22%20USTC%20in%3Areadme&per_page=5>
+  - 查询："篮球文化与经典比赛赏析" USTC in:readme
+  - 检查范围：GitHub 仓库搜索（前5条）+ 19个公开课程仓库递归文件树按代码/精确课名核对
+  - 说明：仓库搜索与已扫描文件树均未见本课相关内容。
+  - 课程代码：PE1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%9F%BA%E7%A1%80%E4%BD%93%E8%82%B2>
+  - 查询：基础体育
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：基础体育（肖阳）（https://icourse.club/course/27196/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AF%AE%E7%90%83I>
+  - 查询：篮球I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：篮球I（陈若涵）（https://icourse.club/course/25388/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00101
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AF%AE%E7%90%83II>
+  - 查询：篮球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：篮球II（https://icourse.club/course/13512/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00102
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8E%92%E7%90%83I>
+  - 查询：排球I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：排球I（李朴）（https://icourse.club/course/26473/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00103
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8E%92%E7%90%83II>
+  - 查询：排球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：排球II（肖阳）（https://icourse.club/course/27198/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00104
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B6%B3%E7%90%83I>
+  - 查询：足球I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：足球I（渠思源）（https://icourse.club/course/26474/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00105
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B6%B3%E7%90%83II>
+  - 查询：足球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：足球II（汤涛）（https://icourse.club/course/18235/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00106
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B9%92%E4%B9%93%E7%90%83I>
+  - 查询：乒乓球I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：乒乓球I（李波）（https://icourse.club/course/20168/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00107
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%B9%92%E4%B9%93%E7%90%83II>
+  - 查询：乒乓球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：乒乓球II（王永）（https://icourse.club/course/13196/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00108
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BE%BD%E6%AF%9B%E7%90%83I>
+  - 查询：羽毛球I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：羽毛球I（https://icourse.club/course/13870/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00109
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BE%BD%E6%AF%9B%E7%90%83II>
+  - 查询：羽毛球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：羽毛球II（https://icourse.club/course/13307/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00110
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%81%A5%E7%BE%8EI>
+  - 查询：健美I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：健美I（李少松）（https://icourse.club/course/21369/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00111
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%81%A5%E7%BE%8EII>
+  - 查询：健美II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：健美II（渠思源）（https://icourse.club/course/26761/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00112
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%81%A5%E7%BE%8E%E6%93%8DI>
+  - 查询：健美操I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：健美操I（窦盛凯）（https://icourse.club/course/24380/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00113
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%81%A5%E7%BE%8E%E6%93%8DII>
+  - 查询：健美操II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：健美操II（https://icourse.club/course/13871/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00114
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%90%83I>
+  - 查询：网球I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：网球I（孙劲松）（https://icourse.club/course/18824/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00115
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%90%83II>
+  - 查询：网球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：网球II（孙劲松）（https://icourse.club/course/22028/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00116
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%85%BB%E7%94%9F(1)>
+  - 查询：养生(1)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：养生(1)（李朴）（https://icourse.club/course/26475/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00117
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%85%BB%E7%94%9F(2)>
+  - 查询：养生(2)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：养生(2)（https://icourse.club/course/9130/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00118
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BD%93%E9%80%82%E8%83%BDI>
+  - 查询：体适能I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：体适能I（https://icourse.club/course/19769/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00119
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BD%93%E9%80%82%E8%83%BDII>
+  - 查询：体适能II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：体适能II（https://icourse.club/course/20556/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00120
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%89%8B%E7%90%83II>
+  - 查询：手球II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：手球II（李朴）（https://icourse.club/course/25985/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00122
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%87%8E%E5%A4%96%E7%94%9F%E5%AD%98II>
+  - 查询：野外生存II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：野外生存II（柴松）（https://icourse.club/course/12898/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00124
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B7%86%E6%8B%B3%E9%81%93I>
+  - 查询：跆拳道I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：跆拳道I（唐莉）（https://icourse.club/course/18246/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00125w
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B7%86%E6%8B%B3%E9%81%93II>
+  - 查询：跆拳道II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：跆拳道II（https://icourse.club/course/13074/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00126w
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B8%B8%E6%B3%B3>
+  - 查询：游泳
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：游泳（李朴）（https://icourse.club/course/26478/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00127
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8B%B3%E5%87%BBI>
+  - 查询：拳击I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：拳击I（李达）（https://icourse.club/course/22638/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00128w
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8B%B3%E5%87%BBII>
+  - 查询：拳击II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：拳击II（李达）（https://icourse.club/course/22639/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00129w
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%A3%E6%89%93I>
+  - 查询：散打I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：散打I（李达）（https://icourse.club/course/22640/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00130w
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%A3%E6%89%93II>
+  - 查询：散打II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：散打II（李达）（https://icourse.club/course/22641/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00131w
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%91%9C%E4%BC%BDI>
+  - 查询：瑜伽I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：瑜伽I（曾妮）（https://icourse.club/course/25394/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00132
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%91%9C%E4%BC%BDII>
+  - 查询：瑜伽II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：瑜伽II（王佳滢）（https://icourse.club/course/27199/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00133
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%8B%93%E5%B1%95%E8%AE%AD%E7%BB%83II>
+  - 查询：拓展训练II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：拓展训练II（李达）（https://icourse.club/course/22643/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00139
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%AD%A6%E6%9C%AFI>
+  - 查询：武术I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：武术I（肖腾飞）（https://icourse.club/course/24385/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00140
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%AD%A6%E6%9C%AFII>
+  - 查询：武术II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：武术II（肖腾飞）（https://icourse.club/course/23996/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00141
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%87%AA%E5%8D%AB%E9%98%B2%E8%BA%AB%E6%9C%AFI>
+  - 查询：自卫防身术I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：自卫防身术Ⅰ（唐莉）（https://icourse.club/course/20174/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00145
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%87%AA%E5%8D%AB%E9%98%B2%E8%BA%AB%E6%9C%AFII>
+  - 查询：自卫防身术II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：自卫防身术II（肖腾飞）（https://icourse.club/course/26479/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00146
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%BE%99%E7%8B%AE%E8%BF%90%E5%8A%A8I>
+  - 查询：龙狮运动I
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：龙狮运动I（肖腾飞）（https://icourse.club/course/24386/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00148
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%BE%99%E7%8B%AE%E8%BF%90%E5%8A%A8II>
+  - 查询：龙狮运动II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：龙狮运动II（肖腾飞）（https://icourse.club/course/24387/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00149
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%8A%B1%E6%A0%B7%E6%BB%91%E5%86%B0II>
+  - 查询：花样滑冰II
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：花样滑冰II（王佳滢）（https://icourse.club/course/27200/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00155
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8C%B9%E5%85%8B%E7%90%83ll>
+  - 查询：匹克球ll
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：匹克球ll（刘德海）（https://icourse.club/course/27201/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00157
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%9E%81%E9%99%90%E9%A3%9E%E7%9B%98(%E4%B8%93%E8%AE%AD)>
+  - 查询：极限飞盘(专训)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：极限飞盘(专训)（柴松）（https://icourse.club/course/21376/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00527
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E9%87%8E%E6%88%98%E8%BF%90%E5%8A%A8(%E4%B8%93%E8%AE%AD)>
+  - 查询：野战运动(专训)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：野战运动(专训)（王永）（https://icourse.club/course/21377/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00528
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%87%AA%E8%A1%8C%E8%BD%A6(%E4%B8%93%E8%AE%AD)>
+  - 查询：自行车(专训)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：自行车(专训)（马震）（https://icourse.club/course/21378/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00530
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8F%B0%E7%90%83(%E4%B8%93%E8%AE%AD)>
+  - 查询：台球(专训)
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：台球（专训）（胡洋）（https://icourse.club/course/22645/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00531
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E8%B6%8A%E9%87%8E%E6%BB%91%E9%9B%AA%EF%BC%88%E4%B8%93%E8%AE%AD%EF%BC%89>
+  - 查询：越野滑雪（专训）
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：越野滑雪（专训）（窦盛凯）（https://icourse.club/course/25975/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE00532
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BC%A0%E7%BB%9F%E5%81%A5%E8%BA%AB>
+  - 查询：传统健身
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：传统健身（https://icourse.club/course/19963/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%A1%A5%E7%89%8C%E5%9F%BA%E7%A1%80%E8%AE%B2%E5%BA%A7%E4%B8%8E%E6%8A%80%E5%B7%A7>
+  - 查询：桥牌基础讲座与技巧
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：桥牌基础讲座与技巧（张群）（https://icourse.club/course/3825/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%AF%AE%E7%90%83%E6%96%87%E5%8C%96%E4%B8%8E%E7%BB%8F%E5%85%B8%E6%AF%94%E8%B5%9B%E8%B5%8F%E6%9E%90>
+  - 查询：篮球文化与经典比赛赏析
+  - 检查范围：评课社区课程搜索结果页；同名时打开课程页核对名称/教师与公开资料入口
+  - 说明：评课社区课程页存在：篮球文化与经典比赛赏析（陈若涵）（https://icourse.club/course/25974/）；匿名页未见公开附件，附件需登录
+  - 来源 ID：icourse-club
+  - 课程代码：PE1901
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%9F%BA%E7%A1%80%E4%BD%93%E8%82%B2%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：基础体育 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/service/svc-student/13795.html）。
+  - 课程代码：PE00001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%AF%AE%E7%90%83I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：篮球I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.ustc.edu.cn/info/1364/24354.htm）。
+  - 课程代码：PE00101
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%AF%AE%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：篮球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：篮球II（李少松）（https://icourse.club/course/18233/?sort_by=upvote&term=20191），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00102
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%8E%92%E7%90%83I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：排球I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/96828.htm）。
+  - 课程代码：PE00103
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%8E%92%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：排球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：排球II（https://icourse.club/course/13635/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00104
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%B6%B3%E7%90%83I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：足球I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://aga.ustc.edu.cn/info/1199/26203.htm）。
+  - 课程代码：PE00105
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%B6%B3%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：足球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/93131.htm）。
+  - 课程代码：PE00106
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%B9%92%E4%B9%93%E7%90%83I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：乒乓球I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://sz.ustc.edu.cn/jypy_show/216.html）。
+  - 课程代码：PE00107
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%B9%92%E4%B9%93%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：乒乓球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/wp-content/uploads/2021/11/%E4%B8%AD%E5%9B%BD%E7%A）。
+  - 课程代码：PE00108
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%BE%BD%E6%AF%9B%E7%90%83I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：羽毛球I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/96927.htm）。
+  - 课程代码：PE00109
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%BE%BD%E6%AF%9B%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：羽毛球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/yangxudong/zh_CN/index.htm）。
+  - 课程代码：PE00110
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%81%A5%E7%BE%8EI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：健美I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：健美I（李少松）（https://icourse.club/course/21369/?sort_by=pubtime&term=20212），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00111
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%81%A5%E7%BE%8EII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：健美II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：健美II（吴成林）（https://icourse.club/course/12889/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00112
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%81%A5%E7%BE%8E%E6%93%8DI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：健美操I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1055/93424.htm）。
+  - 课程代码：PE00113
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%81%A5%E7%BE%8E%E6%93%8DII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：健美操II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/wp-content/uploads/2021/11/%E4%B8%AD%E5%9B%BD%E7%A）。
+  - 课程代码：PE00114
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E7%BD%91%E7%90%83I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：网球I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/yinjianwei/zh_CN/index.htm）。
+  - 课程代码：PE00115
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%BD%91%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：网球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：网球II（刘德海）（https://icourse.club/course/12893/?sort_by=upvote&rating=4），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00116
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%85%BB%E7%94%9F%281%29%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：养生(1) 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：打开原页 https://icourse.club/course/9129/ 显示课程号 103t15022011，与本课 PE00117 不同，属其他课程；同名页不作本课结果。
+  - 课程代码：PE00117
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%85%BB%E7%94%9F%282%29%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：养生(2) 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：养生(2)（赵曼赟）（https://icourse.club/course/826/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00118
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BD%93%E9%80%82%E8%83%BDI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：体适能I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/service/svc-student/13795.html）。
+  - 课程代码：PE00119
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E4%BD%93%E9%80%82%E8%83%BDII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：体适能II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/service/svc-student/13795.html）。
+  - 课程代码：PE00120
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%89%8B%E7%90%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：手球II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/wp-content/uploads/2021/11/%E4%B8%AD%E5%9B%BD%E7%A）。
+  - 课程代码：PE00122
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E9%87%8E%E5%A4%96%E7%94%9F%E5%AD%98II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：野外生存II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：野外生存II（柴松）（https://icourse.club/course/12898/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00124
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%B7%86%E6%8B%B3%E9%81%93I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：跆拳道I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/96868.htm）。
+  - 课程代码：PE00125w
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%B7%86%E6%8B%B3%E9%81%93II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：跆拳道II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/96868.htm）。
+  - 课程代码：PE00126w
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%B8%B8%E6%B3%B3%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：游泳 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://ef.ustc.edu.cn/info/1011/1932.htm）。
+  - 课程代码：PE00127
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%8B%B3%E5%87%BBI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：拳击I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1047/92405.htm）。
+  - 课程代码：PE00128w
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%8B%B3%E5%87%BBII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：拳击II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：拳击II（李达）（https://www.icourse.club/course/22639/?sort_by=upvote&rating=5），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00129w
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%95%A3%E6%89%93I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：散打I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：散打I（李达）（https://icourse.club/course/22640/?sort_by=score_desc&rating=5），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00130w
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%95%A3%E6%89%93II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：散打II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：散打II（李达）（https://www.icourse.club/course/22641/?sort_by=score_desc），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00131w
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%91%9C%E4%BC%BDI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：瑜伽I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：瑜伽I（孙璐璐）（https://icourse.club/course/20172/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00132
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%91%9C%E4%BC%BDII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：瑜伽II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：瑜伽II（王林）（https://icourse.club/course/22642/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00133
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%8B%93%E5%B1%95%E8%AE%AD%E7%BB%83II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：拓展训练II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：拓展训练II（李达）（https://icourse.club/course/22643/?sort_by=score_desc&term=20222），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00139
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%AD%A6%E6%9C%AFI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：武术I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/index.htm）。
+  - 课程代码：PE00140
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%AD%A6%E6%9C%AFII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：武术II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：武术II（李波）（https://icourse.club/course/12906/?sort_by=score&term=20182），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00141
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E8%87%AA%E5%8D%AB%E9%98%B2%E8%BA%AB%E6%9C%AFI%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：自卫防身术I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：自卫防身术I（唐莉）（https://icourse.club/course/21375/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00145
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E8%87%AA%E5%8D%AB%E9%98%B2%E8%BA%AB%E6%9C%AFII%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：自卫防身术II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：自卫防身术II（唐莉）（https://icourse.club/course/19565/?sort_by=score&rating=5），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00146
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E9%BE%99%E7%8B%AE%E8%BF%90%E5%8A%A8I%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：龙狮运动I 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://faculty.ustc.edu.cn/xiaotengfei/zh_CN/index.htm）。
+  - 课程代码：PE00148
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E9%BE%99%E7%8B%AE%E8%BF%90%E5%8A%A8II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：龙狮运动II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/96854.htm）。
+  - 课程代码：PE00149
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%8A%B1%E6%A0%B7%E6%BB%91%E5%86%B0II%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：花样滑冰II 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/wp-content/uploads/2026/09/%E6%95%99%E5%AD%9720262）。
+  - 课程代码：PE00155
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E5%8C%B9%E5%85%8B%E7%90%83ll%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：匹克球ll 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：匹克球ll（刘德海）（https://icourse.club/course/27201/），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00157
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E6%9E%81%E9%99%90%E9%A3%9E%E7%9B%98%28%E4%B8%93%E8%AE%AD%29%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：极限飞盘(专训) 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：极限飞盘(专训)（柴松）（https://icourse.club/course/21376/?sort_by=upvote&term=20241），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00527
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E9%87%8E%E6%88%98%E8%BF%90%E5%8A%A8%28%E4%B8%93%E8%AE%AD%29%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：野战运动(专训) 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：野战运动(专训)（王永）（https://icourse.club/course/21377/?sort_by=upvote&term=20242），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00528
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E8%87%AA%E8%A1%8C%E8%BD%A6%28%E4%B8%93%E8%AE%AD%29%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：自行车(专训) 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://news.ustc.edu.cn/info/1049/30537.htm）。
+  - 课程代码：PE00530
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E5%8F%B0%E7%90%83%28%E4%B8%93%E8%AE%AD%29%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：台球(专训) 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 https://www.teach.ustc.edu.cn/service/svc-student/13795.html）。
+  - 课程代码：PE00531
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E8%B6%8A%E9%87%8E%E6%BB%91%E9%9B%AA%EF%BC%88%E4%B8%93%E8%AE%AD%EF%BC%89%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：越野滑雪（专训） 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：越野滑雪（专训）（窦盛凯）（https://www.icourse.club/course/25975/?sort_by=pubtime_desc&term=20252），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE00532
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E4%BC%A0%E7%BB%9F%E5%81%A5%E8%BA%AB%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：传统健身 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：传统健身（https://mooc.course.ustc.edu.cn/mooc-ans/course/419670000000077.html?edit=true），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：ustc-mooc
+  - 课程代码：PE1501
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.google.com/search?q=%E6%A1%A5%E7%89%8C%E5%9F%BA%E7%A1%80%E8%AE%B2%E5%BA%A7%E4%B8%8E%E6%8A%80%E5%B7%A7%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：桥牌基础讲座与技巧 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：检索到 USTC 相关页面但无本课课程/资料页（如 http://news.ustc.edu.cn/info/1055/96505.htm）。
+  - 课程代码：PE1502
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.google.com/search?q=%E7%AF%AE%E7%90%83%E6%96%87%E5%8C%96%E4%B8%8E%E7%BB%8F%E5%85%B8%E6%AF%94%E8%B5%9B%E8%B5%8F%E6%9E%90%20%E4%B8%AD%E7%A7%91%E5%A4%A7&hl=zh-CN&num=20>
+  - 查询：篮球文化与经典比赛赏析 中科大
+  - 检查范围：Google 网页搜索前10条（中科大限定词）；命中 USTC/评课社区/GitHub/GitLab/资料站时打开原页核对课名与课程号
+  - 说明：命中并打开原页：篮球文化与经典比赛赏析（陈若涵）（https://www.icourse.club/course/25974/?sort_by=score&rating=5），页面课名与官方课名一致（未标注课程号）。
+  - 来源 ID：icourse-club
+  - 课程代码：PE1901

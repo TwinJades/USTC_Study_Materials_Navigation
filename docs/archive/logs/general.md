@@ -1,0 +1,1174 @@
+# 检索记录 · general
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 246 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/general.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-12-12 · GitHub · 待核验 · <https://github.com/ly382965/USTC_learning_materials/tree/main/3FA%20Digital%20Signal%20Processing>
+  - 查询：#62 数字信号处理目录三份试卷 PDF 页首核对
+  - 检查范围：目录文件清单；2021-2022有答案.pdf、DSP期末2023回忆版.pdf、数字信号处理2021-2022秋期末考试（热血回忆版）.pdf 完整下载与页首；评课社区课程页 25882 匿名页
+  - 说明：三份 PDF 页首只写 DSP／数字信号处理，未见课号或 A/B 层次；现行目录中 EE2009 与 EE2005A 同名「数字信号处理A」，证据不足，不挂课号、不登记正式资料，仅留候选。与 EE2009 登录条目（课程页 25882）是否同文件或同卷须比对登录附件，本轮不使用登录附件。2021-2022有答案.pdf 含学生批注，官方身份未核实。
+  - 来源 ID：eng-github-ly382965-materials、icourse-club
+- 2026-11-30 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/ElvishScout/course-resources/-/tree/main/ai>
+  - 查询：#19 Course Resources 人工智能课件与学生笔记
+  - 检查范围：ai 目录下的 Agents、Problem solving search 课件及笔记，抽读 ai/02.md；对照已收人工智能导论课件入口。
+  - 说明：AIMA 章节主题有重叠，不能据此认定为同文件或区分 AI2001A/B；缺少课程归属证据，本轮不收录。
+- 2026-11-30 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/tangmq/database-lab>
+  - 查询：#19 tangmq 数据库课程设计
+  - 检查范围：默认分支 README、公开文件树和《数据库课程设计》正文。
+  - 说明：短视频共享站的学生设计报告；代码说明与测试未完成，未见课号。本轮只保留线索，不挂课、不收录。
+- 2026-11-30 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/yinghuaustc/aicourse>
+  - 查询：#19 AICourse 强化学习游戏决策实验
+  - 检查范围：仓库 README、实验目录与 DQN 讲义、2025 春课程组教学说明及周英华授课记录。
+  - 说明：讲义与骨架可匿名读取，但未标明课程版本或班次；维护者有 A、B 及未分型课程记录，不能据此定课。README 同时写明供内部交流。本轮不收录，不逐一登记同源 forks。
+- 2026-11-30 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/antonio_liz/ustc>
+  - 查询：#19 超分页线索 antonio_liz/ustc 学生资料汇编
+  - 检查范围：旧补扫命中与公开目录；定向核查复变函数、数据库、数据结构试卷目录，及数据库作业原文件。
+  - 说明：该仓不是无课程资料，复杂系统项目已收。数据库作业与袁平波原站同哈希；复变 A 两套期末卷和数据结构同学年卷已有条目。未完成来源与版本核实的汇编文件不批量录入；只留定向线索，不续扫此仓全部分页。
+- 2026-11-30 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/bzliustc/lonianeo>
+  - 查询：#19 超分页线索 lonianeo 学生笔记与作业
+  - 检查范围：旧补扫命中、README、数据结构与计算系统相关笔记及作者指定的 Gitee 原仓。
+  - 说明：USTCGit 为作者声明的备份；原仓 https://gitee.com/bzliustc/cs_forge_2 可匿名定位。抽读笔记未定课号，包含个人作业；不重复收备份，后续有明确课号时只查原仓的相应文件。
+- 2026-11-30 · 公开网页 · 已查看 · <https://git.ustc.edu.cn/explore/projects>
+  - 查询：#19 USTCGit 匿名公开项目默认分支补扫对账
+  - 检查范围：复核历史 293 项补扫（183 项已读完、33 项超分页、77 项无可用文件树）。按首轮台账逐个匿名复查这 77 项的项目元数据、分支、main 文件树和网页；77 项元数据均返回 200 并标 main，文件树均为 404。
+  - 说明：64 项分支列表返回空数组且页面注明仓库为空；13 项分支列表为 404 且项目页注明 No repository。均无可读取的公开文件树。另复核 33 项的旧筛查结果，不重新逐页扫描软件项目。
+- 2026-11-25 · 公开网页 · 已查看 · <https://ustcphyexam.github.io/USTC/26FaQFT1MidGDN.pdf>
+  - 查询：#14 高道能 2026 秋量子场论期中回忆版
+  - 检查范围：公开 PDF 卷头与全文、原站 _pages/Physics.md、评课社区 PHYS5003P01、物理学学科硕士培养方案（2025 版）和本站本科课号清单。
+  - 说明：确为 2026 年 11 月 15 日期中的回忆版；对应 PHYS5003P，未在本站固定本科开课清单内，不挂到 PHYS1010 或其他课程。
+  - 来源 ID：ustc-phy-exam
+- 2026-11-20 · 公开网页 · 待核验 · <https://cfmath-notes.pages.dev/cours/proba-dis/>
+  - 查询：Probabilités discrètes / 离散概率
+  - 检查范围：读 2024/2025 原站资料页并查现有课程索引、官方课程搜索。
+  - 说明：有法语概率入门讲义与习题，但未核到匹配课号。保留原始入口，不挂到普通概率论或离散数学。
+  - 来源 ID：cfmath-notes
+- 2026-11-19 · GitHub · 无相关结果 · <https://github.com/USTC-Resource/USTC-Course/blob/d091d4d43df88d6744e4c914825afa8f5019d95f/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/exams/%E8%80%83%E5%89%8D%E8%A1%A5%E5%85%85%E9%A2%98.pdf>
+  - 查询：旧库历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 16 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 16 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：两页均为图片扫描，文本层仅 2 个字符且嵌入字体无 ToUnicode，无法匿名读取内容；文件名仅提示考前补充题，材料性质与课程归属（A/B）均无法确证，不计新增；README 仅一行课程主页链接（home.ustc.edu.cn/~weihuang/pde/），无独立学习内容。；README 仅徐云课程主页链接（staff.ustc.edu.cn/~xuyun/algcs.htm），无独立学习内容。
+  - 来源 ID：gh-ustc-resource
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/>
+  - 查询：评课社区快照资料核验与致谢
+  - 检查范围：核对评课数据包快照 19194 个课程页、50248 条点评及其附件/外链；起点 2026-10-29T09:33:55Z
+  - 说明：致谢：感谢 GitHub 用户 Amsors（https://github.com/Amsors）提供评课数据包；经本次复核与查重，由该包取得 144 条净新增资料。
+  - 来源 ID：icourse-club
+- 2026-11-18 · 官方开课目录 · 已查看 · <https://catalog.ustc.edu.cn/api/teach/semester/list>
+  - 查询：npm run collect:courses真实直连采集验收
+  - 检查范围：带官方Referer的采集脚本成功读取四学期全部响应；本科1567/1525/49/1609条、独立课程600/628/42/633、合并1184；排除研究生3587条；无无效记录、名称变化、分类变化或最终类别冲突
+  - 说明：早先无Referer的Node请求502不代表官方不可达。贯通标记不同不构成同码课程冲突。本科贯通保留；最终仅写code/name，教学班及原响应未保存。
+- 2026-11-18 · 官方开课目录 · 已查看 · <https://catalog.ustc.edu.cn/query/lesson>
+  - 查询：四学期官方本科开课全集；education.cn === 本科
+  - 检查范围：Edge同源完整读取semester/list和lesson/list-for-teach/401,421,441,461；独立本科课程600/628/42/633；合并1184；逐学期同码异名及跨学期名称变化均无
+  - 说明：本科贯通不排除；最终课程仅保存code/name。Node直连HTTP502，Edge正常。未保存教学班、选课人数或原始响应。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/ezhao-bio/ustc-bio>
+  - 查询：完整文件树检查 ezhao-bio/ustc-bio
+  - 检查范围：134 个 blob 完整文件树与 README.tex 目录（章节为保研/分班/交流/竞赛等）
+  - 说明：是生院学业指南（LPPL-1.3c），不是任何一门课的学习资料，按“不冒充每门生物课资料”不挂课。
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/Physics-Lee/2023_Spring_System_Biology_USTC>
+  - 查询：完整文件树检查 Physics-Lee/RNA-seq 与 2023_Spring_System_Biology_USTC
+  - 检查范围：两仓库完整文件树（77 / 37 个 blob）与 README
+  - 说明：内容为系统生物学课程 lab 与项目（snakemake/DLC 数据）；本切片 224 门本科课中没有“系统生物学”，本科层级与课程代码均未确认，不挂课。
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/dasWalpurgis/USTC>
+  - 查询：读取 README + 完整文件树
+  - 检查范围：README 全文 + 89 个 blob 完整文件树（main，未截断）
+  - 说明：README 说明按课程大类分目录、文件未开源；确认物理化学I/物理化学实验/量子化学/分子光谱学/化学动力学/化学物理进展等目录与文件。
+  - 来源 ID：chembio-daswalpurgis
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/>
+  - 查询：AList /api/fs/list 列出根目录与“其他”目录
+  - 检查范围：根目录 7 项 + “其他”目录 5 项 + 化学原理 / 无机化学 / 有机化学A1 / 脑与认知科学导论子目录逐项列文件；另抽取有机化学A1 的 5 份试卷 + 2 份参考答案 + 脑与认知科学导论“往年卷.pdf”正文核对年份、卷型与答案范围
+  - 说明：根目录无化学/生物类目；“其他”下 3 个目录属本切片（另 2 项为军事理论、科学工程与技术导论大抄，不属本切片）。正文检查确认 2015—2016、2016—2017、2018—2019、2021—2022 与 2023 秋季卷的科目/学期/卷型；检查范围与未打开部分见各资源 coverage.note。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/flimmernz/course-note>
+  - 查询：读取 README + 完整文件树
+  - 检查范围：README 全文 + 19 个 blob 完整文件树（main，未截断）
+  - 说明：README 明列本科阶段三门课（材料制备与加工、固体材料结构基础、物化实验）；物化实验目录 15 份报告。
+  - 来源 ID：chembio-flimmernz
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/>
+  - 查询：224 门课逐课站内搜索 + 课程页读取
+  - 检查范围：224 次站内搜索（每次取结果页课程链接）+ 每课最多 2 个候选课程页，读取页头课程号/开课单位/学期与点评内附件/外链
+  - 说明：192/224 门课经课程号前缀或课程名匹配到课程页；附件均需登录下载，外链多为教师主页。
+  - 来源 ID：icourse-club
+- 2026-11-18 · 公开网页 · 已查看 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：读取 llms.txt 与化学相关页面
+  - 检查范围：llms.txt 52 个条目全量标题 + 化学页与 3 个子页（化学原理B、分析化学I、无机与分析化学实验）正文；3 个 easylink 短链在浏览器打开核验落地文件名
+  - 说明：化学类仅 3 门课页；教材/习题集条目为出版书电子版，按方案排除；试卷与 PPT 条目已核验落地页。
+  - 来源 ID：ustcguide-gitbook
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Brilliant-Pig-CN/ustc-undergraduate-course-resources>
+  - 查询：Brilliant-Pig-CN/ustc-undergraduate-course-resources
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：仅README骨架（主agent已核验）
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/EnjieMao/BSP>
+  - 查询：EnjieMao/BSP
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：README/骨架，无课程学习资料（方案导入排除）
+- 2026-11-18 · GitHub · 工具 · <https://github.com/Enthusjast/USTC-catalog-CLI>
+  - 查询：Enthusjast/USTC-catalog-CLI
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：教务目录命令行工具（主agent已核验）
+- 2026-11-18 · GitHub · 工具 · <https://github.com/Kobe972/ustc-course-spider>
+  - 查询：Kobe972/ustc-course-spider
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：课程资源爬虫脚本，不含课程资料
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/outman123/USTC-SSE-Courses>
+  - 查询：outman123/USTC-SSE-Courses
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：研究生软件学院课程资料，非本科（主agent已核验）
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/Phiyu/Physical_Cosmology>
+  - 查询：Phiyu/Physical_Cosmology
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：ASTR6403P 研究生课程（主agent已核验）
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/piandi/EngThermoDyn>
+  - 查询：piandi/EngThermoDyn
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：华南理工课程，非中科大（主agent已核验）
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Serelive/BIO4502e>
+  - 查询：Serelive/BIO4502e
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：骨架仓库，无实际资料（方案导入排除）
+- 2026-11-18 · GitHub · 工具 · <https://github.com/USTC-iCourse/ustc-course>
+  - 查询：USTC-iCourse/ustc-course
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：课程资源爬虫/工具仓库，不含课程资料本身
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/Xuanyiyiren/Fundamental-Laboratory-Experiment-in-Nuclear-Electronics>
+  - 查询：Xuanyiyiren/Fundamental-Laboratory-Experiment-in-Nuclear-Electronics
+  - 检查范围：仓库定位与用途核对（README/元数据）
+  - 说明：复旦课程，非中科大（主agent已核验）
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/>
+  - 查询：share.feixu.site AList POST /api/fs/list 递归列出「计算机类」
+  - 检查范围：递归读取 /计算机类 共24个目录、196条目（含1个根文件），逐目录文件名记录在案；未下载文件正文
+  - 说明：按目录与文件名建立试题/讲义条目；站内声明仅可学习不得商用；教材/课本类扫描未收录。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM>
+  - 查询：guch8017/USTC_CS_EXAM README 表格 + git tree
+  - 检查范围：README 全表（课程/授课/层次/年份）与169个文件路径逐一比对；硕士课程行未纳入本科资源
+  - 说明：README 明确标注年份与卷型；硕士/研究生课程（组合数学、高级数据库、算法设计与分析、机器学习方法等）排除。
+  - 来源 ID：eng-github-guch8017
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=操作系统>
+  - 查询：icourse.club 课程搜索 + 课程页
+  - 检查范围：119个课程名各1次搜索首页；icourse-nos.json 记录 106 个代码的 249 个课程页 URL 与课程号（课程号前缀与官方 119 码比对）；13 个代码仅见搜索结果、无课程页课程号证据：CS4017e、CS4502、DS2002、DS3001、DS3002、IS1901、IS3001、IS3002、IS3003、IS3004、IS3005、IS3006、IS4006
+  - 说明：课程页课程号为官方代码+教学班后缀，不能作为官方代码；未登录、附件未下载。逐码页面证据见 .task-work/Computing/evidence/icourse-nos.json。
+  - 来源 ID：icourse-club
+- 2026-11-18 · 公开网页 · 已查看 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：ustcguide.gitbook.io/coursedata llms.txt 与课程页
+  - 检查范围：读取 llms.txt 全部56条目录；打开数据结构、计算机网络、图论(TODO)、近世代数与数论(TODO)页面核对标题与正文长度
+  - 说明：标TODO页面无实际资料，未作为资源；序说明含教材扫描版，按方案排除教材下载。
+  - 来源 ID：ustcguide-gitbook
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.so.com/s?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%22+site%3Austc.edu.cn>
+  - 查询：360搜索 "课程名" site:ustc.edu.cn（批量119课程名）
+  - 检查范围：前约20次查询返回200并可解析结果，随后同一URL返回302/6472字节拦截页；停止批量调用
+  - 说明：改用 Bing（真实浏览器页面上下文）完成逐课检索，360 结果未作为资源证据。
+- 2026-11-18 · 公开网页 · 访问受限 · <https://search.brave.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%22+USTC>
+  - 查询：Brave Search HTML 逐课 "课程名" USTC
+  - 检查范围：前3次可解析结果，随后全部429（66385字节错误页），重试一次仍429
+  - 说明：Brave 仅用于确认可解析结构，未作为最终证据；改 Bing。
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/USTC-Resource/USTC-Course>
+  - 查询：USTC-Resource/USTC-Course
+  - 检查范围：仓库/站点原页面与树/索引；branch=master
+  - 说明：master；911条路径；CS为主；模拟与数字电路/计算机网络课程代码未确认，未挂本切片。
+  - 来源 ID：gh-ustc-resource
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/Kobe972/ustc_course_plus>
+  - 查询：Kobe972/ustc_course_plus
+  - 检查范围：仓库/站点原页面与树/索引；branch=main
+  - 说明：main；1976条路径；模拟与数字电路/量子物理代码未确认，记为候选。
+  - 来源 ID：gh-kobe972
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Melmaphother/ustc-course-resources>
+  - 查询：Melmaphother/ustc-course-resources
+  - 检查范围：仓库/站点原页面与树/索引；branch=main
+  - 说明：main；309条路径；计算机网络目录仅README，量子物理代码未确认；不计资料。
+  - 来源 ID：eng-github-melmaphother
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/USTC-CS-Course-Resource/USTC-CS-Resources>
+  - 查询：USTC-CS-Course-Resource/USTC-CS-Resources
+  - 检查范围：仓库/站点原页面与树/索引；branch=master
+  - 说明：master；5078条路径；运筹学基础属CS4012、模拟与数字电路实验代码未确认，未挂本切片。
+  - 来源 ID：gh-ustc-cs-resources
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guidongnan/ustc_ds_undergraduate_course>
+  - 查询：guidongnan/ustc_ds_undergraduate_course
+  - 检查范围：仓库/站点原页面与树/索引；branch=main
+  - 说明：main；310条路径；数据科学学院资料；信号与系统/计算机网络/运筹学课程代码未确认，未挂本切片。
+  - 来源 ID：gh-guidongnan
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/>
+  - 查询：USTC评课社区（icourse.club）
+  - 检查范围：仓库/站点原页面与树/索引；branch=n/a
+  - 说明：按179个官方课程号逐一搜索并打开候选课程页；178/179有课程页，176个页面课程号前缀匹配；附件部分需登录。
+  - 来源 ID：icourse-club
+- 2026-11-18 · 官方开课目录 · 已查看 · <https://catalog.ustc.edu.cn/query/lesson>
+  - 查询：中国科学技术大学课程目录（官方）
+  - 检查范围：仓库/站点原页面与树/索引；branch=n/a
+  - 说明：POST /api/teach/course/infos 批量179个代码，179/179返回dept/discipline/courseCategory/中文简介；仅用于分类依据。
+  - 来源 ID：eng-catalog
+- 2026-11-18 · 公开网页 · 已查看 · <https://ustcguide.gitbook.io/coursedata>
+  - 查询：USTC课程资料簿（GitBook）
+  - 检查范围：仓库/站点原页面与树/索引；branch=n/a
+  - 说明：llms.txt目录6478B+5个同名课程页；无再分发许可，仅原页导航；未将同名页冒充已确认课程。
+  - 来源 ID：ustcguide-gitbook
+- 2026-11-18 · GitHub · 无相关结果 · <https://api.github.com/search/repositories>
+  - 查询：GitHub repository search: 精确课名+USTC/中科大
+  - 检查范围：q="信号与系统" USTC、信号与系统 USTC、自动控制原理 中科大 等
+  - 说明：仓库搜索只匹配仓库名/描述/topics，不搜文件内容；中文精确课名多为0，改用13仓库tree扫描。
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/topics/ustc-course>
+  - 查询：topic:ustc-course / topic:ustc
+  - 检查范围：实际读取topic仓库列表（3/153条）
+  - 说明：topic:ustc-course仅iCourse平台/软院笔记等，无增量本科工科课程仓库；topic:ustc未发现本切片新课程仓库。
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/Phiyu/Physical_Cosmology>
+  - 查询：Phiyu/Physical_Cosmology
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：ASTR6403P研究生课程，非本科切片
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/outman123/USTC-SSE-Courses>
+  - 查询：outman123/USTC-SSE-Courses
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：研究生软件学院课程，非本科切片
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/piandi/EngThermoDyn>
+  - 查询：piandi/EngThermoDyn
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：华南理工课程，非USTC
+- 2026-11-18 · GitHub · 重复或镜像 · <https://github.com/Xuanyiyiren/Fundamental-Laboratory-Experiment-in-Nuclear-Electronics>
+  - 查询：Xuanyiyiren/Fundamental-Laboratory-Experiment-in-Nuclear-Electronics
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：复旦大学课程，非USTC
+- 2026-11-18 · GitHub · 工具 · <https://github.com/Enthusjast/USTC-catalog-CLI>
+  - 查询：Enthusjast/USTC-catalog-CLI
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：课程目录工具，非学习资料
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Brilliant-Pig-CN/ustc-undergraduate-course-resources>
+  - 查询：Brilliant-Pig-CN/ustc-undergraduate-course-resources
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：仅README骨架，无实际资料
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/EnjieMao/BSP>
+  - 查询：EnjieMao/BSP
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：仅骨架，无增量资料
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Serelive/BIO4502e>
+  - 查询：Serelive/BIO4502e
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：仅骨架，无增量资料
+- 2026-11-18 · GitHub · 工具 · <https://github.com/USTC-iCourse/ustc-course>
+  - 查询：USTC-iCourse/ustc-course
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：评课社区平台源码，工具非资料
+- 2026-11-18 · GitHub · 工具 · <https://github.com/Kobe972/ustc-course-spider>
+  - 查询：Kobe972/ustc-course-spider
+  - 检查范围：仓库元数据/README/树已核验
+  - 说明：爬虫工具，非学习资料
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=USTC+%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F>
+  - 查询：Bing HTML/RSS 搜索
+  - 检查范围：2026-11-18实际请求
+  - 说明：Bing HTML与format=rss均返回无关垃圾结果/反爬，未采用；未写成no_relevant_result，未宣称全网无资料。
+- 2026-11-18 · 公开网页 · 访问受限 · <https://html.duckduckgo.com/html/?q=USTC+%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F>
+  - 查询：DuckDuckGo HTML
+  - 检查范围：2026-11-18实际请求
+  - 说明：HTTP 202 bot-detection challenge；未写成no_relevant_result，未宣称全网无资料。
+- 2026-11-18 · 公开网页 · 访问受限 · <https://search.brave.com/search?q=%22%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%22+USTC>
+  - 查询：Brave Search
+  - 检查范围：2026-11-18实际请求
+  - 说明：HTTP 429；未写成no_relevant_result，未宣称全网无资料。
+- 2026-11-18 · 公开网页 · 访问受限 · <https://search.brave.com/search?q=USTC+%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F>
+  - 查询：web_search工具多provider
+  - 检查范围：2026-11-18实际请求
+  - 说明：parallel/exa/firecrawl 429；startpage无内容；DDG challenge；未写成no_relevant_result，未宣称全网无资料。
+- 2026-11-18 · 公开网页 · 访问受限 · <https://faculty.ustc.edu.cn/jsjg.jsp?wbtreeid=1001>
+  - 查询：中国科大教师主页检索
+  - 检查范围：2026-11-18实际请求
+  - 说明：POST检索返回“系统正在重建索引，请稍后查询”；未写成no_relevant_result，未宣称全网无资料。
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.teach.ustc.edu.cn/?s=%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F>
+  - 查询：教务处站内搜索
+  - 检查范围：2026-11-18实际请求
+  - 说明：搜索页200但服务端无结果条目；REST API 401“Only authenticated users”；未写成no_relevant_result，未宣称全网无资料。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/lrel7/USTC-COD-SP24>
+  - 查询：lrel7/USTC-COD-SP24
+  - 检查范围：完整git tree逐路径匹配本切片179门官方课名/代码
+  - 说明：master；完整git tree 2545条路径；计算机组成原理/COD实验工程，无本切片官方课名/代码映射；未强挂工程课程。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/TinyRubbish/Course-Materials>
+  - 查询：TinyRubbish/Course-Materials
+  - 检查范围：完整git tree逐路径匹配本切片179门官方课名/代码
+  - 说明：main；完整git tree 5435条路径；仅操作系统原理与设计、计算机组成原理两门CS课程目录，无本切片映射；交Computing切片。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/Xuanyiyiren/Fundamental-Laboratory-Experiment-in-Nuclear-Electronics>
+  - 查询：核验核电子学基础实验学校归属
+  - 检查范围：实际读取README及部分文件树，省略648文件未读
+  - 说明：README明确复旦大学核科学与技术系，不是中科大资料，不映射课程。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/Phiyu/Physical_Cosmology>
+  - 查询：核验Physical_Cosmology本科适用性
+  - 检查范围：实际读取README及文件树
+  - 说明：README明确ASTR6403P Physical Cosmology研究生课程，不映射本科；内嵌Modern Cosmology教材下载不纳入。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/piandi/EngThermoDyn>
+  - 查询：核验工程热力学资料学校归属
+  - 检查范围：实际读取README及文件树；未打开人员名单等文件
+  - 说明：README明确South China University of Technology华南理工大学能源化工方向，不是中科大资料；不收录。
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/outman123/USTC-SSE-Courses>
+  - 查询：核验USTC-SSE-Courses本科适用性
+  - 检查范围：实际读取README及部分文件树，未读取省略的81文件
+  - 说明：README明确中国科学技术大学软件学院研一课程资料，不映射本科；不因同名概率论/计算机课而挂本科代码。
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/>
+  - 查询：从根目录递归分页读取站点匿名 AList 列表
+  - 检查范围：站点公开列表 7 个大类、102 个目录、754 个唯一文件，最大深度 4；102 个目录以更小页长复核结果一致，两个目录实际跨页；未发现漏读或受阻目录。
+  - 说明：754 个文件均可匿名取得文件页元数据；8 个文件抽样获取正文范围，均收到 206（一个首次返回存储侧签名错误，重试成功）。目录全遍历不等于逐文件正文、课程归属、授权或全年份核验。未保存临时签名或发布文件。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB>
+  - 查询：复核计算机类公开目录
+  - 检查范围：逐项复核 172 个公开文件及 60 个已登记分享位置；优先复用现有等价资源。
+  - 说明：64 个已有等价、42 个修正位置、43 个新核验文件；其中 18 条新资源与现有资源补镜像。外校题、研究生入学题、课程范围外和出版辅导书等不收录。目录返回不是文件可下载证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BA%E5%A4%8D%E4%B9%A0_ByPocket.pdf>
+  - 查询：我的科大：/计算机类/人工智能/人工智能导论复习_ByPocket.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：手写复习笔记，标题“人工智能导论”与官方 011119 人工智能基础、AI2001A/B 人工智能导论均不完全一致，且无课程代码；不自动挂载。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/C%E8%AF%AD%E8%A8%80%E9%80%89%E6%8B%A9%E9%A2%98%E5%BA%93%E5%8F%8A%E7%AD%94%E6%A1%88.doc>
+  - 查询：我的科大：/计算机类/计算机程序设计/C语言选择题库及答案.doc
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：通用 C 语言选择题库，无学校/课程代码；无法确认属于 CS1003/CS1003L。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E5%BA%93%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98%E7%B2%BE%E9%80%89.pdf>
+  - 查询：我的科大：/计算机类/数据库系统/数据库考试试题精选.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：40 页扫描题集，封面只有“数据库考试试题精选”，无课程代码、无 USTC 标识；无法确认属于 011147 还是 210514。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E3%80%8A%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%B5%84%E6%96%99.doc>
+  - 查询：我的科大：/计算机类/数据结构/《数据结构》期末考试试题及答案资料.doc
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文标题“数据结构》期末考试试题及答案（2003—2004 学年第 2 学期）”，无学校/课程代码；无法确认是否 USTC 210070/CS2502A/B。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E8%AF%95%E5%8D%B7.pdf>
+  - 查询：我的科大：/计算机类/数据结构/数据结构试卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：32 页手写答案与多份“数据结构试卷 A”，无学校、课程代码或年份；无法确认归属。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E8%AF%95%E5%8D%B73.pdf>
+  - 查询：我的科大：/计算机类/数据结构/数据结构试卷3.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：38 页扫描选择题库，无学校/课程代码；OCR 仅能读出题干，无法确认课程归属。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%B5%84%E6%96%99.doc>
+  - 查询：我的科大：/计算机类/数据结构/数据结构试题及答案资料.doc
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文为“2012 年数据结构期末考试题及答案”，无学校/课程代码；无法确认是否 USTC 课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%B5%84%E6%96%992.doc>
+  - 查询：我的科大：/计算机类/数据结构/数据结构试题及答案资料2.doc
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：判断题/选择题汇编，无学校、课程代码或年份；无法确认课程归属。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/C%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E8%AF%95%E9%A2%98%E9%9B%86%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/计算机类/计算机程序设计/C语言程序设计试题集及答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2009 年“《C语言程序设计》精品课件制作小组”通用试题集，非 USTC 课程材料；来源与课程归属未确认。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/C%E8%AF%AD%E8%A8%80%E8%80%83%E8%AF%95%E9%A2%98%E5%BA%93%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/计算机类/计算机程序设计/C语言考试题库及答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：“C 语言理论上机考试选择题部分（共 200 题）”通用题库，非 USTC CS1003 试卷；来源未确认。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/2022%E5%B9%B4%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B%E5%88%9D%E8%B5%9B%EF%BC%88%E9%9D%9E%E6%95%B0%E5%AD%A6%E7%B1%BB%EF%BC%89.pdf>
+  - 查询：我的科大：/数学类/大学生数学竞赛/2022年全国大学生数学竞赛初赛（非数学类）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：竞赛/培训材料，1184 门本科课程全集无“大学生数学竞赛”课程；不属于正式课程资源。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%A4%A7%E5%AD%A6%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B%E5%9F%B9%E8%AE%AD%E6%95%99%E6%9D%90.pdf>
+  - 查询：我的科大：/数学类/大学生数学竞赛/清华大学大学数学竞赛培训教材.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：竞赛/培训材料，1184 门本科课程全集无“大学生数学竞赛”课程；不属于正式课程资源。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B/%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B%E7%9C%9F%E9%A2%98%E9%9B%86%E9%94%A6.pdf>
+  - 查询：我的科大：/数学类/大学生数学竞赛/全国大学生数学竞赛真题集锦.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：竞赛/培训材料，1184 门本科课程全集无“大学生数学竞赛”课程；不属于正式课程资源。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/2023%E7%A7%8B%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E5%BC%95%E8%AE%BA%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89.pdf>
+  - 查询：我的科大：/数学类/微分方程/2023秋微分方程引论习题课讲义.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：“微分方程引论”不在 1184 门本科课程全集（相近课程为 001101 常微分方程、001122 偏微分方程、MATH2502 微分方程概论，但名称/课程对象不符）；不挂课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B/%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E5%BC%95%E8%AE%BA%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0.pdf>
+  - 查询：我的科大：/数学类/微分方程/微分方程引论课程笔记.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：“微分方程引论”不在 1184 门本科课程全集（相近课程为 001101 常微分方程、001122 偏微分方程、MATH2502 微分方程概论，但名称/课程对象不符）；不挂课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%AC%A6%E5%8F%B7%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6/Mathematica%E5%B8%B8%E7%94%A8%E5%87%BD%E6%95%B0%E8%A1%A8.pdf>
+  - 查询：我的科大：/数学类/符号计算软件/Mathematica常用函数表.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：“符号计算软件”不在 1184 门本科课程全集；为通用软件函数表，不是本课程资源。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%AC%A6%E5%8F%B7%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6/Mathematica%E5%B8%B8%E7%94%A8%E5%87%BD%E6%95%B0%E8%A1%A8.xlsx>
+  - 查询：我的科大：/数学类/符号计算软件/Mathematica常用函数表.xlsx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：“符号计算软件”不在 1184 门本科课程全集；为通用软件函数表，不是本课程资源。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B%E8%BE%85%E5%AF%BC%E8%AE%B2%E5%BA%A7%C2%B7%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E4%B8%8E%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0.pdf>
+  - 查询：我的科大：/数学类/线性代数/全国大学生数学竞赛辅导讲座·解析几何与线性代数.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：前者为全国大学生数学竞赛培训讲座；后者封面为“线性代数考研辅导讲义”，均非本科课程，不在 1184 门课程范围。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%B4%E7%90%86.pdf>
+  - 查询：我的科大：/数学类/线性代数/线性代数知识点整理.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：前者为全国大学生数学竞赛培训讲座；后者封面为“线性代数考研辅导讲义”，均非本科课程，不在 1184 门课程范围。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E5%85%B6%E4%BB%96/%E5%8C%96%E5%AD%A6%E5%8E%9F%E7%90%86%20%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6/%E6%8C%A5%E5%8F%91%E6%80%A7%E6%BA%B6%E8%B4%A8%E9%A5%B1%E5%92%8C%E8%92%B8%E6%B0%94%E5%8E%8B%E5%85%AC%E5%BC%8F%E7%9A%84%E8%AE%A8%E8%AE%BA.pdf>
+  - 查询：我的科大：/其他/化学原理 无机化学/挥发性溶质饱和蒸气压公式的讨论.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：单页 PDF 讨论教材饱和蒸气压公式；与同目录已核验的“化学原理A 第三次习题课”同为 2022 秋、同一排版，但正文未标课程名/课程代码，不能仅凭目录名定归属。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E8%8B%B1%E8%AF%ADU%E6%A0%A1%E5%9B%AD%E7%AD%94%E6%A1%88.txt>
+  - 查询：我的科大：/英语类/英语U校园答案.txt
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：65 字节指针文件，内容仅为 mp.weixin.qq.com 公众号主页链接，无答案正文；大学英语课程存在但无法定位具体课程，链接也不是稳定原文。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/>
+  - 查询：复核其他、英语类、入学考与校规校纪、政治类
+  - 检查范围：其他 19、英语类 8、入学考与校规校纪 34、政治类 21，共 82 个文件。
+  - 说明：20 个已有等价、17 个修正或补齐文件位置、2 条新资源、2 个候选、41 个边界外。入学分级、校纪测试和 CET 不对应四学期课程代码。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB>
+  - 查询：复核物理类公开目录
+  - 检查范围：逐项复核 201 个公开文件，83 个既有目录入口修为具体文件；正文/卷头证据与列表证据分别判断。
+  - 说明：原文件可读性受限或课程层次不明确者延后，8 个提议新增文件保留候选。广义相对论、交叉学科电磁学及工具链接不在收录范围。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A8%A1%E6%8B%9F%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/光学/光学期末考试模拟试卷及答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86/%E8%AF%BE%E5%A0%82%E5%A4%8D%E4%B9%A0%E5%90%88%E9%9B%86.pdf>
+  - 查询：我的科大：/物理类/原子物理/课堂复习合集.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86/%E9%99%88%E5%AE%8F%E8%8A%B3%E3%80%8A%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86%E5%AD%A6%E3%80%8B%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/原子物理/陈宏芳《原子物理学》答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%862021%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/物理类/固体物理/固体物理2021期末考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%862022%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/物理类/固体物理/固体物理2022期末考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C/%E5%A4%A7%E7%89%A9%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A(Word).7z>
+  - 查询：我的科大：/物理类/大学物理实验/大物实验报告(Word).7z
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：压缩包未能读取目录/正文（三级.zip 内容直链返回 403；7z/rar 无本地解包工具），仅有目录文件名与大小，无法核对内容、课程层次与报告范围
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C/%E5%A4%A7%E7%89%A9%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%C2%B7%E4%B8%89%E7%BA%A7.zip>
+  - 查询：我的科大：/物理类/大学物理实验/大物实验报告·三级.zip
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：压缩包未能读取目录/正文（三级.zip 内容直链返回 403；7z/rar 无本地解包工具），仅有目录文件名与大小，无法核对内容、课程层次与报告范围
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C/%E5%A4%A7%E7%89%A9%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%C2%B7%E4%BA%8C%E7%BA%A7.rar>
+  - 查询：我的科大：/物理类/大学物理实验/大物实验报告·二级.rar
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：压缩包未能读取目录/正文（三级.zip 内容直链返回 403；7z/rar 无本地解包工具），仅有目录文件名与大小，无法核对内容、课程层次与报告范围
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%AD%A6/2017%E5%B9%B4%E7%83%AD%E5%AD%A6%E5%85%AC%E5%85%B1%E9%A2%98%E9%83%A8%E5%88%86.doc>
+  - 查询：我的科大：/物理类/热学/2017年热学公共题部分.doc
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：“公共题部分”可能为多班/多课程共用，未读取正文，不能确认适用课程与卷别
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%AD%A6/%E7%83%AD%E5%AD%A6%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98.pdf>
+  - 查询：我的科大：/物理类/热学/热学历年真题.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：多年份真题合集，未逐年拆分，按混合题集不自动挂载
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62017%E7%A7%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学2017秋期末考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6%E6%B5%93%E7%BC%A9%E5%92%96%E5%95%A1.pdf>
+  - 查询：我的科大：/物理类/光学/光学浓缩咖啡.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62018%E7%A7%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%952.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学2018秋期末考试2.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2018 秋期末考试第 2 份，现有资源仅一份 2018 期末（潘海俊），无法确认第 2 份为同一考试的另一页/另一教师
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学2021秋期中考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2021 秋期中未注明教师；现有 2021 期中为袁业飞两份（YYF1/YYF2），无法唯一对应
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学2021秋期末考试参考答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2021 秋期末参考答案未注明教师；现有 2021 期末为 21FaTMAFinalLY.pdf，无法确认同一
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E6%A0%B7%E5%8D%B7.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学期中样卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：理论力学样卷/答案未能唯一对应现有资源
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学期中样卷参考答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：理论力学样卷/答案未能唯一对应现有资源
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学期中考试参考答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：理论力学样卷/答案未能唯一对应现有资源
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/2017%E6%98%A5%E7%94%B5%E7%A3%81%E5%AD%A6%E5%85%AC%E5%85%B1%E8%AF%95%E9%A2%98%E8%A7%A3%E7%AD%94.docx>
+  - 查询：我的科大：/物理类/电磁学/2017春电磁学公共试题解答.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：《电磁学》期末考试公共试题，正文明确为公共部分，未标注 A/C/H 层次，不能自动挂到单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/2018%E6%98%A5%E7%94%B5%E7%A3%81%E5%AD%A6%E8%80%83%E8%AF%95%E5%85%AC%E5%85%B1%E8%AF%95%E5%8D%B7.docx>
+  - 查询：我的科大：/物理类/电磁学/2018春电磁学考试公共试卷.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：《电磁学》期末考试公共试题，正文明确为公共部分，未标注 A/C/H 层次，不能自动挂到单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/2023%E6%98%A5%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E9%A2%98%C2%B7%E7%A7%A6%E6%95%A2.pdf>
+  - 查询：我的科大：/物理类/电磁学/2023春电磁学期中考试样题·秦敢.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2023 春电磁学期中样题/解答，现有 2023 期中资源为 23SpEMAMid（未标教师），无法确认与秦敢样题同一
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/2023%E6%98%A5%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E9%A2%98%E8%A7%A3%E7%AD%94%C2%B7%E7%A7%A6%E6%95%A2.pdf>
+  - 查询：我的科大：/物理类/电磁学/2023春电磁学期中考试样题解答·秦敢.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2023 春电磁学期中样题/解答，现有 2023 期中资源为 23SpEMAMid（未标教师），无法确认与秦敢样题同一
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2016%E7%A7%8B%E5%8A%9B%E5%AD%A6%E4%B8%8E%E7%83%AD%E5%AD%A6%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.docx>
+  - 查询：我的科大：/物理类/力学/2016秋力学与热学期末答案.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：同一文件同时含力学与热学内容，无法归属单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/2023%E7%A7%8B%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/物理类/电磁学/2023秋电磁学期中考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：卷面仅写“期中考试试卷”，未标注 A/C/H 层次；现有 2023 期中资源为 23Sp（春），不能确认 2023 秋对应层次
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/lrd%E7%8F%AD%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7.docx>
+  - 查询：我的科大：/物理类/电磁学/lrd班电磁学期中试卷.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文为“lrd班电磁学期中试卷回忆版”，未标注 A/C/H 层次，无法确认课程代码
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/%E3%80%8A%E7%94%B5%E7%A3%81%E5%AD%A6%E4%B8%8E%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6%EF%BC%88%E7%AC%AC2%E7%89%88%EF%BC%89%E3%80%8B%E4%B9%A0%E9%A2%98%E8%A7%A3%E7%AD%94.pdf>
+  - 查询：我的科大：/物理类/电磁学/《电磁学与电动力学（第2版）》习题解答.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：同一文件同时对应电磁学与电动力学两门课程，不能自动挂载单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/%E7%94%B5%E7%A3%81%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/物理类/电磁学/电磁学期中考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文为“期中考试注意事项/必须掌握的公式”复习讲义，不是试卷；未标注层次/年份，无法挂载单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6/2023%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E8%A7%A3%E7%AD%94.pdf>
+  - 查询：我的科大：/物理类/量子力学/2023期末考试参考解答.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：2023 期末参考解答未标明授课教师，现有 022148 有两份 2023 期末（石名俊、杨焕雄），无法唯一对应
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2016%E7%A7%8B%E5%8A%9B%E5%AD%A6%E4%B8%8E%E7%83%AD%E5%AD%A6%E8%AF%95%E5%8D%B7.pptx>
+  - 查询：我的科大：/物理类/力学/2016秋力学与热学试卷.pptx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：同一文件同时含力学与热学内容，无法归属单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2020%E5%8A%9B%E5%AD%A6%E4%B8%8E%E7%83%AD%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%AF%95%E5%8D%B7.pdf>
+  - 查询：我的科大：/物理类/力学/2020力学与热学期中试卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：同一文件同时含力学与热学内容，无法归属单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/%E3%80%8A%E5%8A%9B%E5%AD%A6%E4%B8%8E%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%EF%BC%88%E7%AC%AC%E4%BA%8C%E7%89%88%EF%BC%89%E3%80%8B%E4%B9%A0%E9%A2%98%E8%A7%A3%E7%AD%94.pdf>
+  - 查询：我的科大：/物理类/力学/《力学与理论力学（第二版）》习题解答.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：同一文件同时对应力学与理论力学两门课程，不能自动挂载单一课程
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/%E5%8A%9B%E5%AD%A6%E5%8E%86%E5%B9%B4%E8%80%83%E9%A2%98.pdf>
+  - 查询：我的科大：/物理类/力学/力学历年考题.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：多年份/多卷别合集，未逐年核对，按混合题集不自动挂载
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%862016%E5%B9%B4%E5%89%8D%E7%9A%84%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E9%A2%98.pdf>
+  - 查询：我的科大：/物理类/原子物理/原子物理2016年前的期末考试题.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：“2016 年前”多年份合集，无法逐年拆分卷别/年份，按混合题集不自动挂载
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86%E6%80%BB%E7%BB%93.pdf>
+  - 查询：我的科大：/物理类/原子物理/原子物理总结.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：正文取得受阻、归属层次或资料内容未充分确认；目录文件名不作为当前课程的充分归属证据。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2023.pdf>
+  - 查询：我的科大：/物理类/热力学和统计物理/热统期中2023.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2024.pdf>
+  - 查询：我的科大：/物理类/热力学和统计物理/热统期中2024.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2018.pdf>
+  - 查询：我的科大：/物理类/热力学和统计物理/热统期末2018.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2022.pdf>
+  - 查询：我的科大：/物理类/热力学和统计物理/热统期末2022.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2023.pdf>
+  - 查询：我的科大：/物理类/热力学和统计物理/热统期末2023.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62018%E7%A7%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%951%E5%8F%8A%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/理论力学/理论力学2018秋期末考试1及参考答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6/2024%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95B%EF%BC%88%E6%9D%A8%E7%84%95%E9%9B%84%E7%8F%AD%EF%BC%89.pdf>
+  - 查询：我的科大：/物理类/量子力学/2024期中考试B（杨焕雄班）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：公开文件页存在，但正文未确认同卷，或文件标为 B 卷而已有资料为 A 卷；不合并、不按同年同课推定。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E7%B3%BB%E7%BB%9F(B)2018%E5%B9%B4%E7%A7%8B%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf>
+  - 查询：我的科大：/计算机类/计算机原理与嵌入式系统/微机原理与系统(B)2018年秋期末试题.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：课程名“微机原理与系统（B）”，评课社区课程号 01116501，不在本轮官方课程边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2022%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/计算机入学考试/2022计算机入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：计算机入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2023%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/计算机入学考试/2023计算机入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：计算机入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E8%B5%84%E6%96%99.pptx>
+  - 查询：我的科大：/入学考&校规校纪/计算机入学考试/计算机入学考试资料.pptx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：计算机入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2013%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2013数学入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2013%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2013数学入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2014%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2014数学入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2014%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2014数学入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2016%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2016数学入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2016%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2016数学入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2017%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2017数学入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%A4%8D%E4%B9%A0%E6%8F%90%E7%BA%B2.pdf>
+  - 查询：我的科大：/计算机类/计算机原理与嵌入式系统/微机原理与系统复习提纲.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：按文件名与目录属于“微机原理与系统”（011165/210076），不在本轮官方课程边界；无法证明是 EE2003。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2017%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2017数学入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2019%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2019数学入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2019%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2019数学入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2020%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2020数学入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2020%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2020数学入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2021%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2021数学入学考试及答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2022%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2022数学入学考试及答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2023%E6%95%B0%E5%AD%A6%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/数学入学考试/2023数学入学考试及答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：数学入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2017%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/物理入学考试/2017物理入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：物理入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2018%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/物理入学考试/2018物理入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：物理入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E8%AF%95%E5%8D%B72.pdf>
+  - 查询：我的科大：/计算机类/数据结构/数据结构试卷2.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：38 页扫描题集，首页明确引用南京航空航天大学、北京工业大学、哈尔滨工业大学等外校试题，不是 USTC 课程资料。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2022%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/物理入学考试/2022物理入学考试答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：物理入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2023%E7%89%A9%E7%90%86%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/物理入学考试/2023物理入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：物理入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/2020%E5%B9%B4%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E7%9F%A5%E8%AF%86%E6%B5%8B%E8%AF%95%E9%A2%98%E5%BA%93%EF%BC%88%E6%B2%A1%E7%AD%94%E6%A1%88%EF%BC%89.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/2020年校规校纪知识测试题库（没答案）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/2020%E5%B9%B4%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E7%9F%A5%E8%AF%86%E6%B5%8B%E8%AF%95%E9%A2%98%E5%BA%93%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/2020年校规校纪知识测试题库（有答案）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/2021%E5%B9%B4%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E7%9F%A5%E8%AF%86%E6%B5%8B%E8%AF%95%E9%A2%98%E5%BA%93%EF%BC%88%E6%B2%A1%E7%AD%94%E6%A1%88%EF%BC%89.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/2021年校规校纪知识测试题库（没答案）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/2021%E5%B9%B4%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E7%9F%A5%E8%AF%86%E6%B5%8B%E8%AF%95%E9%A2%98%E5%BA%93%EF%BC%88%E6%9C%89%E7%AD%94%E6%A1%88%EF%BC%89.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/2021年校规校纪知识测试题库（有答案）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/2022%E7%BA%A7%E6%96%B0%E7%94%9F%E7%AE%A1%E7%90%86%E7%9F%A5%E8%AF%86%E6%B5%8B%E8%AF%95%E4%B9%8B%E2%80%9C%E7%AC%AC%E4%BA%8C%E8%AF%BE%E5%A0%82%E2%80%9D%E9%A2%98%E7%9B%AE.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/2022级新生管理知识测试之“第二课堂”题目.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/2022%E5%B9%B4%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E7%9F%A5%E8%AF%86%E6%B5%8B%E8%AF%95%E9%A2%98%E5%BA%93.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/2022年校规校纪知识测试题库.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/%E6%A0%A1%E8%A7%84%E8%80%83%E8%AF%95%E6%A8%A1%E6%8B%9F%E4%BA%8C%E5%8D%B7.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/校规考试模拟二卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/%E6%A0%A1%E8%A7%84%E8%80%83%E8%AF%95%E6%A8%A1%E6%8B%9F%E4%B8%89%E5%8D%B7.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/校规考试模拟三卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%20%E6%95%B0%E5%AD%97%E9%83%A8%E5%88%86%EF%BC%88%E7%AC%AC7%E7%89%88%EF%BC%89%E5%AD%A6%E4%B9%A0%E8%BE%85%E5%AF%BC%E4%B8%8E%E4%B9%A0%E9%A2%98%E8%A7%A3%E7%AD%94.pdf>
+  - 查询：我的科大：/计算机类/数字电路/电子技术基础 数字部分（第7版）学习辅导与习题解答.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：正式出版的教材辅导书（第 7 版），非权利方公开全文；按方案教材与参考书条件不收录。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/%E6%A0%A1%E8%A7%84%E8%80%83%E8%AF%95%E6%A8%A1%E6%8B%9F%E9%A2%98%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/校规考试模拟题答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/%E6%A0%A1%E8%A7%84%E8%80%83%E8%AF%95%E6%A8%A1%E6%8B%9F%E4%B8%80%E5%8D%B7.pdf>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/校规考试模拟一卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E8%80%83%E8%AF%95/%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA%E6%A8%A1%E6%8B%9F%E8%80%83%E8%AF%95%E7%A8%8B%E5%BA%8F.zip>
+  - 查询：我的科大：/入学考&校规校纪/校规校纪考试/校规校纪模拟考试程序.zip
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：校规校纪知识测试题库/模拟卷，不属于 courses.json 的 1184 门本科课程；校规校纪不是课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E5%85%A5%E5%AD%A6%E8%80%83%26%E6%A0%A1%E8%A7%84%E6%A0%A1%E7%BA%AA/%E8%8B%B1%E8%AF%AD%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2022%E8%8B%B1%E8%AF%AD%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/入学考&校规校纪/英语入学考试/2022英语入学考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：英语入学考试为新生入学分级/选拔考试，不属于 courses.json 的 1184 门本科课程。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C/%E5%A4%A7%E9%9B%BE%E5%AE%9E%E9%AA%8C%E5%B7%A5%E5%85%B7dawu.feixu.site.txt>
+  - 查询：我的科大：/物理类/大学物理实验/大雾实验工具dawu.feixu.site.txt
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：[object Object]
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/%E4%BA%A4%E5%8F%89%E5%AD%A6%E7%A7%91%E7%94%B5%E7%A3%81%E5%AD%A6%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/物理类/电磁学/交叉学科电磁学习题答案.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：[object Object]
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%B9%BF%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA/%E5%B9%BF%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA%E7%AC%94%E8%AE%B0%EF%BC%88%E7%AC%AC0~3%E7%AB%A0%EF%BC%89.pdf>
+  - 查询：我的科大：/物理类/广义相对论/广义相对论笔记（第0~3章）.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：[object Object]
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%B9%BF%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA/%E5%B9%BF%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA%E8%AE%B2%E4%B9%89%E4%B9%A6%E7%AD%BE%EF%BC%88%E7%AC%AC4~8%E7%AB%A0%EF%BC%89.docx>
+  - 查询：我的科大：/物理类/广义相对论/广义相对论讲义书签（第4~8章）.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：[object Object]
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%B9%BF%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA/%E5%BC%95%E5%8A%9B%E9%80%8F%E9%95%9C.pptx>
+  - 查询：我的科大：/物理类/广义相对论/引力透镜.pptx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：[object Object]
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/CET4%E5%8F%A3%E8%AF%AD%E8%80%83%E8%AF%95%E5%A4%87%E8%80%83%E6%8C%87%E5%8D%97.pdf>
+  - 查询：我的科大：/英语类/四六级/CET4口语考试备考指南.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A8%A1%E6%8B%9F%E4%B8%8E%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF2021%E7%A7%8B%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf>
+  - 查询：我的科大：/计算机类/数字电路/模拟与数字电路2021秋期中考试.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：课程为“模拟与数字电路”（评课社区课程号 011151），不在本轮 1184 门官方本科课程边界内；不是 210050 数字逻辑电路。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/%E3%80%90%E8%80%83%E8%AF%95%E9%98%85%E8%AF%BB%E7%90%86%E8%A7%A3%E6%8A%80%E5%B7%A7%E3%80%91%E5%85%AD%E7%BA%A7.docx>
+  - 查询：我的科大：/英语类/四六级/【考试阅读理解技巧】六级.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/%E5%85%AD%E7%BA%A7%E9%AB%98%E9%A2%91%E8%AF%8D%E6%B1%87%E4%B9%B1%E5%BA%8F%E7%AE%80%E7%89%88.pdf>
+  - 查询：我的科大：/英语类/四六级/六级高频词汇乱序简版.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/%E5%9B%9B%E5%85%AD%E7%BA%A71000%E4%B8%AA%E9%AB%98%E9%A2%91%E8%AF%8D%E6%B1%87.pdf>
+  - 查询：我的科大：/英语类/四六级/四六级1000个高频词汇.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/%E5%9B%9B%E5%85%AD%E7%BA%A7%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98.txt>
+  - 查询：我的科大：/英语类/四六级/四六级历年真题.txt
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E5%A4%87%E8%80%83%E5%A4%A7%E5%85%A8(%E8%B6%85%E7%BA%A7%E6%8A%80%E5%B7%A7%2B100%E9%87%8D%E7%82%B9%E5%8D%95%E8%AF%8D%2B100%E7%9F%AD%E8%AF%AD%2B%E4%BD%9C%E6%96%87%E6%A8%A1%E6%9D%BF%2B100%E5%90%8D%E4%BA%BA%E5%90%8D%E8%A8%80).pdf>
+  - 查询：我的科大：/英语类/四六级/英语四级备考大全(超级技巧+100重点单词+100短语+作文模板+100名人名言).pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%8B%B1%E8%AF%AD%E7%B1%BB/%E5%9B%9B%E5%85%AD%E7%BA%A7/%E8%8B%B1%E8%AF%AD%E5%9B%9B%E7%BA%A7%E6%95%B4%E7%90%86%E7%AC%94%E8%AE%B0.doc>
+  - 查询：我的科大：/英语类/四六级/英语四级整理笔记.doc
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：CET 四/六级为全国标准化考试，不对应 courses.json 中任何课程代码；属考试备考资料，超出正式课程资料边界。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2014%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%A0%94%E8%80%83.pdf>
+  - 查询：我的科大：/计算机类/信号与系统/研究生入学考试/2014信号与系统研考.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：硕士学位研究生入学考试试题，不属于本科课程 006502 的课程资料。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2015%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%A0%94%E8%80%83.pdf>
+  - 查询：我的科大：/计算机类/信号与系统/研究生入学考试/2015信号与系统研考.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：硕士学位研究生入学考试试题，不属于本科课程 006502 的课程资料。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/2016%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%A0%94%E8%80%83.pdf>
+  - 查询：我的科大：/计算机类/信号与系统/研究生入学考试/2016信号与系统研考.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：硕士学位研究生入学考试试题，不属于本科课程 006502 的课程资料。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/%E7%A0%94%E7%A9%B6%E7%94%9F%E5%85%A5%E5%AD%A6%E8%80%83%E8%AF%95/%E8%BF%9C%E5%8F%A4%E7%89%88%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E7%A0%94%E7%A9%B6%E7%94%9F%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%90%88%E9%9B%86.pdf>
+  - 查询：我的科大：/计算机类/信号与系统/研究生入学考试/远古版信号与系统研究生考试试卷合集.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：1997 年起硕士学位研究生入学考试试题合集，不属于本科课程 006502。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A8%A1%E6%8B%9F%E4%B8%8E%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF2021%E7%A7%8B%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E7%AD%94%E6%A1%88.docx>
+  - 查询：我的科大：/计算机类/数字电路/模拟与数字电路2021秋期中考试答案.docx
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：课程为“模拟与数字电路”（011151），不在本轮官方课程边界内。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%A8%A1%E6%8B%9F%E4%B8%8E%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF2021%E7%A7%8B%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%9C%80%E5%90%8E%E4%B8%80%E9%A2%98%E8%AE%B2%E8%A7%A3.pdf>
+  - 查询：我的科大：/计算机类/数字电路/模拟与数字电路2021秋期中考试最后一题讲解.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：课程为“模拟与数字电路”（011151），不在本轮官方课程边界内。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF/%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF(B)%E6%A0%B7%E5%8D%B7.pdf>
+  - 查询：我的科大：/计算机类/线性电子线路/线性电子线路(B)样卷.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：卷面课程名为“线性电子线路（B）”；官方目录只有 023181 线性电子线路，线性电子线路B 不在 1184 门边界内。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF/%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF(B)%E7%9F%A5%E8%AF%86%E7%82%B9.pdf>
+  - 查询：我的科大：/计算机类/线性电子线路/线性电子线路(B)知识点.pdf
+  - 检查范围：公开列表及可取得的文件/关联证据；未作为正式课程资料入库。
+  - 说明：不收录：文件名与内容对应“线性电子线路（B）”；官方目录只有 023181 线性电子线路，B 课不在边界内。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/alulujasmine/CosmoFinal-CMBTempSpectra>
+  - 查询：CosmoFinal CMB
+  - 检查范围：README 与文件树
+  - 说明：宇宙学课程项目，未确认本科课程代码
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/USTC-CS-Course-Resource/USTC-CS-Resources/tree/master/Physics/%E7%94%B5%E7%A3%81%E5%AD%A6>
+  - 查询：Physics/电磁学 小论文
+  - 检查范围：目录文件树
+  - 说明：电磁学小论文与参考论文，未标 A/B/C/H 级别
+  - 来源 ID：gh-ustc-cs-resources
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/Phiyu/GaoXian>
+  - 查询：高显 经典力学 习题解答
+  - 检查范围：README 与仓库树
+  - 说明：教材习题解答，未标明对应课程（理论力学/力学），不自动挂课
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/Kobe972/ustc_course_plus/tree/main/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C>
+  - 查询：大学物理基础实验
+  - 检查范围：目录内实验报告文件
+  - 说明：实验报告集合，未区分大学物理-基础实验A/B，不自动挂课
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/ktwu01/space-education-2022>
+  - 查询：space education 2022 实践
+  - 检查范围：README 与文件树
+  - 说明：实践总结/论文材料，非系统课件或题库
+- 2026-11-18 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：USTC 课程资料簿 llms.txt 课程页
+  - 检查范围：llms.txt 44 条页面链接；逐页 .md 请求
+  - 说明：页面 .md 仅返回导航壳（约300-2000字节），未取得课程正文；含电子书扫描版，排除教材下载，未作为资料收录
+  - 来源 ID：ustcguide-gitbook
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/wangwang325/USTC-Earth-and-Space-Science-and-Technology-Notes>
+  - 查询：地球与空间科学技术概论 开卷资料
+  - 检查范围：README 与单文件 (开卷资料.pdf)
+  - 说明：课程名与官方“地球和空间科学基础(ESS2006)”不一致，未确认同一课程
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/wanzhao-ysy/ustc-math-analysis-solutions>
+  - 查询：数学分析讲义 习题解析
+  - 检查范围：README 与仓库树
+  - 说明：《数学分析讲义（第一、二册）》习题解析，未写课程号/级别，未自动挂 MATH1006/1007
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/UmataHasrick/College_Physics_Experiment_V_Report>
+  - 查询：五级大物实验 报告
+  - 检查范围：README 与文件树
+  - 说明：五级大物实验，未对应官方大学物理实验 A/B/综合/研究性等级
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/zzx517/Advanced-Electrodynamics-Note>
+  - 查询：zzx517 电动力学/等离子体笔记
+  - 检查范围：4 个仓库文件树（12-18 文件）
+  - 说明：仓库存在但本科层级/课程映射未确认，且内容偏研究生等离子体/动理学
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%95%B0%E5%AD%A6%E7%AB%9E%E8%B5%9B>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E8%BF%90%E7%AD%B9%E5%AD%A6%E5%9F%BA%E7%A1%80>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 8 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 10 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 7 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 2 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%B9%BF%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 26 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 8 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E7%BB%93%E6%9E%84>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 6 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 17 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 20 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%AD%A6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 5 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8E%9F%E5%AD%90%E7%89%A9%E7%90%86>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 8 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%AC%A6%E5%8F%B7%E8%AE%A1%E7%AE%97%E8%BD%AF%E4%BB%B6>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 2 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E7%90%86%E6%96%B9%E7%A8%8B>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 9 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 10 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 3 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 7 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 2 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 1 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 5 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28B%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98>
+  - 查询：share.feixu.site 目录
+  - 检查范围：AList /api/fs/list 目录文件列表
+  - 说明：目录内 1 个文件，但课程级别/代码未确认（如量子力学A/B/C、热力学与统计物理A/B、大物实验级别），不发布
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB>
+  - 查询：share.feixu.site 数学类
+  - 检查范围：数学类 18 个一级目录及其子目录（API 逐层）
+  - 说明：已映射数学分析A1-A3/B1-B2、线代A1-A2/B1-B2、实分析、泛函、复分析、复变、数理方程、概率、数理统计、计算方法、几何/代数基础等；级别不明目录转 candidate
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB>
+  - 查询：share.feixu.site 物理类
+  - 检查范围：物理类 16 个目录（API 逐层）
+  - 说明：已映射电磁学A/C/H、光学A、热学A、力学A/B/H/AL、理论力学A、电动力学、计算物理A/B、固体物理A、核与粒子物理导论；未标级别目录转 candidate
+  - 来源 ID：feixu-alist
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/ustcmathexam/ustcmathexam.github.io/tree/master/USTC>
+  - 查询：ustcmathexam.github.io 课程分类页
+  - 检查范围：仓库 USTC/ 964 个文件；站内 7 个分类页表格（年份/期中期末/教师/链接）
+  - 说明：解析出 555 个可归属本科课程的试卷文件条目；常微分/偏微分合并表中 4 行文件名与列冲突，记 candidate 不用
+  - 来源 ID：ustc-math-exam
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/ustcphyexam/ustcphyexam.github.io/tree/main/USTC>
+  - 查询：ustcphyexam.github.io 课程分类页
+  - 检查范围：仓库 USTC/ 226 个文件；普通物理/四大力学/天文等分类页表格
+  - 说明：按表格列与文件名 (A)/(B)/(C)/(H) 映射；量子力学/热统等无级别行按页面小节标题判定，未标级别不映射
+  - 来源 ID：ustc-phy-exam
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DataStructure2022.md>
+  - 查询：旧索引：数据结构A/2022秋_数据结构_期末回忆版.md
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：GitHub 回忆与本地一致，原作者评课给出旧课号 01112702；011127 不在全集，且未证实与 CS2502A 或 210070 是同课，不挂载。
+  - 来源 ID：eng-github-guch8017
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/ly382965/USTC_learning_materials/blob/master/2FA%20Data%20Structure%20and%20Algorithm/%E5%BE%80%E5%B9%B4%E9%A2%98%E5%8F%8A%E9%83%A8%E5%88%86%E7%AD%94%E6%A1%88/24%E7%A7%8B-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84.pdf>
+  - 查询：旧索引：数据结构A/2024秋_数据结构_期末试卷.pdf
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：GitHub PDF 与本地一致；卷头只写数据结构期终 A 卷。A 为卷型，未标课程号，不能挂 CS2502A 或 210070。
+  - 来源 ID：eng-github-ly382965-materials
+- 2026-11-18 · GitHub · 待核验 · <https://github.com/JennahF/USTC/blob/master/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/2019%E7%A7%8Bsjjg%E8%80%83%E9%A2%98%EF%BC%9A.md>
+  - 查询：旧索引：数据结构A/2019秋_数据结构_期末回忆版.md
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：公共仓库为学生回忆，并混有计算机网络部分；本地为摘录，无法从原文确认当前课程号。
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA2021%E7%A7%8B%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf>
+  - 查询：旧索引：ICSA/计算机系统概论2021秋期中考试.pdf
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：卷头确认 2021 秋和期中，但未标 A/H；公开课程记录显示同期存在不同班次，不能仅凭英文课程名认作 A。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 待核验 · <https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%A6%82%E8%AE%BA%E5%8E%86%E5%B9%B4%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.docx>
+  - 查询：旧索引：ICSA/2022秋_计算机系统概论A_期中考试.docx
+  - 检查范围：只读核对来源索引、考试清单、可读取的卷头/正文与匿名公开原始链接。
+  - 说明：正文为一份完整的计算机系统概论期中卷，不是多份试卷的汇编；旧记录以 FA22 讲解核对题目，但原始课程页未能重新定位，卷面无年份及 A/H 代码。
+  - 来源 ID：feixu-alist
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/>
+  - 查询：核验飞旭公开课程资料入口及访问边界
+  - 检查范围：Edge公开首页及同源POST /api/fs/list根目录，完整7项；read静态页面仅备案，实际目录需客户端或公开API
+  - 说明：计算机类、其他、入学考&校规校纪、数学类、物理类、英语类、政治类；仅可学习不得商用，声明不能替代逐文件授权；不保存签名直链。
+- 2026-11-18 · 公开网页 · 已查看 · <https://ustcguide.gitbook.io/coursedata/llms.txt>
+  - 查询：课程资料簿完整文档索引及声明
+  - 检查范围：读取llms.txt全部目录、序和声明原文；仓库API核验USTCGUIDE/USTCGUIDE与USTCGUIDE/UstcCourseData.github.io默认分支均main
+  - 说明：同一资料簿的不同版本不计多份内容；仅供学习、侵删不视为授权；电子教材扫描下载不纳入。课程页内容仍由切片逐项核验。
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Brilliant-Pig-CN/ustc-undergraduate-course-resources>
+  - 查询：核验本科课程资源汇编实际内容
+  - 检查范围：实际完整读取README和仓库文件树；仅README.md
+  - 说明：描述称涵盖讲义试卷但实际只有README，无学习内容，不收录正式资源。
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/EnjieMao/BSP>
+  - 查询：核验生物医学信号处理仓库实际内容
+  - 检查范围：完整README和文件树
+  - 说明：仅README.md一句课程标题，无实际资料。
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Serelive/BIO4502e>
+  - 查询：核验计算神经科学课程仓库是否有实际学习内容
+  - 检查范围：完整README及文件树；未打开任何Agent说明文件
+  - 说明：README明确No assignment has been created yet；材料目录仅gitkeep/README，属于工作区骨架，不收录资源。
+- 2026-11-18 · GitHub · 工具 · <https://github.com/Kobe972/ustc-course-spider>
+  - 查询：核验课程资料爬虫是否实际学习资料
+  - 检查范围：完整README和文件树；未执行main.py或工作流
+  - 说明：提供GitHub课程资料检索爬虫代码及操作截图，不作为学习资料资源。
+- 2026-11-18 · GitHub · 工具 · <https://github.com/Enthusjast/USTC-catalog-CLI>
+  - 查询：核验USTC Catalog CLI是否学习资料源
+  - 检查范围：实际读取README公开查询/本地计划/来源缓存段落及文件树；未读README末尾省略段
+  - 说明：官方课程查询CLI工具，不是具体课件试卷资料；不作为有资料课程计数。
+- 2026-11-18 · GitHub · 工具 · <https://github.com/USTC-iCourse/ustc-course>
+  - 查询：核验评课社区代码仓库和课程资料入口区别
+  - 检查范围：实际读取README与部分文件树；省略的221文件未读，未执行来源代码
+  - 说明：该仓库为Python/Flask评课网站源代码，不当作试卷讲义；真实资料在icourse.club课程点评附件/外链另行核验。AGPL仅对应程序，不继承到用户上传资料。

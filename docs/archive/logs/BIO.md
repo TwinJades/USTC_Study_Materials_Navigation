@@ -1,0 +1,662 @@
+# 检索记录 · BIO
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 119 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/BIO.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/24650/#review-100701>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对新增登录位置原帖锚点；整件 SHA-256 与字节数实测。同帖其他附件：经查看第 1 页渲染图像，文件为学生自制的课程复习思维导图（非商业出版教材），中心节点标为「生物技术1」，左右两大分支系统梳理了「蛋白质工程」（定义、结构分析、改造、抗体与朊病毒等）与「基因工程」（定义、重组DNA、PCR、基因编辑、应用与伦理争议），内容与 BIO1505G《生物技术与生命科学》及原帖知识点整理说明一致。正文年份为学科发展纪年，非课程年份。作为分章复习笔记（1—6）的第 1 部分挂载至既有条目 chembio-BIO1505G-notes。 同帖其他附件：经核对第 1—3 页提取文本，首页标题为「生物技术2 / 细胞工程」，正文系统梳理了细胞与细胞学说、细胞工程定义与发展史、细胞培养基本条件、大规模培养与贴壁/悬浮培养技术、细胞驯化及细胞株与培养基分类等内容，属学生整理的课程知识点笔记（非商业出版教材），与 BIO1505G《生物技术与生命科学》教学内容及原帖说明相符。正文中年份为学科史事件纪年，非课程年份。作为分章复习笔记（1—6）的第 2 部分挂载至既有条目 chembio-BIO1505G-notes。 同帖其他附件：经查看第 1 页渲染图像，页面并非空白，而是一张高密度课程复习思维导图（原OCR因图像尺寸与文字密集未能完整识别），左侧根节点标为「生物技术3 -> 实验动物学」，详尽整理了实验动物定义、遗传学与微生物控制分类分级、卫生防疫、常用实验动物品系、实验动物模型及动物伦理与3R原则等教学要点，属学生自制知识点整理（非商业出版教材）。作为分章复习笔记（1—6）的第 3 部分挂载至既有条目 chembio-BIO1505G-notes。 同帖其他附件：经查看第 1 页渲染图像，文件为学生自制的课程复习思维导图（非商业出版教材），中心节点标为「生物技术4」，涵盖「发酵工程」「组织工程」与「学科交叉」，内容与 BIO1505G《生物技术与生命科学》及原帖知识点整理说明一致。正文年份属学科发展纪年，非课程年份。作为分章复习笔记（1—6）的第 4 部分挂载至既有条目 ch
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1505G
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/22502/#review-93066>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。全件 5 页手写平板笔记，第 1–4 页梳理糖原/糖酵解、三羧酸与尿素循环、脂类、核苷酸、电子传递链与光合反应，未见年份与个人身份信息。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/20725/#review-85436>
+  - 查询：生命科学导论实验 报告参考
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1501
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23481/#review-79821>
+  - 查询：生命科学与医学导论：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1502
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24658/#review-91761>
+  - 查询：生命科学前沿I 作业
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO2701
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23486/#review-88724>
+  - 查询：生物化学A1笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22046/#review-95952>
+  - 查询：生物化学A1：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24497/#review-92966>
+  - 查询：分子生物学研讨：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3004
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24144/#review-93049>
+  - 查询：细胞生物学研讨：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3005
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/24662/#review-101293>
+  - 查询：生物医学论文写作 期末试卷讲解-本科生
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3701
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20725/#review-85436>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24648/#review-92267>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。；匿名请求被站点拒绝或无法连接（4xx/验证/限流/404），未能核对内容。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1502
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24649/#review-100698>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 28 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 28 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。；匿名点评页内嵌图片返回 HTTP 404，文件已不可取。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1504G
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24650/#review-100701>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 7 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 7 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1505G
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24650/#review-97303>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1505G
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24651/#review-101989>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1506G
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 3 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 3 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1508G
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26311/#review-105931>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1509G
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24654/#review-88281>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1510
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24654/#review-88281>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1510
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 4 条候选，覆盖 1 个课程页、2 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 4 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1512
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24658/#review-91761>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：BIO2701
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22046/#review-95952>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 10 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 10 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。；页面要求登录或校园网权限，匿名请求无法核对正文，按规则不转交链接。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3001
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 5 条候选，覆盖 2 个课程页、3 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 4 条、登录占位/无法匿名核验受阻 1 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24497/#review-92966>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/24137/#review-92496>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3004
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3005
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/24662/#review-90549>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：校内网盘服务已停止/无法匿名核对；点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3701
+- 2026-11-18 · GitHub · 暂无内容 · <https://github.com/Serelive/BIO4502e>
+  - 查询：复核已排除的骨架仓库
+  - 检查范围：复用主 agent 已核验结论：Serelive/BIO4502e README 明确无 assignment、仅 gitkeep；EnjieMao/BSP 仅 README 一句标题
+  - 说明：计算神经科学(英) BIO4502e 与 BSP 相关仓库均无实际资料，不收录。
+  - 课程代码：BIO4502e
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1502
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1503
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1504G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1505G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1506G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1508G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1509G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1510
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1511G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1512
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1514G
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1516
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO1517
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO2001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO2701
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO2702
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3003
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%BB%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 医学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO3701
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO4001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E5%8C%96%E5%AD%A6&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 化学 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO4002
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO4501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO4502e
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=USTC%20%E7%94%9F%E7%89%A9&type=repositories>
+  - 查询：GitHub 仓库检索 USTC 生物 + 16 个 USTC 课程仓库完整文件树匹配
+  - 检查范围：GitHub 仓库检索结果前 8–10 条 + 16 个 USTC 课程仓库完整文件树（dasWalpurgis/USTC、flimmernz/course-note、gold3fluoride/2025spr.ustc.019175.05.wxz、Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I、USTC-Resource/USTC-Course、TinyRubbish/Course-Materials、li-qi-lin/USTC-Course-Materials-Sharing、Melmaphother/ustc-course-resources、Wloner0809/ustc-course-resource、Kobe972/ustc_course_plus、guch8017/USTC_CS_EXAM、CuiLikun/My-University-Course-USTC、USTC-CS-Course-Resource/USTC-CS-Resources、Physics-Lee/RNA-seq、Physics-Lee/2023_Spring_System_Biology_USTC、ezhao-bio/ustc-bio；均 recursive 读取、truncated=false）
+  - 说明：检索结果与该课程无关，16 个候选仓库的文件树中也无同名课程目录或文件；不代表不存在未公开/未索引资料。
+  - 课程代码：BIO4503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20487/>
+  - 查询：icourse.club 搜索：生命科学导论实验
+  - 检查范围：课程页页头（课程号 BIO150101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO150101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/18308/>
+  - 查询：icourse.club 搜索：生命科学与医学导论
+  - 检查范围：课程页页头（课程号 BIO150201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO150201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1502
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20727/>
+  - 查询：icourse.club 搜索：基础生命支持
+  - 检查范围：课程页页头（课程号 BIO150301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO150301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24649/>
+  - 查询：icourse.club 搜索：人体健康与疾病
+  - 检查范围：课程页页头（课程号 BIO1504G01、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1504G01）；点评附件 4 个，其中 1 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1504G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24650/>
+  - 查询：icourse.club 搜索：生物技术与生命科学
+  - 检查范围：课程页页头（课程号 BIO1505G02、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1505G02）；点评附件 6 个，其中 1 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1505G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25146/>
+  - 查询：icourse.club 搜索：脑科学与认知科学导论
+  - 检查范围：课程页页头（课程号 BIO1506G02、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1506G02）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1506G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24652/>
+  - 查询：icourse.club 搜索：免疫系统与人体健康
+  - 检查范围：课程页页头（课程号 BIO1508G01、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1508G01）；点评附件 1 个，其中 0 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1508G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24653/>
+  - 查询：icourse.club 搜索：人体微生物与健康
+  - 检查范围：课程页页头（课程号 BIO1509G01、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1509G01）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1509G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24654/>
+  - 查询：icourse.club 搜索：解码生命信息
+  - 检查范围：课程页页头（课程号 BIO151002、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO151002）；点评附件 1 个，其中 1 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1510
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24655/>
+  - 查询：icourse.club 搜索：生命的化学基础
+  - 检查范围：课程页页头（课程号 BIO1511G01、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1511G01）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1511G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21273/>
+  - 查询：icourse.club 搜索：生物学与生活
+  - 检查范围：课程页页头（课程号 BIO151201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO151201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1512
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25740/>
+  - 查询：icourse.club 搜索：生物进化论的历史由来、基本概念及未来发展
+  - 检查范围：课程页页头（课程号 BIO1514G01、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO1514G01）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1514G
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26312/>
+  - 查询：icourse.club 搜索：生命侦探：用化学解密免疫与疾病
+  - 检查范围：课程页页头（课程号 BIO151601、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO151601）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1516
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26903/>
+  - 查询：icourse.club 搜索：地球生命演化
+  - 检查范围：课程页页头（课程号 BIO151701、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO151701）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO1517
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/20728/>
+  - 查询：icourse.club 搜索：生物实验安全与防护
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25751/>
+  - 查询：icourse.club 搜索：生命科学前沿I
+  - 检查范围：课程页页头（课程号 BIO270101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO270101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO2701
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26313/>
+  - 查询：icourse.club 搜索：生命科学前沿II
+  - 检查范围：课程页页头（课程号 BIO270201、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO270201）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO2702
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26905/>
+  - 查询：icourse.club 搜索：生物化学A1
+  - 检查范围：课程页页头（课程号 BIO300102、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO300102）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22502/>
+  - 查询：icourse.club 搜索：生物化学A2
+  - 检查范围：课程页页头（课程号 BIO300203、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO300203）；点评附件 1 个，其中 1 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24660/>
+  - 查询：icourse.club 搜索：生物化学研讨
+  - 检查范围：课程页页头（课程号 BIO300303、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO300303）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24138/>
+  - 查询：icourse.club 搜索：分子生物学研讨
+  - 检查范围：课程页页头（课程号 BIO300404、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO300404）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24142/>
+  - 查询：icourse.club 搜索：细胞生物学研讨
+  - 检查范围：课程页页头（课程号 BIO300503、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO300503）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21275/>
+  - 查询：icourse.club 搜索：生物化学C
+  - 检查范围：课程页页头（课程号 BIO350101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO350101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24662/>
+  - 查询：icourse.club 搜索：生物医学论文写作
+  - 检查范围：课程页页头（课程号 BIO370101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO370101）；点评附件 1 个，其中 0 项已按方案收录为正式资源。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO3701
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23493/>
+  - 查询：icourse.club 搜索：结构生物学导论
+  - 检查范围：课程页页头（课程号 BIO400101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO400101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4001
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/26096/>
+  - 查询：icourse.club 搜索：化学生物学基础
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23495/>
+  - 查询：icourse.club 搜索：生物物理I
+  - 检查范围：课程页页头（课程号 BIO450101、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO450101）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4501
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/23180/>
+  - 查询：icourse.club 搜索：计算神经科学(英)
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：搜索命中名称相近的课程页，但课程号与该官方代码不匹配（可能是旧课程号或不同课），未据此挂资料。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4502e
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24663/>
+  - 查询：icourse.club 搜索：生物化学B
+  - 检查范围：课程页页头（课程号 BIO450301、开课单位、学期）与点评内附件/外链
+  - 说明：课程页匹配（课程号 BIO450301）；点评内无附件，仅有外链或点评正文。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4503
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生命科学导论实验" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1501
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E4%B8%8E%E5%8C%BB%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生命科学与医学导论" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1502
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E5%9F%BA%E7%A1%80%E7%94%9F%E5%91%BD%E6%94%AF%E6%8C%81%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："基础生命支持" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1503
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E4%BA%BA%E4%BD%93%E5%81%A5%E5%BA%B7%E4%B8%8E%E7%96%BE%E7%97%85%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："人体健康与疾病" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1504G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E7%89%A9%E6%8A%80%E6%9C%AF%E4%B8%8E%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生物技术与生命科学" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1505G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E8%84%91%E7%A7%91%E5%AD%A6%E4%B8%8E%E8%AE%A4%E7%9F%A5%E7%A7%91%E5%AD%A6%E5%AF%BC%E8%AE%BA%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："脑科学与认知科学导论" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1506G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E5%85%8D%E7%96%AB%E7%B3%BB%E7%BB%9F%E4%B8%8E%E4%BA%BA%E4%BD%93%E5%81%A5%E5%BA%B7%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："免疫系统与人体健康" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1508G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E4%BA%BA%E4%BD%93%E5%BE%AE%E7%94%9F%E7%89%A9%E4%B8%8E%E5%81%A5%E5%BA%B7%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："人体微生物与健康" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1509G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E8%A7%A3%E7%A0%81%E7%94%9F%E5%91%BD%E4%BF%A1%E6%81%AF%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："解码生命信息" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1510
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E5%91%BD%E7%9A%84%E5%8C%96%E5%AD%A6%E5%9F%BA%E7%A1%80%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生命的化学基础" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1511G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E7%89%A9%E5%AD%A6%E4%B8%8E%E7%94%9F%E6%B4%BB%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生物学与生活" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1512
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E7%89%A9%E8%BF%9B%E5%8C%96%E8%AE%BA%E7%9A%84%E5%8E%86%E5%8F%B2%E7%94%B1%E6%9D%A5%E3%80%81%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5%E5%8F%8A%E6%9C%AA%E6%9D%A5%E5%8F%91%E5%B1%95%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询："生物进化论的历史由来、基本概念及未来发展" 中科大
+  - 检查范围：Bing 同一查询连试两次，返回的均为与该课无关的降级页面
+  - 说明：搜索引擎反爬降级：两次返回结果与“生物进化论的历史由来、基本概念及未来发展”无关（首条“空结果列表”），无法取得真实结果
+  - 课程代码：BIO1514G
+- 2026-11-18 · 公开网页 · 访问受限 · <https://www.bing.com/search?q=%22%E7%94%9F%E5%91%BD%E4%BE%A6%E6%8E%A2%EF%BC%9A%E7%94%A8%E5%8C%96%E5%AD%A6%E8%A7%A3%E5%AF%86%E5%85%8D%E7%96%AB%E4%B8%8E%E7%96%BE%E7%97%85%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生命侦探：用化学解密免疫与疾病" 中科大
+  - 检查范围：计划中的站外搜索未能执行（provider 级受阻，见 notes）；改用已完成的 GitHub/评课社区/官方页路径取证
+  - 说明：web_search 全部 provider 失败：parallel/exa 429（MCP rate limit）、firecrawl 429（retry_after 73559s）、startpage 无可渲染内容、duckduckgo/ecosia/google/mojeek 返回反爬或机器人校验；provider 级局限流，未重试以免洪泛。搜索引擎直连备用（Bing 直取 HTML）实测对中文精确课名返回通用/无关结果，未作为有效检索证据。
+  - 课程代码：BIO1516
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E7%94%9F%E5%91%BD%E6%BC%94%E5%8C%96%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7&setlang=zh-CN&cc=CN>
+  - 查询："地球生命演化" 中科大
+  - 检查范围：只看 Bing 结果页前 10 条标题与域名，无 *.ustc.edu.cn/icourse.club/github.com 同名结果，未打开页面
+  - 说明：前几条为 【中国新闻网】中国科学家揭示6亿年前“雪球地(news.ustc.edu.cn)；地球生命之旅_山东科技大学_中国大学MOOC(www.icourse163.org)；周忠和院士来校作“生命的演化及其现代启示”学(new
+  - 课程代码：BIO1517
+- 2026-11-18 · 公开网页 · 已查看 · <https://mooc.course.ustc.edu.cn/course/419670000003724.html>
+  - 查询："生物实验安全与防护" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生物实验安全与防护(2026本科生)』，课程号BIO2001，主讲赵伟等，开课单位生命科学与医学部，含课程章节目录。
+  - 课程代码：BIO2001
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/24658/>
+  - 查询："生命科学前沿I" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生命科学前沿I（许超, 郑基深, 张晓峰） - USTC评课社区』，含评课社区点评，含点评/课程号/学分。
+  - 课程代码：BIO2701
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/25147/>
+  - 查询："生命科学前沿II" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生命科学前沿II（郑基深, 张晓峰） - USTC评课社区』，含评课社区点评，含点评/课程号/学分。
+  - 课程代码：BIO2702
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/23486/>
+  - 查询："生物化学A1" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生物化学A1（陈泉, 李卫芳, 侯文韬） - USTC评课社区』，含评课社区点评，含点评/教材/课程号/学分/资料。
+  - 课程代码：BIO3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22502/>
+  - 查询："生物化学A2" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生物化学A2（陈泉, 李卫芳） - USTC评课社区』，含评课社区点评，含点评/课程号/学分。
+  - 课程代码：BIO3002
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/24660/>
+  - 查询："生物化学研讨" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生物化学研讨（刘欣） - USTC评课社区』，含评课社区点评，含点评/课程号/学分。
+  - 课程代码：BIO3003
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/24137/>
+  - 查询："分子生物学研讨" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『分子生物学研讨（项晟祺） - USTC评课社区』，含评课社区点评，含点评/课程号/学分。
+  - 课程代码：BIO3004
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/24144/>
+  - 查询："细胞生物学研讨" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『细胞生物学研讨（谢文兵） - USTC评课社区』，含评课社区点评，含点评/课程号/学分。
+  - 课程代码：BIO3005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%94%9F%E7%89%A9%E5%8C%96%E5%AD%A6C%22+%E4%B8%AD%E7%A7%91%E5%A4%A7>
+  - 查询："生物化学C" 中科大
+  - 检查范围：查看该查询 Bing 搜索结果前10条标题与链接
+  - 说明：前10条为 生物化学C_中南大学_中国大学MOOC (慕课) (www.icourse163.org)；《生物化学C》教学大纲 - 百度文库 (wenku.baidu.com)；972生物化学c参考书 - 百度文库 (wenku.baidu.com)，无本校该课资料页。
+  - 课程代码：BIO3501
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/24662/>
+  - 查询："生物医学论文写作" 中科大
+  - 检查范围：打开该结果页，核对标题/课程号/开课单位/教师及页面资料条目
+  - 说明：页面标题『生物医学论文写作（宋晓元） - USTC评课社区』，含评课社区点评，含点评/课程号/学分/资料。
+  - 课程代码：BIO3701
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/23493/>
+  - 查询："结构生物学导论" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『结构生物学导论（许超, 李福东, 钱洪武） - USTC评课社区』，含评课社区点评。
+  - 课程代码：BIO4001
+- 2026-11-18 · 公开网页 · 已查看 · <https://mooc.course.ustc.edu.cn/course/419670000003311.html>
+  - 查询："化学生物学基础" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『化学生物学基础』，课程号BIO4002，主讲唐姗，开课单位生命科学与医学部。
+  - 课程代码：BIO4002
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/18381/>
+  - 查询："生物物理I" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『生物物理I（英）（温泉） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：BIO4501
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/23180/>
+  - 查询："计算神经科学(英)" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『计算神经科学(英)（温泉） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：BIO4502e
+- 2026-11-18 · 公开网页 · 已查看 · <https://icourse.club/course/22044/>
+  - 查询："生物化学B" 中科大
+  - 检查范围：打开该结果页，核对标题、课程号/开课单位/教师与页面资料条目
+  - 说明：页面标题『生物化学B（蔡刚, 江永亮, 李福东） - USTC评课社区』，含评课社区点评，含教材/资料条目。
+  - 课程代码：BIO4503
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/20728/>
+  - 查询：icourse.club 搜索：生物实验安全与防护
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26096/>
+  - 查询：icourse.club 搜索：化学生物学基础
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23180/>
+  - 查询：icourse.club 搜索：计算神经科学(英)
+  - 检查范围：站内搜索结果与课程页页头课程号核对
+  - 说明：本轮实际查看了上述页面，但只得到无法确认课程归属的候选，未核验通过、不正式收录；保留 candidate 记录备查。
+  - 来源 ID：icourse-club
+  - 课程代码：BIO4502e

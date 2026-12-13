@@ -7,7 +7,302 @@
     "ai",
     "communications"
   ],
-  "has_resources": false,
-  "resources": [],
-  "sources": {}
+  "has_resources": true,
+  "resources": [
+    {
+      "id": "intake-EE4004-ssp-2022-exp1",
+      "type": "homework",
+      "title": "语音信号处理基础 编程实验 1（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "课程主页「三、编程作业」第 1 项，Matlab 编程实验题面，匿名可直接下载。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "按课程主页条目登记；2026-12-12 匿名下载完整文件并核对 PDF 文件头与字节数；首页为英文题目，未见课号、解答与参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/homework/exp_1.pdf",
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "95dd0b2e8ed195f44b18431cc2ec9abaadfcf4eefb58d5e341e2fc977173a3f0",
+            "bytes": 169906,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-EE4004-ssp-2022-exp2",
+      "type": "homework",
+      "title": "语音信号处理基础 编程实验 2（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "课程主页「三、编程作业」第 2 项，Matlab 编程实验题面，匿名可直接下载。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "按课程主页条目登记；2026-12-12 匿名下载完整文件并核对 PDF 文件头与字节数；首页为英文题目，未见课号、解答与参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/homework/exp_2.pdf",
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "ce3590d70018e021c0225363998c1e625f078502832b43d7c2b744ff609d2dc7",
+            "bytes": 24358,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-EE4004-ssp-2022-hw1",
+      "type": "homework",
+      "title": "语音信号处理基础 课程作业 1（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "课程主页「二、课程作业」第 1 项，英文题目，匿名可直接下载。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "按课程主页条目登记；2026-12-12 匿名下载完整文件并核对 PDF 文件头与字节数；首页为英文题目，未见课号、解答与参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/homework/homework_1.pdf",
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "c0978a462c8192ff0757fb16bab632b0de3dcc34e08f29fbd4fd7e5f7de9d9e7",
+            "bytes": 124507,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-EE4004-ssp-2022-hw2",
+      "type": "homework",
+      "title": "语音信号处理基础 课程作业 2（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "课程主页「二、课程作业」第 2 项，英文题目，匿名可直接下载。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "按课程主页条目登记；2026-12-12 匿名下载完整文件并核对 PDF 文件头与字节数；首页为英文题目，未见课号、解答与参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/homework/homework_2.pdf",
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "8da2f9dd2bd004f6a471af476af93419772485dc72e0fe2db06655ee17440ab3",
+            "bytes": 521512,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-EE4004-ssp-2022-hw3",
+      "type": "homework",
+      "title": "语音信号处理基础 课程作业 3（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "课程主页「二、课程作业」第 3 项，英文题目，匿名可直接下载。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "按课程主页条目登记；2026-12-12 匿名下载完整文件并核对 PDF 文件头与字节数；仅核对文件头与字节数，正文未逐页核验。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/homework/homework_3.pdf",
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "6bdbaa46a001cf5f98a8635ec536af38cdc6f0494df00c704fb01e56f93b9c16",
+            "bytes": 115952,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-EE4004-ssp-2022-hw4",
+      "type": "homework",
+      "title": "语音信号处理基础 课程作业 4（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "课程主页「二、课程作业」第 4 项，英文题目，匿名可直接下载。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "按课程主页条目登记；2026-12-12 匿名下载完整文件并核对 PDF 文件头与字节数；首页为英文题目，未见课号、解答与参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/homework/homework_4.pdf",
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page",
+          "file_snapshot": {
+            "sha256": "989ac12a703cedde1e40e0b8a0359b688fbbb7cdd0196ea2498bad5d101f0d48",
+            "bytes": 90456,
+            "checked_at": "2026-12-12"
+          }
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-EE4004-ssp-2022-course-page",
+      "type": "study",
+      "title": "语音信号处理基础 课程主页与课件（2022 秋）",
+      "authors": [
+        "凌震华",
+        "戴礼荣",
+        "郑瑞晨"
+      ],
+      "notes": "助教维护的 2022 年秋季课程主页，列出课程简介、Chapter 1—13 课件、Matlab 示例与示例语音；普通访问无需登录。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+        "note": "主页页首写明「语音信号处理基础 / Fundamentals of Speech Signal Processing（2022年秋季学期）」及授课教师凌震华、戴礼荣、助教郑瑞晨；页面未列课号，课号按评课社区课程页 https://icourse.club/course/12857/（戴礼荣、凌震华，学期含 2022 秋，课程号 EE400401）对应；课件 PDF 未逐个下载核验；未见试卷与参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://home.ustc.edu.cn/~zhengruichen/CourseSSP/",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "课程主页（授课教师凌震华、戴礼荣；助教郑瑞晨）",
+          "page_kind": "page"
+        },
+        {
+          "source_id": "home-ustc-zhengruichen-ssp",
+          "page_url": "http://staff.ustc.edu.cn/~zhling/Course_SSP",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "原页面未声明再分发许可；仅作原页导航，不复制文件",
+          "attribution": "凌震华教师旧页（页面已声明课程网站迁移至助教主页）",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "sources": {
+    "home-ustc-zhengruichen-ssp": "语音信号处理基础课程主页（2022 秋，助教郑瑞晨）"
+  }
 }

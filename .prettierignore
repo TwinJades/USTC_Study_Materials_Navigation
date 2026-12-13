@@ -2,6 +2,7 @@
 /data/with-resources/
 /data/without-resources/
 /docs/sources-and-search.md
+/docs/archive/
 /dist/
 
 *.jsonl

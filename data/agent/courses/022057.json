@@ -677,11 +677,12 @@
           2017
         ],
         "academic_years": [],
+        "offering_year": 2017,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：物理类/电动力学；2017期末考试.pdf；卷面/首页学期：2016—2017学年第二学期；文本层可读；抽读前3页（共5页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：物理类/电动力学；2017期末考试.pdf；卷面/首页学期：2016—2017学年第二学期；文本层可读；抽读前3页（共5页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 复核：上游目录两个地址 17SpEDAFinalPHJ.pdf 与 17SpEDAFinalYHX.pdf 完整文件 SHA-256 相同（dd47ce8839cf60e48167efca03ca71d40db427e580c011eadae7c54a6cbf0b51，330712 字节），卷面未写教师姓名，无法据目录判定授课教师；两处入口按原样保留。"
       },
       "locations": [
         {
@@ -710,7 +711,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-feixu-022057-exams-01d6dd",

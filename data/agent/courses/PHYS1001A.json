@@ -376,11 +376,12 @@
           2020
         ],
         "academic_years": [],
+        "offering_year": 2020,
         "exam_kind": "midterm",
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2020%E7%A7%8B%E5%90%91%E5%AE%88%E5%B9%B3%E7%8F%AD%E5%8A%9B%E5%AD%A6A%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%E5%9B%9E%E5%BF%86%E7%89%88.pdf",
-        "note": "目录：物理类/力学；2020秋向守平班力学A期中试题回忆版.pdf；首页可见日期 2020年12月；年份按首页考试日期 2020年12月；文本层可读；抽读前3页（共5页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：物理类/力学；2020秋向守平班力学A期中试题回忆版.pdf；首页可见日期 2020年12月；年份按首页考试日期 2020年12月；文本层可读；抽读前3页（共5页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；2026-12-12 核对物理试卷站 JuniorPhy / 力学 · 2020秋 行「期中考试」实际链接标签「向守平 (A)」与原件摘要，不推断命题人。"
       },
       "locations": [
         {
@@ -409,7 +410,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-PHYS1001A-eab950761ee98c7e",
@@ -458,9 +459,9 @@
         ],
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2024-2025%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%20%E5%8A%9B%E5%AD%A6A%28AH%20AL%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/力学；2024-2025秋季学期 力学A(AH AL)期末参考答案.pdf；仅有学年/学期标注，无公历考试日期，年份留空；无文本层（扫描件）；已读全3页"
+        "note": "目录：物理类/力学；2024-2025秋季学期 力学A(AH AL)期末参考答案.pdf；仅有学年/学期标注，无公历考试日期，年份留空；无文本层（扫描件）；已读全3页；2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 8837d1161da83a42de1ba77b5b5751829e05e6e8dd4ac0d1db4b04e77d2932fb，815698 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -474,7 +475,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-PHYS1001A-7a75ef49c5037c8f",

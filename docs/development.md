@@ -60,7 +60,7 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 | `data/resources.json`       | 正式资料条目数组，结构与规则见下                                                                                                                                     |
 | `data/sources.json`         | `[{id, name, url, maintainer, kind, github, notes}]`；`kind` 为 `repository / website / index / tool / stub / mirror`，`github` 为 `{owner, repo, branch}` 或 `null` |
 | `data/research-log.jsonl`   | 每行一条实际检索记录，11 个字段见下                                                                                                                                  |
-| `data/monitoring.json`      | `monitoring-data` 分支唯一文件（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线                            |
+| `data/monitoring.json`      | `monitoring-data` 分支的当前快照（本地同路径由 `.gitignore` 忽略）；`links` 存逐 URL 检查结果，`repositories` 以 `source_id` 为键存文件基线                          |
 
 资料条目示例：
 
@@ -103,6 +103,8 @@ docs/sources-and-search.md   构建生成：来源、检索记录与致谢
 - 文件取样摘要对象格式为 `{sha256, bytes, checked_at}`：`sha256` 须为原始文件完整字节的 64 位小写十六进制值，`bytes` 为正整数，`checked_at` 为 `YYYY-MM-DD`；链接变更时须同步删除或重采。可选字段 `locations[].file_snapshot` 用于 `access: "public"` 且有 `download_url` 的条目；`locations[].attachment_snapshots` 为按 `sha256` 升序去重的非空数组，仅用于 `icourse-club` 需登录原帖（`access: "login"`、`page_kind: "page"`、无 `download_url / download_page / file_snapshot / role`、`page_url` 匹配 `https://icourse.club/course/<id>/#review-<id>`）。两者均仅在详情页详细模式展示。
 - 作业、习题与小测可选 `exercise_source`（仅写已核实出处）。明确对应、免登录的解答可用 `locations[].role: "solution"`（仅限 `type: "homework"` 且 `access: "public"`），与题面合并为一条资料，同时仍须保留不带该角色的主入口。详情页两种模式均显示配套解答，监控照常检查其 URL。
 - `coverage.years` 仅写已确认公历年份；可选 `coverage.academic_years` 用 ASCII `YYYY-YYYY` 记录学年（结束年为开始年 + 1），仅知学年时保持 `years: []`。
+- `verified_at` 记录最近一次实际核对原站或资料原件的日期。仅根据已有记录补录开课年、整理字段或改写说明时保留原日期，在 `coverage.note` 注明依据。
+- 可选 `coverage.offering_year` 是已核实的开课公历年（1900–2100 的整数）。2024 秋在 2025 年 1 月考试仍为 2024。仅知学年、学期有争议或涵盖多个开课年的资料不填；MCP 的 `year` 只匹配开课年，不使用考试年份代替。
 - 去重规则：仅当完整文件 SHA-256 相同且课程、类型与覆盖信息一致时由 `mergeExactMirrors` 合并去重（不同字节的题面、答案与补页分别保留或作为配套入口）。来源优先级依次为集中目录 / 成套仓库 / 专题站、有证据的一手入口、聚合站（如 `feixu`、数理往年试卷站、`guch8017/USTC_CS_EXAM`）。
 - 工具、空壳、无增量镜像与受阻项仅入检索记录；校验与构建均拒绝引用 `tool / stub` 来源的正式资料。
 
@@ -179,6 +181,7 @@ npm run monitor -- --publish
 | 参数     | 取值                                                                                                           |
 | -------- | -------------------------------------------------------------------------------------------------------------- |
 | `q`      | 课程代码或名称                                                                                                 |
+| `page`   | 目录页码，从 1 开始；筛选变更回到第一页                                                                        |
 | `kind`   | `all / common / general / professional`                                                                        |
 | `tag`    | 可重复；学科 ID                                                                                                |
 | `type`   | `all / exams / homework / study / books / projects`；旧 `lectures / notes / open_book / guides` 解析为 `study` |
@@ -190,6 +193,8 @@ npm run monitor -- --publish
 ## 页面与改版约束
 
 - 首页两种模式的课程卡片保留课号、课名、收录状态、类别、标签、资料计数和已知试题年份。模式切换不改变筛选结果或页码；两项收录状态都取消时，显示恢复指引。
+- 网页检索忽略全半角、空格及括号差异，直接匹配后补充常用课程简称和英文缩写。课程页初次不选「仅看含解答」，用户主动选择仍记住。简洁模式优先使用未确认失效的入口；评课社区不同 `#review-` 原帖各自保留。
+- 构建生成的 `docs/archive/` 保存来源、课程清单和完整检索记录分片，勿手改。来源页按需读取 `dist/data/archive/` 的清单与匹配记录。
 - 课程详情只显示非空分类；没有资料时只显示一个空态。仅核实到学年的资料按学年显示，修正归属或标签时保留原资料 ID。
 - 「原始页面」是来源介绍或原帖，「文件页面」是原站文件详情或预览，「打开文件」直达文件但可能由浏览器预览，「前往原站」用于无法确认直达文件的下载页。简洁模式保留首个登记的原始出处和最直接入口（直链优先，其次文件页），同一网址只显示一次。
 - 详细模式保留其他入口和核验依据，显示已取样文件的 SHA-256、字节数和取样日期；仅有目录或预览页的入口不显示哈希。配套解答在两种模式均可见。页面展示证据，不加「AI 已审核」徽章。
@@ -208,6 +213,8 @@ npm run monitor -- --publish
 
 ## 监控
 
+本地用 `node scripts/quality-report.mjs` 查看重复文件、未取样的公开直链、未知访问方式和缺少署名等复核线索。加 `--json` 输出结构化结果；发现线索时退出码为 1，读取失败为 2。该工具不改写资料。
+
 - `--dry-run`（默认）：只读运行，执行真实检查并打印报告，不写入本地或远端。
 - `--write-local`：执行真实检查，仅写入本地 `data/monitoring.json`。
 - `--load-published`：从 `monitoring-data` 获取并校验快照，剔除已下架来源基线后写入本地；缺失或校验失败时直接退出。
@@ -225,12 +232,16 @@ npm run monitor -- --publish
 
 - 改资料或数据契约：用 Node.js 24 或以上运行 `npm run validate -- --strict-research`、`npm test` 和 `npm run build`。
 - 改界面：构建后用 `npm run serve` 打开实际页面检查。浏览器测试可通过 `CHROME_PATH` 或 `EDGE_PATH` 指定路径；确认实际运行而非跳过。课程页回归覆盖两种模式下题面与配套解答的文件摘要、日期和大小。
+- 每轮 `tests/browser.test.mjs` 仅启动一次专用浏览器，连接或进程失败时整轮报错，不自动重启。每个用例创建独立站点和 BrowserContext，用例中的多个标签共用该上下文。新增用例统一使用 `openBrowserEnv`。
+- Windows 上统一合并 `--disable-features`，禁用 `AutofillAiWalletPrivatePasses` 与 `AutofillAmbientAutofill`（[Chromium 541310282](https://issues.chromium.org/issues/541310282)、[562403601](https://issues.chromium.org/issues/562403601)）。先用 `node --test tests/browser-session.test.mjs` 检查参数和生命周期，不启动浏览器。首次实际回归仅在专用测试账户或虚拟机中执行，核对进程参数及安全事件 4625；出现失败认证立即停止。`npm test` 也包含真实浏览器测试。
 
 ## 部署路径
 
 构建产物全量使用相对路径以兼容 GitHub Pages 项目子路径，并生成 `.nojekyll`；Pages 由 `actions/upload-pages-artifact@v3` 与 `actions/deploy-pages@v4` 部署。
 
 vLab 内测版独立于 GitHub Pages：Node 24 下以 `YEXI_SELF_HOSTED=1` 构建，`npm run serve:vlab` 运行，`YEXI_STATS_DB` 指向发布目录外的绝对 SQLite 路径。`deploy/vlab` 定时同步 `main` 与 `monitoring-data`，构建或校验失败时保留旧站。
+
+vLab 切换版本后检查首页、脚本、样式、课程数据（含带加号的课号）与 Agent 接口。检查失败则切换回上一个版本并重启，首次发布失败则停止服务。相对上一版，收录课程数或逐课资料总数下降超过 10% 时也会回退；可用 `YEXI_VLAB_MAX_DROP_PERCENT` 调整阈值。
 
 ## 访问统计
 
