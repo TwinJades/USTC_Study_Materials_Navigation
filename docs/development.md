@@ -240,6 +240,8 @@ npm run monitor -- --publish
 
 vLab 内测版独立于 GitHub Pages：Node 24 下以 `YEXI_SELF_HOSTED=1` 构建，`npm run serve:vlab` 运行，`YEXI_STATS_DB` 指向发布目录外的绝对 SQLite 路径。`deploy/vlab` 定时同步 `main` 与 `monitoring-data`，构建或校验失败时保留旧站。
 
+vLab 切换版本后检查首页、脚本、样式、课程数据（含带加号的课号）与 Agent 接口。检查失败则切换回上一个版本并重启，首次发布失败则停止服务。相对上一版，收录课程数或逐课资料总数下降超过 10% 时也会回退；可用 `YEXI_VLAB_MAX_DROP_PERCENT` 调整阈值。
+
 ## 访问统计
 
 - **采集入口**：发布工作流在构建前运行 `scripts/collect-traffic.mjs`，优先使用 `TRAFFIC_TOKEN`（回退 `GITHUB_TOKEN`）拉取仓库 Traffic，配置 `GOATCOUNTER_SITE` 后网页上报浏览并同步拉取公开计数。
