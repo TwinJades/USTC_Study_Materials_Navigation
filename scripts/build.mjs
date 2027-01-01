@@ -3,14 +3,14 @@
  * 离线构建：先验证数据，再生成
  *   data/with-resources/<code>.json、data/without-resources/<code>.json
  *   docs/sources-and-search.md 与 docs/archive/（来源、检索记录与致谢的总目录与分片）
- *   data/agent/（课程名索引与逐课资料；同时发布到 dist/data/agent/）
+ *   data/agent/（课程名索引、计数、内容哈希与逐课资料；同时发布到 dist/data/agent/）
  *   dist/（站点、首页索引、单课详情、sources.html 与按需检索档案 dist/data/archive/）
  *
  * 只增删自有目录内的产物；不联网、不抓取资料、不执行来源项目代码。
  */
+import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { createHash } from 'node:crypto';
 import { withCourseHistory } from './lib/course-history.mjs';
 import historySources from '../data/course-history-sources.json' with { type: 'json' };
 import { discoveryFiles } from './lib/discovery.mjs';
@@ -110,9 +110,13 @@ function issueLine(issue) {
   return `${location ? `${location}: ` : ''}${issue?.message ?? String(issue)}`;
 }
 
+function serializeJson(value) {
+  return `${JSON.stringify(value, null, 2)}\n`;
+}
+
 async function writeJson(filePath, value) {
   await mkdir(path.dirname(filePath), { recursive: true });
-  await writeFile(filePath, `${JSON.stringify(value, null, 2)}\n`, 'utf8');
+  await writeFile(filePath, serializeJson(value), 'utf8');
 }
 
 async function writeText(filePath, value) {
@@ -180,7 +184,16 @@ function projectResource(resource) {
     authors: [...(resource.authors ?? [])],
     notes: resource.notes ?? '',
     ...(resource.exercise_source ? { exercise_source: resource.exercise_source } : {}),
+    ...(resource.versions
+      ? {
+          versions: resource.versions,
+          legacy_ids: resource.legacy_ids,
+          relations: resource.relations,
+          disputed: resource.review.state === 'escalated',
+        }
+      : {}),
     coverage: {
+      ...(resource.versions ? resource.coverage : {}),
       years: [...(resource.coverage?.years ?? [])],
       academic_years: [...(resource.coverage?.academic_years ?? [])],
       ...(resource.coverage?.offering_year != null
@@ -193,6 +206,7 @@ function projectResource(resource) {
       note: resource.coverage?.note ?? '',
     },
     locations: (resource.locations ?? []).map((location) => ({
+      ...(location.file_id ? { file_id: location.file_id } : {}),
       source_id: location.source_id,
       page_url: location.page_url,
       download_page: location.download_page ?? null,
@@ -595,6 +609,40 @@ function buildCourseCountsIndex(catalog) {
   };
 }
 
+function buildAgentFiles(catalog) {
+  const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
+  const hashes = Object.create(null);
+  const courseFiles = catalog.courses.map((course) => {
+    const sources = Object.create(null);
+    for (const { locations } of course.resources) {
+      for (const { source_id } of locations) sources[source_id] = sourceNames.get(source_id);
+    }
+    const content = serializeJson({
+      schema_version: 1,
+      ...course,
+      sources,
+    });
+    hashes[course.code] = createHash('sha256').update(content).digest('hex');
+    return [`data/agent/courses/${encodeURIComponent(course.code)}.json`, content];
+  });
+  return [
+    [
+      'data/agent/index.json',
+      serializeJson({
+        schema_version: 1,
+        courses: catalog.courses.map(({ code, name, has_resources }) => ({
+          code,
+          name,
+          has_resources,
+        })),
+      }),
+    ],
+    ['data/agent/course-counts.json', serializeJson(buildCourseCountsIndex(catalog))],
+    ['data/agent/course-hashes.json', serializeJson({ schema_version: 1, hashes })],
+    ...courseFiles,
+  ];
+}
+
 async function main() {
   const dataset = await loadRepository(ROOT);
   try {
@@ -673,11 +721,21 @@ async function main() {
   }
 
   const catalog = buildCatalog(dataset);
+  let pageCatalog = catalog;
+  if (process.argv.includes('--preview-materials')) {
+    const { migrate, loadReview, reconcileLedger } = await import('./lib/migration.mjs');
+    const { readEvidence, withEvidence } = await import('./lib/evidence.mjs');
+    const resources = withEvidence(dataset.resources, await readEvidence(ROOT));
+    const result = migrate({ ...dataset, resources, review: loadReview(ROOT) });
+    const ledger = reconcileLedger(dataset.resources, result);
+    if (!ledger.ok) throw Error(`重整对账失败：${JSON.stringify(ledger.problems.slice(0, 5))}`);
+    pageCatalog = buildCatalog({ ...dataset, resources: result.resources });
+  }
   const history = await readFile(absolute('data/course-history.jsonl'), 'utf8');
   const pageData = buildPageData({
-    ...catalog,
+    ...pageCatalog,
     courses: withCourseHistory(
-      catalog.courses,
+      pageCatalog.courses,
       history.trim().split(/\r?\n/).map(JSON.parse),
       historySources,
     ),
@@ -688,41 +746,12 @@ async function main() {
   const sourcesHtml = renderSourcesHtml(report, groups);
   const extraFiles = new Map([
     ...archiveFiles(groups),
-    ...discoveryFiles(catalog),
-    ...publishingFiles(catalog),
+    ...discoveryFiles(pageCatalog),
+    ...publishingFiles(pageCatalog),
     ...insightsFiles(catalog, report),
   ]);
 
-  const agentFiles = [
-    [
-      'data/agent/index.json',
-      {
-        schema_version: 1,
-        courses: catalog.courses.map(({ code, name, has_resources }) => ({
-          code,
-          name,
-          has_resources,
-        })),
-      },
-    ],
-    ['data/agent/course-counts.json', buildCourseCountsIndex(catalog)],
-  ];
-  const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
-  for (const course of catalog.courses) {
-    const sources = Object.fromEntries(
-      course.resources.flatMap(({ locations }) =>
-        locations.map(({ source_id }) => [source_id, sourceNames.get(source_id)]),
-      ),
-    );
-    agentFiles.push([
-      `data/agent/courses/${encodeURIComponent(course.code)}.json`,
-      {
-        schema_version: 1,
-        ...course,
-        sources,
-      },
-    ]);
-  }
+  const agentFiles = buildAgentFiles(catalog);
 
   const siteFiles = await listSiteFiles();
   const generated = [
@@ -744,8 +773,8 @@ async function main() {
   for (const file of partitions.files) {
     await writeJson(absolute(toPosix(file.path)), file.data);
   }
-  for (const [file, data] of agentFiles) {
-    await writeJson(absolute(file), data);
+  for (const [file, content] of agentFiles) {
+    await writeText(absolute(file), content);
     const target = absolute(`dist/${file}`);
     await mkdir(path.dirname(target), { recursive: true });
     await copyFile(absolute(file), target);
@@ -837,4 +866,11 @@ if (isMain) {
   });
 }
 
-export { buildCatalog, buildCourseCountsIndex, buildReport, renderDocs, renderSourcesHtml };
+export {
+  buildAgentFiles,
+  buildCatalog,
+  buildCourseCountsIndex,
+  buildReport,
+  renderDocs,
+  renderSourcesHtml,
+};

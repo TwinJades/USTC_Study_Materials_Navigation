@@ -1502,11 +1502,9 @@ function renderResource(resource, labels) {
   const facts = resourceFacts(resource, { examKind: labels.examKind, examForm: labels.examForm });
   const solutions = (resource.locations ?? []).filter((location) => location.role === 'solution');
   const versionOf = (l) => resource.versions?.find((v) => v.id === l.file_id);
-  const combined = (l) =>
-    versionOf(l)?.role === 'combined' && versionOf(l).role_source === 'review';
-  const locations = resource.locations
-    .filter((l) => l.role !== 'solution')
-    .sort((a, b) => Number(combined(b)) - Number(combined(a)));
+  const locations = solutions.length
+    ? resource.locations.filter((l) => l.role !== 'solution')
+    : resource.locations;
   const failed = (url) => classifyHealth(linkHealth(labels.links, url)) === 'missing';
   const plan = resourceLinkPlan({ ...resource, locations }, labels.links);
   const unavailable = locations.some((l) =>
@@ -1525,9 +1523,17 @@ function renderResource(resource, labels) {
       .filter((l) => l.page_url || l.download_url || l.download_page);
     const preferred = usable.filter((l) => l.access === (access || 'public'));
     const candidates = preferred.length ? preferred : usable;
-    const joint = candidates.find(
-      (l) => combined(l) && l.access === 'public' && versionOf(l).completeness !== 'partial',
-    );
+    const joint =
+      resource.versions &&
+      candidates.find((location) => {
+        const file = versionOf(location);
+        return (
+          location.access === 'public' &&
+          file?.role === 'combined' &&
+          file.role_source === 'review' &&
+          file.completeness !== 'partial'
+        );
+      });
     const selected = resourceLinkPlan({
       ...resource,
       locations: joint ? [joint] : candidates,
@@ -1597,7 +1603,7 @@ function renderResource(resource, labels) {
   head.append(titleWrap);
   head.append(
     renderCompactLinks(plan, labels, {
-      exerciseTitle: solutionLinks.length > 0 ? resource.title : '',
+      exerciseTitle: solutionLinks.length > 0 && !resource.versions ? resource.title : '',
       solutionLinks,
     }),
   );
@@ -1775,7 +1781,7 @@ function renderResource(resource, labels) {
     const compactLinks = head.querySelector('.compact-links');
     const primary = { compact: chooseCompact(access) };
     const nextLinks = renderCompactLinks(primary, labels, {
-      exerciseTitle: solutionLinks.length ? resource.title : '',
+      exerciseTitle: solutionLinks.length && !resource.versions ? resource.title : '',
       solutionLinks,
     });
     nextLinks.classList.toggle('mode-compact', !details.hidden);

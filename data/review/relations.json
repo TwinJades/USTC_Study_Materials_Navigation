@@ -1,0 +1,1209 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-12",
+  "scope": "试验分支代表性课程：011174、022057、022062",
+  "records": [
+    {
+      "kind": "conflict",
+      "id": "rev-b2-spring-fall-2022",
+      "refs": ["mp-feixu-math1007-exams-ad20c9"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "topic": "目录春季与卷头秋季冲突",
+      "positions": [
+        {
+          "claim": "目录 2022 春"
+        },
+        {
+          "claim": "卷头标 2022 秋、日期 7 月 1 日"
+        }
+      ],
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "第 1 页卷头",
+          "observed": "2026-12-12 抽看原件第 1、5 页。卷头标 2022 年秋季学期，同时注明 2022 年 7 月 1 日，与目录春季不一致。确认题目和解答，不采信有争议的学期。"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952017-2018%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：feixu 独立答案文件，对应 2017-2018 第一学期真题（卷面 2017.12.17）；答案文件本身无公历日期，years=[]。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/17-18.pdf",
+          "observed": "PDF 卷头：中国科学技术大学 数据结构及其算法 2017-2018 学年第一学期考试试卷（A 卷）2017.12.17；feixu 真题与 li-qi-lin 17-18.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        }
+      ],
+      "id": "pair-computing-exam-feixu-210070-2017-2018",
+      "kind": "group",
+      "primary": "computing-exam-feixu-210070-2017-2018",
+      "members": ["computing-exam-feixu-210070-2017-2018-answers"],
+      "why": "已核实同一卷的独立解答，按套展示。"
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952017-2018%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：feixu 独立答案文件，对应 2017-2018 第一学期真题（卷面 2017.12.17）；答案文件本身无公历日期，years=[]。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/17-18.pdf",
+          "observed": "PDF 卷头：中国科学技术大学 数据结构及其算法 2017-2018 学年第一学期考试试卷（A 卷）2017.12.17；feixu 真题与 li-qi-lin 17-18.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        }
+      ],
+      "id": "answer-computing-exam-feixu-210070-2017-2018-0",
+      "kind": "fact",
+      "ref": "computing-exam-feixu-210070-2017-2018-answers#0",
+      "file": {
+        "role": "solution"
+      }
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952017-2018%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：feixu 独立答案文件，对应 2017-2018 第一学期真题（卷面 2017.12.17）；答案文件本身无公历日期，years=[]。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/17-18.pdf",
+          "observed": "PDF 卷头：中国科学技术大学 数据结构及其算法 2017-2018 学年第一学期考试试卷（A 卷）2017.12.17；feixu 真题与 li-qi-lin 17-18.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        }
+      ],
+      "id": "answer-computing-exam-feixu-210070-2017-2018-1",
+      "kind": "fact",
+      "ref": "computing-exam-feixu-210070-2017-2018-answers#1",
+      "file": {
+        "role": "solution"
+      }
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://icourse.club/uploads/files/002977f14f95315203fab654f3061b5b66d26cc6.pdf",
+          "locator": "11–15",
+          "observed": "按原文件的卷头、学年与卷别定位。汇编说明修改过少数题目表述，不视作字节镜像。"
+        }
+      ],
+      "id": "collection-computing-exam-feixu-210070-2017-2018",
+      "kind": "relation",
+      "type": "part_of",
+      "from": "computing-exam-feixu-210070-2017-2018",
+      "to": "computing-exam-guch-cs2502a-datastructuremulti-pdf",
+      "locator": {
+        "pages": "11–15"
+      }
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952018-2019%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：feixu 独立答案文件，对应 2018-2019 第一学期真题（卷面 2018.12.16）；答案文件本身无公历日期，years=[]。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/18-19.pdf",
+          "observed": "PDF 卷头：中国科学技术大学 数据结构及其算法 2018-2019 学年第一学期考试试卷（A 卷）2018.12.16；feixu 真题与 li-qi-lin 18-19.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        }
+      ],
+      "id": "pair-computing-exam-feixu-210070-2018-2019",
+      "kind": "group",
+      "primary": "computing-exam-feixu-210070-2018-2019",
+      "members": ["computing-exam-feixu-210070-2018-2019-answers"],
+      "why": "已核实同一卷的独立解答，按套展示。"
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952018-2019%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：feixu 独立答案文件，对应 2018-2019 第一学期真题（卷面 2018.12.16）；答案文件本身无公历日期，years=[]。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/18-19.pdf",
+          "observed": "PDF 卷头：中国科学技术大学 数据结构及其算法 2018-2019 学年第一学期考试试卷（A 卷）2018.12.16；feixu 真题与 li-qi-lin 18-19.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        }
+      ],
+      "id": "answer-computing-exam-feixu-210070-2018-2019-0",
+      "kind": "fact",
+      "ref": "computing-exam-feixu-210070-2018-2019-answers#0",
+      "file": {
+        "role": "solution"
+      }
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://icourse.club/uploads/files/002977f14f95315203fab654f3061b5b66d26cc6.pdf",
+          "locator": "16–20",
+          "observed": "按原文件的卷头、学年与卷别定位。汇编说明修改过少数题目表述，不视作字节镜像。"
+        }
+      ],
+      "id": "collection-computing-exam-feixu-210070-2018-2019",
+      "kind": "relation",
+      "type": "part_of",
+      "from": "computing-exam-feixu-210070-2018-2019",
+      "to": "computing-exam-guch-cs2502a-datastructuremulti-pdf",
+      "locator": {
+        "pages": "16–20"
+      }
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：li-qi-lin 独立答案文件 2015-2016真题A答案.pdf；答案文件无公历日期，years=[]；对应 A 卷题卷。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A.pdf",
+          "observed": "卷头为“中国科学技术大学 2015～2016 学年第一学期考试试卷 A 卷 数字逻辑电路”，无公历考试日期，years=[]、kind=unknown；题卷不含答案，has_solutions=false；答案另建独立条目。"
+        }
+      ],
+      "id": "pair-computing-exam-liqilin-210050-2015-2016",
+      "kind": "group",
+      "primary": "computing-exam-liqilin-210050-2015-2016",
+      "members": ["computing-exam-liqilin-210050-2015-2016-answers"],
+      "why": "已核实同一卷的独立解答，按套展示。"
+    },
+    {
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "gpt-6.3-astra"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A%E7%AD%94%E6%A1%88.pdf",
+          "observed": "复核正式索引的原始核验说明：li-qi-lin 独立答案文件 2015-2016真题A答案.pdf；答案文件无公历日期，years=[]；对应 A 卷题卷。"
+        },
+        {
+          "level": "entry",
+          "url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A.pdf",
+          "observed": "卷头为“中国科学技术大学 2015～2016 学年第一学期考试试卷 A 卷 数字逻辑电路”，无公历考试日期，years=[]、kind=unknown；题卷不含答案，has_solutions=false；答案另建独立条目。"
+        }
+      ],
+      "id": "answer-computing-exam-liqilin-210050-2015-2016-0",
+      "kind": "fact",
+      "ref": "computing-exam-liqilin-210050-2015-2016-answers#0",
+      "file": {
+        "role": "solution"
+      }
+    },
+    {
+      "id": "rev-011174-2018-set",
+      "kind": "group",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "primary": "computing-exam-feixu-011174-2018",
+      "members": ["computing-exam-guch-011174-2018-answers"],
+      "why": "两份文件首页标题同为「2018 年春季学期《操作系统原理与设计》期末试题」，题号与分值逐题一致；一份留空，一份填入答案，属同一套卷的题面与题解合一版。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/OS2018Solution.pdf",
+          "locator": "第 1–2 页",
+          "observed": "标题「2018 年春季学期《操作系统原理与设计》期末试题」；填空题与概念解释题在原题位置直接写出答案（如「Fork 3 次创建 7（如果不算父进程）个进程」）。"
+        },
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/OS2018.pdf",
+          "locator": "第 1 页",
+          "observed": "标题同为「2018 年春季学期《操作系统原理与设计》期末试题」，Edited by Lyncien，2018.06.23；填空处为空白，无答案。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-2018-solution-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-exam-guch-011174-2018-answers#0",
+      "file": {
+        "role": "combined",
+        "name": "OS2018Solution.pdf",
+        "format": "pdf",
+        "snapshot": {
+          "sha256": "b9890d635a0a7901429dcf1ea1f22831b97a700bf5b06ed023855896a2b160e4",
+          "bytes": 585807,
+          "checked_at": "2026-12-12"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/OS2018Solution.pdf",
+          "locator": "整件下载后计算；第 1–6 页",
+          "observed": "匿名下载 master 分支该文件，sha256 b9890d63…、585807 字节；正文含原题与答案，不是单独的答案页。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-2018-paper-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-exam-feixu-011174-2018#1",
+      "file": {
+        "role": "paper",
+        "name": "OS2018.pdf",
+        "format": "pdf",
+        "snapshot": {
+          "sha256": "d6b6625e37001bd6c69d27e2e370da2d18a6bf28d2db942fb6d7ae9c6f980f7c",
+          "bytes": 191307,
+          "checked_at": "2026-12-12"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/OS2018.pdf",
+          "locator": "整件下载后计算；第 1–3 页",
+          "observed": "匿名下载 master 分支该文件，sha256 d6b6625e…、191307 字节；正文只有题面。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-homework-split",
+      "kind": "split",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "resource_id": "computing-homework-gh-ustc-course-011174-homeworks",
+      "why": "旧条目把目录、8 个作业目录里的 10 个文件混在一条。目录本身保持独立；每个作业目录是一个条目，题面与解答同挂一条。",
+      "parts": [
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~dir",
+          "title": "操作系统原理与设计 作业目录（USTC-Course）",
+          "entry_kind": "directory",
+          "locations": [2]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw1",
+          "title": "操作系统作业（第一周）· 林祥作答",
+          "entry_kind": "set",
+          "locations": [3]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw2",
+          "title": "操作系统作业 · 林祥作答（homeworks/2，正文未核读）",
+          "entry_kind": "set",
+          "locations": [4]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw3",
+          "title": "操作系统作业 · 林祥作答（homeworks/3，正文未核读）",
+          "entry_kind": "set",
+          "locations": [5]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw4",
+          "title": "操作系统作业 4（题面与参考解答）",
+          "entry_kind": "set",
+          "locations": [6, 0]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw5",
+          "title": "操作系统作业 · 林祥作答（homeworks/5，正文未核读）",
+          "entry_kind": "set",
+          "locations": [7]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw6",
+          "title": "操作系统作业（题面与参考解答，homeworks/6）",
+          "entry_kind": "set",
+          "locations": [8, 1]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw7",
+          "title": "操作系统作业 · 林祥作答（homeworks/7，正文未核读）",
+          "entry_kind": "set",
+          "locations": [9]
+        },
+        {
+          "id": "computing-homework-gh-ustc-course-011174-homeworks~hw8",
+          "title": "操作系统作业（题解合一，homeworks/8）",
+          "entry_kind": "set",
+          "locations": [10]
+        }
+      ],
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks",
+          "locator": "GitHub Contents API，固定提交 d091d4d43df88d6744e4c914825afa8f5019d95f",
+          "observed": "homeworks 下有 1–8 共 8 个子目录；子目录 1/2/3/5/7 各含 PB16020923+林祥.pdf，4 含 hw4.pdf 与 hw4_sol.pdf，8 含 hw8.pdf。子目录 6 的列表请求被限流，未取得；其两个文件的 sha256 与旧条目既有取样一致。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw1-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw1#3",
+      "file": {
+        "role": "submission",
+        "name": "PB16020923+林祥.pdf",
+        "format": "pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/1/PB16020923%2B%E6%9E%97%E7%A5%A5.pdf",
+          "locator": "第 1 页",
+          "observed": "「操作系统课程作业 1 / 操作系统作业（第一周） 林祥，PB16020923」，正文是作答文字，不是题面。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw2-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw2#4",
+      "file": {
+        "role": "unknown"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/2",
+          "locator": "GitHub Contents API，固定提交 d091d4d43df88d6744e4c914825afa8f5019d95f",
+          "observed": "目录 homeworks/2 下只有 PB16020923+林祥.pdf（180481 字节）；本轮未核读正文，不判定用途。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw3-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw3#5",
+      "file": {
+        "role": "unknown"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/3",
+          "locator": "GitHub Contents API，固定提交 d091d4d43df88d6744e4c914825afa8f5019d95f",
+          "observed": "目录 homeworks/3 下只有 PB16020923+林祥.pdf（270590 字节）；本轮未核读正文，不判定用途。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw4-paper",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw4#6",
+      "file": {
+        "role": "paper",
+        "name": "hw4.pdf",
+        "format": "pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/4/hw4.pdf",
+          "locator": "整件下载后计算；第 1–7 页",
+          "observed": "sha256 57c198223ad4a5106d687155052bf7c404b0a169949b998d4ff2fc61ad067342、567713 字节，与旧取样一致；首页「操作系统作业 4」，共 10 题，无答案。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw4-solution",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw4#0",
+      "file": {
+        "role": "combined",
+        "name": "hw4_sol.pdf",
+        "format": "pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/4/hw4_sol.pdf",
+          "locator": "整件下载后计算；第 1–7 页",
+          "observed": "sha256 7ce401ea70d271edd43d9605cdd1a4e4c8e6495c10a08999757e63207c6f5e01、644741 字节，与旧取样一致；首页同为「操作系统作业 4」，10 道原题逐题附 Answer。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw5-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw5#7",
+      "file": {
+        "role": "unknown"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/5",
+          "locator": "GitHub Contents API，固定提交 d091d4d43df88d6744e4c914825afa8f5019d95f",
+          "observed": "目录 homeworks/5 下只有 PB16020923+林祥.pdf（384137 字节）；本轮未核读正文，不判定用途。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw6-paper",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw6#8",
+      "file": {
+        "role": "paper",
+        "name": "hw6.pdf",
+        "format": "pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/6/hw6.pdf",
+          "locator": "整件下载后计算；第 1–4 页",
+          "observed": "sha256 1698170f05fc069f993d840849ddb1cb3b474a50d4003eea8d385c744c7d051b、470233 字节，与旧取样一致；首页「操作系统作业」未写序号，共 12 题，无答案。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw6-solution",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw6#1",
+      "file": {
+        "role": "combined",
+        "name": "hw6_sol.pdf",
+        "format": "pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/6/hw6_sol.pdf",
+          "locator": "整件下载后计算；第 1–8 页",
+          "observed": "sha256 fd63f00455ab436d86702070609d445dca3e46d3a8a8eb863715c45695df5794、386009 字节，与旧取样一致；12 道原题逐题附 Answer。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw7-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw7#9",
+      "file": {
+        "role": "unknown"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/7",
+          "locator": "GitHub Contents API，固定提交 d091d4d43df88d6744e4c914825afa8f5019d95f",
+          "observed": "目录 homeworks/7 下只有 PB16020923+林祥.pdf（768552 字节）；本轮未核读正文，不判定用途。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw8-file",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw8#10",
+      "file": {
+        "role": "combined",
+        "name": "hw8.pdf",
+        "format": "pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/8/hw8.pdf",
+          "locator": "整件下载后计算；第 1–7 页",
+          "observed": "sha256 e1d493c5d83293ecd0c7a52a16000eb9028ad8196875a2314ffe3600d8b7d674、237901 字节，与旧取样一致；首页「操作系统作业」未写序号，20 题每题后直接写 Answer，没有单独的题面文件。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-final-wsj",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-final-f9db8c",
+      "teacher": ["王少杰"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/26SpEDAFinalWSJ.pdf",
+          "locator": "整件下载后计算；第 1–2 页",
+          "observed": "sha256 e7d6a6820894b22a0a946288ae684f70e45100083d21b17787f20005049c0dba、66610 字节，与旧取样一致；页眉「王少杰电动期末 2026 春」，9 题，多数题后写「答案见书/课后/例题」。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期末考试」列",
+          "observed": "单元格依次为 贾青 (A)、刘万东 (A)、潘海俊 (A)、王少杰 (A)、李弘 (A)、陶鑫 (A)，分别链接 26SpEDAFinalJQ/LWD/PHJ/WSJ/LH/TX.pdf。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-midterm-jq",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-midterm-370edb",
+      "teacher": ["贾青"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期中考试」列",
+          "observed": "单元格「贾青 (A)」链接 26SpEDAMidJQ.pdf；教师姓名只见于目录表，卷面未出现。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/26SpEDAMidJQ.pdf",
+          "locator": "整件下载后计算；第 1 页",
+          "observed": "sha256 d99ce15e7f08c0899297753ae8f280b5e9ca4f2ed7eeb9c7aa48d0e9304e894f、316282 字节，与旧取样一致；首页抬头为「2026 年 5 月 7 日 9:50–12:00」（文本层编码错乱，按可辨认字符读取），未见教师姓名。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-final-teachers",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-final-928aee",
+      "teacher": ["贾青"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期末考试」列",
+          "observed": "「贾青 (A)」链接 26SpEDAFinalJQ.pdf；仅核对目录表，未下载该卷。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-final-lwd",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-final-73fab9",
+      "teacher": ["刘万东"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期末考试」列",
+          "observed": "「刘万东 (A)」链接 26SpEDAFinalLWD.pdf；仅核对目录表，未下载该卷。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-final-phj",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-final-080131",
+      "teacher": ["潘海俊"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期末考试」列",
+          "observed": "「潘海俊 (A)」链接 26SpEDAFinalPHJ.pdf；仅核对目录表，未下载该卷。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-final-lh",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-final-96f296",
+      "teacher": ["李弘"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期末考试」列",
+          "observed": "「李弘 (A)」链接 26SpEDAFinalLH.pdf；仅核对目录表，未下载该卷。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2026-final-tx",
+      "kind": "fact",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022057-2026-final-c4e1bf",
+      "teacher": ["陶鑫"],
+      "set": {
+        "term": "spring",
+        "class_label": "A"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2026春」行「期末考试」列",
+          "observed": "「陶鑫 (A)」链接 26SpEDAFinalTX.pdf；仅核对目录表，未下载该卷。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2016-kind-conflict",
+      "kind": "conflict",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "refs": ["mp-feixu-022057-exams-01d6dd"],
+      "topic": "16SpEDAFinalPHJ.pdf 的卷别：上游目录同一文件同时出现在期中与期末两列",
+      "positions": [
+        {
+          "claim": "上游目录「2020年前 / 期中考试」列的单元格「16春核院 (A)」链接到 /USTC/16SpEDAFinalPHJ.pdf",
+          "source": "https://ustcphyexam.github.io/SeniorPhy/"
+        },
+        {
+          "claim": "同一文件又列在「期末考试」列「潘海俊 (A)：14春、15春、16春、17春」之中",
+          "source": "https://ustcphyexam.github.io/SeniorPhy/"
+        },
+        {
+          "claim": "卷面首页写「中国科学技术大学 2015—2016 学年第二学期《电动力学》期末考试参考答案」，无教师姓名",
+          "source": "https://ustcphyexam.github.io/USTC/16SpEDAFinalPHJ.pdf"
+        }
+      ],
+      "next": "second_review",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/16SpEDAFinalPHJ.pdf",
+          "locator": "整件下载后计算；第 1 页",
+          "observed": "sha256 fead168088b507a4411feb719dd0b5999aa42119fc647976a19af638ca935470、389145 字节，与旧取样一致；首页标题为「…期末考试参考答案」，题目与解答同页。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2020年前」行",
+          "observed": "期中考试列「16春核院 (A)」与期末考试列「潘海俊 (A)：…16春…」都链接 /USTC/16SpEDAFinalPHJ.pdf。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022057-2017-teacher-conflict",
+      "kind": "conflict",
+      "course_codes": ["022057"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "refs": ["mp-feixu-022057-exams-70261e"],
+      "topic": "17 春期末的教师：同一份字节在目录里挂在潘海俊与杨焕雄两人名下",
+      "positions": [
+        {
+          "claim": "期末考试列「潘海俊 (A)：…17春」链接 /USTC/17SpEDAFinalPHJ.pdf",
+          "source": "https://ustcphyexam.github.io/SeniorPhy/"
+        },
+        {
+          "claim": "期末考试列「杨焕雄 (A)：…17春」链接 /USTC/17SpEDAFinalYHX.pdf",
+          "source": "https://ustcphyexam.github.io/SeniorPhy/"
+        },
+        {
+          "claim": "两个地址的字节相同，卷面首页只写「中国科学技术大学 2016—2017 学年第二学期期末考试参考答案」，没有教师姓名",
+          "source": "https://ustcphyexam.github.io/USTC/17SpEDAFinalYHX.pdf"
+        }
+      ],
+      "next": "second_review",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/17SpEDAFinalYHX.pdf",
+          "locator": "两个地址各下载一次后计算；第 1 页",
+          "observed": "17SpEDAFinalYHX.pdf 与 17SpEDAFinalPHJ.pdf 的 sha256 同为 dd47ce8839cf60e48167efca03ca71d40db427e580c011eadae7c54a6cbf0b51、330712 字节；首页无教师姓名。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学表「2020年前」行「期末考试」列",
+          "observed": "「潘海俊 (A)：14春、15春、16春、17春」与「杨焕雄 (A)：16春、17春」两行都含 17 春。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-midterm-year-conflict",
+      "kind": "conflict",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "refs": ["mp-uexam-022062-2017-midterm-ce91ef", "mp-uexam-022062-2020-midterm"],
+      "topic": "同一份期中卷字节被同时标为 2017 春与 2020 春",
+      "positions": [
+        {
+          "claim": "上游目录「2020年前 / 期中考试」列「17春 (A)」链接 /USTC/17SpTDAMid.pdf",
+          "source": "https://ustcphyexam.github.io/SeniorPhy/"
+        },
+        {
+          "claim": "上游目录「2020春 / 期中考试」列「2020春期中 (A)」链接 /USTC/20SpTDAMid.pdf",
+          "source": "https://ustcphyexam.github.io/SeniorPhy/"
+        },
+        {
+          "claim": "两个地址的字节相同；卷面为扫描件，第 1 页直接是题目，没有年份或学期抬头，无法从卷面判定",
+          "source": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf"
+        }
+      ],
+      "next": "second_review",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
+          "locator": "两个地址各下载一次后计算；第 1–2 页图像",
+          "observed": "17SpTDAMid.pdf 与 20SpTDAMid.pdf 的 sha256 同为 21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7、3253706 字节；第 1 页为扫描图像，自「一、气体中的声速」起，无抬头，第 2 页为空白。"
+        },
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86",
+          "locator": "AList 匿名目录列表 /api/fs/list",
+          "observed": "「热统期中2020.pdf」列为 3253706 字节，与上述字节数相同；匿名接口不提供下载地址，未能比对哈希。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-2017-midterm-file",
+      "kind": "fact",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022062-2017-midterm-ce91ef#0",
+      "file": {
+        "role": "paper",
+        "name": "17SpTDAMid.pdf",
+        "format": "pdf",
+        "snapshot": {
+          "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
+          "bytes": 3253706,
+          "checked_at": "2026-12-12"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf",
+          "locator": "整件下载后计算",
+          "observed": "sha256 21ea93724ac0…、3253706 字节，与旧取样一致。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-2020-midterm-file",
+      "kind": "fact",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "mp-uexam-022062-2020-midterm#0",
+      "file": {
+        "role": "paper",
+        "name": "20SpTDAMid.pdf",
+        "format": "pdf",
+        "snapshot": {
+          "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
+          "bytes": 3253706,
+          "checked_at": "2026-12-12"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
+          "locator": "整件下载后计算",
+          "observed": "sha256 21ea93724ac0…、3253706 字节，与旧取样一致。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-2020-final-mirror-conflict",
+      "kind": "conflict",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "refs": ["mp-uexam-022062-2020-final-1f9750"],
+      "topic": "2020 期末的两处入口字节数不同，旧条目按「同一文件镜像」并为一条",
+      "positions": [
+        {
+          "claim": "ustcphyexam 的 20SpTDAFinal.pdf 既有取样为 473715 字节",
+          "source": "https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf"
+        },
+        {
+          "claim": "feixu 匿名目录列出「热统期末2020.pdf」为 351423 字节，不是同一份字节",
+          "source": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86"
+        }
+      ],
+      "next": "second_review",
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86",
+          "locator": "AList 匿名目录列表 /api/fs/list（20 项）",
+          "observed": "热统期末2020.pdf 351423 字节；热统期中2021.pdf 412551 字节；热统期末2018.pdf 1456637 字节；热统期中2023.pdf 1494128 字节。另有热统期末2022.pdf、热统期末2023.pdf、热统期中2024.pdf 未被旧条目收录。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-2021-midterm-mirror-conflict",
+      "kind": "conflict",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "refs": ["mp-uexam-022062-2021-midterm-6e5d22"],
+      "topic": "2021 期中的两处入口字节数不同，旧条目按「同一文件镜像」并为一条",
+      "positions": [
+        {
+          "claim": "ustcphyexam 的 21SpTDAMid.pdf 既有取样为 358744 字节",
+          "source": "https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf"
+        },
+        {
+          "claim": "feixu 匿名目录列出「热统期中2021.pdf」为 412551 字节，不是同一份字节",
+          "source": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86"
+        }
+      ],
+      "next": "second_review",
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86",
+          "locator": "AList 匿名目录列表 /api/fs/list",
+          "observed": "热统期中2021.pdf 412551 字节；旧条目未给该入口取样。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-zip-collection",
+      "kind": "fact",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "intake-login-022062-343feba4a0d9cc32",
+      "set": {
+        "kind": "collection"
+      },
+      "entry": {
+        "evidence_level": "entry"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/12612/#review-73703",
+          "locator": "匿名请求课程页",
+          "observed": "课程页匿名返回 200，标题「热力学与统计物理A（王春成）」，页内存在 id=\"review-73703\" 锚点；匿名页面看不到附件名与下载入口，附件需登录，本轮未读取压缩包正文。"
+        }
+      ]
+    },
+    {
+      "id": "rev-022062-2021-answers-login",
+      "kind": "fact",
+      "course_codes": ["022062"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "intake-login-022062-18268ade8f3700e3",
+      "entry": {
+        "evidence_level": "entry"
+      },
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/4123/#review-32813",
+          "locator": "匿名请求课程页",
+          "observed": "课程页匿名返回 200，标题「热力学与统计物理A（完绍龙）」，页内存在 id=\"review-32813\" 锚点；匿名页面看不到「2021 期末答案」附件名，附件需登录，本轮未读取正文，也未据此与 2021 期末题卷合并。"
+        }
+      ]
+    },
+    {
+      "id": "rev-011174-hw8-set",
+      "kind": "fact",
+      "course_codes": ["011174"],
+      "checked_at": "2026-12-12",
+      "round": 1,
+      "actor": {
+        "kind": "model",
+        "name": "magpie/auto/minimax-m4",
+        "via": "omp worker Migration"
+      },
+      "ref": "computing-homework-gh-ustc-course-011174-homeworks~hw8",
+      "set": {
+        "solutions": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/8/hw8.pdf",
+          "locator": "第 1–7 页",
+          "observed": "20 题每题后直接写 Answer，目录 homeworks/8 下没有单独的题面文件，因此只有题解合一版。"
+        }
+      ]
+    }
+  ]
+}

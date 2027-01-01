@@ -156,15 +156,16 @@ npm run monitor -- --publish
 
 ## Agent 与程序读取
 
-这三种 JSON 都在仓库的 `data/agent/` 下，构建时会复制到 `dist/data/agent/`。不用克隆仓库，也可以从发布站点的 `data/agent/` 读取这些文件。每份文件都有 `schema_version`。
+这些 JSON 都在仓库的 `data/agent/` 下，构建时会复制到 `dist/data/agent/`。不用克隆仓库，也可以从发布站点的 `data/agent/` 读取这些文件。每份文件都有 `schema_version`。
 
 - `index.json`：查全部课号、课名和收录状态。
 - [`course-counts.json`](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/course-counts.json)：查各门课有几条资料，只列已有资料的课号。例如 `{"schema_version":1,"counts":{"MATH1006":71}}` 表示 `MATH1006` 有 71 条资料。
+- [`course-hashes.json`](https://twinjades.github.io/USTC_Study_Materials_Navigation/data/agent/course-hashes.json)：按原始课号（如 `PHYS1008B+`）列出对应 `courses/<文件名>.json` 完整文件字节的 SHA-256，覆盖全部课程（含 `has_resources: false`）。例如 `{"schema_version":1,"hashes":{"001001":"<64 位小写十六进制>"}}`。清单随构建稳定输出、不含时间戳；即使资料条数不变，题面、来源或附件等任意字节修改也会改变哈希，下游可据此只重新请求新增或哈希变化的课程 JSON。
 - `courses/<文件名>.json`：已知课号时，直接读取这门课的正式资料、出处、入口和来源名称。
 
 文件名规则为 `encodeURIComponent(code) + '.json'`（如 `229001.json`、`PHYS1008B%2B.json`）；经 HTTP 读取时路径须再编码一次（如 `PHYS1008B%252B.json`）。`download_url` 仅在确实登记时有值，禁止由 `page_url` 推断拼接；`has_resources: false` 表示暂未收录。
 
-评课社区从 GitHub Pages 一次读取 `course-counts.json`，不再逐门课请求 JSON（[评课社区 #91](https://github.com/USTC-iCourse/ustc-course/pull/91)）。这三类文件的公开地址和字段含义不随站内页面拆分而变。
+`course-counts.json` 只记录资料条数，不能识别条数不变的内容修改；需要判断单课文件是否变化时使用 `course-hashes.json`。评课社区从 GitHub Pages 一次读取 `course-counts.json`，不再逐门课请求 JSON（[评课社区 #91](https://github.com/USTC-iCourse/ustc-course/pull/91)）。这些文件的公开地址和字段含义不随站内页面拆分而变。
 
 交互指引见 [查找中科大课程资料 Skill](../skills/ustc-course-materials/SKILL.md)。
 
@@ -205,6 +206,8 @@ npm run monitor -- --publish
 - 保留键盘操作、焦点提示、窄屏换行和筛选反馈。
 
 ## 资料复核
+
+试验重整时，先用 `node scripts/migration-audit.mjs --case-log .task-work/cases.jsonl` 对账旧条目和入口。`--strict` 遇到未解决的证据冲突会失败。`npm run build -- --preview-materials` 只在本地网页预览按套合并及题解入口；原始资料、分区与 Agent 接口仍按旧条目输出。运行 `npm run build` 恢复普通页面。`data/review/` 记录配对、拆分和冲突，`data/evidence/` 按原始 URL 绑定核验结论。对账通过只表示旧记录都有去向，正文核验范围以对应证据为准。
 
 - 旧考试清单与来源索引采用只读对账：凭卷头、正文、课程主页与文件内容确认归属与同卷关系；同卷保留既有资料 ID，本地摘录不作为公开来源。
 - 「我的科大」按匿名公开目录分页遍历并按实际路径去重；入库前须核实文件内容、年份、归属与授权（HTTP 200 仅作可访问线索），且仅登记稳定文件页（不存临时签名链接）。

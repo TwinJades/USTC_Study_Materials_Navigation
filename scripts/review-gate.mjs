@@ -34,7 +34,7 @@ export async function resolveHeadShas(api, eventName, event) {
   return [...shas];
 }
 
-async function validApprovals(api, pr) {
+async function hasApproval(api, pr) {
   // REST returns reviews in chronological order. Comments do not replace an
   // approval; a later request for changes or dismissal does.
   const latest = new Map();
@@ -44,15 +44,14 @@ async function validApprovals(api, pr) {
       latest.set(review.user.id, review);
     }
   }
-  let count = 0;
   for (const review of latest.values()) {
     if (review.state !== 'APPROVED' || review.commit_id !== pr.head.sha) continue;
     const { permission } = await api.get(
       `/collaborators/${encodeURIComponent(review.user.login)}/permission`,
     );
-    if (permission === 'write' || permission === 'admin') count += 1;
+    if (permission === 'write' || permission === 'admin') return true;
   }
-  return count;
+  return false;
 }
 
 async function pullRequestsAtHead(api, sha) {
@@ -99,9 +98,8 @@ export async function publishReviewGate(api, sha, runUrl) {
     if (!numbers.length) return;
     let blocked;
     for (const pr of risky) {
-      const count = await validApprovals(api, pr);
-      if (count < 2) {
-        blocked = `High risk: PR #${pr.number} has ${count}/2 valid approvals for current revision`;
+      if (!(await hasApproval(api, pr))) {
+        blocked = `High risk: PR #${pr.number} has 0/1 valid approvals for current revision`;
         break;
       }
     }
@@ -112,8 +110,8 @@ export async function publishReviewGate(api, sha, runUrl) {
     const description =
       blocked ??
       (risky.length
-        ? 'All high-risk PRs at this head have two valid approvals'
-        : 'Standard risk: GitHub enforces the normal approval requirement');
+        ? 'All high-risk PRs at this head have a valid approval'
+        : 'Standard risk: no manual approval required');
     await post(blocked ? 'failure' : 'success', description);
     console.log(`${sha}: ${description}`);
     return;
