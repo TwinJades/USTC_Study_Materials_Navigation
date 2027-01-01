@@ -17,7 +17,7 @@
 2. **认领并开分支**：给选定或新建的 Issue 设置 Assignee，移入 `In Progress`；从最新 `main` 开任务分支，可使用独立 worktree。
 3. **同步上游变更**：push 前若 `main` 已前进，先把最新 `main` 合入当前分支并就地解决冲突。
 4. **提交 PR**：完整解决 Issue 时正文写 `Closes #编号`，仅相关时普通引用。工作仍未完成时，卡片留在 `In Progress`（可开 Draft PR）；完成并提审后，把 Issue 卡移入 `In Review`，没有 Issue 的小修则移动 PR 卡。
-5. **检查与审核**：确认 `PR checks` 等必需检查全部通过，审核会话均已处理，并按下文「风险与审核」核对当前版本的 `Approve`（普通 PR 至少一位非作者维护者，高风险 PR 至少两位）。
+5. **检查与审核**：确认 `PR checks` 和 `Review gate` 通过，审核会话均已处理。普通（低风险）PR 无需人工批准即可合并；高风险 PR 须核对当前版本的一票批准。
 6. **逐一合并**：一次合一个 PR；下一个 PR 合并前先同步最新 `main`。fork PR 由作者同步或授权维护者代办；作者失联且冲突复杂时，维护者可整理至新分支，保留 `Co-authored-by` 署名，合并后关闭原 PR。合并后确认已关闭的 Issue 或无 Issue 的 PR 卡进入 `Done`。
 7. **合后冒烟**：拉取最新 `main`，核对受影响的功能。
 8. **清理分支**：只清理已合并且 `git status` 干净的分支、worktree 和对应的本地交接笔记。
@@ -32,9 +32,9 @@
 
 作者先判断；审核人根据实际改动可以升级。两者都可以让自己的 AI 判断并代贴 `high-risk` 标签。高风险应同时写明理由、贴 `high-risk`；漏填不默认算普通，合并前先补判、补标签。如果改判为普通，先记录原因，再移除标签。
 
-开 PR 默认不邀请审核人、不 `@` 人；明确要求才发送审核请求。高风险仍需两位有写权限的非作者维护者独立审阅当前版本并分别提交 GitHub `Approve`；普通评论或 Agent 审核报告不计票。
+开 PR 默认不邀请审核人、不 `@` 人；明确要求才发送审核请求。高风险需一位有写权限的非作者维护者独立审阅当前版本并提交 GitHub `Approve`；普通评论或 Agent 审核报告不计票。
 
-执行合并的人或 Agent 核对实际改动、风险标签、批准和 CI，缺票不合并。GitHub 原生要求至少一票；`Review gate` 只对有 `high-risk` 标签的 PR 数两票，不判断风险、不邀请、不代审或自动合并。先确定风险再合并；标签或审核状态刚变动时，等检查更新。合并人可以是作者，但不能用作者账号给自己的 PR 投批准票。
+执行合并的人或 Agent 核对实际改动、风险标签和 CI。`Review gate` 只对有 `high-risk` 标签的 PR 核对一票，不判断风险、不邀请、不代审或自动合并。先确定风险再合并；标签或审核状态刚变动时，等检查更新。高风险缺票不合并。合并人可以是作者，但不能用作者账号给自己的 PR 投批准票。
 
 ## 硬规则
 
@@ -53,20 +53,20 @@
 
 上游 `Settings → Rules → Rulesets` 中的 `Protect Main` 规则仅匹配 `main`（排除 `monitoring-data`、`traffic-history` 等数据分支），保持 `Active` 且绕过名单为空：
 
-- 启用 `Require a pull request before merging`（要求至少 **1** 次批准），开启 `Dismiss stale pull request approvals when new commits are pushed` 与 `Require conversation resolution before merging`。
-- 启用 `Require status checks to pass`，必选 `PR checks`（来源 GitHub Actions），并要求合并前分支与 `main` 同步。
+- 启用 `Require a pull request before merging`（原生批准数 **0**），开启 `Require conversation resolution before merging`。高风险只计算当前提交上的批准。
+- 启用 `Require status checks to pass`，必选 `PR checks` 和 `Review gate`（来源 GitHub Actions），并要求合并前分支与 `main` 同步。
 - 启用 `Restrict deletions` 与 `Block force pushes`。
 
 ### 启用 `Review gate`
 
-合并工作流后先试跑，不立即设为必需。确认仓库已有 `high-risk` 标签；对已打开的 PR，可在 Actions 的 **Recalculate review gate** 中输入 PR 编号手动刷新。用真实 fork PR 核对：普通 PR 交给原生一票；高风险当前版本一票为失败、两票为成功，撤销第二票后重新失败，推送新提交不沿用旧票。也要核对贴标及取消贴标后状态更新，且检查属于对应的提交。
+合并工作流后先试跑，不立即设为必需。确认仓库已有 `high-risk` 标签；对已打开的 PR，可在 Actions 的 **Recalculate review gate** 中输入 PR 编号手动刷新。用真实 fork PR 核对：普通 PR 零票通过；高风险当前版本零票为失败、一票为成功，撤销批准后重新失败，推送新提交不沿用旧票。也要核对贴标及取消贴标后状态更新，且检查属于对应的提交。
 
 PR 变更和审核事件由无写权限的 **Review gate events** 发信号；默认分支上的 **Recalculate review gate** 从 GitHub API 重查所有指向 `main` 的开放 PR，不执行 PR 代码。遇到有冲突、fork 工作流等待批准或事件没有触发，计划任务每半小时补查。合并前若票数未更新，手动重算对应 PR 并核对当前提交，不要等计划任务或按旧结果合并。
 
-GitHub 按提交共享检查结果。同一 head SHA 有多条指向 `main` 的开放 PR 时，所有带 `high-risk` 标签的 PR 各自满足两票才会亮绿灯；验收时用一条普通 PR 与一条高风险 PR 共用 head，确认普通 PR 的刷新不会覆盖高风险的一票阻断。若两条 PR 不应一起等待，让其中一条使用不同的提交。
+GitHub 按提交共享检查结果。同一 head SHA 有多条指向 `main` 的开放 PR 时，所有带 `high-risk` 标签的 PR 各自获得一票才会亮绿灯；验收时用一条普通 PR 与一条高风险 PR 共用 head，确认普通 PR 的刷新不会覆盖高风险的零票阻断。若两条 PR 不应一起等待，让其中一条使用不同的提交。
 
 重算过程中，同一提交上的高风险 PR 名单如有变化，会按新名单再算一次；重算期间若名单再变，不发布本次计票结论，等待下一次刷新。
 
-验收通过后，在 `Protect Main` 的必需检查保留 `PR checks`，加上 `Review gate`（来源选 GitHub Actions），原生批准数保持 **1**。最后在测试 PR 合并框确认高风险一票被挡、两票通过后才放行。若状态未刷新，可手动重算；不要用合并来跳过未完成的检查。
+验收通过后，先在 `Protect Main` 保留 `PR checks` 并将 `Review gate` 设为必需检查（来源选 GitHub Actions）。确认高风险缺票被挡后，再将原生批准数降为 **0**。最后确认普通 PR 零票可合并、高风险零票被挡、一票通过。若状态未刷新，可手动重算；不要用合并来跳过未完成的检查。
 
 个人账号仓库的批准按写权限计数。请将写权限授予承担审核职责的维护者。配置术语见 [GitHub Rulesets 文档](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rulesets)。

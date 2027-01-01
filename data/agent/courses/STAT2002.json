@@ -1445,37 +1445,6 @@
       "verified_at": "2026-11-19"
     },
     {
-      "id": "gh-ddndles-qbank-stat2002",
-      "type": "study",
-      "title": "概率论与数理统计 结构化题库与知识点树（431 题 + 1 图，机读 JSONL/SQLite，需工具或脚本阅读）",
-      "authors": [
-        "DDNdles"
-      ],
-      "notes": "机读题库，不含现成 PDF 或网页刷题界面；直接点开是 JSONL 原始文本，适合配合 DDNdles/dsh-study 插件、Python 脚本或 AI Agent 使用（校内免代理镜像：https://git.ustc.edu.cn/zzl_stella05/USTC-Question-Bank）。结构化题库目录 courses/STAT2002/（含 questions.jsonl、taxonomy.json、meta.json 与 assets/*.svg），收录 431 道 Markdown+LaTeX 题目与分步解析，覆盖 2002–2026 学年共 36 套期中/期末真题（official 327 / community 0 / ai 104，3 题因缺表或设问不严隔离），第一套（2002–2003 期末）第一题附五开关桥式电路矢量 SVG 配图，提供 Python 加载库与 SQLite FTS5 构建脚本。 其中 ai 生成解答 104 题（约 24%），使用前请核对 origin=ai 的题目。",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://github.com/DDNdles/USTC-Question-Bank/blob/v0.6.0/courses/STAT2002/meta.json",
-        "note": "已核对仓库 courses/STAT2002/meta.json、taxonomy.json、questions.jsonl 与 assets/*（431 题，48 个知识点节点，1 题含 1 张 SVG 配图）；按官方课号 STAT2002 建目录，3 道缺表或设问不严题标为 quarantined=true，仓库不含原扫描 PDF。 数据版本：v0.6.0。"
-      },
-      "locations": [
-        {
-          "source_id": "gh-ddndles-ustc-question-bank",
-          "page_url": "https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/STAT2002",
-          "download_page": "https://github.com/DDNdles/USTC-Question-Bank/releases/latest",
-          "download_url": null,
-          "access": "public",
-          "license_note": "仓库代码、Schema 与元数据采用 MIT；第三方真题、教材习题与引用解答版权归原作者与出版社所有，不适用 MIT（见 NOTICE.md）。",
-          "attribution": "GitHub @DDNdles/USTC-Question-Bank（整理与结构化；上游来源见仓库 NOTICE.md）",
-          "page_kind": "directory"
-        }
-      ],
-      "verified_at": "2026-11-23"
-    },
-    {
       "id": "intake-STAT2002-c9056b6d8b7e4db9",
       "type": "study",
       "title": "概率论与数理统计 课程主页（张伟平）",
@@ -2067,7 +2036,6 @@
     "eng-github-guch8017": "guch8017/USTC_CS_EXAM（跨课试卷索引）",
     "gh-stardust-math-refans": "Stardust-math/Reference-Answer",
     "gh-wloner0809": "Wloner0809/ustc-course-resource",
-    "gh-ddndles-ustc-question-bank": "DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）",
     "staff-ustc-zwp-probstat": "张伟平 概率论与数理统计课程页",
     "gh-kobe972": "Kobe972/ustc_course_plus",
     "gh-ustc-resource": "USTC-Resource/USTC-Course"
