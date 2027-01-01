@@ -113,7 +113,7 @@ export async function publishReviewGate(api, sha, runUrl) {
       blocked ??
       (risky.length
         ? 'All high-risk PRs at this head have two valid approvals'
-        : 'Standard risk: GitHub enforces the normal approval requirement');
+        : 'Standard risk: no manual approval required');
     await post(blocked ? 'failure' : 'success', description);
     console.log(`${sha}: ${description}`);
     return;

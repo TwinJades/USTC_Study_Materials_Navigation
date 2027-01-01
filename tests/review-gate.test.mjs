@@ -88,7 +88,7 @@ test('high-risk gate passes on two distinct qualified approvals and fails after 
   assert.match(writes.at(-1).description, /0\/2/);
 });
 
-test('standard risk delegates approval enforcement to GitHub and does not read reviews', async () => {
+test('standard risk passes without manual approval', async () => {
   const { api, pr, writes } = fixture();
   pr.labels = [];
   await publishReviewGate(api, HEAD, RUN);
