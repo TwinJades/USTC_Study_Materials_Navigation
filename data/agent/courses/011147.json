@@ -49,7 +49,7 @@
     {
       "id": "intake-login-011147-c0ff969e5524b05f",
       "type": "exams",
-      "title": "数据库系统及应用:2020-2021 学年第二学期期中测验试题与答案",
+      "title": "数据库系统及应用：2020—2021 学年第二学期期中测验试题与答案",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -124,7 +124,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [
           2020
@@ -190,7 +190,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [
           2019
@@ -248,11 +248,11 @@
     {
       "id": "computing-lectures-web-011147",
       "type": "study",
-      "title": "数据库系统及应用 课程网站（<font size=5>���ݿ�ϵͳ��Ӧ��</font>）",
+      "title": "数据库系统及应用 课程网站（数据库系统及应用）",
       "authors": [
         "中国科学技术大学教师课程网站"
       ],
-      "notes": "实际打开页面，标题「<font size=5>���ݿ�ϵͳ��Ӧ��</font>」，页面列出 17 个课件/讲义类文件（如 �γ��ܽ�、1 ���ݿ�ϵͳ����、2 ���ݿ���ϵ�ṹ）",
+      "notes": "实际打开页面，标题「数据库系统及应用」，页面列出 17 个课件/讲义类文件（如 课程总结、1 数据库系统概述、2 数据库体系结构）",
       "coverage": {
         "years": [
           2009,
@@ -311,7 +311,7 @@
     {
       "id": "intake-login-011147-50eb489bf05c8b4e",
       "type": "study",
-      "title": "数据库系统及应用提纲1",
+      "title": "数据库系统及应用提纲 1",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -371,7 +371,7 @@
       "type": "projects",
       "title": "数据库系统及应用 BankDB 课程项目（前后端）",
       "authors": [],
-      "notes": "评课社区点评回查：评课社区公开点评（2021春）附件；合集含 2 个文件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
+      "notes": "评课社区点评回查：评课社区公开点评（2021 春）附件；合集含 2 个文件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -379,7 +379,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/guch8017/BankDBFrontend",
-        "note": "评课社区公开点评（2021春）附件；合集含 2 个文件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
+        "note": "评课社区公开点评（2021 春）附件；合集含 2 个文件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
       },
       "locations": [
         {

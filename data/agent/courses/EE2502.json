@@ -15,7 +15,7 @@
       "authors": [
         "guch8017"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [
           2025
@@ -25,7 +25,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalCircuit2025F.md",
-        "note": "guch8017 README“数字电路（曹平）”链接icourse 21882，课程号EE250206，归属EE2502。 卷面证据：未提取到卷头/年份，仅题目正文；解答：未见/未标。"
+        "note": "guch8017 README「数字电路（曹平）」链接 icourse 21882，课程号 EE250206，归属 EE2502。卷面证据：未提取到卷头/年份，仅题目正文；解答：未见/未标。"
       },
       "locations": [
         {
@@ -44,7 +44,7 @@
     {
       "id": "intake-login-EE2502-1445c17e2c146b54",
       "type": "exams",
-      "title": "数字电路(数字逻辑电路)历年考试试卷合集(6 份成员)",
+      "title": "数字电路（数字逻辑电路）历年考试试卷合集（6 份成员）",
       "authors": [],
       "notes": "",
       "coverage": {

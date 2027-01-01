@@ -9,9 +9,42 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "eng-exam-010159-c18142e8",
+      "type": "exams",
+      "title": "自动控制原理 2021—2022 学年（公历年份未确认）期末",
+      "authors": [
+        "EpiHio"
+      ],
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
+      "coverage": {
+        "years": [],
+        "academic_years": [
+          "2021-2022"
+        ],
+        "exam_kind": "final",
+        "exam_form": "unknown",
+        "has_solutions": null,
+        "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%87%AA%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%8E%9F%E7%90%86/%E5%BE%80%E5%B9%B4%E9%A2%98/2021-2022%E6%9C%9F%E6%9C%AB%20%281%29%281%29.pdf",
+        "note": "EpiHio README 标注自动化专业资料；目录为 2B 春自动控制原理，归属 010159（自动化系），不挂 009103。卷面证据：学年 2021—2022；期末；解答：未见/未标。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-epihio-automation",
+          "page_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%87%AA%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%8E%9F%E7%90%86/%E5%BE%80%E5%B9%B4%E9%A2%98/2021-2022%E6%9C%9F%E6%9C%AB%20%281%29%281%29.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；再分发许可未见明确声明，仅导航原页面。",
+          "attribution": "EpiHio",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2026-11-18"
+    },
+    {
       "id": "intake-login-010159-a79f71f90476fb0d",
       "type": "exams",
-      "title": "自动控制原理 2021-2022 学年期末回忆版试卷",
+      "title": "自动控制原理 2021—2022 学年期末回忆版试卷",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -43,39 +76,6 @@
         }
       ],
       "verified_at": "2026-11-20"
-    },
-    {
-      "id": "eng-exam-010159-c18142e8",
-      "type": "exams",
-      "title": "自动控制原理 2021—2022学年（公历年份未确认） 期末",
-      "authors": [
-        "EpiHio"
-      ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
-      "coverage": {
-        "years": [],
-        "academic_years": [
-          "2021-2022"
-        ],
-        "exam_kind": "final",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%87%AA%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%8E%9F%E7%90%86/%E5%BE%80%E5%B9%B4%E9%A2%98/2021-2022%E6%9C%9F%E6%9C%AB%20%281%29%281%29.pdf",
-        "note": "EpiHio README标注自动化专业资料；目录为2B春自动控制原理，归属010159（自动化系），不挂009103。 卷面证据：学年2021-2022；期末；解答：未见/未标。"
-      },
-      "locations": [
-        {
-          "source_id": "eng-github-epihio-automation",
-          "page_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%87%AA%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%8E%9F%E7%90%86/%E5%BE%80%E5%B9%B4%E9%A2%98/2021-2022%E6%9C%9F%E6%9C%AB%20%281%29%281%29.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "公开仓库页面；再分发许可未见明确声明，仅导航原页面。",
-          "attribution": "EpiHio",
-          "page_kind": null
-        }
-      ],
-      "verified_at": "2026-11-18"
     },
     {
       "id": "intake-login-010159-042ccd78c7c87f6f",
@@ -214,7 +214,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "自动化专业仓库；归属010159。",
+      "notes": "自动化专业仓库；归属 010159。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -222,7 +222,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/EpiHio/USTC_Automation/tree/main/2B%E6%98%A5%20%E8%87%AA%E5%8A%A8%E6%8E%A7%E5%88%B6%E5%8E%9F%E7%90%86/%E5%A4%8D%E4%B9%A0",
-        "note": "自动化专业仓库；归属010159。"
+        "note": "自动化专业仓库；归属 010159。"
       },
       "locations": [
         {
@@ -269,7 +269,7 @@
     }
   ],
   "sources": {
-    "icourse-club": "USTC 评课社区",
-    "eng-github-epihio-automation": "EpiHio/USTC_Automation（自动化专业课程资料）"
+    "eng-github-epihio-automation": "EpiHio/USTC_Automation（自动化专业课程资料）",
+    "icourse-club": "USTC 评课社区"
   }
 }

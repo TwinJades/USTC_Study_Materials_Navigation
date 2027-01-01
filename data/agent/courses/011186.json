@@ -176,7 +176,7 @@
     {
       "id": "intake-login-011186-90f7a79870e4feb9",
       "type": "exams",
-      "title": "大数据算法 期末试卷(2 页,年份未核实)",
+      "title": "大数据算法 期末试卷（2 页，年份未核实）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -243,7 +243,7 @@
           "download_page": "https://github.com/ly382965/USTC_learning_materials/tree/main/3SP(minor)%20Algorithms%20for%20Big%20Data",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系课程资料整理，README 说明含课程 PPT/作业答案/真题",
+          "license_note": "无许可声明；6 系课程资料整理，README 说明含课程 PPT/作业答案/真题",
           "attribution": "ly382965/USTC_learning_materials",
           "page_kind": null
         }
@@ -325,7 +325,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%28minor%29%20Algorithms%20for%20Big%20Data/slides/Lecture1%20%E5%9F%BA%E7%A1%80%E6%95%B0%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E5%B7%A5%E5%85%B7.pdf",
-        "note": "PDF 首页：“大数据算法-2024 春 Lecture 1: 基础数学和统计工具，2024.2.27，Lecturer: 丁虎，Scribe: 黄震”，正文讲渐进记号与概率不等式。"
+        "note": "PDF 首页：「大数据算法-2024 春 Lecture 1: 基础数学和统计工具，2024.2.27，Lecturer: 丁虎，Scribe: 黄震」，正文讲渐进记号与概率不等式。"
       },
       "locations": [
         {
@@ -356,7 +356,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%28minor%29%20Algorithms%20for%20Big%20Data/slides/Notes%20Lec5%20%E6%B5%81%E7%AE%97%E6%B3%95.pdf",
-        "note": "PDF 首页：“大数据算法 March 14, 2025 Lecture 5: 数据流 Data Stream Algorithms，Lecturer: 彭攀”，讲概率计数与蓄水池抽样。"
+        "note": "PDF 首页：「大数据算法 March 14, 2025 Lecture 5: 数据流 Data Stream Algorithms，Lecturer: 彭攀」，讲概率计数与蓄水池抽样。"
       },
       "locations": [
         {
@@ -408,7 +408,7 @@
       "authors": [
         "Jelani Nelson"
       ],
-      "notes": "点评在讨论大数据算法流式计算内容时给出该讲义 PDF；已匿名读取文件，确为“Sketching Algorithms”讲义（2020-12 版，含计数、流算法等章节）。",
+      "notes": "点评在讨论大数据算法流式计算内容时给出该讲义 PDF；已匿名读取文件，确为「Sketching Algorithms」讲义（2020—12 版，含计数、流算法等章节）。",
       "coverage": {
         "years": [],
         "academic_years": [],

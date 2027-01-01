@@ -23,7 +23,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2025；单元格：期末；文件：2025geointrofinal.pdf；卷面/首页学期：2025—2026学年第一学期；文本层可读；抽读前3页（共14页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2025；单元格：期末；文件：2025geointrofinal.pdf；卷面/首页学期：2025—2026 学年第一学期；文本层可读；抽读前 3 页（共 14 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -33,7 +33,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025geointrofinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "2243445f4772173a3e00353258de5ef981c15650a435d7867defec1be1c04a9c",
@@ -47,7 +47,7 @@
     {
       "id": "mp-feixu-math2003-exams-dea5ec",
       "type": "exams",
-      "title": "几何学基础2024期中考试",
+      "title": "几何学基础 2024 期中考试",
       "authors": [],
       "notes": "目录：数学类/几何学基础；几何学基础2024期中考试.pdf；课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2024；单元格：期中；文件：2024geointromid.pdf",
       "coverage": {
@@ -59,7 +59,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%87%A0%E4%BD%95%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%87%A0%E4%BD%95%E5%AD%A6%E5%9F%BA%E7%A1%802024%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：数学类/几何学基础；几何学基础2024期中考试.pdf；卷面/首页学期：2024秋；文本层可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/几何学基础；几何学基础2024期中考试.pdf；卷面/首页学期：2024 秋；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -79,7 +79,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024geointromid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "cb7c46c388b3c7a1b05d931c48cdebdb8248a257422be1cc63460054cc4c313e",
@@ -105,7 +105,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2023；单元格：期末；文件：2023geointrofinal.pdf；无文本层（扫描件）；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2023；单元格：期末；文件：2023geointrofinal.pdf；无文本层（扫描件）；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -115,7 +115,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023geointrofinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "07d7c141d878d3a55f26e1e2b988a123f008d6b836d234cb084872ec6c817f26",
@@ -129,7 +129,7 @@
     {
       "id": "mp-feixu-math2003-exams-8a44b3",
       "type": "exams",
-      "title": "几何学基础2023期末考试",
+      "title": "几何学基础 2023 期末考试",
       "authors": [],
       "notes": "目录：数学类/几何学基础；几何学基础2023期末考试.pdf",
       "coverage": {
@@ -160,7 +160,7 @@
     {
       "id": "mp-feixu-math2003-exams-38ed86",
       "type": "exams",
-      "title": "几何学基础2023期中考试",
+      "title": "几何学基础 2023 期中考试",
       "authors": [],
       "notes": "目录：数学类/几何学基础；几何学基础2023期中考试.pdf；课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2023；单元格：期中；文件：2023geointromid.pdf",
       "coverage": {
@@ -172,7 +172,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%87%A0%E4%BD%95%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%87%A0%E4%BD%95%E5%AD%A6%E5%9F%BA%E7%A1%802023%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：数学类/几何学基础；几何学基础2023期中考试.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/几何学基础；几何学基础2023期中考试.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -192,7 +192,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023geointromid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "6042c083dc731e9214cab790196f956ab0f4d3a1ca1e2b125df40697bac42243",
@@ -206,7 +206,7 @@
     {
       "id": "mp-feixu-math2003-exams-90c322",
       "type": "exams",
-      "title": "几何学基础2021期中考试",
+      "title": "几何学基础 2021 期中考试",
       "authors": [],
       "notes": "目录：数学类/几何学基础；几何学基础2021期中考试.pdf；课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2021；单元格：期中；文件：2021geointromid.pdf",
       "coverage": {
@@ -218,7 +218,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%87%A0%E4%BD%95%E5%AD%A6%E5%9F%BA%E7%A1%80/%E5%87%A0%E4%BD%95%E5%AD%A6%E5%9F%BA%E7%A1%802021%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：数学类/几何学基础；几何学基础2021期中考试.pdf；文本层可读；已读全2页；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/几何学基础；几何学基础2021期中考试.pdf；文本层可读；已读全 2 页；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -238,7 +238,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021geointromid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "3ae59c207d191c1e592790555ef5c90add460df0792323229381656659d6906a",

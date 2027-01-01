@@ -32,7 +32,7 @@
           "download_url": null,
           "access": "login",
           "license_note": "评课社区用户上传的点评附件，需登录下载；页面未声明再分发许可，仅导航原页面。",
-          "attribution": "USTC 评课社区用户上传（课程页 18987，文件“习题解答.pdf”）",
+          "attribution": "USTC 评课社区用户上传（课程页 18987，文件「习题解答.pdf」）",
           "page_kind": null
         }
       ],
@@ -41,7 +41,7 @@
     {
       "id": "intake-login-014127-98889ec9a9d71b1e",
       "type": "homework",
-      "title": "材料物性 习题解答(74页)",
+      "title": "材料物性 习题解答（74 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -51,7 +51,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18987/#review-39826",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。74页自制排版《材料物性》课程习题解答（不含商业出版标识或个人隐私，正文未标注年份）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。74 页自制排版《材料物性》课程习题解答（不含商业出版标识或个人隐私，正文未标注年份）。"
       },
       "locations": [
         {
@@ -79,7 +79,7 @@
       "type": "study",
       "title": "材料物性 课件包",
       "authors": [],
-      "notes": "评课社区课程页点评附件课件压缩包；另一附件“习题解答.pdf”单列为作业类。（附件需登录评课社区后下载，本次未打开文件正文，类型按课程页文件列表判定。）",
+      "notes": "评课社区课程页点评附件课件压缩包；另一附件「习题解答.pdf」单列为作业类。（附件需登录评课社区后下载，本次未打开文件正文，类型按课程页文件列表判定。）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -97,7 +97,7 @@
           "download_url": null,
           "access": "login",
           "license_note": "评课社区用户上传的点评附件，需登录下载；页面未声明再分发许可，仅导航原页面。",
-          "attribution": "USTC 评课社区用户上传（课程页 18987，文件“课件.zip”）",
+          "attribution": "USTC 评课社区用户上传（课程页 18987，文件「课件.zip」）",
           "page_kind": null
         }
       ],
@@ -106,7 +106,7 @@
     {
       "id": "intake-login-014127-1a2756c158cbca95",
       "type": "study",
-      "title": "材料物性(无机材料物理性能)课件包(2021秋)",
+      "title": "材料物性（无机材料物理性能）课件包（2021 秋）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -118,7 +118,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18987/#review-39826",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 member_1:1-2/member_2:1-2/member_3:1-2/zip_listing.txt。70.9 MB 课件压缩包含 6 份课程讲义/PPT（2021年秋），已对首页教师联系信息严格脱敏。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 member_1:1-2/member_2:1-2/member_3:1-2/zip_listing.txt。70.9 MB 课件压缩包含 6 份课程讲义/PPT（2021 年秋），已对首页教师联系信息严格脱敏。"
       },
       "locations": [
         {
