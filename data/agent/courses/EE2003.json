@@ -10,6 +10,87 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "monitor-issue14-ly382965-ee2003-2023-2026-ai-answers",
+      "type": "exams",
+      "title": "计算机原理与嵌入式系统 2023/2025/2026 期末答案及解析（AI 生成，非官方）",
+      "authors": [
+        "GPT 6 Astra Generation",
+        "mmdustc",
+        "ly382965"
+      ],
+      "notes": "《计嵌试卷真题答案及解析》52 页；首页自述为 GPT 6 Astra Generation 生成的学习解析，覆盖三套期末共 148 题，明确不是任课教师发布的标准答案；使用前需自行核对。",
+      "coverage": {
+        "years": [
+          2023,
+          2025,
+          2026
+        ],
+        "academic_years": [
+          "2022-2023",
+          "2024-2025",
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+        "note": "配套《计嵌试卷真题集》三套期末的独立 AI 解析，非教师标准答案；已核对首页声明、目录与生成日期（2026-09-21），未逐题核验解析正确性。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-ly382965-materials",
+          "page_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+          "download_page": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+          "attribution": "ly382965/USTC_learning_materials（整理人 mmdustc）",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "monitor-issue14-ly382965-ee2003-2023-2026-papers",
+      "type": "exams",
+      "title": "计算机原理与嵌入式系统 2023/2025/2026 期末试卷集（重排校核版）",
+      "authors": [
+        "mmdustc",
+        "ly382965"
+      ],
+      "notes": "《计嵌试卷真题集》54 页；依据 2022-2023、2024-2025、2025-2026 学年第 2 学期三份原卷逐页核对后重排（非原卷扫描），卷末列校核说明；不含解答。2026-11-30 上游更新为模板化重排版（原 55 页）。",
+      "coverage": {
+        "years": [
+          2023,
+          2025,
+          2026
+        ],
+        "academic_years": [
+          "2022-2023",
+          "2024-2025",
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": false,
+        "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+        "note": "三套均为期末卷：2022–2023 学年第 2 学期（闭卷，课程编号 EE2003）、2024–2025 学年第 2 学期（半开卷 A 卷）、2025–2026 学年第 2 学期（半开卷）；系按原卷校核后的重排电子版，非原卷扫描；无解答。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-ly382965-materials",
+          "page_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+          "download_page": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+          "attribution": "ly382965/USTC_learning_materials（整理人 mmdustc）",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "intake-login-EE2003-495095a53cd17cda",
       "type": "exams",
       "title": "计算机原理与嵌入式系统 2024 试卷",
@@ -866,11 +947,11 @@
     }
   ],
   "sources": {
+    "eng-github-ly382965-materials": "ly382965/USTC_learning_materials（6系课程资料）",
     "icourse-club": "USTC 评课社区",
     "eng-github-epihio-automation": "EpiHio/USTC_Automation（自动化专业课程资料）",
     "feixu-alist": "feixu 学习资料分享站（AList）",
     "gh-li-qi-lin": "li-qi-lin/USTC-Course-Materials-Sharing",
-    "eng-github-ly382965-materials": "ly382965/USTC_learning_materials（6系课程资料）",
     "gh-ddndles-ustc-question-bank": "DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）",
     "eng-github-duxiaoyang-materials": "duxiaoyang-creator/USTC-Course-Materials（本科课程存档）"
   }

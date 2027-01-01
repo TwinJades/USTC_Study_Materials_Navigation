@@ -6066,11 +6066,11 @@
       "CS2002"
     ],
     "type": "exams",
-    "title": "数理逻辑基础 2026 期末回忆版",
+    "title": "数理逻辑基础 2026 春期末回忆版（许杨班）",
     "authors": [
       "guch8017"
     ],
-    "notes": "README 课程/授课/层次行与文件名一致；tree 中文件存在",
+    "notes": "README 课程/授课/层次行与文件名一致；tree 中文件存在；2026-11-30 README 将该卷从 TBA 行拆出，单列为许杨班 2026 春期末回忆版。",
     "coverage": {
       "years": [
         2026
@@ -6079,7 +6079,7 @@
       "exam_form": "recollection",
       "has_solutions": null,
       "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2026Final.md",
-      "note": "年份、卷型按 README 表格与文件名核验"
+      "note": "年份、学期与授课教师按 README 2026-11-30 表格与文件名核验。"
     },
     "locations": [
       {
@@ -6092,7 +6092,7 @@
         "attribution": "guch8017/USTC_CS_EXAM"
       }
     ],
-    "verified_at": "2026-11-18"
+    "verified_at": "2027-01-01"
   },
   {
     "id": "computing-exam-guch-cs2003-systemprogramming2026f-md",
@@ -10661,7 +10661,7 @@
     "authors": [
       "duxiaoyang-creator"
     ],
-    "notes": "66 个文件（tree 实际读取）；目录 大一上/计算机程序设计",
+    "notes": "目录现有 1172 个文件（2026-12-21 tree 实际读取；较 2026-11-18 的 66 个新增 1107 个，移除误拼的 计算机程序设计L/实验/REDEME.md）；新增 2026年1月考试试卷（6 张试卷照片与 2025 秋 A 卷修订参考答案）、计算机程序设计L 期末与机考资料、output/ 期末辅导资料包及 tmp/ 整理文件。",
     "coverage": {
       "years": [
         2021,
@@ -10674,7 +10674,7 @@
       "exam_form": "unknown",
       "has_solutions": null,
       "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1",
-      "note": "目录同时有计算机程序设计 A 卷、计算机程序设计(L) 机考及复习习题；以考试与复习为主，不是项目。"
+      "note": "目录同时有计算机程序设计 A 卷、计算机程序设计(L) 机考及复习习题；以考试与复习为主，不是项目；2026-12-21 新增 2025 秋 A 卷照片与修订答案、计算机程序设计L 期末/机考资料及 output/ 期末辅导包。"
     },
     "locations": [
       {
@@ -10687,7 +10687,7 @@
         "attribution": "duxiaoyang-creator/USTC-Course-Materials"
       }
     ],
-    "verified_at": "2026-11-18"
+    "verified_at": "2027-01-01"
   },
   {
     "id": "computing-projects-gh-ustc-course-plus-011704",
@@ -18173,14 +18173,14 @@
     "type": "projects",
     "title": "电影音乐艺术《末代皇帝》展示材料与课程讲义",
     "authors": [],
-    "notes": "仓库 README 自述分享电影音乐艺术课程的展示材料、讲稿与课程讲义；含 PPT/PDF 成品、逐页讲稿与影片研究资料。",
+    "notes": "仓库 README 自述分享电影音乐艺术课程的展示材料、讲稿与课程讲义；含 PPT/PDF 成品（v10）、逐页讲稿与影片研究资料。2026-11-25 仓库历史重写为公开匿名版 v10，条目仍指向仓库根目录。",
     "coverage": {
       "years": [],
       "exam_kind": null,
       "exam_form": null,
       "has_solutions": null,
       "evidence_url": "https://github.com/LuckytoeUSTC/the-last-emperor-film-music",
-      "note": "README“分享电影音乐艺术课程的展示材料”；文件树含 展示/成品 PPT、PDF 与讲义链接。"
+      "note": "README“分享电影音乐艺术课程的展示材料”；文件树仍含 展示/成品 PPT/PDF（v10）、逐页讲稿与课程讲义链接。"
     },
     "locations": [
       {
@@ -18193,7 +18193,7 @@
         "attribution": "GitHub @LuckytoeUSTC"
       }
     ],
-    "verified_at": "2026-11-18"
+    "verified_at": "2027-01-01"
   },
   {
     "id": "hum-HS1581-lectures-mooc",
@@ -102852,5 +102852,305 @@
       }
     ],
     "verified_at": "2026-11-30"
+  },
+  {
+    "id": "monitor-issue14-26faqmamidsmj",
+    "course_codes": [
+      "022148"
+    ],
+    "type": "exams",
+    "title": "量子力学A 2026 秋期中（石名俊，含参考解答）",
+    "authors": [],
+    "notes": "PDF 共 8 页；卷首标明 2026 年秋季学期量子力学 A 期中考试，正文含题目、参考解答与评分标准；石名俊见原站 SeniorPhy 目录 2026 秋行与更新日志。",
+    "coverage": {
+      "years": [
+        2026
+      ],
+      "academic_years": [
+        "2026-2027"
+      ],
+      "exam_kind": "midterm",
+      "exam_form": "original",
+      "has_solutions": true,
+      "evidence_url": "https://github.com/ustcphyexam/ustcphyexam.github.io/blob/main/USTC/26FaQMAMidSMJ.pdf",
+      "note": "PDF 共 8 页；卷首标明 2026 年秋季学期量子力学 A 期中考试，正文含题目、参考解答与评分标准；石名俊见原站 SeniorPhy 目录 2026 秋行与更新日志。已下载完整 PDF 核对 SHA-256 与 193343 字节。"
+    },
+    "locations": [
+      {
+        "source_id": "ustc-phy-exam",
+        "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "download_page": "https://github.com/ustcphyexam/ustcphyexam.github.io/blob/main/USTC/26FaQMAMidSMJ.pdf",
+        "download_url": "https://ustcphyexam.github.io/USTC/26FaQMAMidSMJ.pdf",
+        "access": "public",
+        "license_note": "只链接公开资料，原试题与解答的权利不因网站或仓库许可而转移。",
+        "attribution": "USTC 物理课程往年试卷",
+        "file_snapshot": {
+          "sha256": "4c9e7ee2eb472ee3806aa51b38e5ce65f144d5ce1b40f32ba05c69150e8d3c21",
+          "bytes": 193343,
+          "checked_at": "2027-01-01"
+        }
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "computing-exam-guch-210050-digitallogic2024-2025f-pdf",
+    "course_codes": [
+      "210050"
+    ],
+    "type": "exams",
+    "title": "数字逻辑电路 2024-2025 期末",
+    "authors": [
+      "guch8017"
+    ],
+    "notes": "README 2026-12-28 数字逻辑电路行新增（PR #6）；tree 中文件存在；下载 PDF 核对卷首为 2024-2025 学年第一学期数字逻辑电路试卷（3 页），无公历考试日期、无解答。",
+    "coverage": {
+      "years": [],
+      "academic_years": [
+        "2024-2025"
+      ],
+      "exam_kind": "final",
+      "exam_form": "original",
+      "has_solutions": false,
+      "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf",
+      "note": "卷首为 2024-2025 学年第一学期数字逻辑电路试卷（3 页），无解答；卷面无公历日期，years 置空，按 README 行不拆成两卷。"
+    },
+    "locations": [
+      {
+        "source_id": "eng-github-guch8017",
+        "page_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf",
+        "download_page": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf",
+        "download_url": null,
+        "access": "public",
+        "license_note": "无仓库级许可声明；README 说明资源多收集自评课社区，署名与授权边界需逐文件确认",
+        "attribution": "guch8017/USTC_CS_EXAM"
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "computing-exam-guch-210050-digitallogic2025-2026f-pdf",
+    "course_codes": [
+      "210050"
+    ],
+    "type": "exams",
+    "title": "数字逻辑电路 2025-2026 期末",
+    "authors": [
+      "guch8017"
+    ],
+    "notes": "README 2026-12-28 数字逻辑电路行新增（PR #6）；tree 中文件存在；下载 PDF 核对卷首为 2025–2026 学年第一学期考试试卷（8 页），无公历考试日期、无解答。",
+    "coverage": {
+      "years": [],
+      "academic_years": [
+        "2025-2026"
+      ],
+      "exam_kind": "final",
+      "exam_form": "original",
+      "has_solutions": false,
+      "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf",
+      "note": "卷首为中国科学技术大学 2025–2026 学年第一学期考试试卷·数字逻辑电路（8 页），无解答；卷面无公历日期，years 置空，按 README 行不拆成两卷。"
+    },
+    "locations": [
+      {
+        "source_id": "eng-github-guch8017",
+        "page_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf",
+        "download_page": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf",
+        "download_url": null,
+        "access": "public",
+        "license_note": "无仓库级许可声明；README 说明资源多收集自评课社区，署名与授权边界需逐文件确认",
+        "attribution": "guch8017/USTC_CS_EXAM"
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "computing-projects-gh-hwp-011174-nexos",
+    "course_codes": [
+      "011174"
+    ],
+    "type": "projects",
+    "title": "操作系统原理与设计 实验源码归档（NexOS-AI 与 lab1–lab4）",
+    "authors": [],
+    "notes": "仓库 Operating Systems 目录 2026-12-14 新增 NexOS-AI（AI 分支完整源码快照）与 NexOS-Labs（lab1–lab4 四个本地分支源码快照）；README 自述为操作系统课程实验的 RISC-V 教学内核，附 SOURCE/MANIFEST/SHA256SUMS；未编译或运行 QEMU 核验。",
+    "coverage": {
+      "years": [],
+      "exam_kind": null,
+      "exam_form": null,
+      "has_solutions": null,
+      "evidence_url": "https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Operating%20Systems",
+      "note": "README 自述操作系统课程实验 RISC-V 教学内核；仓库未标课号，按目录 Operating Systems 与既有操作系统课程映射归 011174；未编译、未运行 QEMU，未逐文件核验全部源码。"
+    },
+    "locations": [
+      {
+        "source_id": "gh-hwp-lab-ustc-courses-data",
+        "page_url": "https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Operating%20Systems",
+        "download_page": null,
+        "download_url": null,
+        "access": "public",
+        "license_note": "公开 GitHub 仓库；未见仓库级许可声明，仅登记原目录入口，版权归原作者或课程组",
+        "attribution": "hwp-lab/USTC-Courses-Data（计算机学院课程资料）",
+        "page_kind": "directory"
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "monitor-issue14-cs1003-2025a-final",
+    "course_codes": [
+      "CS1003",
+      "CS1003L"
+    ],
+    "type": "exams",
+    "title": "计算机程序设计 2025 秋期末 A 卷（含修订参考答案）",
+    "authors": [
+      "duxiaoyang-creator"
+    ],
+    "notes": "目录 2026年1月考试试卷 含 6 张试卷照片与《计算机程序设计2025秋A卷修订参考答案(1).pdf》（3 页）；答案 PDF 注明由各班主讲教师确定评分标准并给出单选/多选/填空/读程序/程序填空等修订答案；同一文件亦存于 计算机程序设计L 目录。",
+    "coverage": {
+      "years": [
+        2026
+      ],
+      "academic_years": [
+        "2025-2026"
+      ],
+      "exam_kind": "final",
+      "exam_form": "original",
+      "has_solutions": true,
+      "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/2026%E5%B9%B41%E6%9C%88%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7",
+      "note": "2026年1月考试试卷 目录下 6 张照片与修订参考答案 PDF；PDF 3 页已完整读取；照片抽看为第 5–6 页，未逐页核验全部照片；2025 秋 A 卷按考试时间 2026 年 1 月登记 years=[2026]。"
+    },
+    "locations": [
+      {
+        "source_id": "eng-github-duxiaoyang-materials",
+        "page_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/2026%E5%B9%B41%E6%9C%88%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7",
+        "download_page": null,
+        "download_url": null,
+        "access": "public",
+        "license_note": "无许可声明；个人本科课程资料存档，仅链接原目录。",
+        "attribution": "duxiaoyang-creator/USTC-Course-Materials（README 注为唐建老师班资料）",
+        "page_kind": "directory"
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "monitor-issue14-epihio-210050-qa-2026",
+    "course_codes": [
+      "210050"
+    ],
+    "type": "study",
+    "title": "数字逻辑电路 2026 秋答疑汇总（高源）",
+    "authors": [
+      "高源"
+    ],
+    "notes": "PDF 89 页；封面署名网络空间安全学院、课程数字逻辑电路、主编高源、完成时间 2026 年秋；目录分章列数制与码制、逻辑代数基础、门电路等答疑条目。",
+    "coverage": {
+      "years": [],
+      "academic_years": [
+        "2026-2027"
+      ],
+      "exam_kind": null,
+      "exam_form": null,
+      "has_solutions": null,
+      "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf",
+      "note": "封面与目录已读取（89 页）；未逐页核对全部答疑正文。"
+    },
+    "locations": [
+      {
+        "source_id": "eng-github-epihio-automation",
+        "page_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf",
+        "download_page": "https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf",
+        "download_url": null,
+        "access": "public",
+        "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+        "attribution": "EpiHio/USTC_Automation（主编高源）"
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "monitor-issue14-ly382965-ee2003-2023-2026-papers",
+    "course_codes": [
+      "EE2003"
+    ],
+    "type": "exams",
+    "title": "计算机原理与嵌入式系统 2023/2025/2026 期末试卷集（重排校核版）",
+    "authors": [
+      "mmdustc",
+      "ly382965"
+    ],
+    "notes": "《计嵌试卷真题集》54 页；依据 2022-2023、2024-2025、2025-2026 学年第 2 学期三份原卷逐页核对后重排（非原卷扫描），卷末列校核说明；不含解答。2026-11-30 上游更新为模板化重排版（原 55 页）。",
+    "coverage": {
+      "years": [
+        2023,
+        2025,
+        2026
+      ],
+      "academic_years": [
+        "2022-2023",
+        "2024-2025",
+        "2025-2026"
+      ],
+      "exam_kind": "final",
+      "exam_form": "original",
+      "has_solutions": false,
+      "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+      "note": "三套均为期末卷：2022–2023 学年第 2 学期（闭卷，课程编号 EE2003）、2024–2025 学年第 2 学期（半开卷 A 卷）、2025–2026 学年第 2 学期（半开卷）；系按原卷校核后的重排电子版，非原卷扫描；无解答。"
+    },
+    "locations": [
+      {
+        "source_id": "eng-github-ly382965-materials",
+        "page_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+        "download_page": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+        "download_url": null,
+        "access": "public",
+        "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+        "attribution": "ly382965/USTC_learning_materials（整理人 mmdustc）"
+      }
+    ],
+    "verified_at": "2027-01-01"
+  },
+  {
+    "id": "monitor-issue14-ly382965-ee2003-2023-2026-ai-answers",
+    "course_codes": [
+      "EE2003"
+    ],
+    "type": "exams",
+    "title": "计算机原理与嵌入式系统 2023/2025/2026 期末答案及解析（AI 生成，非官方）",
+    "authors": [
+      "GPT 6 Astra Generation",
+      "mmdustc",
+      "ly382965"
+    ],
+    "notes": "《计嵌试卷真题答案及解析》52 页；首页自述为 GPT 6 Astra Generation 生成的学习解析，覆盖三套期末共 148 题，明确不是任课教师发布的标准答案；使用前需自行核对。",
+    "coverage": {
+      "years": [
+        2023,
+        2025,
+        2026
+      ],
+      "academic_years": [
+        "2022-2023",
+        "2024-2025",
+        "2025-2026"
+      ],
+      "exam_kind": "final",
+      "exam_form": "original",
+      "has_solutions": true,
+      "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+      "note": "配套《计嵌试卷真题集》三套期末的独立 AI 解析，非教师标准答案；已核对首页声明、目录与生成日期（2026-09-21），未逐题核验解析正确性。"
+    },
+    "locations": [
+      {
+        "source_id": "eng-github-ly382965-materials",
+        "page_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+        "download_page": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+        "download_url": null,
+        "access": "public",
+        "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+        "attribution": "ly382965/USTC_learning_materials（整理人 mmdustc）"
+      }
+    ],
+    "verified_at": "2027-01-01"
   }
 ]

@@ -12,11 +12,11 @@
     {
       "id": "computing-exam-guch-cs2002-mathematicallogic2026final-md",
       "type": "exams",
-      "title": "数理逻辑基础 2026 期末回忆版",
+      "title": "数理逻辑基础 2026 春期末回忆版（许杨班）",
       "authors": [
         "guch8017"
       ],
-      "notes": "README 课程/授课/层次行与文件名一致；tree 中文件存在",
+      "notes": "README 课程/授课/层次行与文件名一致；tree 中文件存在；2026-11-30 README 将该卷从 TBA 行拆出，单列为许杨班 2026 春期末回忆版。",
       "coverage": {
         "years": [
           2026
@@ -26,7 +26,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2026Final.md",
-        "note": "年份、卷型按 README 表格与文件名核验"
+        "note": "年份、学期与授课教师按 README 2026-11-30 表格与文件名核验。"
       },
       "locations": [
         {
@@ -40,7 +40,7 @@
           "page_kind": null
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-guch-cs2002-mathematicallogic2025f-pdf",
