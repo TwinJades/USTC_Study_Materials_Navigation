@@ -833,11 +833,13 @@ test('monitor: publish reads a large baseline by its blob SHA before checking, t
     files: [],
     last_checked_at: baseline.checked_at,
   };
+  baseline.repositories['src-history'] = baseline.repositories['src-retired'];
   const fixture = largeMonitoringFixture(
     Buffer.from(`${JSON.stringify(baseline)}${' '.repeat(1024 * 1024)}`),
   );
   const startingSha = fixture.state.monitoringSha;
   const { options, saved } = baseRunOptions(fixture, { mode: 'publish' });
+  options.sources.push({ id: 'src-history', github: null, url: 'https://example.com/history' });
   const checkLinks = options.checkLinksImpl;
   options.checkLinksImpl = (...args) => {
     assert.deepEqual(
@@ -866,6 +868,8 @@ test('monitor: publish reads a large baseline by its blob SHA before checking, t
   assert.equal(Object.hasOwn(saved.value.repositories, 'src-retired'), false);
   const published = JSON.parse(Buffer.from(fixture.state.puts[0].content, 'base64'));
   assert.equal(Object.hasOwn(published.repositories, 'src-retired'), false);
+  assert.equal(Object.hasOwn(published.repositories, 'src-history'), false);
+  assert.equal(Object.hasOwn(saved.value.repositories, 'src-history'), false);
 });
 
 test('monitor: an unreadable or invalid large remote baseline makes no writes', async (t) => {

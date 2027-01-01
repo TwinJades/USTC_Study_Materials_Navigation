@@ -771,37 +771,6 @@
       "verified_at": "2026-11-19"
     },
     {
-      "id": "gh-ddndles-qbank-001548",
-      "type": "study",
-      "title": "复变函数B 结构化题库与知识点树（571 题，机读 JSONL/SQLite，需工具或脚本阅读）",
-      "authors": [
-        "DDNdles"
-      ],
-      "notes": "机读题库，不含现成 PDF 或网页刷题界面；直接点开是 JSONL 原始文本，适合配合 DDNdles/dsh-study 插件、Python 脚本或 AI Agent 使用（校内免代理镜像：https://git.ustc.edu.cn/zzl_stella05/USTC-Question-Bank）。结构化题库目录 courses/001548/（含 questions.jsonl、taxonomy.json、meta.json），收录 571 道 Markdown+LaTeX 题目与分步解析，覆盖 2003–2025 历年真题、讲义例题、公开复习题库及严镇军教材书末习题（official 229 / community 26 / ai 316，7 题低置信隔离），提供 Python 加载库与 SQLite FTS5 构建脚本。 其中 ai 生成解答 316 题（约 55%），使用前请核对 origin=ai 的题目。",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://github.com/DDNdles/USTC-Question-Bank/blob/v0.6.0/courses/001548/meta.json",
-        "note": "已核对仓库 courses/001548/meta.json、taxonomy.json 与 questions.jsonl（571 题，35 个知识点节点）；按官方课号 001548 建目录，含每题出处与 answer.origin 可信分级，仓库不含原扫描 PDF。 数据版本：v0.6.0。"
-      },
-      "locations": [
-        {
-          "source_id": "gh-ddndles-ustc-question-bank",
-          "page_url": "https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/001548",
-          "download_page": "https://github.com/DDNdles/USTC-Question-Bank/releases/latest",
-          "download_url": null,
-          "access": "public",
-          "license_note": "仓库代码、Schema 与元数据采用 MIT；第三方真题、教材习题与引用解答版权归原作者与出版社所有，不适用 MIT（见 NOTICE.md）。",
-          "attribution": "GitHub @DDNdles/USTC-Question-Bank（整理与结构化；上游来源见仓库 NOTICE.md）",
-          "page_kind": "directory"
-        }
-      ],
-      "verified_at": "2026-11-23"
-    },
-    {
       "id": "intake-login-001548-ec2f400117be93c2",
       "type": "study",
       "title": "复变函数B 课程课件与讲义（第 1—7 章）",
@@ -927,7 +896,6 @@
     "feixu-alist": "feixu 学习资料分享站（AList）",
     "ustc-math-exam": "USTC 数学课程往年试卷",
     "web-fubianb-answers": "USTC 复变函数B 习题解答",
-    "gh-ddndles-ustc-question-bank": "DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）",
     "ustcgit-wsh-learning-note": "王小桃的学习笔记"
   }
 }
