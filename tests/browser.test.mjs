@@ -2458,6 +2458,11 @@ test(
         examKind: 'final',
         solutions: false,
       }),
+      makeResource('res-stat-2022', 'STAT2002', 'exams', '2022 概率论期末', {
+        years: [2022],
+        examKind: 'final',
+        solutions: false,
+      }),
     ];
     const catalog = buildCatalog({
       ...createFixtureDataset(),
