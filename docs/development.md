@@ -18,6 +18,7 @@ site/                        页面源文件
   course.html                课程详情（course.html?code=…）
   assets/app.mjs             DOM 渲染与 URL 状态
   assets/search.mjs          纯搜索与筛选函数（浏览器与 Node 测试共用）
+  assets/course-search.mjs   增强检索纯函数（课程拼音/错字建议与资料级检索，复用 search 与简称表）
   assets/mode.mjs            简洁 / 详细模式与浅色 / 深色 / 跟随系统主题
   assets/announcements.mjs   公告栏（近期更新与相关项目）
   assets/health-evidence.mjs 外链健康证据分类（构建与前端共用）
@@ -151,6 +152,7 @@ npm run monitor -- --publish
 - `build`：先执行非严格校验，通过后生成分区、`docs/sources-and-search.md`、`data/agent/`、页面数据与全部站点文件（输出无构建时间戳，排序稳定）。
 - 发布工作流在构建前从 `monitoring-data` 加载快照并执行 `npm run validate -- --strict-research --require-monitoring`；本地与普通 PR 支持离线构建。
 - `dist/data/site/index.json` 供首页搜索：列出课号、课名、分类、标签、收录状态、分类型计数与试题公历年份，附全站汇总与访问统计，不含单条资料明细。
+- `dist/data/site/resources.json` 供首页「搜资料」按需读取：紧凑的全站资料检索投影（`id`、归属课号 `codes`、类型 `type`、标题 `title`，以及非空的已确认公历年 `years`、卷别 `ek`、含解答标记 `sol` 与署名 `by`），不含入口列表与长说明。首页首屏不请求它，只在进入资料模式后按需获取一次并在当前页面复用；不改变 `data/agent/` 接口。
 - `dist/data/site/courses/<文件名>.json` 供详情页：每门课一个独立文件，含该课的资料、所需标签和来源名称、相关外链检查结果及页脚统计。文件名用 `encodeURIComponent` 编码归一化后的课号（NFKC、折叠空白、转小写），经 HTTP 读取时将文件名再编码一次。
 - 不再发布旧的 `dist/data/catalog.json`。浏览器使用上述页面文件，外部程序使用下文列出的 `data/agent/` 接口。
 
@@ -179,15 +181,20 @@ npm run monitor -- --publish
 
 筛选维度间取交集（AND），学科标签组内取并集（OR）；资料类型与试题年份须由同一条资料满足。
 
+首页课程搜索在 `filterCourses` 之上调用 `site/assets/course-search.mjs` 的 `searchCourses`：基础 `matchQuery` / `filterCourses` 契约不变（不展开拼音、不做多词匹配），增强层复用同一份 `course-aliases.mjs` 简称表，仅在基础匹配未命中时对拉丁输入补充拼音全拼/首字母匹配（`ü` 与 `v` 互通），并在课程无结果时提供错字建议与「在资料中搜索」恢复入口。资料结果链接到 `course.html?code=…#res-…`（锚点由 `resourceAnchorId` 计算）；若目标卡片被课程页记住的快捷过滤隐藏，课程页会先恢复显示再定位。
+
+`scope` 由首页交互层读写（`courses` 默认且不写入地址栏，`resources` 为资料级检索），不放进 `parseFilters` 返回对象以保持其字段契约稳定。资料模式下：精确课号与 `course-aliases.mjs` 简称限定课程范围（多个课程条件取并集），其余词全部保留为资料文本关键词取交集（匹配标题、卷别标签与署名），因此 `MATH1001 光学` 不会丢「光学」；4 位年份词只匹配已确认公历年（多个年份词取或），「解答 / 答案 / 含解答」筛选含解答或配套解答入口的资料；页面资料类型与试题年份下拉框直接过滤到同一条资料。
+
 | 参数     | 取值                                                                                                           |
 | -------- | -------------------------------------------------------------------------------------------------------------- |
-| `q`      | 课程代码或名称                                                                                                 |
+| `q`      | 课程代码或名称；资料模式下为课程限定词与资料关键词组合                                                         |
 | `page`   | 目录页码，从 1 开始；筛选变更回到第一页                                                                        |
 | `kind`   | `all / common / general / professional`                                                                        |
 | `tag`    | 可重复；学科 ID                                                                                                |
 | `type`   | `all / exams / homework / study / books / projects`；旧 `lectures / notes / open_book / guides` 解析为 `study` |
 | `year`   | 仅 `type=exams` 时生效：四位公历年份或 `unknown`                                                               |
 | `status` | `all / with / without / none`（`none` 表示两项均未勾选，返回零结果）                                           |
+| `scope`  | `courses / resources`，默认 `courses`（首页层管理）                                                            |
 
 未知参数或枚举值忽略，旧 `access` 参数自动从地址栏清理。表单提交写入 `pushState`，输入或勾选使用 `replaceState`。外链仅允许 `http / https`。
 

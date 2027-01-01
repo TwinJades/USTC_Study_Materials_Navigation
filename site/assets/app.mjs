@@ -35,6 +35,14 @@ import {
   STATUS_IDS,
 } from './search.mjs';
 import { classifyHealth, HEALTH_EVIDENCE_LABELS } from './health-evidence.mjs';
+import {
+  filterResources,
+  normalizeSearchScope,
+  parseResourceQuery,
+  resourceAnchorId,
+  searchCourses,
+  suggestCourses,
+} from './course-search.mjs';
 
 const HEALTH_NOW = Date.now();
 const STORAGE_KEY_INDEX_STATUS = 'ustc-course-nav.index.status';
@@ -326,6 +334,9 @@ function initIndex(catalog) {
   const noResults = document.getElementById('no-results');
   const noResultsText = document.getElementById('no-results-text');
   const showWithoutBtn = document.getElementById('show-without-courses');
+  const noResultsActions = document.getElementById('no-results-actions');
+  const searchScopeHint = document.getElementById('search-scope-hint');
+  const qLabel = document.querySelector('label[for="q"]');
   const clearSearchButton = document.getElementById('clear-search');
   const searchWrap = qInput?.closest('.search-input-wrap') ?? null;
   const pageHero = document.querySelector('.page-hero');
@@ -342,9 +353,40 @@ function initIndex(catalog) {
   const kindLabels = labelMap(catalog.kinds);
   const typeLabels = resourceTypeLabelMap(catalog.resource_types);
   const tagLabels = labelMap(catalog.tags);
+  const courseMap = new Map(catalog.courses.map((course) => [course.code, course]));
+  const examKindLabels = { midterm: '期中', final: '期末', quiz: '小测', mixed: '期中期末混合' };
+
+  let cachedResourceItems = null;
+  let resourceIndexPromise = null;
+  let renderSeq = 0;
+
+  function loadResourceItems() {
+    if (cachedResourceItems) return Promise.resolve(cachedResourceItems);
+    if (!resourceIndexPromise) {
+      resourceIndexPromise = fetch('data/site/resources.json', {
+        cache: 'no-cache',
+        headers: { accept: 'application/json' },
+      })
+        .then((response) => {
+          if (!response.ok) throw new Error(`资料索引请求失败 (HTTP ${response.status})`);
+          return response.json();
+        })
+        .then((data) => {
+          if (!Array.isArray(data?.resources)) throw new Error('资料索引结构有误');
+          cachedResourceItems = data.resources;
+          return cachedResourceItems;
+        })
+        .catch((error) => {
+          resourceIndexPromise = null;
+          throw error;
+        });
+    }
+    return resourceIndexPromise;
+  }
 
   function resolveIndexFilters(params) {
     const filters = parseFilters(params, schema);
+    filters.scope = normalizeSearchScope(params.get('scope'));
     const hasExplicitStatus = STATUS_FILTER_IDS.includes(params.get('status'));
     if (!hasExplicitStatus) {
       filters.status = readIndexStatus();
@@ -378,7 +420,9 @@ function initIndex(catalog) {
   }
   saveIndexSearch(location.search);
   const hasInitialUrlFilters =
-    hasInitialExplicitStatus || serializeFilters({ ...initial, status: 'all' }).toString() !== '';
+    hasInitialExplicitStatus ||
+    initial.scope === 'resources' ||
+    serializeFilters({ ...initial, status: 'all' }).toString() !== '';
   const isInitiallyDetailed = document.body.dataset.mode === 'detailed';
   document.body.dataset.hero =
     !hasInitialUrlFilters && !isInitiallyDetailed && !position && page === 1
@@ -434,7 +478,12 @@ function initIndex(catalog) {
   render(initial, { sync: false });
   if (position) window.scrollTo({ top: position.y, behavior: 'instant' });
   courseList.addEventListener('click', (event) => {
-    if (!event.target.closest('a.course-link') || event.ctrlKey || event.metaKey || event.shiftKey)
+    if (
+      !event.target.closest('a.course-link, a.resource-result-link') ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey
+    )
       return;
     const catalog = { search: location.search, y: window.scrollY };
     history.replaceState({ catalog }, '');
@@ -606,6 +655,7 @@ function initIndex(catalog) {
     if (
       page > 1 ||
       hasExplicitStatus ||
+      filters.scope === 'resources' ||
       serializeFilters({ ...filters, status: 'all' }).toString() !== ''
     ) {
       expandHero({ animate: false });
@@ -747,7 +797,8 @@ function initIndex(catalog) {
     for (const tag of data.getAll('tag')) {
       if (typeof tag === 'string' && tag) params.append('tag', tag);
     }
-    return parseFilters(params, schema);
+    const scopeInput = form.querySelector('input[name="scope"]:checked');
+    return { ...parseFilters(params, schema), scope: normalizeSearchScope(scopeInput?.value) };
   }
 
   function applyControls(filters) {
@@ -755,6 +806,10 @@ function initIndex(catalog) {
     const kindInput = form.querySelector(`input[name="kind"][value="${filters.kind}"]`);
     if (kindInput) kindInput.checked = true;
     typeSelect.value = filters.type;
+    const scope = normalizeSearchScope(filters.scope);
+    for (const input of form.querySelectorAll('input[name="scope"]')) {
+      input.checked = input.value === scope;
+    }
     for (const input of form.querySelectorAll('input[name="status"]')) {
       input.checked = filters.status === 'all' || filters.status === input.value;
     }
@@ -763,6 +818,24 @@ function initIndex(catalog) {
     }
     updateTagCount();
     if (filters.tags.length > 0) setTagDrawerOpen(true);
+    updateScopeUI(scope);
+  }
+
+  function updateScopeUI(scope) {
+    qInput.placeholder =
+      scope === 'resources'
+        ? '例如 MATH1001 光学、线代 2020 期末'
+        : '例如 MATH1001、数分B1、sxf 或数学分析';
+    if (qLabel) setText(qLabel, scope === 'resources' ? '资料关键词与课程限定' : '课程代码或名称');
+    if (searchScopeHint) {
+      setText(
+        searchScopeHint,
+        scope === 'resources'
+          ? '课号或简称限定课程，其他词搜资料标题与署名；多个词须同时命中'
+          : '支持课号、课名、简称和拼音（如 sxf、shuxuefenxi）',
+      );
+    }
+    if (resultsHeading) setText(resultsHeading, scope === 'resources' ? '资料列表' : '课程列表');
   }
 
   function syncSearchWrapState(active = false) {
@@ -771,9 +844,206 @@ function initIndex(catalog) {
     else delete searchWrap.dataset.hasValue;
   }
 
+  function writeIndexUrl(filters, scope, { push = false } = {}) {
+    const savedStatus = readIndexStatus();
+    const params = serializeFilters(filters, undefined, {
+      defaultStatus: savedStatus === DEFAULT_INDEX_STATUS ? DEFAULT_INDEX_STATUS : '',
+    });
+    if (scope === 'resources') params.set('scope', 'resources');
+    if (page > 1) params.set('page', String(page));
+    const url = new URL(location.href);
+    url.search = params.toString();
+    if (push) history.pushState(null, '', url);
+    else history.replaceState(null, '', url);
+    saveIndexSearch(url.search);
+  }
+
+  function renderNoResultActions(filters, scope, empty) {
+    if (!noResultsActions) return;
+    noResultsActions.replaceChildren();
+    noResultsActions.hidden = true;
+    if (!empty || filters.status === 'none') return;
+
+    if (scope === 'courses') {
+      if (filters.q) {
+        for (const candidate of suggestCourses(catalog.courses, filters.q, 3)) {
+          const btn = el('button', 'secondary', `改成「${candidate.name}」`);
+          btn.type = 'button';
+          btn.dataset.suggestionCode = candidate.code;
+          btn.addEventListener('click', () => {
+            qInput.value = candidate.name;
+            page = 1;
+            render(readFilters(), { sync: true });
+            qInput.focus();
+          });
+          noResultsActions.append(btn);
+        }
+        const shortQuery = filters.q.length > 20 ? `${filters.q.slice(0, 20)}…` : filters.q;
+        const toResources = el('button', 'secondary', `在资料中搜索「${shortQuery}」`);
+        toResources.type = 'button';
+        toResources.dataset.switchScope = 'resources';
+        toResources.addEventListener('click', () => {
+          switchScope('resources');
+        });
+        noResultsActions.append(toResources);
+      }
+    } else {
+      const toCourses = el('button', 'secondary', '切回搜课程');
+      toCourses.type = 'button';
+      toCourses.dataset.switchScope = 'courses';
+      toCourses.addEventListener('click', () => {
+        switchScope('courses');
+      });
+      noResultsActions.append(toCourses);
+    }
+    noResultsActions.hidden = noResultsActions.childElementCount === 0;
+  }
+
+  function switchScope(scope) {
+    for (const input of form.querySelectorAll('input[name="scope"]')) {
+      input.checked = input.value === scope;
+    }
+    page = 1;
+    render(readFilters(), { sync: true, push: true });
+    qInput.focus();
+  }
+
+  function renderResourceResult(item) {
+    const primaryCode = item.codes[0] ?? '';
+    const course = courseMap.get(primaryCode);
+    const li = el('li', 'resource-result-item');
+    li.dataset.resourceId = item.id;
+    li.dataset.courseCodes = item.codes.join(' ');
+
+    const link = el('a', 'resource-result-link');
+    link.href = `${courseHref(primaryCode)}#${resourceAnchorId(item.id)}`;
+    link.append(
+      el('span', 'resource-result-code', item.codes.join(' / ')),
+      el('span', 'resource-result-title', item.title || '未命名资料'),
+    );
+
+    const meta = el('div', 'resource-result-meta');
+    if (course?.name) meta.append(el('span', 'resource-result-course', course.name));
+    const badges = el('div', 'resource-result-badges');
+    badges.append(
+      el('span', 'badge kind', typeLabels.get(normalizeResourceType(item.type)) ?? item.type),
+    );
+    const ekLabel = item.ek ? examKindLabels[item.ek] : '';
+    if (ekLabel) badges.append(el('span', 'badge', ekLabel));
+    if (item.sol === true) badges.append(el('span', 'badge with', '含解答'));
+    badges.append(
+      el(
+        'span',
+        'resource-result-years',
+        item.years?.length ? `${item.years.join('、')} 年` : '年份待确认',
+      ),
+    );
+    if (item.by) badges.append(el('span', 'resource-result-by', item.by));
+    meta.append(badges);
+
+    li.append(link, meta);
+    return li;
+  }
+
+  function renderResourceMode(filters, { sync, push, seq }) {
+    if (pagination) pagination.setAttribute('aria-label', '资料结果翻页');
+    syncSearchWrapState(true);
+
+    if (filters.status !== 'none' && filters.status !== 'without' && !cachedResourceItems) {
+      courseList.replaceChildren();
+      if (pagination) pagination.hidden = true;
+      noResults.hidden = true;
+      if (noResultsActions) noResultsActions.hidden = true;
+      setText(resultStatus, '正在加载资料索引…');
+      if (sync) writeIndexUrl(filters, 'resources', { push });
+      loadResourceItems().then(
+        () => {
+          if (seq === renderSeq) render(currentFilters, { sync: false });
+        },
+        () => {
+          if (seq !== renderSeq) return;
+          setText(resultStatus, '资料索引加载失败');
+          setText(noResultsText, '资料索引暂时加载失败，请检查网络后重试。');
+          noResults.hidden = false;
+          if (showWithoutBtn) showWithoutBtn.hidden = true;
+          if (noResultsActions) {
+            noResultsActions.replaceChildren();
+            const retry = el('button', 'secondary', '重新加载');
+            retry.type = 'button';
+            retry.dataset.retryResources = 'true';
+            retry.addEventListener('click', () => render(currentFilters, { sync: false }));
+            noResultsActions.append(retry);
+            noResultsActions.hidden = false;
+          }
+        },
+      );
+      return;
+    }
+
+    const parsed = parseResourceQuery(filters.q, catalog.courses);
+    const results = filterResources(cachedResourceItems ?? [], catalog.courses, filters, parsed);
+    const paged = paginate(results, page, DEFAULT_PAGE_SIZE);
+    page = paged.page;
+
+    const fragment = document.createDocumentFragment();
+    for (const item of paged.items) fragment.append(renderResourceResult(item));
+    courseList.replaceChildren(fragment);
+
+    if (pagination) {
+      pagination.hidden = paged.total === 0 || paged.totalPages <= 1;
+      prevPage.disabled = paged.page <= 1;
+      nextPage.disabled = paged.page >= paged.totalPages;
+      setText(pageStatus, `第 ${paged.page} / ${paged.totalPages} 页，共 ${paged.total} 条资料`);
+    }
+
+    const hasQueryOrFilter = Boolean(
+      filters.q ||
+      filters.kind !== 'all' ||
+      filters.tags.length > 0 ||
+      filters.type !== 'all' ||
+      filters.year !== 'all',
+    );
+    let statusText;
+    if (filters.status === 'none') statusText = '未显示资料';
+    else if (filters.status === 'without') statusText = '暂未收录课程没有资料条目';
+    else if (results.length === 0) statusText = '没有符合条件的资料';
+    else
+      statusText = hasQueryOrFilter
+        ? `找到 ${results.length} 条资料`
+        : `共 ${results.length} 条资料`;
+    setText(resultStatus, statusText);
+
+    const empty = results.length === 0;
+    noResults.hidden = !empty;
+    if (showWithoutBtn) showWithoutBtn.hidden = true;
+    if (empty) {
+      if (filters.status === 'none') {
+        setText(noResultsText, '请至少勾选「已收录」或「暂未收录」中的一项。');
+      } else if (filters.status === 'without') {
+        setText(noResultsText, '当前只看暂未收录课程；请勾选「已收录」后查看资料条目。');
+      } else {
+        setText(
+          noResultsText,
+          `没有找到同时满足条件的资料（${describeFilters(filters, { kindLabels, tagLabels, typeLabels })}），试试减少关键词或放宽筛选。`,
+        );
+      }
+    }
+    renderNoResultActions(filters, 'resources', empty);
+    if (sync) writeIndexUrl(filters, 'resources', { push });
+  }
+
   function render(filters, { sync = true, push = false } = {}) {
+    const seq = ++renderSeq;
     currentFilters = filters;
-    const results = filterCourses(catalog.courses, filters);
+    const scope = normalizeSearchScope(filters.scope);
+    updateScopeUI(scope);
+    if (scope === 'resources') {
+      renderResourceMode(filters, { sync, push, seq });
+      return;
+    }
+
+    if (pagination) pagination.setAttribute('aria-label', '课程结果翻页');
+    const results = searchCourses(catalog.courses, filters);
     const paged = paginate(results, page, DEFAULT_PAGE_SIZE);
     page = paged.page;
     const fragment = document.createDocumentFragment();
@@ -794,7 +1064,7 @@ function initIndex(catalog) {
     const withCount = results.filter((course) => course.has_resources).length;
     const hiddenWithoutMatches =
       filters.status === 'with'
-        ? filterCourses(catalog.courses, { ...filters, status: 'without' }).length
+        ? searchCourses(catalog.courses, { ...filters, status: 'without' }).length
         : 0;
     const hasOtherFilters = Boolean(
       filters.q || filters.kind !== 'all' || filters.tags.length > 0 || filters.type !== 'all',
@@ -847,19 +1117,9 @@ function initIndex(catalog) {
         setText(noResultsText, '课程目录暂时为空，请稍后刷新重试。');
       }
     }
+    renderNoResultActions(filters, 'courses', empty);
 
-    if (sync) {
-      const savedStatus = readIndexStatus();
-      const params = serializeFilters(filters, undefined, {
-        defaultStatus: savedStatus === DEFAULT_INDEX_STATUS ? DEFAULT_INDEX_STATUS : '',
-      });
-      if (page > 1) params.set('page', String(page));
-      const url = new URL(location.href);
-      url.search = params.toString();
-      if (push) history.pushState(null, '', url);
-      else history.replaceState(null, '', url);
-      saveIndexSearch(url.search);
-    }
+    if (sync) writeIndexUrl(filters, 'courses', { push });
   }
 }
 
@@ -1226,7 +1486,18 @@ function initCoursePage(catalog, code) {
   sections.replaceChildren(fragment);
   syncQuickFilters();
   const target = document.getElementById(window.location.hash.slice(1));
-  if (target && sections.contains(target) && !target.hidden) target.scrollIntoView();
+  if (target && sections.contains(target)) {
+    if (target.hidden) {
+      // 深链直达的资料若被记住的快捷过滤隐藏，先恢复全部显示再定位。
+      filterState.onlySolution = false;
+      filterState.onlyOpen = false;
+      for (const btn of quickFilters?.querySelectorAll('button') ?? []) {
+        btn.setAttribute('aria-pressed', 'false');
+      }
+      syncQuickFilters();
+    }
+    target.scrollIntoView();
+  }
 }
 
 function spanSep() {
@@ -1423,6 +1694,7 @@ function renderResource(resource, labels) {
 
   article.append(detail);
   const item = el('li');
+  item.id = resourceAnchorId(resource);
   item.dataset.resourceItem = 'true';
   item.dataset.hasSolution = String(resourceHasSolution(resource));
   item.dataset.isOpen = String(

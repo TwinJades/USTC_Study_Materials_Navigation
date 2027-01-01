@@ -107,9 +107,10 @@ test('简称与英文缩写只补上原本搜不到的课程，并排在包含�
 
   assert.deepEqual(codes(catalog, '数分（Ｂ１）'), ['MATH1006']);
   assert.deepEqual(codes(catalog, '数分 A1'), ['MATH1001']);
-  assert.deepEqual(codes(catalog, '数学分析 数分'), [], '不做多词匹配');
-  assert.deepEqual(codes(catalog, 'shuxuefenxi'), [], '不做拼音匹配');
-  assert.deepEqual(codes(catalog, 'sxfx'), [], '不做拼音首字母匹配');
+  assert.deepEqual(codes(catalog, '数学分析 数分'), [], '基础 filterCourses 不做多词匹配');
+  // 拼音展开由增强层 course-search.mjs 负责（见 tests/course-search.test.mjs），基础契约保持不变。
+  assert.deepEqual(codes(catalog, 'shuxuefenxi'), [], '基础 filterCourses 不展开拼音');
+  assert.deepEqual(codes(catalog, 'sxfx'), [], '基础 filterCourses 不展开拼音首字母');
   assert.deepEqual(codes(catalog, '数学分析A'), ['MATH1001'], '等级后缀不会被忽略成模糊匹配');
 });
 

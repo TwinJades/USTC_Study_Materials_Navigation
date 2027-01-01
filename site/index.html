@@ -181,6 +181,24 @@
           <h2 id="filters-heading" class="visually-hidden">搜索与筛选</h2>
 
           <div class="query-block">
+            <div class="search-scope-bar">
+              <fieldset class="scope-group">
+                <legend class="visually-hidden">搜索范围</legend>
+                <div class="option-row scope-options">
+                  <label class="option"
+                    ><input type="radio" name="scope" value="courses" checked /><span
+                      >搜课程</span
+                    ></label
+                  >
+                  <label class="option"
+                    ><input type="radio" name="scope" value="resources" /><span>搜资料</span></label
+                  >
+                </div>
+              </fieldset>
+              <p id="search-scope-hint" class="field-hint search-scope-hint">
+                支持课号、课名、简称和拼音（如 sxf、shuxuefenxi）
+              </p>
+            </div>
             <div class="query-row">
               <div class="query-field">
                 <label for="q" class="query-label">课程代码或名称</label>
@@ -362,6 +380,7 @@
           <button type="button" id="show-without-courses" class="secondary" hidden>
             显示尚未收录课程
           </button>
+          <div id="no-results-actions" class="no-results-actions" hidden></div>
         </div>
       </section>
     </main>
