@@ -11,7 +11,7 @@
 - 维护者：USTC评课社区（jenny42 等）
 - 说明：公开课程页可核对课程号和开课信息（课程号可能附教学班后缀）。评课社区原帖可公开定位、附件已通过正常登录核对的资料，可标为需登录并链接到原帖；不登记登录后才出现的附件直链，不转载文件。文件权利归原作者。评课社区历史资料线索回查起点：2026-10-29T09:33:55Z（北京时间 2026-10-29 17:33:55）。以后增量回查从此刻（含）开始；此前不全站重复筛查。
 - 关联资料入口：1202 处
-- 检索记录：3487 条
+- 检索记录：3488 条
 
 ## feixu 学习资料分享站（AList）
 
@@ -39,8 +39,8 @@
 - 维护者：ustcphyexam（学生运营）
 - GitHub：ustcphyexam/ustcphyexam.github.io（分支 main）
 - 说明：按课程分类的物理试卷站，文件在仓库 USTC/；站点模板 MIT 不覆盖试卷权利。
-- 关联资料入口：167 处
-- 检索记录：26 条
+- 关联资料入口：168 处
+- 检索记录：27 条
 
 ## guch8017/USTC_CS_EXAM（跨课试卷索引）
 
@@ -49,8 +49,8 @@
 - 维护者：guch8017
 - GitHub：guch8017/USTC_CS_EXAM（分支 master）
 - 说明：README 按课程/教师/年份列试卷，资源大部分收集自 USTC 评课社区；无仓库级许可声明，署名与授权边界需逐文件确认。branch=master 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录，并检查 README 与 Exams 目录。
-- 关联资料入口：95 处
-- 检索记录：26 条
+- 关联资料入口：97 处
+- 检索记录：29 条
 
 ## duxiaoyang-creator/USTC-Course-Materials（本科课程存档）
 
@@ -59,8 +59,8 @@
 - 维护者：duxiaoyang-creator
 - GitHub：duxiaoyang-creator/USTC-Course-Materials（分支 main）
 - 说明：README 按年级/学期列课程与部分授课教师；含课件、试卷、作业、实验与项目。个人本科课程作业/实验报告/复习资料存档；无许可声明（仓库无 LICENSE），版权归原作者，仅原页导航；目录内教材/教辅扫描已排除，不收录教材下载。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
-- 关联资料入口：84 处
-- 检索记录：34 条
+- 关联资料入口：85 处
+- 检索记录：35 条
 
 ## USTC-Resource/USTC-Course
 
@@ -79,8 +79,8 @@
 - 维护者：ly382965
 - GitHub：ly382965/USTC_learning_materials（分支 main）
 - 说明：README 提供 35 个课程目录索引与资料类型说明，含课程 PPT/作业答案/真题；来源含评课社区、课程群与学长主页。含 Z-Library 教材下载，已排除不收录。6 系电子信息培养方案课程资料，毛概目录含 2021 版分章知识点、练习题与复习文档；无许可声明（仓库无 LICENSE），仅原页导航。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
-- 关联资料入口：76 处
-- 检索记录：40 条
+- 关联资料入口：78 处
+- 检索记录：41 条
 
 ## li-qi-lin/USTC-Course-Materials-Sharing
 
@@ -109,8 +109,8 @@
 - 维护者：EpiHio
 - GitHub：EpiHio/USTC_Automation（分支 main）
 - 说明：README 声明为自动化专业本科课程资料，按学期+课程目录；含笔记/课本答案/作业/往年题/实验。本轮仅登记公开原页面。
-- 关联资料入口：41 处
-- 检索记录：20 条
+- 关联资料入口：42 处
+- 检索记录：22 条
 
 ## Igor Kortchemski 教学页
 
@@ -323,6 +323,16 @@
 - 关联资料入口：4 处
 - 检索记录：5 条
 
+## hwp-lab/USTC-Courses-Data（计算机学院课程资料）
+
+- 类型：资料库
+- 地址：<https://github.com/hwp-lab/USTC-Courses-Data>
+- 维护者：hwp-lab
+- GitHub：hwp-lab/USTC-Courses-Data（分支 main）
+- 说明：评课社区 2026-10 快照点评中公开引用的课程资料仓库；2026-11-19 匿名核验仓库页可访问。
+- 关联资料入口：4 处
+- 检索记录：4 条
+
 ## starkerfirst/USTC_2022FA_ICdesign（芯片设计实践2022秋）
 
 - 类型：资料库
@@ -410,16 +420,6 @@
 - 关联资料入口：3 处
 - 检索记录：2 条
 
-## hwp-lab/USTC-Courses-Data（计算机学院课程资料）
-
-- 类型：资料库
-- 地址：<https://github.com/hwp-lab/USTC-Courses-Data>
-- 维护者：hwp-lab
-- GitHub：hwp-lab/USTC-Courses-Data（分支 main）
-- 说明：评课社区 2026-10 快照点评中公开引用的课程资料仓库；2026-11-19 匿名核验仓库页可访问。
-- 关联资料入口：3 处
-- 检索记录：2 条
-
 ## ChangshuoShen/USTC-AI3002-25fall
 
 - 类型：资料库
@@ -429,6 +429,16 @@
 - 说明：README 自述为人工智能与机器学习基础课程仓库，含书面作业 HW0—HW3、实验 LAB1—LAB3 与强化学习大作业；仓库标 Apache-2.0，该许可仅覆盖仓库自有内容，不视为第三方素材授权。
 - 关联资料入口：3 处
 - 检索记录：1 条
+
+## hwp-lab/USTC-Courses-Data
+
+- 类型：资料库
+- 地址：<https://github.com/hwp-lab/USTC-Courses-Data>
+- 维护者：hwp-lab
+- GitHub：hwp-lab/USTC-Courses-Data（分支 main）
+- 说明：USTC 计算机专业课程资料；评课点评引用的数电实验与数据结构目录。无许可声明。
+- 关联资料入口：2 处
+- 检索记录：4 条
 
 ## 李震宇（Prof. Zhenyu Li）教学页 q2chemistry.net/teaching
 
@@ -454,16 +464,6 @@
 - 地址：<https://www.bilibili.com/>
 - 维护者：B 站公开上传者
 - 说明：评课社区点评中公开的课程习题课录像；仅登记视频页，权利归上传者。
-- 关联资料入口：2 处
-- 检索记录：2 条
-
-## hwp-lab/USTC-Courses-Data
-
-- 类型：资料库
-- 地址：<https://github.com/hwp-lab/USTC-Courses-Data>
-- 维护者：hwp-lab
-- GitHub：hwp-lab/USTC-Courses-Data（分支 main）
-- 说明：USTC 计算机专业课程资料；评课点评引用的数电实验与数据结构目录。无许可声明。
 - 关联资料入口：2 处
 - 检索记录：2 条
 
@@ -570,7 +570,17 @@
 - GitHub：wanzhao-ysy/ustc-math-analysis-solutions（分支 main）
 - 说明：项目公开发布第一版讲义前两册的第三方习题解析，GitHub Release 提供完整解析 PDF。
 - 关联资料入口：1 处
-- 检索记录：3 条
+- 检索记录：4 条
+
+## 电影音乐艺术《末代皇帝》展示材料（LuckytoeUSTC）
+
+- 类型：资料库
+- 地址：<https://github.com/LuckytoeUSTC/the-last-emperor-film-music>
+- 维护者：LuckytoeUSTC
+- GitHub：LuckytoeUSTC/the-last-emperor-film-music（分支 main）
+- 说明：README 自述分享电影音乐艺术课程的展示材料、讲稿与课程讲义；仓库根目录未见 LICENSE，仅原页导航。
+- 关联资料入口：1 处
+- 检索记录：2 条
 
 ## Brilliant-Pig-CN/USTC-Fundamental-Inorganic-Chemistry-Experiment-I
 
@@ -608,16 +618,6 @@
 - 维护者：Zhenyu-Bo
 - GitHub：Zhenyu-Bo/CODH-2024（分支 main）
 - 说明：评课社区 2026-10 快照点评中公开引用的课程资料仓库；2026-11-19 匿名核验仓库页可访问。
-- 关联资料入口：1 处
-- 检索记录：1 条
-
-## 电影音乐艺术《末代皇帝》展示材料（LuckytoeUSTC）
-
-- 类型：资料库
-- 地址：<https://github.com/LuckytoeUSTC/the-last-emperor-film-music>
-- 维护者：LuckytoeUSTC
-- GitHub：LuckytoeUSTC/the-last-emperor-film-music（分支 main）
-- 说明：README 自述分享电影音乐艺术课程的展示材料、讲稿与课程讲义；仓库根目录未见 LICENSE，仅原页导航。
 - 关联资料入口：1 处
 - 检索记录：1 条
 

@@ -2,9 +2,21 @@
 
 > 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
 
-本分片 258 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+本分片 260 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
 站点按需分片：`dist/data/archive/logs/CS.json`；仓库原始记录：`data/research-log.jsonl`。
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/duxiaoyang-creator/USTC-Course-Materials/compare/a5c1cdc1e6d464aa7eb5037a79bf8e3dceae536c...0884496752ea82b54f21b9e43d0864be84b46c21>
+  - 查询：#14 duxiaoyang 大一上计算机程序设计目录大批新增核对
+  - 检查范围：新旧完整树 diff：目录 66→1172 文件（新增 1107，删除误拼 REDEME.md）；读取 2026年1月考试试卷/计算机程序设计2025秋A卷修订参考答案(1).pdf（3 页）并抽看试卷照片第 5–6 页；读取 计算机程序设计L 期末复习 2025版与2024秋模拟 PDF 首页（注“勿外传”），2023秋汇编核对说明并与既有 feixu 2023 条目比对；读取 output/计算机程序设计-分章知识点与题解.md 与目录结构；核对 CS1003/CS1003L 既有条目。
+  - 说明：新增 2025 秋 A 卷修订参考答案与 6 张试卷照片，登记 monitor-issue14-cs1003-2025a-final，并更新目录条目 computing-projects-gh-ustc-course-materi-cs1003；计算机程序设计L 的 2025版/2024秋模拟等期末辅导资料标注“勿外传”，按受限资料不新增公开入口，仍保留既有登录条目；2023秋考试说明与复习用测试题与既有 computing-exam-feixu-cs1003-2023 同主题，不重复建条；output/ 与 tmp/ 为期末辅导整理与构建产物，不单独建条；删除的 REDEME.md 为拼写文件，无影响。
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：CS1003、CS1003L
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/compare/6a5c4a9a1bf996135695149422f002debaf447aa...57645848ed8749cdbb8fc693aa32d344d05325cc>
+  - 查询：#14 guch8017 README 数理逻辑基础 2026 春行核对
+  - 检查范围：README 6a5c4a9→5764584 差异；Exams/MathematicalLogic2026Final.md 存在；既有 computing-exam-guch-cs2002-mathematicallogic2026final-md 条目。
+  - 说明：README 将数理逻辑基础 2026 春期末回忆版从 TBA 行拆出单列为许杨班；同步更新既有条目标题、学期与教师说明，无新增文件。
+  - 来源 ID：eng-github-guch8017
+  - 课程代码：CS2002
 - 2026-12-12 · 评课社区 · 已查看 · <https://icourse.club/course/25195/#review-93764>
   - 查询：#59 并行计算A 2025 春期末回忆点评核对
   - 检查范围：课程页 25195 的课程号、教师与学期；review-93764 全文（无附件、无配图）

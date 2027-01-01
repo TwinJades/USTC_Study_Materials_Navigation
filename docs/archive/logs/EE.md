@@ -2,9 +2,15 @@
 
 > 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
 
-本分片 235 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+本分片 236 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
 站点按需分片：`dist/data/archive/logs/EE.json`；仓库原始记录：`data/research-log.jsonl`。
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/ly382965/USTC_learning_materials/compare/f612c14528dd5d034772d61951a0579d7aac9de0...5aeab389ea372072abd5803eb984e852e0952d8f>
+  - 查询：#14 ly382965 计嵌试卷真题集与答案册更新核对
+  - 检查范围：compare 仅两份 PDF 修改；新旧版本完整下载并核对 git blob SHA、页数与首页；试题册 55→54 页、答案册 53→52 页，模板化重排，内容仍为 EE2003 的 2022-2023、2024-2025、2025-2026 学年第 2 学期期末卷；逐页核对卷首与目录。
+  - 说明：试题册按原卷校核重排（非扫描），答案册为 GPT 6 Astra Generation 生成的 148 题解析，首页明确非教师标准答案；分别登记 monitor-issue14-ly382965-ee2003-2023-2026-papers 与 ...-ai-answers，后者标注 AI 生成与需自行核对，未逐题核验正确性。旧版 55/53 页为模板调整前版本，不另建条目。
+  - 来源 ID：eng-github-ly382965-materials
+  - 课程代码：EE2003
 - 2026-12-12 · 公开网页 · 已查看 · <http://home.ustc.edu.cn/~zhengruichen/CourseSSP/>
   - 查询：#58 语音信号处理基础课程主页与作业核对
   - 检查范围：课程主页全文与链接清单；homework_1—4、exp_1—2 完整下载并核对 PDF 文件头、字节数与首页题目；教师旧页迁移声明；评课社区课程页 12857 的课程号与学期

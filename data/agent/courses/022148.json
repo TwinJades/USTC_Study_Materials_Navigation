@@ -83,6 +83,44 @@
       "verified_at": "2026-12-12"
     },
     {
+      "id": "monitor-issue14-26faqmamidsmj",
+      "type": "exams",
+      "title": "量子力学A 2026 秋期中（石名俊，含参考解答）",
+      "authors": [],
+      "notes": "PDF 共 8 页；卷首标明 2026 年秋季学期量子力学 A 期中考试，正文含题目、参考解答与评分标准；石名俊见原站 SeniorPhy 目录 2026 秋行与更新日志。",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [
+          "2026-2027"
+        ],
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://github.com/ustcphyexam/ustcphyexam.github.io/blob/main/USTC/26FaQMAMidSMJ.pdf",
+        "note": "PDF 共 8 页；卷首标明 2026 年秋季学期量子力学 A 期中考试，正文含题目、参考解答与评分标准；石名俊见原站 SeniorPhy 目录 2026 秋行与更新日志。已下载完整 PDF 核对 SHA-256 与 193343 字节。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": "https://github.com/ustcphyexam/ustcphyexam.github.io/blob/main/USTC/26FaQMAMidSMJ.pdf",
+          "download_url": "https://ustcphyexam.github.io/USTC/26FaQMAMidSMJ.pdf",
+          "access": "public",
+          "license_note": "只链接公开资料，原试题与解答的权利不因网站或仓库许可而转移。",
+          "attribution": "USTC 物理课程往年试卷",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "4c9e7ee2eb472ee3806aa51b38e5ce65f144d5ce1b40f32ba05c69150e8d3c21",
+            "bytes": 193343,
+            "checked_at": "2027-01-01"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "mp-uexam-022148-2024-final-318254",
       "type": "exams",
       "title": "量子力学 2024 期末",
