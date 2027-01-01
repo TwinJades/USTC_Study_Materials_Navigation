@@ -11,7 +11,7 @@
     {
       "id": "intake-login-008062-51b7829dc1c1378a",
       "type": "study",
-      "title": "植物生理学 课程课件(46 页)",
+      "title": "植物生理学 课程课件（46 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -21,7 +21,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/3835/#review-48551",
-        "note": "46 页中取样第 1–2 页：第 1 页文本层与 OCR 均 1,191 字符含课程码 008062（两路字符数相同，疑为同一文本层与 OCR 结果），第 2 页 524 字符含「Lecture」；学期、课次主题与是否覆盖全学期均未核实，全文未逐页核验。"
+        "note": "46 页中取样第 1—2 页：第 1 页文本层与 OCR 均 1,191 字符含课程码 008062（两路字符数相同，疑为同一文本层与 OCR 结果），第 2 页 524 字符含「Lecture」；学期、课次主题与是否覆盖全学期均未核实，全文未逐页核验。"
       },
       "locations": [
         {
@@ -67,7 +67,7 @@
           "download_url": null,
           "access": "login",
           "license_note": "评课社区用户上传的点评附件，需登录下载；页面未声明再分发许可，仅导航原页面。",
-          "attribution": "USTC 评课社区用户上传（课程页 3835，文件“植物生理学复习.pdf”）",
+          "attribution": "USTC 评课社区用户上传（课程页 3835，文件「植物生理学复习.pdf」）",
           "page_kind": null
         }
       ],

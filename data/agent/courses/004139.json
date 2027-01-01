@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "等离子体物理导论 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/AppPhy/；表头列：期末考试；行年份：2025秋；单元格：2025 秋；文件：25FaIPPFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/AppPhy/；表头列：期末考试；行年份：2025 秋；单元格：2025 秋；文件：25FaIPPFinal.pdf",
       "coverage": {
         "years": [
           2026
@@ -24,7 +24,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/AppPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/AppPhy/；表头列：期末考试；行年份：2025秋；单元格：2025 秋；文件：25FaIPPFinal.pdf；首页可见日期 2026年1月；年份按首页考试日期 2026年1月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/AppPhy/；表头列：期末考试；行年份：2025 秋；单元格：2025 秋；文件：25FaIPPFinal.pdf；首页可见日期 2026 年 1 月；年份按首页考试日期 2026 年 1 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaIPPFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "e364409bfc949202ecbf626a96ffea25183f51293da29ddc337ad0ec2f567f74",
@@ -77,7 +77,7 @@
     {
       "id": "intake-login-004139-641aa6b133eb28a2",
       "type": "study",
-      "title": "等离子体物理导论 2023 秋手写课程笔记(全 6 章,92 页)",
+      "title": "等离子体物理导论 2023 秋手写课程笔记（全 6 章，92 页）",
       "authors": [],
       "notes": "",
       "coverage": {

@@ -9,6 +9,37 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "mp-feixu-math2004-exams-3fe7ac",
+      "type": "exams",
+      "title": "代数学基础 2025 年期末 A 卷 - 答案",
+      "authors": [],
+      "notes": "目录：数学类/代数学基础；代数学基础 2025 年期末 A 卷 - 答案.pdf",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "unknown",
+        "has_solutions": null,
+        "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf",
+        "note": "目录：数学类/代数学基础；代数学基础 2025 年期末 A 卷 - 答案.pdf；文本层编码不可读；抽读前 3 页（共 8 页），全文未逐页核验"
+      },
+      "locations": [
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2026-11-18"
+    },
+    {
       "id": "mp-uexam-math2004-2025-final-434fe2",
       "type": "exams",
       "title": "代数学基础 2025 期末",
@@ -23,7 +54,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2025；单元格：期末；文件：2025alg1final.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2025；单元格：期末；文件：2025alg1final.pdf；文本层编码不可读；抽读前 3 页（共 8 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -33,44 +64,13 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025alg1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "fd9b5f52ffcf5c68282f3f0f33e327e9b9bfa5bc2b50c4efa225bd313734ccb6",
             "bytes": 317263,
             "checked_at": "2026-11-19"
           }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "mp-feixu-math2004-exams-3fe7ac",
-      "type": "exams",
-      "title": "代数学基础2025年期末A卷 - 答案",
-      "authors": [],
-      "notes": "目录：数学类/代数学基础；代数学基础2025年期末A卷 - 答案.pdf",
-      "coverage": {
-        "years": [
-          2025
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/代数学基础；代数学基础2025年期末A卷 - 答案.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
         }
       ],
       "verified_at": "2026-11-18"
@@ -92,7 +92,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2023；单元格：马立明；文件：2023alg1final.pdf；首页可见日期 2024年1月；年份按首页考试日期 2024年1月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2023；单元格：马立明；文件：2023alg1final.pdf；首页可见日期 2024 年 1 月；年份按首页考试日期 2024 年 1 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -102,7 +102,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023alg1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "c58ddc6ae370ea57f8084f4dd0bea5b75635882af84306c00a99baaef18ddbd8",
@@ -130,7 +130,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2024；单元格：马立明；文件：2024alg1final.pdf；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2024；单元格：马立明；文件：2024alg1final.pdf；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -140,7 +140,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024alg1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "f003d1fd7b0927308bafc327dfaf66b0e754c617a72e1231ccf3dcac0b52e08c",
@@ -168,7 +168,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2024；单元格：杨金榜；文件：2024alg1mid2.pdf；卷面/首页学期：2024—2025学年第1学期；首页可见日期 2024年11月；年份按首页考试日期 2024年11月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2024；单元格：杨金榜；文件：2024alg1mid2.pdf；卷面/首页学期：2024—2025 学年第 1 学期；首页可见日期 2024 年 11 月；年份按首页考试日期 2024 年 11 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -178,7 +178,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024alg1mid2.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "f50daf1bdd9aec0220e60059828aac1d03fb9bae8449150294e42f3c7eebf4e9",
@@ -206,7 +206,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2024；单元格：马立明；文件：2024alg1mid1.pdf；无文本层（扫描件）；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2024；单元格：马立明；文件：2024alg1mid1.pdf；无文本层（扫描件）；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -216,7 +216,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024alg1mid1.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "9f0009493e7aec85f9a960ac2599430dd73ecb39d5f08ce551cfd75673dc42e0",
@@ -244,7 +244,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2023；单元格：马立明；文件：2023alg1mid2.pdf；首页可见日期 2023年12月；年份按首页考试日期 2023年12月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2023；单元格：马立明；文件：2023alg1mid2.pdf；首页可见日期 2023 年 12 月；年份按首页考试日期 2023 年 12 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -254,7 +254,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023alg1mid2.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "df624a8b6781f4a374e2367701452ceabae6e272ca8de4ce6e964942080f9cb0",
@@ -282,7 +282,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2023；单元格：杨金榜；文件：2023alg1mid.pdf；卷面/首页学期：2023—2024学年第1学期；首页可见日期 2023年11月；年份按首页考试日期 2023年11月；文本层可读；抽读前3页（共8页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2023；单元格：杨金榜；文件：2023alg1mid.pdf；卷面/首页学期：2023—2024 学年第 1 学期；首页可见日期 2023 年 11 月；年份按首页考试日期 2023 年 11 月；文本层可读；抽读前 3 页（共 8 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -292,7 +292,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023alg1mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "82959172b2e2158a012dda6c6d55de004b32ee5ec2c5f67f7c49cfde620eb244",
@@ -318,7 +318,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2021；单元格：统考；文件：2021alg1mid.pdf；卷面/首页学期：2021—2022学年第一学期；首页可见日期 2022年1月；年份按首页考试日期 2022年1月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2021；单元格：统考；文件：2021alg1mid.pdf；卷面/首页学期：2021—2022 学年第一学期；首页可见日期 2022 年 1 月；年份按首页考试日期 2022 年 1 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -328,7 +328,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021alg1mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "fe91db734eec3ea5ee07d12799bc496f02404a9f1394fd5afdaaa862cdd05a08",
@@ -354,7 +354,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2022；单元格：统考；文件：2022alg1final.pdf；文本层可读；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2022；单元格：统考；文件：2022alg1final.pdf；文本层可读；已读全 1 页"
       },
       "locations": [
         {
@@ -364,7 +364,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022alg1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "2121c5bf7fe11ed87a23d32769454d53aa7d4a5b3bfdd1ebe5e1b3720bdb0a8f",
@@ -390,7 +390,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/AlgNT/",
-        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2022；单元格：统考；文件：2022alg1mid.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期中考试；行年份：2022；单元格：统考；文件：2022alg1mid.pdf；文本层编码不可读；抽读前 3 页（共 8 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -400,7 +400,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022alg1mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "1ab9c8f6e3c5bd3f6ca147fb76f55ed2de7d00ac7072cdd97cbc3c3154097178",
@@ -414,7 +414,7 @@
     {
       "id": "mp-feixu-math2004-exams-f740f3",
       "type": "exams",
-      "title": "代数学基础2021期末",
+      "title": "代数学基础 2021 期末",
       "authors": [],
       "notes": "目录：数学类/代数学基础；代数学基础2021期末.pdf；课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2020；单元格：期末；文件：2020alg1final.pdf",
       "coverage": {
@@ -426,7 +426,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802021%E6%9C%9F%E6%9C%AB.pdf",
-        "note": "目录：数学类/代数学基础；代数学基础2021期末.pdf；首页可见日期 2021年3月；年份按首页考试日期 2021年3月；文本层可读；抽读前3页（共10页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/代数学基础；代数学基础2021期末.pdf；首页可见日期 2021 年 3 月；年份按首页考试日期 2021 年 3 月；文本层可读；抽读前 3 页（共 10 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -446,7 +446,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020alg1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "4fb33a42a3c985008f7e32464c053532223ce43a058b64879b24d503e9cf7d73",
@@ -460,7 +460,7 @@
     {
       "id": "mp-feixu-math2004-exams-2dbec1",
       "type": "exams",
-      "title": "代数学基础2022期末",
+      "title": "代数学基础 2022 期末",
       "authors": [],
       "notes": "目录：数学类/代数学基础；代数学基础2022期末.pdf；课程目录页：https://ustcmathexam.github.io/AlgNT/；表头列：期末考试；行年份：2021；单元格：统考；文件：2021alg1final.pdf",
       "coverage": {
@@ -470,7 +470,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802022%E6%9C%9F%E6%9C%AB.pdf",
-        "note": "目录：数学类/代数学基础；代数学基础2022期末.pdf；来源标注年份不一致且无公历考试日期，年份留空；来源标注年份不一致且无公历考试日期，年份留空；文本层可读；已读全1页；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/代数学基础；代数学基础2022期末.pdf；来源标注年份不一致且无公历考试日期，年份留空；文本层可读；已读全 1 页；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -490,7 +490,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021alg1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "6af7fb5e79c2ecbcb121325151824e106c638d53bb1fa2694497eda6886b21b9",
@@ -514,7 +514,7 @@
         "exam_form": "practice",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E8%BF%AB%E7%9C%9F%C2%B7%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F.pdf",
-        "note": "目录：数学类/代数学基础；迫真·期中模拟.pdf；无明确年份信息，年份留空；文本层几无中文；已读全2页"
+        "note": "目录：数学类/代数学基础；迫真·期中模拟.pdf；无明确年份信息，年份留空；文本层几无中文；已读全 2 页"
       },
       "locations": [
         {
@@ -543,7 +543,7 @@
         "exam_form": "practice",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F.pdf",
-        "note": "目录：数学类/代数学基础；期中模拟.pdf；无明确年份信息，年份留空；文本层编码不可读；已读全2页"
+        "note": "目录：数学类/代数学基础；期中模拟.pdf；无明确年份信息，年份留空；文本层编码不可读；已读全 2 页"
       },
       "locations": [
         {
@@ -572,7 +572,7 @@
         "exam_form": "practice",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E6%9C%9F%E4%B8%AD%E6%A8%A1%E6%8B%9F%E8%A7%A3%E7%AD%94.pdf",
-        "note": "目录：数学类/代数学基础；期中模拟解答.pdf；无明确年份信息，年份留空；文本层可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "目录：数学类/代数学基础；期中模拟解答.pdf；无明确年份信息，年份留空；文本层可读；抽读前 3 页（共 5 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -677,7 +677,7 @@
     }
   ],
   "sources": {
-    "ustc-math-exam": "USTC 数学课程往年试卷",
-    "feixu-alist": "feixu 学习资料分享站（AList）"
+    "feixu-alist": "feixu 学习资料分享站（AList）",
+    "ustc-math-exam": "USTC 数学课程往年试卷"
   }
 }

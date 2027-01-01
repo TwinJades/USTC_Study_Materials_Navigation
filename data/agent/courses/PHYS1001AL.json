@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "力学 2024 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024秋；单元格：力学 A(L) 期中卷 I；文件：24FaMechALMid1.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：力学 A(L) 期中卷 I；文件：24FaMechALMid1.pdf",
       "coverage": {
         "years": [
           2024
@@ -24,7 +24,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024秋；单元格：力学 A(L) 期中卷 I；文件：24FaMechALMid1.pdf；首页可见日期 2024年11月；年份按首页考试日期 2024年11月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：力学 A(L) 期中卷 I；文件：24FaMechALMid1.pdf；首页可见日期 2024 年 11 月；年份按首页考试日期 2024 年 11 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaMechALMid1.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "0d7e8cc8bc5d0ddb9a4f57f8c6305a89f8a5b840aa5561aca1b55e189df07094",
@@ -50,7 +50,7 @@
       "type": "exams",
       "title": "力学 2024 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024秋；单元格：力学 A(L) 期中卷 II；文件：24FaMechALMid2.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：力学 A(L) 期中卷 II；文件：24FaMechALMid2.pdf",
       "coverage": {
         "years": [
           2024
@@ -60,7 +60,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024秋；单元格：力学 A(L) 期中卷 II；文件：24FaMechALMid2.pdf；首页可见日期 2024年11月；年份按首页考试日期 2024年11月；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：力学 A(L) 期中卷 II；文件：24FaMechALMid2.pdf；首页可见日期 2024 年 11 月；年份按首页考试日期 2024 年 11 月；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -70,7 +70,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaMechALMid2.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "15115af36b566bc1a970c351dd08d78e43571be7b675dca9e22a71f8d8500138",

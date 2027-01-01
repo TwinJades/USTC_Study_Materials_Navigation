@@ -13,7 +13,7 @@
       "type": "exams",
       "title": "量子力学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025秋；单元格：石名俊 (A)；文件：25FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：石名俊（A）；文件：25FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2026
@@ -23,7 +23,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025秋；单元格：石名俊 (A)；文件：25FaQMAFinalSMJ.pdf；卷面/首页学期：2025秋；首页可见日期 2026年1月；年份按首页考试日期 2026年1月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：石名俊（A）；文件：25FaQMAFinalSMJ.pdf；卷面/首页学期：2025 秋；首页可见日期 2026 年 1 月；年份按首页考试日期 2026 年 1 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -33,7 +33,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "67b5417960c5ab336095153c4af09cc5775ccb5747d67aaaf728f3c605d97df5",
@@ -49,7 +49,7 @@
       "type": "exams",
       "title": "量子力学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025秋；单元格：郑炜,姚星灿 (A)；文件：25FaQMAFinalYXC.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：郑炜，姚星灿（A）；文件：25FaQMAFinalYXC.pdf",
       "coverage": {
         "years": [
           2026
@@ -59,7 +59,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025秋；单元格：郑炜,姚星灿 (A)；文件：25FaQMAFinalYXC.pdf；首页可见日期 2026年1月；年份按首页考试日期 2026年1月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：郑炜，姚星灿（A）；文件：25FaQMAFinalYXC.pdf；首页可见日期 2026 年 1 月；年份按首页考试日期 2026 年 1 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -69,7 +69,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaQMAFinalYXC.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "942ccf0b9f917ffb2b677be2ab27239ecfe3cc7bf7166897def9333ccbdad405",
@@ -81,11 +81,49 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "monitor-issue14-26faqmamidsmj",
+      "type": "exams",
+      "title": "量子力学A 2026 秋期中（石名俊，含参考解答）",
+      "authors": [],
+      "notes": "PDF 共 8 页；卷首标明 2026 年秋季学期量子力学 A 期中考试，正文含题目、参考解答与评分标准；石名俊见原站 SeniorPhy 目录 2026 秋行与更新日志。",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [
+          "2026-2027"
+        ],
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://github.com/ustcphyexam/ustcphyexam.github.io/blob/main/USTC/26FaQMAMidSMJ.pdf",
+        "note": "PDF 共 8 页；卷首标明 2026 年秋季学期量子力学 A 期中考试，正文含题目、参考解答与评分标准；石名俊见原站 SeniorPhy 目录 2026 秋行与更新日志。已下载完整 PDF 核对 SHA-256 与 193343 字节。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": "https://github.com/ustcphyexam/ustcphyexam.github.io/blob/main/USTC/26FaQMAMidSMJ.pdf",
+          "download_url": "https://ustcphyexam.github.io/USTC/26FaQMAMidSMJ.pdf",
+          "access": "public",
+          "license_note": "只链接公开资料，原试题与解答的权利不因网站或仓库许可而转移。",
+          "attribution": "USTC 物理课程往年试卷",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "4c9e7ee2eb472ee3806aa51b38e5ce65f144d5ce1b40f32ba05c69150e8d3c21",
+            "bytes": 193343,
+            "checked_at": "2027-01-01"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "mp-uexam-022148-2024-final-318254",
       "type": "exams",
       "title": "量子力学 2024 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024秋；单元格：石名俊 (A)；文件：24FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：石名俊（A）；文件：24FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2025
@@ -95,7 +133,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024秋；单元格：石名俊 (A)；文件：24FaQMAFinalSMJ.pdf；卷面/首页学期：2024秋；首页可见日期 2025年1月；年份按首页考试日期 2025年1月；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：石名俊（A）；文件：24FaQMAFinalSMJ.pdf；卷面/首页学期：2024 秋；首页可见日期 2025 年 1 月；年份按首页考试日期 2025 年 1 月；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -105,7 +143,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "777c3c50d5967a57e9040c58b03e67317c5f5687411a57243519567c0227af2f",
@@ -141,7 +179,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/24102/#review-92596",
-        "note": "在对应课程原帖正常登录后核对 2 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 2 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -162,7 +200,7 @@
       "type": "exams",
       "title": "量子力学 2023 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023秋；单元格：石名俊 (A)；文件：23FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：石名俊（A）；文件：23FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2024
@@ -172,7 +210,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023秋；单元格：石名俊 (A)；文件：23FaQMAFinalSMJ.pdf；卷面/首页学期：2023秋；首页可见日期 2024年1月；年份按首页考试日期 2024年1月；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：石名俊（A）；文件：23FaQMAFinalSMJ.pdf；卷面/首页学期：2023 秋；首页可见日期 2024 年 1 月；年份按首页考试日期 2024 年 1 月；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -182,7 +220,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/23FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "065cf50f751dd9f660df061a94707ba752c74b8b308744be5c0208a09d7668f6",
@@ -198,7 +236,7 @@
       "type": "exams",
       "title": "量子力学 2024 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024秋；单元格：杨焕雄 (A)；文件：24FaQMAFinalYHX.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：杨焕雄（A）；文件：24FaQMAFinalYHX.pdf",
       "coverage": {
         "years": [
           2024
@@ -208,7 +246,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024秋；单元格：杨焕雄 (A)；文件：24FaQMAFinalYHX.pdf；文本层可读；抽读前3页（共13页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：杨焕雄（A）；文件：24FaQMAFinalYHX.pdf；文本层可读；抽读前 3 页（共 13 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -218,7 +256,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaQMAFinalYHX.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "5ef133d8d3139a0dbb581ce6a76b25002d42bff90c1fc6145b96f1b6cf5674e3",
@@ -244,7 +282,7 @@
       "type": "exams",
       "title": "量子力学 2024 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024秋；单元格：杨焕雄 (A)；文件：24FaQMAMidYHX.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：杨焕雄（A）；文件：24FaQMAMidYHX.pdf",
       "coverage": {
         "years": [
           2024
@@ -254,7 +292,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024秋；单元格：杨焕雄 (A)；文件：24FaQMAMidYHX.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：杨焕雄（A）；文件：24FaQMAMidYHX.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -264,7 +302,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaQMAMidYHX.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "21e4e9b93b9329e4d2ea5499231b6acc153637b20d6297470535039568f62c84",
@@ -290,7 +328,7 @@
       "type": "exams",
       "title": "量子力学 2024 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024秋；单元格：石名俊 (A)；文件：24FaQMAMidSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：石名俊（A）；文件：24FaQMAMidSMJ.pdf",
       "coverage": {
         "years": [
           2024
@@ -300,7 +338,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024秋；单元格：石名俊 (A)；文件：24FaQMAMidSMJ.pdf；卷面/首页学期：2024秋；首页可见日期 2024年11月；年份按首页考试日期 2024年11月；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：石名俊（A）；文件：24FaQMAMidSMJ.pdf；卷面/首页学期：2024 秋；首页可见日期 2024 年 11 月；年份按首页考试日期 2024 年 11 月；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -310,7 +348,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaQMAMidSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "88d62bc2cd91f9aaafc74ffc1294e39896f4b72c73c65b1bd629b9e6b6f678b4",
@@ -336,7 +374,7 @@
       "type": "exams",
       "title": "量子力学 2023 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023秋；单元格：杨焕雄 (A)；文件：23FaQMAFinalYHX.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：杨焕雄（A）；文件：23FaQMAFinalYHX.pdf",
       "coverage": {
         "years": [
           2023
@@ -346,7 +384,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023秋；单元格：杨焕雄 (A)；文件：23FaQMAFinalYHX.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：杨焕雄（A）；文件：23FaQMAFinalYHX.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -356,7 +394,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/23FaQMAFinalYHX.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "42cbe776711478970ef00ba2d0e725425e3bc3895a9f1608e673cf0e4d8b8435",
@@ -382,7 +420,7 @@
         "exam_form": "unknown",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6/2023%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E8%A7%A3%E7%AD%94.html",
-        "note": "目录：物理类/量子力学；HTML 正文标题“2023中国科大量子力学A期中考试试题卷（参考解答）”，含试题与解答；文件页匿名访问 200 匿名复核：原站文件页提供实际 HTML 文件，正文含试题及参考解答；网页外壳不是资料。保留站内文件页，不保存临时下载地址。"
+        "note": "目录：物理类/量子力学；HTML 正文标题「2023中国科大量子力学A期中考试试题卷（参考解答）」，含试题与解答；文件页匿名访问 200 匿名复核：原站文件页提供实际 HTML 文件，正文含试题及参考解答；网页外壳不是资料。保留站内文件页，不保存临时下载地址。"
       },
       "locations": [
         {
@@ -403,7 +441,7 @@
       "type": "exams",
       "title": "量子力学 2022 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2022秋；单元格：杨焕雄 (A)；文件：22FaQMAMidYHX.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2022 秋；单元格：杨焕雄（A）；文件：22FaQMAMidYHX.pdf",
       "coverage": {
         "years": [
           2022
@@ -413,7 +451,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2022秋；单元格：杨焕雄 (A)；文件：22FaQMAMidYHX.pdf；文本层可读；抽读前3页（共10页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2022 秋；单元格：杨焕雄（A）；文件：22FaQMAMidYHX.pdf；文本层可读；抽读前 3 页（共 10 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -423,7 +461,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/22FaQMAMidYHX.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "19e4a8152f632588b7a17ae12f2feb1fbf695c77f2407cf8ddcad7b0bef8dd7f",
@@ -469,7 +507,7 @@
       "type": "exams",
       "title": "量子力学 2021 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021秋；单元格：杨焕雄 (A)；文件：21FaQMAFinalYHX.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 秋；单元格：杨焕雄（A）；文件：21FaQMAFinalYHX.pdf",
       "coverage": {
         "years": [
           2021
@@ -479,7 +517,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021秋；单元格：杨焕雄 (A)；文件：21FaQMAFinalYHX.pdf；文本层可读；抽读前3页（共9页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 秋；单元格：杨焕雄（A）；文件：21FaQMAFinalYHX.pdf；文本层可读；抽读前 3 页（共 9 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -489,7 +527,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/21FaQMAFinalYHX.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b5d5f35200f27858ea41af67232f531ac9ed2d6e48f21878aa20b501c353e14e",
@@ -515,7 +553,7 @@
       "type": "exams",
       "title": "量子力学 2020 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020秋；单元格：杨焕雄 (A)；文件：20FaQMAFinalYHX.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 秋；单元格：杨焕雄（A）；文件：20FaQMAFinalYHX.pdf",
       "coverage": {
         "years": [
           2020
@@ -525,7 +563,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020秋；单元格：杨焕雄 (A)；文件：20FaQMAFinalYHX.pdf；文本层可读；抽读前3页（共16页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 秋；单元格：杨焕雄（A）；文件：20FaQMAFinalYHX.pdf；文本层可读；抽读前 3 页（共 16 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -535,7 +573,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/20FaQMAFinalYHX.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "5af483c5af6c04006dc855fc2a44a78e864efed13a7a7e7183d5ed369b48c6da",
@@ -561,7 +599,7 @@
       "type": "exams",
       "title": "量子力学 2019 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：19秋；文件：19FaQMAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：19 秋；文件：19FaQMAFinal.pdf",
       "coverage": {
         "years": [
           2019
@@ -571,7 +609,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：19秋；文件：19FaQMAFinal.pdf；卷面/首页学期：2019—2020学年第一学期；文本层可读；抽读前3页（共11页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：19 秋；文件：19FaQMAFinal.pdf；卷面/首页学期：2019—2020 学年第一学期；文本层可读；抽读前 3 页（共 11 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -581,7 +619,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/19FaQMAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "758ec8d53d64457ce61a281bf616ce232ce5aff520e2b9d258e9368eb3ae6a11",
@@ -607,7 +645,7 @@
       "type": "exams",
       "title": "量子力学 2017 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：17秋；文件：17FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：17 秋；文件：17FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2018
@@ -617,7 +655,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：17秋；文件：17FaQMAFinalSMJ.pdf；卷面/首页学期：2017秋；首页可见日期 2018年1月；年份按首页考试日期 2018年1月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：17 秋；文件：17FaQMAFinalSMJ.pdf；卷面/首页学期：2017 秋；首页可见日期 2018 年 1 月；年份按首页考试日期 2018 年 1 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -627,7 +665,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/17FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b0efe8af06c76e4328408fe60443faecdc4996ade37022ba1844ce75249daa8f",
@@ -643,7 +681,7 @@
       "type": "exams",
       "title": "量子力学 2018 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：18秋；文件：18FaQMAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：18 秋；文件：18FaQMAFinal.pdf",
       "coverage": {
         "years": [
           2018
@@ -653,7 +691,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：18秋；文件：18FaQMAFinal.pdf；卷面/首页学期：2018—2019学年第一学期；文本层可读；抽读前3页（共14页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：18 秋；文件：18FaQMAFinal.pdf；卷面/首页学期：2018—2019 学年第一学期；文本层可读；抽读前 3 页（共 14 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -663,7 +701,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/18FaQMAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "a5aaa31248db26773263a712029c3c367eb99cc6363d12d71885372f9e9f57b1",
@@ -689,7 +727,7 @@
       "type": "exams",
       "title": "量子力学 2018 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：18秋；文件：18FaQMAMidSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：18 秋；文件：18FaQMAMidSMJ.pdf",
       "coverage": {
         "years": [
           2018
@@ -699,7 +737,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：18秋；文件：18FaQMAMidSMJ.pdf；卷面/首页学期：2018秋；首页可见日期 2018年11月；年份按首页考试日期 2018年11月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：18 秋；文件：18FaQMAMidSMJ.pdf；卷面/首页学期：2018 秋；首页可见日期 2018 年 11 月；年份按首页考试日期 2018 年 11 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -709,7 +747,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/18FaQMAMidSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b3dedd5899390688890a16c0c2c1a68c943a3028e3db0f5a114b71deaa45d11e",
@@ -725,7 +763,7 @@
       "type": "exams",
       "title": "量子力学 2017 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：17秋；文件：17FaQMAMidSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：17 秋；文件：17FaQMAMidSMJ.pdf",
       "coverage": {
         "years": [
           2017
@@ -735,7 +773,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：17秋；文件：17FaQMAMidSMJ.pdf；卷面/首页学期：2017秋；首页可见日期 2017年11月；年份按首页考试日期 2017年11月；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：17 秋；文件：17FaQMAMidSMJ.pdf；卷面/首页学期：2017 秋；首页可见日期 2017 年 11 月；年份按首页考试日期 2017 年 11 月；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -745,7 +783,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/17FaQMAMidSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "2adc02762fc580b242194f942f984b7beaa44a24c6d091c1ea20c4d924b5f790",
@@ -761,7 +799,7 @@
       "type": "exams",
       "title": "量子力学 2015 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：15秋；文件：15FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：15 秋；文件：15FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2016
@@ -771,7 +809,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：15秋；文件：15FaQMAFinalSMJ.pdf；卷面/首页学期：2015秋；首页可见日期 2016年1月；年份按首页考试日期 2016年1月；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：15 秋；文件：15FaQMAFinalSMJ.pdf；卷面/首页学期：2015 秋；首页可见日期 2016 年 1 月；年份按首页考试日期 2016 年 1 月；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -781,7 +819,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/15FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "2468cd2039e7f955f201b4e8e8fae17f62de59272198bd6be372f57b182ff283",
@@ -797,7 +835,7 @@
       "type": "exams",
       "title": "量子力学 2016 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：16秋；文件：16FaQMAMidSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：16 秋；文件：16FaQMAMidSMJ.pdf",
       "coverage": {
         "years": [
           2016
@@ -807,7 +845,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：16秋；文件：16FaQMAMidSMJ.pdf；卷面/首页学期：2016秋；首页可见日期 2016年11月；年份按首页考试日期 2016年11月；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：16 秋；文件：16FaQMAMidSMJ.pdf；卷面/首页学期：2016 秋；首页可见日期 2016 年 11 月；年份按首页考试日期 2016 年 11 月；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -817,7 +855,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/16FaQMAMidSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "6561f222f4925974ee31e7ee1e4903e928d27e93361fd8f1d4372d9f40b90695",
@@ -833,7 +871,7 @@
       "type": "exams",
       "title": "量子力学 2014 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：14秋；文件：14FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：14 秋；文件：14FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2015
@@ -843,7 +881,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：14秋；文件：14FaQMAFinalSMJ.pdf；卷面/首页学期：2014秋；首页可见日期 2015年1月；年份按首页考试日期 2015年1月；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：14 秋；文件：14FaQMAFinalSMJ.pdf；卷面/首页学期：2014 秋；首页可见日期 2015 年 1 月；年份按首页考试日期 2015 年 1 月；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -853,7 +891,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/14FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "27f738c0cd0ec8525e80277827b6f3ee0b9c7feba0beb91ee1232eaeec2698e7",
@@ -869,7 +907,7 @@
       "type": "exams",
       "title": "量子力学 2015 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：15秋1；文件：15FaQMAMidSMJ1.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：15 秋 1；文件：15FaQMAMidSMJ1.pdf",
       "coverage": {
         "years": [
           2015
@@ -879,7 +917,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：15秋1；文件：15FaQMAMidSMJ1.pdf；卷面/首页学期：2015秋；首页可见日期 2015年11月；年份按首页考试日期 2015年11月；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：15 秋 1；文件：15FaQMAMidSMJ1.pdf；卷面/首页学期：2015 秋；首页可见日期 2015 年 11 月；年份按首页考试日期 2015 年 11 月；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -889,7 +927,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/15FaQMAMidSMJ1.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "9956cb38b0ba819bc338beea638e4a80911886aebb3719f39d9a7552a7c8be62",
@@ -905,7 +943,7 @@
       "type": "exams",
       "title": "量子力学 2015 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：15秋2；文件：15FaQMAMidSMJ2.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：15 秋 2；文件：15FaQMAMidSMJ2.pdf",
       "coverage": {
         "years": [
           2015
@@ -915,7 +953,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：15秋2；文件：15FaQMAMidSMJ2.pdf；卷面/首页学期：2015秋；首页可见日期 2015年11月；年份按首页考试日期 2015年11月；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：15 秋 2；文件：15FaQMAMidSMJ2.pdf；卷面/首页学期：2015 秋；首页可见日期 2015 年 11 月；年份按首页考试日期 2015 年 11 月；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -925,7 +963,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/15FaQMAMidSMJ2.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "0188da21241f9a92d8981c70ef11918eaae1b830db9607ea298e4ce006e47d37",
@@ -941,7 +979,7 @@
       "type": "exams",
       "title": "量子力学 2014 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：14秋；文件：14FaQMAMidSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：14 秋；文件：14FaQMAMidSMJ.pdf",
       "coverage": {
         "years": [
           2014
@@ -951,7 +989,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020年前；单元格：14秋；文件：14FaQMAMidSMJ.pdf；卷面/首页学期：2014秋；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：14 秋；文件：14FaQMAMidSMJ.pdf；卷面/首页学期：2014 秋；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -961,7 +999,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/14FaQMAMidSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "167b030c405a1bf8c44e26f2f7403f3e17e73bcf38965bbd66b339e484be3c3a",
@@ -977,7 +1015,7 @@
       "type": "exams",
       "title": "量子力学 2013 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：13秋；文件：13FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：13 秋；文件：13FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2013
@@ -987,7 +1025,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：13秋；文件：13FaQMAFinalSMJ.pdf；卷面/首页学期：2013秋；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：13 秋；文件：13FaQMAFinalSMJ.pdf；卷面/首页学期：2013 秋；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -997,7 +1035,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/13FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "219f721dd66f7e37dbf5b6cc8621569cf2f83781d9e5830a6d36e947ae16df3b",
@@ -1013,7 +1051,7 @@
       "type": "exams",
       "title": "量子力学 2012 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：12秋；文件：12FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：12 秋；文件：12FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [
           2012
@@ -1023,7 +1061,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020年前；单元格：12秋；文件：12FaQMAFinalSMJ.pdf；卷面/首页学期：2012秋；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：12 秋；文件：12FaQMAFinalSMJ.pdf；卷面/首页学期：2012 秋；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -1033,7 +1071,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/12FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b33425ee220320ee08a74032f077620e29ac7f17c8f19a2ecd3eb7bc1fcbc031",
@@ -1049,7 +1087,7 @@
       "type": "exams",
       "title": "量子力学 2022 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2022秋；单元格：石名俊 (A)；文件：22FaQMAFinalSMJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2022 秋；单元格：石名俊（A）；文件：22FaQMAFinalSMJ.pdf",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1057,7 +1095,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2022秋；单元格：石名俊 (A)；文件：22FaQMAFinalSMJ.pdf；卷面/首页学期：2023秋；首页可见日期 2023年2月；首页日期与所标学期不符，年份留空（不判定哪个为笔误）；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2022 秋；单元格：石名俊（A）；文件：22FaQMAFinalSMJ.pdf；卷面/首页学期：2023 秋；首页可见日期 2023 年 2 月；首页日期与所标学期不符，年份留空（不判定哪个为笔误）；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -1067,7 +1105,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/22FaQMAFinalSMJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "a411349c04a21705a8f4c85bfe4b18a2c1a2672eb7e58f7c8a78b7ec99e268c5",
@@ -1110,7 +1148,7 @@
     {
       "id": "intake-login-022148-68595c06f58fe71f",
       "type": "study",
-      "title": "《量子力学A》课程讲义(2024 秋)",
+      "title": "《量子力学A》课程讲义（2024 秋）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1122,7 +1160,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/24628/#review-87657",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。907页PDF前4页：第1页标注《量子力学》绪言、中国科学技术大学物理学院及日期2024年9月1日，第2-4页为课件目录与教学说明。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。907 页 PDF 前 4 页：第 1 页标注《量子力学》绪言、中国科学技术大学物理学院及日期 2024 年 9 月 1 日，第 2—4 页为课件目录与教学说明。"
       },
       "locations": [
         {
@@ -1148,7 +1186,7 @@
     {
       "id": "intake-login-022148-8a81178b3034ea4f",
       "type": "study",
-      "title": "《量子力学A》课程讲义(2025 春)",
+      "title": "《量子力学A》课程讲义（2025 春）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1160,7 +1198,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/24102/#review-92596",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。450页PDF前4页：第1页为《量子力学》讲义封面及「量子力学A 2025春」标识，第2-4页为导言及第1-7章分节与习题目录。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。450 页 PDF 前 4 页：第 1 页为《量子力学》讲义封面及「量子力学A 2025春」标识，第 2—4 页为导言及第 1—7 章分节与习题目录。"
       },
       "locations": [
         {
@@ -1266,7 +1304,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/12793/#review-77683",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页标题《笛卡尔坐标系下的Landau 能级》，日期 2024 年 2 月 14 日，引用 quantum09 课件哈密顿量；第 2–3 页引用 quantum08 课件第 27–30 页引入算符化简交叉项并推导能级。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页标题《笛卡尔坐标系下的Landau 能级》，日期 2024 年 2 月 14 日，引用 quantum09 课件哈密顿量；第 2—3 页引用 quantum08 课件第 27—30 页引入算符化简交叉项并推导能级。"
       },
       "locations": [
         {
@@ -1302,7 +1340,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6639/#review-48415",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。共 7 页无文本层扫描件，第 1–2 页图像显示为密集双栏排版的量子力学公式表，包含谐振子、概率流、球坐标拉普拉斯算符、氢原子波函数、规范变换、朗道能级及角动量对易与升降算符等内容，无试卷卷头与题号。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。共 7 页无文本层扫描件，第 1—2 页图像显示为密集双栏排版的量子力学公式表，包含谐振子、概率流、球坐标拉普拉斯算符、氢原子波函数、规范变换、朗道能级及角动量对易与升降算符等内容，无试卷卷头与题号。"
       },
       "locations": [
         {

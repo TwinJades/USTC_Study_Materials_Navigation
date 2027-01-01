@@ -36,7 +36,7 @@
           "download_url": null,
           "access": "public",
           "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
-          "attribution": "USTC评课社区",
+          "attribution": "USTC 评课社区",
           "page_kind": "page"
         },
         {
@@ -46,7 +46,7 @@
           "download_url": null,
           "access": "public",
           "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
-          "attribution": "USTC评课社区",
+          "attribution": "USTC 评课社区",
           "page_kind": "page"
         }
       ],
@@ -152,7 +152,7 @@
     {
       "id": "computing-guides-ustcguide-ds",
       "type": "study",
-      "title": "数据结构、数据结构及其算法 资料簿条目（USTC课程资料簿）",
+      "title": "数据结构、数据结构及其算法 资料簿条目（USTC 课程资料簿）",
       "authors": [
         "USTCGUIDE 贡献者"
       ],

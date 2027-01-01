@@ -12,11 +12,11 @@
     {
       "id": "eng-guides-ee4001-8fd10b3f",
       "type": "study",
-      "title": "芯片设计实践EDA工具教程（Lab/Synopsys/Cadence）",
+      "title": "芯片设计实践 EDA 工具教程（Lab/Synopsys/Cadence）",
       "authors": [
         "starkerfirst"
       ],
-      "notes": "6个Lab tutorial与Synopsys ICC/DC/Tcl教程。",
+      "notes": "6 个 Lab tutorial 与 Synopsys ICC/DC/Tcl 教程。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -24,7 +24,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/starkerfirst/USTC_2022FA_ICdesign/tree/main/EDAtutorial",
-        "note": "6个Lab tutorial与Synopsys ICC/DC/Tcl教程。"
+        "note": "6 个 Lab tutorial 与 Synopsys ICC/DC/Tcl 教程。"
       },
       "locations": [
         {
@@ -43,7 +43,7 @@
     {
       "id": "eng-lectures-ee4001-7fd086b7",
       "type": "study",
-      "title": "芯片设计实践EDA理论讲义（10讲）",
+      "title": "芯片设计实践 EDA 理论讲义（10 讲）",
       "authors": [
         "starkerfirst"
       ],
@@ -74,11 +74,11 @@
     {
       "id": "eng-guides-ee4001-564057a3",
       "type": "study",
-      "title": "Cadence数字设计实验教程",
+      "title": "Cadence 数字设计实验教程",
       "authors": [
         "starkerfirst"
       ],
-      "notes": "Verilog仿真/综合/物理设计4份教程+大作业。",
+      "notes": "Verilog 仿真/综合/物理设计 4 份教程+大作业。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -86,7 +86,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/starkerfirst/USTC_2022FA_ICdesign/tree/main/cadence_tutorial",
-        "note": "Verilog仿真/综合/物理设计4份教程+大作业。"
+        "note": "Verilog 仿真/综合/物理设计 4 份教程+大作业。"
       },
       "locations": [
         {
@@ -105,11 +105,11 @@
     {
       "id": "eng-projects-ee4001-42d089e4",
       "type": "projects",
-      "title": "芯片设计实践ic_design工程与报告",
+      "title": "芯片设计实践 ic_design 工程与报告",
       "authors": [
         "starkerfirst"
       ],
-      "notes": "2022FA流片项目工程；README称GDS已提交。",
+      "notes": "2022FA 流片项目工程；README 称 GDS 已提交。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -117,7 +117,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/starkerfirst/USTC_2022FA_ICdesign/tree/main/ic_design",
-        "note": "2022FA流片项目工程；README称GDS已提交。"
+        "note": "2022FA 流片项目工程；README 称 GDS 已提交。"
       },
       "locations": [
         {
