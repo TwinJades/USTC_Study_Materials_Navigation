@@ -6,11 +6,11 @@
 ## 概览
 
 - 课程：1184 门（已收录 405 门，暂未收录 779 门）。
-- 资料：2784 条（分类与年份覆盖见下节）。
-- 来源：共 180 个，其中 170 个关联正式资料。
+- 资料：2737 条（分类与年份覆盖见下节）。
+- 来源：共 180 个，其中 169 个关联正式资料。
 - 检索记录：6762 条，覆盖 1184 门课程。
 - 检索覆盖：所有课程均已记录 GitHub、评课社区与公开网页三条检索路径的结果。
-- 外链巡检：本次离线构建未载入巡检快照。
+- 外链巡检：最近检查于 2026-11-23T18:04:59.848Z（详见「外链可用性巡检」）。
 
 ## 已收录课程与资料清单
 
@@ -191,7 +191,6 @@
   - 复变函数B:《复变函数》教材习题全解(第 1-8 章) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21917/#review-87356
 - **学习资料**
   - 复变函数讲义（未校对版） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21917/#review-96890
-  - 复变函数B 结构化题库与知识点树（571 题，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/001548（资料目录）
   - 复变函数B 课程课件与讲义（第 1—7 章） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/14559/#review-16210
   - 复变函数B：课程笔记（王小桃） —— 王小桃的学习笔记；整理于 2026-11-23 https://git.ustc.edu.cn/ustc_wsh/Learning_Note/-/raw/main/%E5%A4%8D%E4%B9%A0/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0%E7%AC%94%E8%AE%B0.md（文件页）
   - 复变函数B：往年试题选讲（张礼贤） —— 王小桃的学习笔记；整理于 2026-11-23 https://git.ustc.edu.cn/ustc_wsh/Learning_Note/-/raw/main/%E5%A4%8D%E4%B9%A0/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/%E5%A4%8D%E5%8F%98%E5%BE%80%E5%B9%B4%E7%9C%9F%E9%A2%98/%E5%BE%80%E5%B9%B4%E8%AF%95%E9%A2%98%E9%80%89%E8%AE%B2.pdf（文件页）
@@ -852,7 +851,6 @@
 
 - **学习资料**
   - 机械制图多媒体教程（分章 HTML 课件） —— 机械制图多媒体教程；整理于 2026-11-19 http://202.38.71.7/chap01/html/default.html（资料目录）
-  - 机械制图及CAD基础 结构化题库与知识点树（236 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/009501（资料目录）
 
 ### 010009 模式识别导论
 
@@ -1658,7 +1656,6 @@
   - 有机化学(A1) 第二次小测（答案） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/3482/#review-101489
   - 有机化学(A1) 小测 1 试卷与答案 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/26009/#review-99678
 - **学习资料**
-  - 有机化学(A1) 结构化题库与知识点树（1,559 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019011（资料目录）
   - 有机化学(A1)：学习资料（10 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/26009/#review-99678
 
 ### 019012 有机化学(A2)
@@ -1674,7 +1671,6 @@
   - 有机化学(AII) 2018—2019 学年习题课练习题参考答案（第二、三次） —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E5%85%B6%E4%BB%96/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6A1/2018-2019%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6AII%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B9%A0%E9%A2%98%E8%AF%BE%E7%BB%83%E4%B9%A0%E9%A2%98%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
 - **学习资料**
   - 有机化学(A2) 分章复习图（羧酸、胺、糖、杂环、周环反应等 9 张） —— USTC 评课社区；整理于 2026-11-18 https://icourse.club/course/3490/
-  - 有机化学(A2) 结构化题库与知识点树（99 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019012（资料目录）
 
 ### 019029 仪器分析实验
 
@@ -1700,8 +1696,6 @@
 - **作业、习题与小测**
   - 有机化学习题 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/3503/#review-40885
   - 有机化学B：作业与习题（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20670/#review-57564
-- **学习资料**
-  - 有机化学B 结构化题库与知识点树（193 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019047（资料目录）
 
 ### 019060 物理有机化学
 
@@ -1760,7 +1754,6 @@
   - 化学原理 习题答案 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/19010/#review-96756
 - **学习资料**
   - 化学原理A 第三次习题课：氧化还原反应与电化学及期中复习（2022 秋，王建平） —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E5%85%B6%E4%BB%96/%E5%8C%96%E5%AD%A6%E5%8E%9F%E7%90%86%20%E6%97%A0%E6%9C%BA%E5%8C%96%E5%AD%A6/%E5%8C%96%E5%AD%A6%E5%8E%9F%E7%90%86%E6%9C%9F%E4%B8%AD%20%E4%B8%80%E4%BA%8C%E4%B8%89%E5%9B%9B%E4%BA%94%E7%AB%A0.pdf（文件页）
-  - 化学原理A 结构化题库与知识点树（132 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019161（资料目录）
   - 化学原理A 课程手写笔记(31 页) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/19010/#review-106578
   - 化学原理A 课程手写笔记(绪论与第一章,10 页) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/20677/#review-44390
   - 化学原理A 期中习题课资料(5 个附件) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/1073/#review-52731
@@ -1773,7 +1766,6 @@
 - **作业、习题与小测**
   - 化学原理B：作业与习题（5 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/14198/#review-31974
 - **学习资料**
-  - 化学原理B 结构化题库与知识点树（86 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019163（资料目录）
   - 化学原理B 课程 PPT 合集【时亮】（压缩包 37.7 MB） —— USTC 课程资料簿（GitBook）；整理于 2026-11-18 https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/hua-xue/hua-xue-yuan-li-b.md
   - 化学原理B 课程课件、作业与参考解答合集(ZIP) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/12862/#review-24427
   - 化学原理B 课件/讲义（6 份） —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/14198/#review-31974
@@ -1786,14 +1778,12 @@
 
 - **学习资料**
   - 2024 年：普通化学 2024秋 课程笔记 —— USTC 评课社区；整理于 2026-11-18 https://icourse.club/course/13429/
-  - 普通化学 结构化题库与知识点树（328 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019165（资料目录）
 
 ### 019166 无机化学I
 
 专业课 · 化学
 
 - **学习资料**
-  - 无机化学I 结构化题库与知识点树（252 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/019166（资料目录）
   - 无机化学I 课件与习题课讲义（C/O/F 区、BN、ds,d,f 区金属） —— USTC 评课社区；整理于 2026-11-18 https://icourse.club/course/21245/
   - 无机化学I：学习资料（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21245/#review-84119
   - 无机化学I：学习资料（6 个附件） —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21244/#review-84043
@@ -2221,7 +2211,6 @@
   - 线性电子线路章节练习与小结 —— li-qi-lin/USTC-Course-Materials-Sharing；整理于 2026-11-18 https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF/exercise%281%29.pdf（文件页）
   - 线性电子线路章节习题答案 —— ly382965/USTC_learning_materials（6系课程资料）；整理于 2026-11-18 https://github.com/ly382965/USTC_learning_materials/blob/main/2FA%20Linear%20Electronic%20Circuits/%E7%AD%94%E6%A1%88/answers_chap1_2.pdf（文件页）
 - **学习资料**
-  - 线性电子线路 结构化题库、配图与知识点树（407 题 + 340 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/023181（资料目录）
   - 2025 年：线性电子线路 课程课件(2025 秋,第 1–7、9 章及复习重点) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/14405/#review-99480
   - 线性电子线路复习笔记 —— ly382965/USTC_learning_materials（6系课程资料）；整理于 2026-11-18 https://github.com/ly382965/USTC_learning_materials/blob/main/2FA%20Linear%20Electronic%20Circuits/%E7%BA%BF%E7%94%B5%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0.pdf
   - 线性电子线路概念整理 —— li-qi-lin/USTC-Course-Materials-Sharing；整理于 2026-11-18 https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF/%E6%A6%82%E5%BF%B5.docx
@@ -2386,7 +2375,6 @@
   - 数字逻辑电路 习题课讲义与作业解答（USTC-Course-Materials-Sharing） —— li-qi-lin/USTC-Course-Materials-Sharing；整理于 2026-11-18 https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89
 - **学习资料**
   - 数电复习准备v1.0 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/2787/#review-40068
-  - 数字逻辑电路 结构化题库、配图与知识点树（512 题 + 506 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/210050（资料目录）
   - 数字逻辑电路 资料（USTC_learning_materials） —— ly382965/USTC_learning_materials（6系课程资料）；整理于 2026-11-18 https://github.com/ly382965/USTC_learning_materials/tree/main/2FA%20Digital%20Logic%20Circuits
   - 2022—2023 学年：数字逻辑电路：两次习题课讲义（高源，2022 秋） —— USTC 课程资料簿（GitBook）；整理于 2026-11-23 https://easylink.cc/7l9j9v（文件页）
   - 数字逻辑电路：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/2794/#review-40454
@@ -2445,7 +2433,6 @@
   - 数据结构、数据结构及其算法 资料簿条目（USTC课程资料簿） —— USTC 课程资料簿（GitBook）；整理于 2026-11-18 https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/xin-zhi-xue-bu-zhuan-ye-ke/shu-ju-jie-gou-shu-ju-jie-gou-ji-qi-suan-fa
   - 数据结构错题集 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E9%94%99%E9%A2%98%E9%9B%86.txt（文件页）
   - 数据结构第二~五章习题课 —— ly382965/USTC_learning_materials（6系课程资料）；整理于 2026-11-19 https://github.com/ly382965/USTC_learning_materials/blob/main/2FA%20Data%20Structure%20and%20Algorithm/%E5%BE%80%E5%B9%B4%E9%A2%98%E5%8F%8A%E9%83%A8%E5%88%86%E7%AD%94%E6%A1%88/%E4%B9%A0%E9%A2%98%E8%AF%BE10.24.pdf（文件页）
-  - 数据结构及其算法 结构化题库、配图与知识点树（347 题 + 17 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/210070（资料目录）
   - 数据结构及其算法复习整理（对照考试范围） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25785/#review-98268
   - 数据结构及应用算法经验分享 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%BA%94%E7%94%A8%E7%AE%97%E6%B3%95%20%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB.pdf（文件页）
   - 数据结构实验讲义（n_exp.pdf） —— USTC 教师个人主页（staff/faculty）；整理于 2026-11-19 http://staff.ustc.edu.cn/~ypb/exp/n_exp.pdf（文件页）
@@ -2646,7 +2633,6 @@
   - 离散数学：作业与习题（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/23469/#review-88316
 - **学习资料**
   - 离散数学 讲义与习题 —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/22485/#review-102166
-  - 离散数学 结构化题库与知识点树（431 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/229001（资料目录）
   - 离散数学复习提纲 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/23469/#review-73005
 - **教材与参考书**
   - Discrete Mathematics: An Open Introduction（第 4 版，补充参考） —— Oscar Levin · Discrete Mathematics: An Open Introduction；公开 PDF；整理于 2026-11-18 https://discrete.openmathbooks.org/pdfs/dmoi4.pdf
@@ -2881,7 +2867,6 @@
   - LCS 2021 作业与实验包 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20776/#review-42538
 - **学习资料**
   - 2021 midterm重点 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20777/#review-42132
-  - 计算系统概论A 结构化题库与知识点树（232 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/CS1002A（资料目录）
   - 计算系统概论A：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/20776/#review-88115
 - **大作业与考核作品**
   - 计算系统概论 实验（labs，USTC-Courses-Data） —— hwp-lab/USTC-Courses-Data（计算机学院课程资料）；整理于 2026-11-19 https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Introduction%20to%20Computer%20Science/labs
@@ -2918,7 +2903,6 @@
   - 计算机程序设计复习用测试题（2025 版，另一帖） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25853/#review-101251
   - 计算机程序设计复习用测试题（2025 版） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25828/#review-103950
 - **学习资料**
-  - 计算机程序设计 结构化题库与知识点树（1,533 题，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/CS1003（资料目录）
   - 计算机程序设计：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25828/#review-103950
   - 计算机程序设计期末上机习题课 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25853/#review-101251
   - 计算机程序设计总结与复习 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E6%80%BB%E7%BB%93%E4%B8%8E%E5%A4%8D%E4%B9%A0.pdf（文件页）
@@ -2934,7 +2918,6 @@
   - 2025 年（原题）：计算机程序设计(L) 2025 秋机考一（唐建班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ProgramDesign2025LQuiz1.pdf
   - 年份待确认：计算机程序设计(L)：试题与解析（2 个附件） —— USTC 评课社区 https://icourse.club/course/25885/#review-96896
 - **学习资料**
-  - 计算机程序设计(L) 结构化题库与知识点树（191 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/CS1003L（资料目录）
   - 计算机程序设计(L)：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25885/#review-96896
 
 ### CS1502 计算机系统详解
@@ -3255,7 +3238,6 @@
   - 计嵌大抄（A4排版） —— ly382965/USTC_learning_materials（6系课程资料）；整理于 2026-11-18 https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E5%A4%A7%E6%8A%84inA4.pdf
   - 计嵌复习提要（2024-05-23 版与 2025-05-22 v2） —— ly382965/USTC_learning_materials（6系课程资料）、feixu 学习资料分享站（AList）；整理于 2026-11-18 https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E3%80%8A%E8%AE%A1%E5%B5%8C%E3%80%8B%E5%A4%8D%E4%B9%A0%E6%8F%90%E8%A6%8120240523.pdf
   - 计算机原理与嵌入式系统 复习大抄(2.0 版) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/25202/#review-94948
-  - 计算机原理与嵌入式系统 结构化题库、配图与知识点树（505 题 + 20 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/EE2003（资料目录）
   - 计算机原理与嵌入式系统：学习资料（10 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21287/#review-46454
   - 计算机原理与嵌入式系统：学习资料（12 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25202/#review-94948
   - 计算机原理与嵌入式系统：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21286/#review-84603
@@ -3933,7 +3915,6 @@
   - 中国近现代史纲要题库（2022春） —— feixu 学习资料分享站（AList）；整理于 2026-11-19 https://share.feixu.site/%E6%94%BF%E6%B2%BB%E7%B1%BB/%E4%B8%AD%E5%9B%BD%E8%BF%91%E7%8E%B0%E4%BB%A3%E5%8F%B2%E7%BA%B2%E8%A6%81/%E3%80%8A%E4%B8%AD%E5%9B%BD%E8%BF%91%E7%8E%B0%E4%BB%A3%E5%8F%B2%E7%BA%B2%E8%A6%81%E3%80%8B%E9%A2%98%E5%BA%93%EF%BC%882022%E6%98%A5%EF%BC%89.xls（文件页）
 - **学习资料**
   - 中国近现代史纲要 简记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/14036/#review-70487
-  - 中国近现代史纲要 结构化题库与知识点树（1,106 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MARX1010（资料目录）
   - 中国近现代史纲要 课堂内容记录 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/uploads/files/1b66acb0502febd20945ccb4ade01373d028b94e.png
   - 中国近现代史纲要：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21340/#review-85185
   - 中国近现代史纲要：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20145/#review-50104
@@ -3955,7 +3936,6 @@
   - 《马克思主义基本原理》重点整理 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%94%BF%E6%B2%BB%E7%B1%BB/%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86/%E3%80%8A%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89%E5%9F%BA%E6%9C%AC%E5%8E%9F%E7%90%86%E3%80%8B%E9%87%8D%E7%82%B9%E6%95%B4%E7%90%86.pdf（文件页）
   - 18年版《马原》期末复习资料 —— li-qi-lin/USTC-Course-Materials-Sharing；整理于 2026-11-18 https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E9%A9%AC%E5%85%8B%E6%80%9D%E4%B8%BB%E4%B9%89%E5%8E%9F%E7%90%86/%E9%A9%AC%E5%8E%9F/18%E5%B9%B4%E7%89%88%E3%80%8A%E9%A9%AC%E5%8E%9F%E3%80%8B%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99-%E6%91%98%E4%BA%91%E5%AD%90.pdf
   - 马克思主义基本原理 教学要点 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20920/#review-59289
-  - 马克思主义基本原理 结构化题库与知识点树（511 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MARX1011（资料目录）
   - 马克思主义基本原理：学习资料（10 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/6868/#review-4611
   - 马克思主义基本原理：学习资料（11 个附件） —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/6868/#review-15908
   - 马克思主义基本原理：学习资料（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/23671/#review-82069
@@ -3985,7 +3965,6 @@
   - 思政课后题 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21948/#review-85186
 - **学习资料**
   - 思想道德法治提纲 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20930/#review-98354
-  - 思想道德与法治 结构化题库与知识点树（1,227 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MARX1012（资料目录）
   - 思想道德与法治 专题学习思考与拓展阅读课件(前 4/47 页已核) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/20925/#review-86242
   - 思想道德与法治：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20930/#review-100348
   - 思想道德与法治课本索引 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%94%BF%E6%B2%BB%E7%B1%BB/%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB/%E3%80%8A%E6%80%9D%E6%83%B3%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB%E3%80%8B%E8%AF%BE%E6%9C%AC%E7%B4%A2%E5%BC%95.pdf（文件页）
@@ -4009,7 +3988,6 @@
   - 毛概期末试卷考场抄写版（2022春） —— Kobe972/ustc_course_plus；整理于 2026-11-18 https://github.com/Kobe972/ustc_course_plus/blob/main/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA/%E6%AF%9B%E6%A6%82%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7%E8%80%83%E5%9C%BA%E6%8A%84%E5%86%99%E7%89%88.docx
   - 毛概提纲 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/18072/#review-50115
   - 毛概一些资料 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/18075/#review-93198
-  - 毛泽东思想和中国特色社会主义理论体系概论 结构化题库与知识点树（681 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MARX1013（资料目录）
   - 毛泽东思想和中国特色社会主义理论体系概论：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/18075/#review-85184
 
 ### MARX1014 习近平新时代中国特色社会主义思想概论
@@ -4022,7 +4000,6 @@
 - **学习资料**
   - 习概 2025 秋学期总结 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25826/#review-98252
   - 习概笔记（Word 版） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/22355/#review-81611
-  - 习近平新时代中国特色社会主义思想概论 结构化题库与知识点树（285 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MARX1014（资料目录）
   - 习近平新时代中国特色社会主义思想概论：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/24800/#review-100341
   - 习近平新时代中国特色社会主义思想概论：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/22354/#review-96639
   - 习近平新时代中国特色社会主义思想概论：学习资料（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/24800/#review-98600
@@ -4050,8 +4027,6 @@
   - 2019 年（期中）：2019数学分析(A1)期中 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A1%29%E7%9C%9F%E9%A2%98/2019%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A1%29%E6%9C%9F%E4%B8%AD.pdf（文件页）
   - 2018 年（期末）：2018数学分析(A1)期末 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A1%29%E7%9C%9F%E9%A2%98/2018%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A1%29%E6%9C%9F%E6%9C%AB.pdf（文件页）
   - 2015 年（期末）：2015数学分析(A1)期末 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A1%29%E7%9C%9F%E9%A2%98/2015%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A1%29%E6%9C%9F%E6%9C%AB.pdf（文件页）
-- **学习资料**
-  - 数学分析(A1) 结构化题库与知识点树（169 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1001（资料目录）
 
 ### MATH1002 数学分析(A2)
 
@@ -4093,7 +4068,6 @@
   - 2018 年（小测、原题、无解答）：数学分析A2 2018 第三次单元测试 —— USTC 评课社区 https://icourse.club/course/12392/#review-23487
 - **学习资料**
   - 第13章《场的数学》期末复习讲义 —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/2828/#review-104519
-  - 数学分析(A2) 结构化题库与知识点树（299 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1002（资料目录）
   - 数学分析(A2)：学习资料（5 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/2828/#review-104519
 
 ### MATH1003 数学分析(A3)
@@ -4119,7 +4093,6 @@
   - 2017 年（期末、原题）：数学分析A3 2017 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2017MAA3final.pdf
   - 2016 年（期末、原题）：2016数学分析(A3)期末 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A3%29%E7%9C%9F%E9%A2%98/2016%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28A3%29%E6%9C%9F%E6%9C%AB.pdf（文件页）
 - **学习资料**
-  - 数学分析(A3) 结构化题库与知识点树（247 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1003（资料目录）
   - 数学分析(A3)：学习资料（5 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/13494/#review-68716
 
 ### MATH1004 线性代数(A1)
@@ -4150,8 +4123,6 @@
   - 习题 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/12386/#review-84696
   - 线性代数(A1)：作业与习题（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/13221/#review-85795
   - 线性代数习题解答（配套王新茂讲义） —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E7%8E%8B%E6%96%B0%E8%8C%82%EF%BC%89%E4%B9%A0%E9%A2%98%E8%A7%A3%E7%AD%94.pdf（文件页）
-- **学习资料**
-  - 线性代数(A1) 结构化题库与知识点树（171 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1004（资料目录）
 - **教材与参考书**
   - Linear Algebra Done Right（第 4 版，作者开放获取） —— Linear Algebra Done Right（Sheldon Axler）；公开 PDF；整理于 2026-11-19 https://linear.axler.net/LADR4e.pdf（文件页）
 
@@ -4180,7 +4151,6 @@
   - 线性代数习题解答（配套王新茂讲义） —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%EF%BC%88%E7%8E%8B%E6%96%B0%E8%8C%82%EF%BC%89%E4%B9%A0%E9%A2%98%E8%A7%A3%E7%AD%94.pdf（文件页）
 - **学习资料**
   - 线性代数：相似标准形专题笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/18270/#review-72509
-  - 线性代数(A2) 结构化题库与知识点树（166 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1005（资料目录）
 
 ### MATH1006 数学分析(B1)
 
@@ -4247,7 +4217,6 @@
   - 数分习题课讲义 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/19516/#review-77292
   - 2024 年：数学分析(B1) 2024 秋课程讲义（助教整理，v2.0） —— Passiflora-sago 课程主页与讲义发布；整理于 2026-11-19 https://github.com/Passiflora-sago/Passiflora-sago.github.io/releases/download/v1.0.0/24FallMAB1.pdf（文件页）
   - 数学分析(B1) 笔记 17 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/19512/#review-105840
-  - 数学分析(B1) 结构化题库与知识点树（445 题，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1006（资料目录）
   - 数学分析(B1) 期末复习课件(积分学、微分方程与无穷级数) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/19512/#review-105840
   - 数学分析(B1) 期中复习课件(极限与函数性质) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/19512/#review-105840
   - 数学分析(B1) 手写课程笔记(161页扫描版) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/25960/#review-97386
@@ -4301,7 +4270,6 @@
   - 第11章复习提纲 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89/%E7%AC%AC11%E7%AB%A0%E5%A4%8D%E4%B9%A0%E6%8F%90%E7%BA%B2.pdf（文件页）
   - 第12章复习提纲 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89/%E7%AC%AC12%E7%AB%A0%E5%A4%8D%E4%B9%A0%E6%8F%90%E7%BA%B2.pdf（文件页）
   - 第13章复习提纲 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89/%E7%AC%AC13%E7%AB%A0%E5%A4%8D%E4%B9%A0%E6%8F%90%E7%BA%B2.pdf（文件页）
-  - 数学分析(B2) 结构化题库与知识点树（569 题，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1007（资料目录）
   - 数学分析(B2) 课程讲稿 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/13223/#review-46622
   - 2026 年：数学分析(B2) 习题课讲义(2026,52 页) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/2848/#review-104511
   - 数学分析(B2)：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/13222/#review-86578
@@ -4331,8 +4299,6 @@
   - 2003—2004 学年、2005—2006 学年、2006—2007 学年、2007—2008 学年、2008—2009 学年、2011—2012 学年、2012—2013 学年、2013—2014 学年、2015—2016 学年、2016—2017 学年、2017—2018 学年、2018—2019 学年、2019—2020 学年、2020—2021 学年（期中期末混合、原题）：数学分析(B)历年真题 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98.pdf（文件页）
 - **作业、习题与小测**
   - 2026 年（小测、原题）：数学分析B3 2026 小测 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2026MAB3mid2.pdf
-- **学习资料**
-  - 数学分析(B3) 结构化题库与知识点树（270 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1008（资料目录）
 
 ### MATH1009 线性代数(B1)
 
@@ -4380,7 +4346,6 @@
   - 线性代数(B1) 2025-09 讲义 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25296/#review-94790
   - 线性代数(B1) 讲义 2023S —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/5481/#review-73657
   - 线性代数(B1) 讲义(线性代数(I)) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/24268/#review-84581
-  - 线性代数(B1) 结构化题库与知识点树（885 题，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1009（资料目录）
   - 线性代数(B1) 线代B1（notes） —— Wloner0809/ustc-course-resource；整理于 2026-11-18 https://github.com/Wloner0809/ustc-course-resource/tree/main/%E7%BA%BF%E4%BB%A3B1
   - 线性代数(B1)：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/18268/#review-86625
   - 线性代数(B1)笔记 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28B1%29%E7%AC%94%E8%AE%B0.pdf（文件页）
@@ -4412,7 +4377,6 @@
   - 年份待确认（期末）：线性代数B2 2022—2023 学年期末试卷 —— USTC 评课社区 https://icourse.club/course/5493/#review-89897
   - 年份待确认（期中）：线性代数B2 2023 秋期中参考答案 —— USTC 评课社区 https://icourse.club/course/5494/#review-81564
 - **学习资料**
-  - 线性代数(B2) 结构化题库与知识点树（131 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/MATH1010（资料目录）
   - 线性代数趣味应用案例 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/5494/#review-78102
 
 ### MATH1012 微积分II
@@ -5051,7 +5015,6 @@
   - 年份待确认（期中期末混合）：力学A：上古密卷合集 —— USTC 课程资料簿（GitBook） https://easylink.cc/bp2ybz
 - **学习资料**
   - 力学A 复习大抄(手写公式与例题整理,2 页) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/19588/#review-90767
-  - 力学A 结构化题库、配图与知识点树（253 题 + 91 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1001A（资料目录）
   - 力学A：公式速查（余启帆） —— USTC 课程资料簿（GitBook）；整理于 2026-11-23 https://easylink.cc/13ty3c（文件页）
   - 力学A：学习资料（4 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/22033/#review-90305
   - 力学A大抄 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/%E5%8A%9B%E5%AD%A6A%E5%A4%A7%E6%8A%84.pdf（文件页）
@@ -5087,7 +5050,6 @@
   - 力学B 作业（一份） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20178/#review-46266
 - **学习资料**
   - 力学B 复习课课件 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20179/#review-49998
-  - 力学B 结构化题库与知识点树（379 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1001B（资料目录）
   - 力学B：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/19594/#review-92925
 
 ### PHYS1001H 力学(H)
@@ -5101,8 +5063,6 @@
   - 2024 年（期末、回忆版）：力学 2024 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/24FaMechAFinal.pdf
   - 2024 年（期中、原题）：力学 2024 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24FaMechHMid.pdf
   - 2023 年（期末、原题）：力学 2023 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/23FaMechAFinal.pdf
-- **学习资料**
-  - 力学(H) 结构化题库与知识点树（78 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1001H（资料目录）
 
 ### PHYS1002A 热学A
 
@@ -5128,7 +5088,6 @@
   - 《热学A》知识点整理（未校对版本） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20182/#review-86729
   - 热学笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20189/#review-69168
   - 热学讲义 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20182/#review-32160
-  - 热学A 结构化题库、配图与知识点树（352 题 + 48 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1002A（资料目录）
   - 热学A全书要点 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%AD%A6/%E7%83%AD%E5%AD%A6A%E5%85%A8%E4%B9%A6%E8%A6%81%E7%82%B9.pdf（文件页）
   - 热学A知识点整理 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%AD%A6/%E7%83%AD%E5%AD%A6A%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%B4%E7%90%86.docx（文件页）
 
@@ -5146,7 +5105,6 @@
   - 《热学(第二版)》教材习题解答(v1.0) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/20194/#review-85779
   - 热学B第二次习题课 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/19598/#review-95127
 - **学习资料**
-  - 热学B 结构化题库与知识点树（277 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1002B（资料目录）
   - 热学B 考前手写复习大抄(两页) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/20194/#review-85779
   - 热学B A4 复习纸(第 1–4 章知识点汇总) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/19598/#review-33910
 
@@ -5172,7 +5130,6 @@
   - 光学A习题集 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21012/#review-90459
 - **学习资料**
   - 复习光学 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/24002/#review-76343
-  - 光学A 结构化题库与知识点树（228 题 + 20 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1003A（资料目录）
   - 光学A 助教习题课讲义（Optics2023.pdf） —— 光学A 助教习题课讲义（home.ustc.edu.cn）；整理于 2026-11-19 http://home.ustc.edu.cn/~shiyaowei040126/Optics2023.pdf（文件页）
   - 光学A：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/24002/#review-78596
   - 光学A：学习资料（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21013/#review-39224
@@ -5191,7 +5148,6 @@
   - 光学复习讲义 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21394/#review-88983
   - 光学公式 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21397/#review-82691
   - 2020 年：光学B 光学复习指导(2020 秋,75 页,含习题解答与模拟卷) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21394/#review-88226
-  - 光学B 结构化题库与知识点树（147 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1003B（资料目录）
   - 光学B 知识点总结与习题笔记(两页纸) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21395/#review-102569
   - 光学B：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21395/#review-102569
 
@@ -5218,7 +5174,6 @@
   - 电磁学A 小测三次合集 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20200/#review-36575
 - **学习资料**
   - 电磁学A 磁场习题课 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/20200/#review-36575
-  - 电磁学A 结构化题库、配图与知识点树（121 题 + 59 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1004A（资料目录）
   - 电磁学A 课程笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/4937/#review-69650
   - 电磁学A 例题选讲 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/23138/#review-70033
   - 电磁学A：学习资料（8 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/4933/#review-4600
@@ -5232,7 +5187,6 @@
   - 2020 年（期末）：2020春《电磁学》期末考试试卷 —— USTC 评课社区 https://icourse.club/course/14403/#review-86577
 - **学习资料**
   - 电磁学B 讲义 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/4969/#review-59283
-  - 电磁学B 结构化题库与知识点树（151 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1004B（资料目录）
   - 电磁学B 期末复习课件(第 4–8 章) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/4969/#review-18443
   - 电磁学B：学习资料（3 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/14403/#review-86577
 
@@ -5256,7 +5210,6 @@
   - 电磁学C 磁学部分期末复习提纲（手写） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/4977/#review-78846
   - 电磁学C 电磁学C（notes） —— Kobe972/ustc_course_plus；整理于 2026-11-18 https://github.com/Kobe972/ustc_course_plus/tree/main/%E7%94%B5%E7%A3%81%E5%AD%A6C
   - 电磁学C 电学部分总结 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/25875/#review-97448
-  - 电磁学C 结构化题库与知识点树（151 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1004C（资料目录）
   - 电磁学C 期中考试知识总结 —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/23768/#review-75011
   - 电磁学C第三次习题课 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/%E7%94%B5%E7%A3%81%E5%AD%A6C%E7%AC%AC%E4%B8%89%E6%AC%A1%E4%B9%A0%E9%A2%98%E8%AF%BE.pdf（文件页）
   - 电磁学C期末考试知识总结 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/%E7%94%B5%E7%A3%81%E5%AD%A6C%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%9F%A5%E8%AF%86%E6%80%BB%E7%BB%93.pdf（文件页）
@@ -5278,8 +5231,6 @@
   - 2024 年（期末、回忆版）：电磁学 2024 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24SpEMHFinal.pdf
   - 2024 年（期中）：电磁学(H) 2024sp_midterm —— USTC 评课社区 https://icourse.club/course/24422/#review-86019
   - 2023 年（期中、原题）：电磁学 2023 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpEMAMid.pdf
-- **学习资料**
-  - 电磁学(H) 结构化题库与知识点树（131 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1004H（资料目录）
 
 ### PHYS1005A 原子物理A
 
@@ -5299,7 +5250,6 @@
 - **学习资料**
   - 原子物理 笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21407/#review-94548
   - 原子物理 简记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21411/#review-87080
-  - 原子物理A 结构化题库与知识点树（165 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1005A（资料目录）
   - 原子物理A 课程讲义课件与往年试题合集(ZIP) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21410/#review-84041
   - 2022 年：原子物理A LaTeX 课程笔记(2022 年,67 页) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21411/#review-49429
   - 原子物理A：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21409/#review-90701
@@ -5324,7 +5274,6 @@
 - **学习资料**
   - 原子物理B 复习笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21021/#review-100861
   - 原子物理B 复习公式 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21022/#review-49500
-  - 原子物理B 结构化题库与知识点树（156 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1005B（资料目录）
   - 原子物理B 课件内容整理笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21021/#review-93895
   - 原子物理B 期末复习 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21413/#review-48922
   - 原子物理B：学习资料（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21021/#review-37410
@@ -5423,7 +5372,6 @@
   - 量子力学 20250506 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%EF%BC%88%E4%BF%A1%E8%AE%A1%EF%BC%89/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%2020250506.pdf（文件页）
   - 量子力学 20250506 —— feixu 学习资料分享站（AList）；整理于 2026-11-18 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%EF%BC%88%E4%BF%A1%E8%AE%A1%EF%BC%89/4%20%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%E5%A4%87%E8%80%83/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6%2020250506.pdf（文件页）
   - 量子物理 电子手写课堂笔记(6份PDF合集) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/21420/#review-47023
-  - 量子物理 结构化题库与知识点树（716 题，机读 JSONL） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-25 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/PHYS1010（资料目录）
   - 量子物理 课件/讲义（9 份） —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/24427/#review-94941
   - 量子物理 量子物理（notes） —— Kobe972/ustc_course_plus；整理于 2026-11-18 https://github.com/Kobe972/ustc_course_plus/tree/main/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86
   - 量子物理 期末复习问答汇总(含光学、原子物理、量子力学与量子计算) —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/24427/#review-94941
@@ -5547,7 +5495,6 @@
   - 概率论与数理统计 概率论与数理统计（notes） —— Wloner0809/ustc-course-resource；整理于 2026-11-18 https://github.com/Wloner0809/ustc-course-resource/tree/main/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1
   - 概率论与数理统计 概率论与数理统计（notes） —— USTC-Resource/USTC-Course；整理于 2026-11-18 https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1
   - 概率论与数理统计 教案 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/21053/#review-40210
-  - 概率论与数理统计 结构化题库与知识点树（431 题 + 1 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/STAT2002（资料目录）
   - 概率论与数理统计 课程主页（张伟平） —— 张伟平 概率论与数理统计课程页；整理于 2026-11-19 http://staff.ustc.edu.cn/~zwp/teach/Prob-Stat/probstat.htm
   - 概率论与数理统计 课程资料（Wloner0809 仓库目录） —— Wloner0809/ustc-course-resource；整理于 2026-11-19 https://github.com/Wloner0809/ustc-course-resource/tree/main/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1（资料目录）
   - 概率论与数理统计 试卷 —— li-qi-lin/USTC-Course-Materials-Sharing；整理于 2026-11-18 https://raw.githubusercontent.com/li-qi-lin/USTC-Course-Materials-Sharing/master/3-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/Prob_Stat_Concepts_Examples.pdf
@@ -7076,12 +7023,11 @@
 
 ### DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）
 
-- 类型：资料库
+- 类型：工具
 - 地址：<https://github.com/DDNdles/USTC-Question-Bank>
 - 维护者：DDNdles
-- GitHub：DDNdles/USTC-Question-Bank（分支 main）
-- 说明：中科大本科课程结构化题库，提供 JSONL 题目、知识点树与配图，不是在线刷题站或原卷网盘。v0.18.0 的清单列 47 门、18,512 题。原仓库按课号组织并标注出处和解答来源；AI 解答请核对。代码、Schema 与元数据采用 MIT，第三方试题、教材习题和引用解答不适用该许可，详见 NOTICE.md。
-- 关联资料入口：47 处
+- 说明：下游项目。DDNdles 参考也西书架等索引整理的结构化题库，仅保留项目入口和历史核验记录，不作为课程资料来源。第三方试题、教材习题和引用解答不适用项目的 MIT 许可，详见 NOTICE.md。
+- 关联资料入口：0 处
 
 ### 黄文超：形式化方法导引
 
@@ -51197,4 +51143,8 @@
 
 ## 外链可用性巡检
 
-- 本次离线构建未包含巡检快照，定时巡检结果随站点发布更新。
+- 最近检查：2026-11-23T18:04:59.848Z
+- 巡检范围：全站共 3127 条外链，其中 3108 条有巡检记录。
+- 巡检结果：已响应 3038 条、需登录或认证 23 条、请求无响应 47 条、从未检查 19 条。
+- 另有 19 条新增外链待下次定时巡检纳入。
+- 说明：定时巡检通过匿名请求记录外链访问状态：收到 HTTP 响应记为「已响应」，需要登录或返回 401/403 记为「需登录或认证」，确认返回 404/410 记为失效。

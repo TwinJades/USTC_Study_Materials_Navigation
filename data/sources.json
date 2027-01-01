@@ -1978,13 +1978,9 @@
     "name": "DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）",
     "url": "https://github.com/DDNdles/USTC-Question-Bank",
     "maintainer": "DDNdles",
-    "kind": "repository",
-    "github": {
-      "owner": "DDNdles",
-      "repo": "USTC-Question-Bank",
-      "branch": "main"
-    },
-    "notes": "中科大本科课程结构化题库，提供 JSONL 题目、知识点树与配图，不是在线刷题站或原卷网盘。v0.18.0 的清单列 47 门、18,512 题。原仓库按课号组织并标注出处和解答来源；AI 解答请核对。代码、Schema 与元数据采用 MIT，第三方试题、教材习题和引用解答不适用该许可，详见 NOTICE.md。"
+    "kind": "tool",
+    "github": null,
+    "notes": "下游项目。DDNdles 参考也西书架等索引整理的结构化题库，仅保留项目入口和历史核验记录，不作为课程资料来源。第三方试题、教材习题和引用解答不适用项目的 MIT 许可，详见 NOTICE.md。"
   },
   {
     "id": "ustc-huangwenchao-fm",
