@@ -2,118 +2,24 @@
  * 搜索意图与资料匹配的纯函数层。
  *
  * 该模块不访问 DOM、不发网络请求，Node 与浏览器共用；运行期只依赖同目录的本地拼音字表
- * （site/assets/pinyin-table.mjs），没有任何第三方包。search.mjs 的 matchQuery 复用
- * courseRank，discovery 页面用 parseIntent 拆解关键词、matchesResource 过滤资料、
+ * （site/assets/pinyin-table.mjs），与目录共用资料类型、年份和文件格式。
+ * discovery 页面用 parseIntent 拆解关键词、matchesResource 过滤资料、
  * suggestCourses 给出错字建议。
  *
  * 约定：等级后缀（A/B/H、I/II、+）与课号前导 0 一律原样保留，比较时只折叠空白、标点与大小写。
  */
 
 import { PINYIN_TABLE } from './pinyin-table.mjs';
-/* ------------------------------ 基础归一化 ------------------------------ */
-
-/** 正式资料分类（五类），顺序即详情页分区顺序。 */
-export const RESOURCE_TYPE_IDS = ['exams', 'homework', 'study', 'books', 'projects'];
-/**
- * 旧分类到五类正式分类的映射：旧分享链接和尚未迁移的资料仍落到对应新类别。
- * 只有这四个旧分类合并到 study；exams/homework/books/projects 的 id 不变。
- */
-export const LEGACY_RESOURCE_TYPE_IDS = Object.freeze({
-  lectures: 'study',
-  notes: 'study',
-  open_book: 'study',
-  guides: 'study',
-});
-
-/** 把任意输入归一为五类之一；未知分类返回 null。旧分类映射到新分类。 */
-export function normalizeResourceType(value) {
-  if (typeof value !== 'string' || !value) return null;
-  if (RESOURCE_TYPE_IDS.includes(value)) return value;
-  return LEGACY_RESOURCE_TYPE_IDS[value] ?? null;
-}
-
-/**
- * 名称归一化：NFKC + 折叠空白 + 去首尾空白，保留大小写与 A/B/H 等级后缀。
- * 仅用于展示与比较，绝不改动存储的课程名称。
- */
-export function normalizeName(value) {
-  if (typeof value !== 'string') return '';
-  return value.normalize('NFKC').replace(/\s+/gu, ' ').trim();
-}
-
-/** 检索用归一化：在 normalizeName 的基础上按大小写不敏感比较。 */
-export function normalizeSearchText(value) {
-  return normalizeName(value).toLowerCase();
-}
-
-/** 可识别的文件扩展名；只有末段命中且更早层级没有文件扩展名时才视为具体文件。 */
-export const FILE_EXTENSIONS = new Set([
-  'pdf',
-  'zip',
-  'rar',
-  '7z',
-  'tar',
-  'gz',
-  'tgz',
-  'bz2',
-  'xz',
-  'doc',
-  'docx',
-  'ppt',
-  'pptx',
-  'xls',
-  'xlsx',
-  'csv',
-  'txt',
-  'md',
-  'markdown',
-  'tex',
-  'djvu',
-  'epub',
-  'mobi',
-  'ps',
-  'ipynb',
-  'png',
-  'jpg',
-  'jpeg',
-  'gif',
-  'webp',
-  'svg',
-  'bmp',
-  'mp3',
-  'wav',
-  'mp4',
-  'mov',
-  'avi',
-  'c',
-  'cc',
-  'cpp',
-  'h',
-  'hpp',
-  'java',
-  'py',
-  'm',
-  'mm',
-  's',
-  'asm',
-  'v',
-  'vhd',
-  'sv',
-  'js',
-  'ts',
-  'json',
-  'xml',
-  'yaml',
-  'yml',
-  'bib',
-  'cls',
-  'sty',
-  'odt',
-  'ods',
-  'odp',
-]);
-
-/* ------------------------------ 课程匹配 ------------------------------ */
+import {
+  normalizeResourceType,
+  normalizeSearchText,
+  FILE_EXTENSIONS,
+  validYear,
+  resourceYears,
+  resourceLocations,
+  decodedSegments,
+  hasFileExtension,
+} from './search.mjs';
 
 const NOISE = /[\s\p{P}\p{S}]+/gu;
 
@@ -1129,10 +1035,6 @@ const SEASON_VALUES = Object.freeze({
   冬: '冬',
 });
 
-function locations(resource) {
-  return Array.isArray(resource?.locations) ? resource.locations : [];
-}
-
 function parseUrl(value) {
   if (typeof value !== 'string' || !value.trim()) return null;
   try {
@@ -1143,37 +1045,18 @@ function parseUrl(value) {
   }
 }
 
-function hasFileExtension(segment) {
-  const index = segment.lastIndexOf('.');
-  return (
-    index > 0 &&
-    index < segment.length - 1 &&
-    FILE_EXTENSIONS.has(segment.slice(index + 1).toLowerCase())
-  );
-}
-
-function pathSegments(url) {
-  let pathname = url.pathname;
-  try {
-    pathname = decodeURI(pathname);
-  } catch {
-    // 非法百分号编码时保留原路径比较。
-  }
-  return pathname.split('/').filter(Boolean);
-}
-
 /** 末段带文件扩展名、且更早层级没有文件扩展名时才算具体文件；代码托管站的 blob 页是文件页而非直链。 */
 function isDirectFileUrl(value) {
   const url = parseUrl(value);
   if (!url) return false;
-  const segments = pathSegments(url);
+  const segments = decodedSegments(url.pathname);
   if (segments.length === 0 || !hasFileExtension(segments[segments.length - 1])) return false;
   if (segments.slice(0, -1).some(hasFileExtension)) return false;
   return !CODE_HOSTS.has(url.host.toLowerCase()) || !segments.includes('blob');
 }
 
 function urlFormat(url) {
-  const segments = pathSegments(url);
+  const segments = decodedSegments(url.pathname);
   const extension = segments.length
     ? segments[segments.length - 1].split('.').pop().toLowerCase()
     : '';
@@ -1185,7 +1068,7 @@ function urlFormat(url) {
 
 function resourceFormats(resource) {
   const formats = new Set();
-  for (const location of locations(resource)) {
+  for (const location of resourceLocations(resource)) {
     for (const value of [location?.download_url, location?.page_url, location?.download_page]) {
       const url = parseUrl(value);
       const format = url ? urlFormat(url) : null;
@@ -1196,27 +1079,11 @@ function resourceFormats(resource) {
 }
 
 function resourceUrls(resource) {
-  return locations(resource).flatMap((location) => [
+  return resourceLocations(resource).flatMap((location) => [
     location?.page_url,
     location?.download_page,
     location?.download_url,
   ]);
-}
-
-function validYear(value) {
-  const year = Number(value);
-  return Number.isInteger(year) && year >= 1900 && year <= 2100 ? year : null;
-}
-
-/** 只接受已登记的公历年。 */
-function calendarYears(resource) {
-  const coverage = resource?.coverage ?? {};
-  const years = [];
-  for (const raw of Array.isArray(coverage.years) ? coverage.years : []) {
-    const year = validYear(raw);
-    if (year !== null && !years.includes(year)) years.push(year);
-  }
-  return years.sort((a, b) => b - a);
 }
 
 function examField(resource, field, value) {
@@ -1234,7 +1101,9 @@ function solutionState(resource) {
   const flag = resource?.coverage?.has_solutions;
   if (flag === true) return 'yes';
   if (flag === false) return 'no';
-  return locations(resource).some((location) => location?.role === 'solution') ? 'yes' : 'unknown';
+  return resourceLocations(resource).some((location) => location?.role === 'solution')
+    ? 'yes'
+    : 'unknown';
 }
 
 function resourceTerms(resource) {
@@ -1290,7 +1159,10 @@ function sourceText(resource) {
     .map((url) => url.host.toLowerCase());
   return joinText([
     ...(Array.isArray(resource?.source_names) ? resource.source_names : []),
-    ...locations(resource).flatMap((location) => [location?.source_id, location?.attribution]),
+    ...resourceLocations(resource).flatMap((location) => [
+      location?.source_id,
+      location?.attribution,
+    ]),
     ...hosts,
   ]);
 }
@@ -1307,7 +1179,7 @@ function contentText(resource) {
 const RESOURCE_TESTS = Object.freeze({
   type: (resource, value) => normalizeResourceType(resource?.type) === normalizeResourceType(value),
   year: (resource, value) => {
-    const years = calendarYears(resource);
+    const years = resourceYears(resource);
     if (value === 'unknown') return years.length === 0;
     const wanted = validYear(value);
     return wanted !== null && years.includes(wanted);
@@ -1315,7 +1187,7 @@ const RESOURCE_TESTS = Object.freeze({
   exam_kind: (resource, value) => examField(resource, 'exam_kind', value),
   exam_form: (resource, value) => examField(resource, 'exam_form', value),
   access: (resource, value) =>
-    locations(resource).some((location) => (location?.access || 'unknown') === value),
+    resourceLocations(resource).some((location) => (location?.access || 'unknown') === value),
   solution: (resource, value) => solutionState(resource) === value,
   term: (resource, value) => resourceTerms(resource).has(value),
   format: (resource, value) => resourceFormats(resource).has(value),
@@ -1324,13 +1196,13 @@ const RESOURCE_TESTS = Object.freeze({
   text: (resource, value) => contentText(resource).includes(compact(value)),
   since: (resource, value) => {
     const since = validYear(value);
-    return since !== null && calendarYears(resource).some((year) => year >= since);
+    return since !== null && resourceYears(resource).some((year) => year >= since);
   },
   direct: (resource, value) =>
-    value === '1' && locations(resource).some((l) => isDirectFileUrl(l.download_url)),
+    value === '1' && resourceLocations(resource).some((l) => isDirectFileUrl(l.download_url)),
   academic: (resource, value) =>
     resource.coverage?.academic_years?.includes(value.replace('—', '-')),
-  until: (resource, value) => calendarYears(resource).some((year) => year <= Number(value)),
+  until: (resource, value) => resourceYears(resource).some((year) => year <= Number(value)),
 });
 
 /**
@@ -1346,14 +1218,14 @@ export function matchesResource(resource, filters) {
   if (
     conditions.since &&
     conditions.until &&
-    !calendarYears(resource).some(
+    !resourceYears(resource).some(
       (y) => y >= Number(conditions.since) && y <= Number(conditions.until),
     )
   )
     return false;
   if (conditions.access || conditions.direct || conditions.format) {
     if (
-      !locations(resource).some((l) =>
+      !resourceLocations(resource).some((l) =>
         ['access', 'format', 'direct'].every(
           (key) =>
             !conditions[key] ||

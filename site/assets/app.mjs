@@ -539,6 +539,7 @@ function initIndex(catalog) {
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
+    if (composing) return;
     expandHero();
     window.clearTimeout(debounceTimer);
     page = 1;
@@ -1285,10 +1286,7 @@ function initCoursePage(catalog, code) {
       let visibleInSec = 0;
       const visibleByYear = new Map();
       for (const item of sec.querySelectorAll('[data-resource-item]')) {
-        const solOk =
-          !filterState.onlySolution ||
-          !['exams', 'homework'].includes(sec.dataset.type) ||
-          item.dataset.hasSolution === 'true';
+        const solOk = !filterState.onlySolution || item.dataset.hasSolution === 'true';
         const openOk = !filterState.onlyOpen || item.dataset.isOpen === 'true';
         const show = solOk && openOk && (!review || review.accepts(item));
         item.hidden = !show;

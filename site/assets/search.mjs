@@ -101,7 +101,7 @@ function asList(value) {
   return Array.isArray(value) ? value : [];
 }
 
-function validYear(value) {
+export function validYear(value) {
   const year = Number(value);
   return Number.isInteger(year) && year >= 1900 && year <= 2100 ? year : null;
 }
@@ -478,7 +478,7 @@ export function groupResourcesByType(resources, typeLabels = {}) {
 /* ------------------------------ 资料入口与展示 ------------------------------ */
 
 /** 可识别的文件扩展名；只有末段命中且更早层级没有文件扩展名时才视为具体文件。 */
-const FILE_EXTENSIONS = new Set([
+export const FILE_EXTENSIONS = new Set([
   'pdf',
   'zip',
   'rar',
@@ -544,13 +544,13 @@ const FILE_EXTENSIONS = new Set([
   'odp',
 ]);
 
-function hasFileExtension(segment) {
+export function hasFileExtension(segment) {
   const index = segment.lastIndexOf('.');
   if (index <= 0 || index === segment.length - 1) return false;
   return FILE_EXTENSIONS.has(segment.slice(index + 1).toLowerCase());
 }
 
-function decodedSegments(pathname) {
+export function decodedSegments(pathname) {
   let decoded = pathname;
   try {
     decoded = decodeURI(pathname);
