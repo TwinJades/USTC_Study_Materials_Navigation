@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "专业必修 2026 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/Other/；表头列：天体力学与天体测量基础；行年份：2025秋-2026春；单元格：期末考试；文件：26SpCMAMFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/Other/；表头列：天体力学与天体测量基础；行年份：2025 秋-2026 春；单元格：期末考试；文件：26SpCMAMFinal.pdf",
       "coverage": {
         "years": [
           2026
@@ -24,7 +24,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/Other/",
-        "note": "课程目录页：https://ustcphyexam.github.io/Other/；表头列：天体力学与天体测量基础；行年份：2025秋-2026春；单元格：期末考试；文件：26SpCMAMFinal.pdf；卷面/首页学期：2026春；首页可见日期 2026年6月；年份按首页考试日期 2026年6月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/Other/；表头列：天体力学与天体测量基础；行年份：2025 秋-2026 春；单元格：期末考试；文件：26SpCMAMFinal.pdf；卷面/首页学期：2026 春；首页可见日期 2026 年 6 月；年份按首页考试日期 2026 年 6 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/26SpCMAMFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "d1d124723e09a668d530b4b402797ad67fb8539b535f84658d493382652badca",

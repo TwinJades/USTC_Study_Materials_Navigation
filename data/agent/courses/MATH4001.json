@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "回归分析（数院） 2022 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2015-26春；单元格：2022；文件：2022Sregressionmid.pdf",
+      "notes": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2015-26 春；单元格：2022；文件：2022Sregressionmid.pdf",
       "coverage": {
         "years": [
           2022
@@ -24,7 +24,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2015-26春；单元格：2022；文件：2022Sregressionmid.pdf；无文本层（扫描件）；抽读前3页（共5页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2015-26 春；单元格：2022；文件：2022Sregressionmid.pdf；无文本层（扫描件）；抽读前 3 页（共 5 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022Sregressionmid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "9e203474e6f2bb549160d0663af90befd1a6958f8b687096c1dda574b2eb9df8",
@@ -50,7 +50,7 @@
       "type": "exams",
       "title": "回归分析（数院） 2016 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2015-26春；单元格：2016；文件：2016Wregression.pdf",
+      "notes": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2015-26 春；单元格：2016；文件：2016Wregression.pdf",
       "coverage": {
         "years": [
           2016
@@ -60,7 +60,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2015-26春；单元格：2016；文件：2016Wregression.pdf；无文本层（扫描件）；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2015-26 春；单元格：2016；文件：2016Wregression.pdf；无文本层（扫描件）；已读全 2 页"
       },
       "locations": [
         {
@@ -70,7 +70,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2016Wregression.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "c931123adaf8a5700f5685326b8c4954533e2174288806cb1730a165f78ae027",
@@ -84,7 +84,7 @@
     {
       "id": "intake-login-MATH4001-684e0eea57a6a70f",
       "type": "study",
-      "title": "回归分析 课程课件与参考教材合集(数院回归分析.zip)",
+      "title": "回归分析 课程课件与参考教材合集(数院回归分析.zip）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -94,7 +94,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/1347/#review-63532",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。压缩包共 9 个成员：02 MatrixAlgebraAndRandomVectors.pdf（42 页）、回归分析课件2021春.rar 及 7 本参考书 PDF。已核对 02 MatrixAlgebraAndRandomVectors.pdf 第 1–2 页。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。压缩包共 9 个成员：02 MatrixAlgebraAndRandomVectors.pdf（42 页）、回归分析课件2021春.rar 及 7 本参考书 PDF。已核对 02 MatrixAlgebraAndRandomVectors.pdf 第 1—2 页。"
       },
       "locations": [
         {

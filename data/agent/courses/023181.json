@@ -15,7 +15,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [
           2019
@@ -68,7 +68,7 @@
           "download_page": null,
           "download_url": null,
           "access": "public",
-          "license_note": "作者README要求“切勿随意外传”；仅登记公开目录/文件页，不提供受限文件直链。",
+          "license_note": "作者 README 要求「切勿随意外传」；仅登记公开目录/文件页，不提供受限文件直链。",
           "attribution": "Mr-Philo",
           "page_kind": null
         },
@@ -78,7 +78,7 @@
           "download_page": null,
           "download_url": null,
           "access": "public",
-          "license_note": "作者README要求“切勿随意外传”；仅登记公开目录/文件页，不提供受限文件直链。",
+          "license_note": "作者 README 要求「切勿随意外传」；仅登记公开目录/文件页，不提供受限文件直链。",
           "attribution": "Mr-Philo",
           "page_kind": null
         },
@@ -141,7 +141,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -173,7 +173,7 @@
         "Mr-Philo",
         "li-qi-lin"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。 该仓库README要求勿随意外传，仅目录/文件页导航。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。该仓库 README 要求勿随意外传，仅目录/文件页导航。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -190,7 +190,7 @@
           "download_page": null,
           "download_url": null,
           "access": "public",
-          "license_note": "作者README要求“切勿随意外传”；仅登记公开目录/文件页，不提供受限文件直链。",
+          "license_note": "作者 README 要求「切勿随意外传」；仅登记公开目录/文件页，不提供受限文件直链。",
           "attribution": "Mr-Philo",
           "page_kind": null
         },
@@ -214,7 +214,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -245,7 +245,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -276,7 +276,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -307,7 +307,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -338,7 +338,7 @@
       "authors": [
         "li-qi-lin"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -367,7 +367,7 @@
       "type": "exams",
       "title": "线性电子线路：试题与解析（2 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：样卷、线电试卷1（原题）。",
+      "notes": "原帖附件主题：样卷、线电试卷 1（原题）。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -437,7 +437,7 @@
       "type": "homework",
       "title": "线性电子线路：作业与习题（5 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：习题课一、习题课二、线电第一次习题课part2、第二次习题课part2、线性电子线路习题解答。",
+      "notes": "原帖附件主题：习题课一、习题课二、线电第一次习题课 part2、第二次习题课 part2、线性电子线路习题解答。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -468,7 +468,7 @@
       "authors": [
         "li-qi-lin"
       ],
-      "notes": "bb章节练习与summary PDF。",
+      "notes": "bb 章节练习与 summary PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -476,7 +476,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/3-%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF",
-        "note": "bb章节练习与summary PDF。"
+        "note": "bb 章节练习与 summary PDF。"
       },
       "locations": [
         {
@@ -577,7 +577,7 @@
     {
       "id": "intake-login-023181-a97c43d5fd1f4e3e",
       "type": "study",
-      "title": "线性电子线路 课程课件(2025 秋,第 1–7、9 章及复习重点)",
+      "title": "线性电子线路 课程课件（2025 秋，第 1–7、9 章及复习重点）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -619,7 +619,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "复习笔记PDF。",
+      "notes": "复习笔记 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -627,7 +627,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2FA%20Linear%20Electronic%20Circuits/%E7%BA%BF%E7%94%B5%E5%A4%8D%E4%B9%A0%E7%AC%94%E8%AE%B0.pdf",
-        "note": "复习笔记PDF。"
+        "note": "复习笔记 PDF。"
       },
       "locations": [
         {
@@ -650,7 +650,7 @@
       "authors": [
         "li-qi-lin"
       ],
-      "notes": "概念整理docx。",
+      "notes": "概念整理 docx。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -658,7 +658,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E7%BA%BF%E6%80%A7%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF/%E6%A6%82%E5%BF%B5.docx",
-        "note": "概念整理docx。"
+        "note": "概念整理 docx。"
       },
       "locations": [
         {
@@ -681,7 +681,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "ch01-ch07 PDF课件。",
+      "notes": "ch01-ch07 PDF 课件。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -689,7 +689,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/tree/main/2FA%20Linear%20Electronic%20Circuits/ppt",
-        "note": "ch01-ch07 PDF课件。"
+        "note": "ch01-ch07 PDF 课件。"
       },
       "locations": [
         {

@@ -81,7 +81,7 @@
     {
       "id": "intake-login-011179-f2771d4993eed316",
       "type": "study",
-      "title": "Web 信息处理与应用 复习大抄(含题型做法示例,LaTeX 源码)",
+      "title": "Web 信息处理与应用 复习大抄（含题型做法示例，LaTeX 源码）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -91,7 +91,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18319/#review-99878",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。ZIP唯一成员 web.tex 前191行：LaTeX双栏横向速查排版，涵盖第2-7节核心知识与解题模板，无个人身份信息及年份。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。ZIP 唯一成员 web.tex 前 191 行：LaTeX 双栏横向速查排版，涵盖第 2—7 节核心知识与解题模板，无个人身份信息及年份。"
       },
       "locations": [
         {
@@ -242,7 +242,7 @@
     {
       "id": "intake-login-011179-6706afe6a41e4168",
       "type": "study",
-      "title": "Web 信息处理与应用 课程复习速查总结(含 Lec3–15 知识点与作业题解)",
+      "title": "Web 信息处理与应用 课程复习速查总结（含 Lec3–15 知识点与作业题解）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -288,7 +288,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18319/#review-78869",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。DOCX完整导出文本（87段、15,475字符），按 Lec 2 至 Lec 16 逐讲整理Web信息处理与应用核心概念、算法与公式，无个人身份信息及年份标注。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。DOCX 完整导出文本（87 段、15,475 字符），按 Lec 2 至 Lec 16 逐讲整理 Web信息处理与应用核心概念、算法与公式，无个人身份信息及年份标注。"
       },
       "locations": [
         {
@@ -378,7 +378,7 @@
       "type": "study",
       "title": "Web 信息处理与应用 A4 速查资料（ljyA4.docx）",
       "authors": [],
-      "notes": "评课社区点评回查：评课社区公开点评（2021秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
+      "notes": "评课社区点评回查：评课社区公开点评（2021 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -386,7 +386,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ljy0ustc/USTC_Resources/blob/main/WebInfo/ljyA4.docx",
-        "note": "评课社区公开点评（2021秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
+        "note": "评课社区公开点评（2021 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
       },
       "locations": [
         {
