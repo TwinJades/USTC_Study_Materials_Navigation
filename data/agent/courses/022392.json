@@ -308,52 +308,6 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "mp-uexam-022392-2024-midterm-79dd15",
-      "type": "exams",
-      "title": "理论力学 2024 期中",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：袁业飞第一次（A）；文件：24FaTMAMidYYF1.pdf",
-      "coverage": {
-        "years": [
-          2024
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：袁业飞第一次（A）；文件：24FaTMAMidYYF1.pdf；卷面/首页学期：2024 秋；首页可见日期 2024 年 10 月；年份按首页考试日期 2024 年 10 月；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "6ed5928a77ad20666706615f81f26e9b529eb26c12087beb97dc88f68cf9c902",
-            "bytes": 90334,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62024%E7%A7%8B%E6%9C%9F%E4%B8%AD%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%80%83%E8%AF%95%EF%BC%88%E8%A2%81%E4%B8%9A%E9%A3%9E%EF%BC%89.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-uexam-022392-2024-midterm-823fc6",
       "type": "exams",
       "title": "理论力学 2024 期中",
@@ -398,6 +352,52 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "mp-uexam-022392-2024-midterm-79dd15",
+      "type": "exams",
+      "title": "理论力学 A 2024 秋第一次期中（袁业飞，含解答）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：袁业飞第一次（A）；文件：24FaTMAMidYYF1.pdf",
+      "coverage": {
+        "years": [
+          2024
+        ],
+        "academic_years": [],
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "卷首为 2024 年 10 月 29 日第一次期中，4 页含逐题解答。教师按原站目录标注。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "6ed5928a77ad20666706615f81f26e9b529eb26c12087beb97dc88f68cf9c902",
+            "bytes": 90334,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62024%E7%A7%8B%E6%9C%9F%E4%B8%AD%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%80%83%E8%AF%95%EF%BC%88%E8%A2%81%E4%B8%9A%E9%A3%9E%EF%BC%89.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-022392-2023-final-e8b504",
@@ -465,6 +465,39 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "ustcguide-022392-2021-final-solutions",
+      "type": "exams",
+      "title": "理论力学A 2021 秋期末参考答案（朱界杰）",
+      "authors": [
+        "朱界杰"
+      ],
+      "notes": "仅有答案；同学期其他班的题目不能据此配对。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/li-lun-li-xue",
+        "note": "资料簿列为朱界杰班 2021 秋期末参考答案，文件标题为 2022 年 1 月；与 2020 秋朱界杰卷、2021 秋李毅自命题部分均不配套。"
+      },
+      "locations": [
+        {
+          "source_id": "ustcguide-gitbook",
+          "page_url": "https://easylink.cc/ltmkyn",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "仅链接资料簿短链页；落地文件带时效签名，不写入索引；版权归原作者。",
+          "attribution": "USTC 课程资料簿转收",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "intake-login-022392-0e698b2cd8697cc4",
@@ -551,124 +584,6 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "mp-uexam-022392-2021-final-00b004",
-      "type": "exams",
-      "title": "理论力学 2021 期末",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 秋；单元格：李毅自命题部分（A）；文件：21FaTMAFinalLY.pdf",
-      "coverage": {
-        "years": [
-          2021
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 秋；单元格：李毅自命题部分（A）；文件：21FaTMAFinalLY.pdf；文本层可读；已读全 1 页"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "4b0aaea3d447a8bc11cd947b61b6ca0f011d93aeb56492aded834d49eb2756ee",
-            "bytes": 112318,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "mp-uexam-022392-2021-midterm-155112",
-      "type": "exams",
-      "title": "理论力学 2021 期中",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 秋；单元格：袁业飞第一次（A）；文件：21FaTMAMidYYF1.pdf",
-      "coverage": {
-        "years": [
-          2021
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 秋；单元格：袁业飞第一次（A）；文件：21FaTMAMidYYF1.pdf；卷面/首页学期：2021 秋；首页可见日期 2021 年 10 月；年份按首页考试日期 2021 年 10 月；文本层可读；已读全 1 页"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "94b32af1c798cca4447cebb143fef60283bc6098d26191e998c10f93283034d4",
-            "bytes": 434265,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "mp-uexam-022392-2021-midterm-89a35b",
-      "type": "exams",
-      "title": "理论力学 2021 期中",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 秋；单元格：袁业飞第二次（A）；文件：21FaTMAMidYYF2.pdf",
-      "coverage": {
-        "years": [
-          2021
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 秋；单元格：袁业飞第二次（A）；文件：21FaTMAMidYYF2.pdf；卷面/首页学期：2021 秋；首页可见日期 2021 年 12 月；年份按首页考试日期 2021 年 12 月；文本层可读；已读全 2 页"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "c083dad0e74ee88701d8e64ae41eae3da528d0cb986d8372db0fa02a11086b7d",
-            "bytes": 324887,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E8%A2%81%E4%B8%9A%E9%A3%9E%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-feixu-022392-exams-99ff3de7",
       "type": "exams",
       "title": "理论力学 2021 秋期中、期末考试（潘海俊）",
@@ -700,6 +615,124 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "mp-uexam-022392-2021-midterm-89a35b",
+      "type": "exams",
+      "title": "理论力学 A 2021 秋第二次期中（袁业飞，附参考答案）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 秋；单元格：袁业飞第二次（A）；文件：21FaTMAMidYYF2.pdf",
+      "coverage": {
+        "years": [
+          2021
+        ],
+        "academic_years": [],
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "2021 年 12 月 3 日，5 题；物理试卷站为题面，「我的科大」另附 6 页对应参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "c083dad0e74ee88701d8e64ae41eae3da528d0cb986d8372db0fa02a11086b7d",
+            "bytes": 324887,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E8%A2%81%E4%B8%9A%E9%A3%9E%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "mp-uexam-022392-2021-midterm-155112",
+      "type": "exams",
+      "title": "理论力学 A 2021 秋第一次期中（袁业飞）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 秋；单元格：袁业飞第一次（A）；文件：21FaTMAMidYYF1.pdf",
+      "coverage": {
+        "years": [
+          2021
+        ],
+        "academic_years": [],
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": false,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "2021 年 10 月 22 日，4 题，原卷未附解答。教师按原站目录标注。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "94b32af1c798cca4447cebb143fef60283bc6098d26191e998c10f93283034d4",
+            "bytes": 434265,
+            "checked_at": "2026-11-19"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "mp-uexam-022392-2021-final-00b004",
+      "type": "exams",
+      "title": "理论力学 A 2021 秋期末（李毅自命题部分）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 秋；单元格：李毅自命题部分（A）；文件：21FaTMAFinalLY.pdf",
+      "coverage": {
+        "years": [
+          2021
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "unknown",
+        "has_solutions": false,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "原站标注李毅自命题部分；文件仅 3 题，徐小航为整理者，不是授课教师。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "4b0aaea3d447a8bc11cd947b61b6ca0f011d93aeb56492aded834d49eb2756ee",
+            "bytes": 112318,
+            "checked_at": "2026-11-19"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "intake-login-022392-d256a4d4722a16ac",
       "type": "exams",
       "title": "理论力学A 2021 期中考试参考答案",
@@ -712,9 +745,9 @@
         "academic_years": [],
         "exam_kind": "midterm",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://icourse.club/course/19015/#review-42365",
-        "note": "3 页 PDF，取样第 1—2 页：第 1 页文本层 704 字符同时检出课程码 022392、「期中」「考试」「参考答案」与 2021，第 2 页另有 850 字符可提取文本；文件本身带「参考答案」页首词，故 has_solutions=true，是否覆盖全部题目未核实。与库内两份 2021 期中卷是否配套未逐题比对。"
+        "note": "原帖 mid1_2021-ans.pdf 的三页内容流与公开第一次期中参考答案逐页匹配，对应 2021 年 10 月 22 日袁业飞班四题。原帖附件需登录查看。"
       },
       "locations": [
         {
@@ -735,7 +768,7 @@
           ]
         }
       ],
-      "verified_at": "2026-11-20"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "intake-login-022392-ea7dafe5bb24b53a",
@@ -774,95 +807,6 @@
         }
       ],
       "verified_at": "2026-11-20"
-    },
-    {
-      "id": "ustcguide-022392-2021-final-solutions",
-      "type": "exams",
-      "title": "理论力学A 2021 秋期末参考答案（朱界杰）",
-      "authors": [
-        "朱界杰"
-      ],
-      "notes": "参考答案，同班期末卷另有条目。",
-      "coverage": {
-        "years": [
-          2021
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "original",
-        "has_solutions": true,
-        "evidence_url": "https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/li-lun-li-xue",
-        "note": "资料簿「理论力学」页试卷与答案一栏，题名标 21 期末参考答案；完整文件 SHA-256 3aef92a74fed6b88…，246,765 字节；短链落地带时效签名，不写直链。"
-      },
-      "locations": [
-        {
-          "source_id": "ustcguide-gitbook",
-          "page_url": "https://easylink.cc/ltmkyn",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "仅链接资料簿短链页；落地文件带时效签名，不写入索引；版权归原作者。",
-          "attribution": "USTC 课程资料簿转收",
-          "page_kind": "page"
-        }
-      ],
-      "verified_at": "2026-11-23"
-    },
-    {
-      "id": "mp-uexam-022392-2020-final-04cf91",
-      "type": "exams",
-      "title": "理论力学 2020 期末",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：朱界杰样卷（A）；文件：SampleTMAFinalZJJ.pdf",
-      "coverage": {
-        "years": [
-          2020
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "practice",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：朱界杰样卷（A）；文件：SampleTMAFinalZJJ.pdf；文本层可读；已读全 3 页"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "8081ebfdba9e85db8836d7d89b10e970bda727c95caa46176defd7e72138f420",
-            "bytes": 403815,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
     },
     {
       "id": "mp-uexam-022392-2020-final-4eadd2",
@@ -911,98 +855,6 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "mp-uexam-022392-2020-midterm-2cbd08",
-      "type": "exams",
-      "title": "理论力学 2020 期中",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：朱界杰样卷（A）；文件：SampleTMAMidZJJ.pdf",
-      "coverage": {
-        "years": [
-          2020
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "practice",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：朱界杰样卷（A）；文件：SampleTMAMidZJJ.pdf；文本层可读；已读全 3 页"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "8d2dd54940175a7e1288b23801d70cdecb643e37d679345b0126c3d0c1138179",
-            "bytes": 1768490,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "mp-uexam-022392-2020-midterm-9be332",
-      "type": "exams",
-      "title": "理论力学 2020 期中",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 秋；单元格：袁业飞第一次（A）；文件：20FaTMAMidYYF1.pdf",
-      "coverage": {
-        "years": [
-          2020
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 秋；单元格：袁业飞第一次（A）；文件：20FaTMAMidYYF1.pdf；卷面/首页学期：2020 秋；首页可见日期 2020 年 10 月；年份按首页考试日期 2020 年 10 月；文本层可读；已读全 2 页"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/20FaTMAMidYYF1.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "760f538c8973ce7db5d2fa0c55b7a479122083d129b398ee51e46c9d351dac5c",
-            "bytes": 93514,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-feixu-022392-exams-e42ef5ef",
       "type": "exams",
       "title": "理论力学 2020 秋期末考试（潘海俊）",
@@ -1032,6 +884,42 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "mp-uexam-022392-2020-midterm-9be332",
+      "type": "exams",
+      "title": "理论力学 A 2020 秋第一次期中（袁业飞）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 秋；单元格：袁业飞第一次（A）；文件：20FaTMAMidYYF1.pdf",
+      "coverage": {
+        "years": [
+          2020
+        ],
+        "academic_years": [],
+        "exam_kind": "midterm",
+        "exam_form": "original",
+        "has_solutions": false,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "2020 年 10 月 30 日，4 题，未附解答。教师按原站目录标注。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/20FaTMAMidYYF1.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "760f538c8973ce7db5d2fa0c55b7a479122083d129b398ee51e46c9d351dac5c",
+            "bytes": 93514,
+            "checked_at": "2026-11-19"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-022392-2019-final-ddb813",
@@ -1245,6 +1133,114 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "mp-uexam-022392-2020-final-04cf91",
+      "type": "exams",
+      "title": "理论力学 A 期末样卷（朱界杰，附独立参考答案）",
+      "authors": [],
+      "notes": "样卷注明第一学期，未标具体年份。",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "practice",
+        "has_solutions": true,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "原站列在「2020 年前」的样卷栏，卷头学年为占位符，不记作 2020 年考试。题卷 3 页，另有 4 页参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "8081ebfdba9e85db8836d7d89b10e970bda727c95caa46176defd7e72138f420",
+            "bytes": 403815,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "mp-uexam-022392-2020-midterm-2cbd08",
+      "type": "exams",
+      "title": "理论力学 A 期中样卷（朱界杰，附独立参考答案）",
+      "authors": [],
+      "notes": "样卷注明第一学期，未标具体年份。",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": "midterm",
+        "exam_form": "practice",
+        "has_solutions": true,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "原站列在「2020 年前」的样卷栏，卷头学年为占位符，不记作 2020 年考试。题卷 3 页，另有 5 页参考答案。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "8d2dd54940175a7e1288b23801d70cdecb643e37d679345b0126c3d0c1138179",
+            "bytes": 1768490,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "intake-login-022392-951574e323808f1f",
@@ -2140,7 +2136,7 @@
   "sources": {
     "ustc-phy-exam": "USTC 物理课程往年试卷",
     "feixu-alist": "feixu 学习资料分享站（AList）",
-    "icourse-club": "USTC 评课社区",
-    "ustcguide-gitbook": "USTC 课程资料簿（GitBook）"
+    "ustcguide-gitbook": "USTC 课程资料簿（GitBook）",
+    "icourse-club": "USTC 评课社区"
   }
 }

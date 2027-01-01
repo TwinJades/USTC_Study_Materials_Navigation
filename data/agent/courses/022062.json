@@ -308,52 +308,6 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "mp-uexam-022062-2021-final-62984f",
-      "type": "exams",
-      "title": "热力学与统计物理 2021 期末",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 春；单元格：2021 春期末（A）；文件：21SpTDAFinal.pdf",
-      "coverage": {
-        "years": [
-          2021
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 春；单元格：2021 春期末（A）；文件：21SpTDAFinal.pdf；文本层可读；抽读前 3 页（共 8 页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "11e7fe11d74eb51d0506af3c04310f466279897a375456479cd0bbe8c33ff849",
-            "bytes": 1229336,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2021.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "intake-login-022062-18268ade8f3700e3",
       "type": "exams",
       "title": "热力学与统计物理 2021 期末答案",
@@ -385,21 +339,69 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "mp-uexam-022062-2021-final-62984f",
+      "type": "exams",
+      "title": "热力学与统计物理 A 2021 春期末（含解答）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2021 春；单元格：2021 春期末（A）；文件：21SpTDAFinal.pdf",
+      "coverage": {
+        "years": [
+          2021
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "共 8 页，题面和解答合一。原帖「热统期末答案-2021.pdf」与公开 PDF 的 SHA-256 和字节数均一致。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "11e7fe11d74eb51d0506af3c04310f466279897a375456479cd0bbe8c33ff849",
+            "bytes": 1229336,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2021.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "mp-uexam-022062-2021-midterm-6e5d22",
       "type": "exams",
-      "title": "热力学与统计物理 2021 期中",
+      "title": "热力学与统计物理 A 2021 春期中（题卷及含解答版）",
       "authors": [],
       "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 春；单元格：2021 春期中（A）；文件：21SpTDAMid.pdf",
       "coverage": {
         "years": [
           2021
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2020-2021"
+        ],
         "exam_kind": "midterm",
         "exam_form": "original",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2021 春；单元格：2021 春期中（A）；文件：21SpTDAMid.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
+        "note": "两份均为 2020—2021 学年第二学期，五道题对应；物理试卷站是题卷，「我的科大」版在题后插入解答。不同版本，不是同一文件。"
       },
       "locations": [
         {
@@ -428,70 +430,26 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "mp-uexam-022062-2020-midterm",
-      "type": "exams",
-      "title": "热力学与统计物理 2020 春期中",
-      "authors": [],
-      "notes": "原索引 20SpTDAMid.pdf 标为 2020 春期中；我的科大另有同次试题文件。",
-      "coverage": {
-        "years": [
-          2020
-        ],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf",
-        "note": "原索引 20SpTDAMid.pdf 标为 2020 春期中；我的科大另有同次试题文件。"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
-            "bytes": 3253706,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-022062-2020-final-1f9750",
       "type": "exams",
-      "title": "热力学与统计物理 2020 期末",
+      "title": "热力学与统计物理 A 2020 春期末 B 卷（含解答）",
       "authors": [],
       "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 春；单元格：2020 春期末（A）；文件：20SpTDAFinal.pdf",
       "coverage": {
         "years": [
           2020
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2019-2020"
+        ],
         "exam_kind": "final",
         "exam_form": "unknown",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 春；单元格：2020 春期末（A）；文件：20SpTDAFinal.pdf；文本层编码不可读；抽读前 3 页（共 7 页），全文未逐页核验"
+        "note": "两份文件均为 2019—2020 学年第二学期 B 卷。逐页对照 7 页，题目和解答相同，PDF 字节不同。目录中的 A 指课程层次。"
       },
       "locations": [
         {
@@ -520,7 +478,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-022062-2019-final-3e7a7b",
@@ -792,6 +750,92 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "mp-uexam-022062-2017-midterm-ce91ef",
+      "type": "exams",
+      "title": "热力学与统计物理 A 2017 春期中",
+      "authors": [],
+      "notes": "按文件内嵌题名和旧站出处核对，不推定具体考试日。",
+      "coverage": {
+        "years": [
+          2017
+        ],
+        "academic_years": [
+          "2016-2017"
+        ],
+        "exam_kind": "midterm",
+        "exam_form": "unknown",
+        "has_solutions": null,
+        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
+        "note": "扫描正文无日期；PDF 标题和主题均写明 2016—2017 春季学期，且旧站同学年文件摘要一致。另两处标作 2020 的入口是同一文件。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
+            "bytes": 3253706,
+            "checked_at": "2026-11-19"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "mp-uexam-022062-2020-midterm",
+      "type": "exams",
+      "title": "热力学与统计物理 A 2017 春期中（原目录误标 2020）",
+      "authors": [],
+      "notes": "来源文件名标作 2020，内容对应 2017 春。",
+      "coverage": {
+        "years": [
+          2017
+        ],
+        "academic_years": [
+          "2016-2017"
+        ],
+        "exam_kind": "midterm",
+        "exam_form": "unknown",
+        "has_solutions": null,
+        "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf",
+        "note": "20SpTDAMid.pdf 和「热统期中2020.pdf」均与 17SpTDAMid.pdf 逐字节一致，内嵌题名指向 2016—2017 春季学期。保留原入口，不作为 2020 年考卷。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
+            "bytes": 3253706,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "mp-uexam-022062-2016-final-d31551",
       "type": "exams",
       "title": "热力学与统计物理 2016 期末",
@@ -821,40 +865,6 @@
           "file_snapshot": {
             "sha256": "7930b3e189650aabe9a5370e34f60b429c8d4411c1775f52f2414a11a39099d7",
             "bytes": 410452,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "mp-uexam-022062-2017-midterm-ce91ef",
-      "type": "exams",
-      "title": "热力学与统计物理 2017 春期中（来源标注）",
-      "authors": [],
-      "notes": "来源表将 17SpTDAMid.pdf 标注为 17 春 A 期中；公历考试日期未核实。",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": "midterm",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "来源表将 17SpTDAMid.pdf 标注为 17 春 A 期中；公历考试日期未核实。"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/SeniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
-            "bytes": 3253706,
             "checked_at": "2026-11-19"
           }
         }

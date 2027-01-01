@@ -198,6 +198,8 @@ npm run monitor -- --publish
 
 ## 资料复核
 
+`node scripts/migration-audit.mjs --json` 的 `escalations` 列出证据冲突，`pending` 列出待核对的具体条目及原因，`review_queue` 为其总数。核验后在 `data/review/relations.json` 登记事实、配对或定案。`bindings` 以 `旧条目 ID#入口序号` 绑定实际入口，地址变动时暂停使用该记录并升审。`different_set` 只排除已比对的那一对，不能代替核对同年的其他题卷。教师明确留空用 `teacher: []`；卷面年份与文件名冲突时，`set.exam_year` 须与已登记年份吻合且有正文证据。每批核验过程及后续处置记在 `data/review/batches/`，不写入登录附件直链。
+
 试验重整时，先用 `node scripts/migration-audit.mjs --case-log .task-work/cases.jsonl` 对账旧条目和入口。`--strict` 遇到未解决的证据冲突会失败。`npm run build -- --preview-materials` 只在本地网页预览按套合并及题解入口；原始资料、分区与 Agent 接口仍按旧条目输出。运行 `npm run build` 恢复普通页面。`data/review/` 记录配对、拆分和冲突，`data/evidence/` 按原始 URL 绑定核验结论。对账通过只表示旧记录都有去向，正文核验范围以对应证据为准。
 
 - 旧考试清单与来源索引采用只读对账：凭卷头、正文、课程主页与文件内容确认归属与同卷关系；同卷保留既有资料 ID，本地摘录不作为公开来源。

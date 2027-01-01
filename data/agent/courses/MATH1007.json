@@ -314,69 +314,6 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "mp-feixu-math1007-exams-ad20c9",
-      "type": "exams",
-      "title": "2022 春数学分析(B2)期末参考答案",
-      "authors": [],
-      "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期末参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2022；单元格：期末；文件：2022MAB2final.pdf",
-      "coverage": {
-        "years": [
-          2022
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前 3 页（共 5 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
-      },
-      "locations": [
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        },
-        {
-          "source_id": "ustc-math-exam",
-          "page_url": "https://ustcmathexam.github.io/Services/",
-          "download_page": null,
-          "download_url": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "d0b0708f19d7fe327fcd7071491472cc82bfa5f5bd5231adabb7005c089000a4",
-            "bytes": 304141,
-            "checked_at": "2026-11-19"
-          }
-        },
-        {
-          "source_id": "icourse-club",
-          "page_url": "https://icourse.club/course/20158/#review-67795",
-          "download_page": null,
-          "download_url": null,
-          "access": "login",
-          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
-          "attribution": "USTC 评课社区原帖",
-          "page_kind": "page",
-          "attachment_snapshots": [
-            {
-              "sha256": "5398855438b4e7a21838569a1869ee51625bfd84193469ae5209c5d23cb3a8fa",
-              "bytes": 346913,
-              "checked_at": "2026-11-20"
-            }
-          ]
-        }
-      ],
-      "verified_at": "2026-11-20"
-    },
-    {
       "id": "mp-feixu-math1007-exams-4fb584",
       "type": "exams",
       "title": "2022 春数学分析(B2)期中参考答案",
@@ -455,6 +392,71 @@
         }
       ],
       "verified_at": "2026-11-20"
+    },
+    {
+      "id": "mp-feixu-math1007-exams-ad20c9",
+      "type": "exams",
+      "title": "数学分析 B2 2022 春期末试题与参考解答",
+      "authors": [],
+      "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期末参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2022；单元格：期末；文件：2022MAB2final.pdf",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [
+          "2021-2022"
+        ],
+        "exam_kind": "final",
+        "exam_form": "unknown",
+        "has_solutions": true,
+        "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+        "note": "卷头写「秋季」，但同页考试日期为 2022 年 7 月 1 日。对照《数学分析 (B) 历年考试真题》§2.30 的日期和前四题，按 2021—2022 学年第二学期登记。未重新读取登录附件。"
+      },
+      "locations": [
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        },
+        {
+          "source_id": "ustc-math-exam",
+          "page_url": "https://ustcmathexam.github.io/Services/",
+          "download_page": null,
+          "download_url": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "d0b0708f19d7fe327fcd7071491472cc82bfa5f5bd5231adabb7005c089000a4",
+            "bytes": 304141,
+            "checked_at": "2026-11-19"
+          }
+        },
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/20158/#review-67795",
+          "download_page": null,
+          "download_url": null,
+          "access": "login",
+          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
+          "attribution": "USTC 评课社区原帖",
+          "page_kind": "page",
+          "attachment_snapshots": [
+            {
+              "sha256": "5398855438b4e7a21838569a1869ee51625bfd84193469ae5209c5d23cb3a8fa",
+              "bytes": 346913,
+              "checked_at": "2026-11-20"
+            }
+          ]
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-feixu-math1007-exams-29cff3",

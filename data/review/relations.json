@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "reviewed_at": "2026-12-12",
-  "scope": "试验分支代表性课程：011174、022057、022062",
+  "reviewed_at": "2027-01-01",
+  "scope": "按套重整试验与 2027-01-01 疑难项复核；原始入口和历史结论保留",
   "records": [
     {
       "kind": "conflict",
@@ -1202,6 +1202,2725 @@
           "url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/homeworks/8/hw8.pdf",
           "locator": "第 1–7 页",
           "observed": "20 题每题后直接写 Answer，目录 homeworks/8 下没有单独的题面文件，因此只有题解合一版。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-resolve-rev-022062-midterm-year-conflict",
+      "kind": "decision",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "resolves": ["rev-022062-midterm-year-conflict"],
+      "adopt": {
+        "ref": "mp-uexam-022062-2017-midterm-ce91ef",
+        "set": {
+          "term": "spring",
+          "exam_year": 2017
+        }
+      },
+      "bindings": {
+        "mp-uexam-022062-2017-midterm-ce91ef#0": "https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf",
+        "mp-uexam-022062-2020-midterm#0": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
+        "mp-uexam-022062-2020-midterm#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf",
+          "locator": "PDF 元数据和 6 页扫描件",
+          "observed": "PDF 标题、主题均为「2016-2017春季学期热力学与统计物理A期中试题」，扫描页不印年份。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/page-3",
+          "locator": "期中考试 → 热统期中2016-2017",
+          "observed": "旧站「热统期中2016-2017」原件 3,253,706 字节，和两处不同年份的物理站链接以及「热统期中2020.pdf」的 SHA-256 完全相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-022062-2017-midterm-ce91ef",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-022062-2017-midterm-ce91ef",
+      "members": ["mp-uexam-022062-2020-midterm"],
+      "bindings": {
+        "mp-uexam-022062-2017-midterm-ce91ef#0": "https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf",
+        "mp-uexam-022062-2020-midterm#0": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
+        "mp-uexam-022062-2020-midterm#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf"
+      },
+      "why": "按内嵌题名和旧站同一文件归 2017 春，不据镜像名称另建 2020 试卷。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf",
+          "locator": "文件摘要及内嵌标题",
+          "observed": "全件 SHA-256 与 17SpTDAMid.pdf 相同，保留原目录的误标入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022062-2020-midterm-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022062-2020-midterm#1",
+      "bindings": {
+        "mp-uexam-022062-2020-midterm#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "21ea93724ac0f1aa6f39c5681ce23ecfacb8498cac27ffde29d3110067f488b7",
+          "bytes": 3253706,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2020.pdf",
+          "locator": "原文件",
+          "observed": "与两个物理试卷站 PDF 同字节，共 6 页。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-resolve-rev-022062-2021-midterm-mirror-conflict",
+      "kind": "decision",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "resolves": ["rev-022062-2021-midterm-mirror-conflict"],
+      "adopt": {
+        "ref": "mp-uexam-022062-2021-midterm-6e5d22",
+        "set": {
+          "term": "spring",
+          "solutions": "combined",
+          "has_solutions": true
+        }
+      },
+      "bindings": {
+        "mp-uexam-022062-2021-midterm-6e5d22#0": "https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf",
+        "mp-uexam-022062-2021-midterm-6e5d22#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2021.pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf",
+          "locator": "第 1—6 页",
+          "observed": "2020—2021 第二学期五道题，六页空白题卷。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2021.pdf",
+          "locator": "第 1—6 页",
+          "observed": "从混合气体 Gibbs 自由能到非简谐晶体，题序与题卷一致，另附解答。保留两种版本。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022062-2021-midterm-6e5d22-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022062-2021-midterm-6e5d22#0",
+      "bindings": {
+        "mp-uexam-022062-2021-midterm-6e5d22#0": "https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf"
+      },
+      "file": {
+        "role": "paper"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf",
+          "locator": "原文件",
+          "observed": "卷头、五题及作答留白。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022062-2021-midterm-6e5d22-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022062-2021-midterm-6e5d22#1",
+      "bindings": {
+        "mp-uexam-022062-2021-midterm-6e5d22#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2021.pdf"
+      },
+      "file": {
+        "role": "combined",
+        "snapshot": {
+          "sha256": "2e3fea4cd2f532da5345f4119ef117f7521e98c0c93d752a584afbf03702ad55",
+          "bytes": 412551,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E4%B8%AD2021.pdf",
+          "locator": "原文件",
+          "observed": "题面与参考解答交排。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-resolve-rev-022062-2020-final-mirror-conflict",
+      "kind": "decision",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "resolves": ["rev-022062-2020-final-mirror-conflict"],
+      "adopt": {
+        "ref": "mp-uexam-022062-2020-final-1f9750",
+        "set": {
+          "term": "spring",
+          "paper": "B",
+          "solutions": "combined"
+        }
+      },
+      "bindings": {
+        "mp-uexam-022062-2020-final-1f9750#0": "https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf",
+        "mp-uexam-022062-2020-final-1f9750#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2020.pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf",
+          "locator": "卷头",
+          "observed": "2019—2020 学年第二学期，B 卷；目录 A 是课程层次。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2020.pdf",
+          "locator": "第 1—7 页",
+          "observed": "7 页均与物理试卷站版本对应，题面与推导一致，文件摘要不同，分别保留。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022062-2020-final-1f9750-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022062-2020-final-1f9750#0",
+      "bindings": {
+        "mp-uexam-022062-2020-final-1f9750#0": "https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf",
+          "locator": "原文件",
+          "observed": "B 卷，含题面和解答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022062-2020-final-1f9750-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022062-2020-final-1f9750#1",
+      "bindings": {
+        "mp-uexam-022062-2020-final-1f9750#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2020.pdf"
+      },
+      "file": {
+        "role": "combined",
+        "snapshot": {
+          "sha256": "912529ab6a9cbb6709177ca59020b714b148d0b46f627e124ec6061c089b5414",
+          "bytes": 351423,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2020.pdf",
+          "locator": "原文件",
+          "observed": "同卷不同导出版本。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-resolve-rev-b2-spring-fall-2022",
+      "kind": "decision",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "resolves": ["rev-b2-spring-fall-2022"],
+      "adopt": {
+        "ref": "mp-feixu-math1007-exams-ad20c9",
+        "set": {
+          "term": "spring",
+          "solutions": "combined"
+        }
+      },
+      "bindings": {
+        "mp-feixu-math1007-exams-ad20c9#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+        "mp-feixu-math1007-exams-ad20c9#1": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf",
+        "mp-feixu-math1007-exams-ad20c9#2": "https://icourse.club/course/20158/#review-67795"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf",
+          "locator": "第 1 页",
+          "observed": "同页写有「秋季」与 2022-07-01，页面含题干和解答。"
+        },
+        {
+          "level": "body",
+          "url": "http://home.ustc.edu.cn/~wt1997/old/resources/2018-Spring/Wang%20Nian%20Zhen%20Ti.pdf",
+          "locator": "第 77 页 §2.30",
+          "observed": "列为 2021—2022 学年第二学期，日期一致，Γ 函数、傅里叶系数和曲线积分等题目依次相同，采信春季。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-math1007-exams-ad20c9-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-math1007-exams-ad20c9#0",
+      "bindings": {
+        "mp-feixu-math1007-exams-ad20c9#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "file": {
+        "role": "combined",
+        "snapshot": {
+          "sha256": "d0b0708f19d7fe327fcd7071491472cc82bfa5f5bd5231adabb7005c089000a4",
+          "bytes": 304141,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "原文件",
+          "observed": "5 页，题后有逐问作答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-math1007-exams-ad20c9-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-math1007-exams-ad20c9#1",
+      "bindings": {
+        "mp-feixu-math1007-exams-ad20c9#1": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf",
+          "locator": "原文件",
+          "observed": "与「我的科大」公开版本整件摘要一致。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-resolve-rev-022057-2016-kind-conflict",
+      "kind": "decision",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "resolves": ["rev-022057-2016-kind-conflict"],
+      "adopt": {
+        "ref": "mp-feixu-022057-exams-01d6dd",
+        "teacher": [],
+        "set": {
+          "term": "spring",
+          "solutions": "combined"
+        }
+      },
+      "bindings": {
+        "mp-feixu-022057-exams-01d6dd#0": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2016%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "mp-feixu-022057-exams-01d6dd#1": "https://ustcphyexam.github.io/USTC/16SpEDAFinalPHJ.pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/16SpEDAFinalPHJ.pdf",
+          "locator": "首页",
+          "observed": "2015—2016 学年第二学期，卷头明确是期末参考答案，题干和作答同页，无教师署名。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学 → 2020 年前",
+          "observed": "期中栏「16 春核院」误指期末答案，核院不是人名。两位教师名下为同一文件。旧资料簿标潘海俊，不能认定唯一授课教师。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-022057-exams-01d6dd-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-022057-exams-01d6dd#0",
+      "bindings": {
+        "mp-feixu-022057-exams-01d6dd#0": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2016%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf"
+      },
+      "file": {
+        "role": "combined",
+        "snapshot": {
+          "sha256": "fead168088b507a4411feb719dd0b5999aa42119fc647976a19af638ca935470",
+          "bytes": 389145,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2016%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+          "locator": "原文件",
+          "observed": "与同年物理试卷站公开答案文件逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-022057-exams-01d6dd-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-022057-exams-01d6dd#1",
+      "bindings": {
+        "mp-feixu-022057-exams-01d6dd#1": "https://ustcphyexam.github.io/USTC/16SpEDAFinalPHJ.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/16SpEDAFinalPHJ.pdf",
+          "locator": "原文件",
+          "observed": "题目与参考答案合一。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-resolve-rev-022057-2017-teacher-conflict",
+      "kind": "decision",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "resolves": ["rev-022057-2017-teacher-conflict"],
+      "adopt": {
+        "ref": "mp-feixu-022057-exams-70261e",
+        "teacher": [],
+        "set": {
+          "term": "spring",
+          "solutions": "combined"
+        }
+      },
+      "bindings": {
+        "mp-feixu-022057-exams-70261e#0": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+        "mp-feixu-022057-exams-70261e#1": "https://ustcphyexam.github.io/USTC/17SpEDAFinalYHX.pdf"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/17SpEDAFinalYHX.pdf",
+          "locator": "首页",
+          "observed": "2016—2017 学年第二学期，卷头明确是期末参考答案，题干和作答同页，无教师署名。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "电动力学 → 2020 年前",
+          "observed": "两位教师名下为同一文件。旧资料簿标潘海俊，不能认定唯一授课教师。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-022057-exams-70261e-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-022057-exams-70261e#0",
+      "bindings": {
+        "mp-feixu-022057-exams-70261e#0": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf"
+      },
+      "file": {
+        "role": "combined",
+        "snapshot": {
+          "sha256": "dd47ce8839cf60e48167efca03ca71d40db427e580c011eadae7c54a6cbf0b51",
+          "bytes": 330712,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+          "locator": "原文件",
+          "observed": "与同年物理试卷站公开答案文件逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-022057-exams-70261e-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-022057-exams-70261e#1",
+      "bindings": {
+        "mp-feixu-022057-exams-70261e#1": "https://ustcphyexam.github.io/USTC/17SpEDAFinalYHX.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/17SpEDAFinalYHX.pdf",
+          "locator": "原文件",
+          "observed": "题目与参考答案合一。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2021-midterm-155112",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2021-midterm-155112",
+      "bindings": {
+        "mp-uexam-022392-2021-midterm-155112#0": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf"
+      },
+      "teacher": ["袁业飞"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "2021 年 10 月 22 日，4 题，原卷未附解答。教师按原站目录标注。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：袁业飞第一次（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2024-midterm-79dd15",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2024-midterm-79dd15",
+      "bindings": {
+        "mp-uexam-022392-2024-midterm-79dd15#0": "https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf",
+        "mp-uexam-022392-2024-midterm-79dd15#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62024%E7%A7%8B%E6%9C%9F%E4%B8%AD%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%80%83%E8%AF%95%EF%BC%88%E8%A2%81%E4%B8%9A%E9%A3%9E%EF%BC%89.pdf"
+      },
+      "teacher": ["袁业飞"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "卷首为 2024 年 10 月 29 日第一次期中，4 页含逐题解答。教师按原站目录标注。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：袁业飞第一次（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2021-final-00b004",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2021-final-00b004",
+      "bindings": {
+        "mp-uexam-022392-2021-final-00b004#0": "https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf"
+      },
+      "teacher": ["李毅"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "原站标注李毅自命题部分；文件仅 3 题，徐小航为整理者，不是授课教师。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：李毅自命题部分（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2021-midterm-89a35b",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2021-midterm-89a35b",
+      "bindings": {
+        "mp-uexam-022392-2021-midterm-89a35b#0": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf",
+        "mp-uexam-022392-2021-midterm-89a35b#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E8%A2%81%E4%B8%9A%E9%A3%9E%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf"
+      },
+      "teacher": ["袁业飞"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "2021 年 12 月 3 日，5 题；物理试卷站为题面，「我的科大」另附 6 页对应参考答案。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：袁业飞第二次（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-phys1001al-2024-midterm-e26b10",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-phys1001al-2024-midterm-e26b10",
+      "bindings": {
+        "mp-uexam-phys1001al-2024-midterm-e26b10#0": "https://ustcphyexam.github.io/USTC/24FaMechALMid2.pdf"
+      },
+      "teacher": [],
+      "set": {
+        "term": "fall",
+        "class_label": "PHYS1001AL.02",
+        "paper": "II"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/24FaMechALMid2.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "卷首为 PHYS1001AL.02，2024 年 11 月 5 日，卷 II。A(L) 是课程层次，未署教师姓名。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/JuniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：力学 A(L) 期中卷 II，未列教师。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2020-midterm-9be332",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-midterm-9be332",
+      "bindings": {
+        "mp-uexam-022392-2020-midterm-9be332#0": "https://ustcphyexam.github.io/USTC/20FaTMAMidYYF1.pdf"
+      },
+      "teacher": ["袁业飞"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20FaTMAMidYYF1.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "2020 年 10 月 30 日，4 题，未附解答。教师按原站目录标注。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：袁业飞第一次（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-phys1002a-2025-final-b16567",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-phys1002a-2025-final-b16567",
+      "bindings": {
+        "mp-uexam-phys1002a-2025-final-b16567#0": "https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf"
+      },
+      "teacher": ["朱弘"],
+      "set": {
+        "term": "spring",
+        "exam_year": 2026
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "第 1 页注明 2026 年 6 月 10 日预考，授课教师朱弘，Liuk 整理。文件名中的 25Sp 与卷首不符；作者注明题目和数据与原卷有出入。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/JuniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：预考（朱弘）(A)。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-phys1001al-2024-midterm-2ad6b5",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-phys1001al-2024-midterm-2ad6b5",
+      "bindings": {
+        "mp-uexam-phys1001al-2024-midterm-2ad6b5#0": "https://ustcphyexam.github.io/USTC/24FaMechALMid1.pdf"
+      },
+      "teacher": [],
+      "set": {
+        "term": "fall",
+        "class_label": "PHYS1001AL.02",
+        "paper": "I"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/24FaMechALMid1.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "卷首为 PHYS1001AL.02，2024 年 11 月 5 日，卷 I。A(L) 是课程层次，未署教师姓名。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/JuniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：力学 A(L) 期中卷 I，未列教师。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2020-midterm-2cbd08",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-midterm-2cbd08",
+      "bindings": {
+        "mp-uexam-022392-2020-midterm-2cbd08#0": "https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf",
+        "mp-uexam-022392-2020-midterm-2cbd08#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7.pdf",
+        "mp-uexam-022392-2020-midterm-2cbd08#2": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "teacher": ["朱界杰"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "原站列在「2020 年前」的样卷栏，卷头学年为占位符，不记作 2020 年考试。题卷 3 页，另有 5 页参考答案。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：朱界杰样卷（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022392-2020-final-04cf91",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-final-04cf91",
+      "bindings": {
+        "mp-uexam-022392-2020-final-04cf91#0": "https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf",
+        "mp-uexam-022392-2020-final-04cf91#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7.pdf",
+        "mp-uexam-022392-2020-final-04cf91#2": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "teacher": ["朱界杰"],
+      "set": {
+        "term": "fall"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "原站列在「2020 年前」的样卷栏，卷头学年为占位符，不记作 2020 年考试。题卷 3 页，另有 4 页参考答案。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/SeniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：朱界杰样卷（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-phys1004a-2026-final-8050d0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-phys1004a-2026-final-8050d0",
+      "bindings": {
+        "mp-uexam-phys1004a-2026-final-8050d0#0": "https://ustcphyexam.github.io/USTC/26SpEMAFinalPHJ.pdf"
+      },
+      "teacher": ["潘海俊", "邓友金"],
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/26SpEMAFinalPHJ.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "卷首为 2025—2026 学年第二学期。扫描件可见第 1—5、7 页，未附解答；教师按目录并列标注，非卷面署名。"
+        },
+        {
+          "level": "entry",
+          "url": "https://ustcphyexam.github.io/JuniorPhy/",
+          "locator": "对应课程与学期",
+          "observed": "单元格：潘海俊 & 邓友金（A）。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2024-midterm-79dd15-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2024-midterm-79dd15#0",
+      "bindings": {
+        "mp-uexam-022392-2024-midterm-79dd15#0": "https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf",
+          "locator": "原文件",
+          "observed": "2024 秋第一次期中，4 页包含逐题推导。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2021-midterm-89a35b-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2021-midterm-89a35b#0",
+      "bindings": {
+        "mp-uexam-022392-2021-midterm-89a35b#0": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf"
+      },
+      "file": {
+        "role": "paper"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf",
+          "locator": "原文件",
+          "observed": "第二次期中，5 题。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2021-midterm-89a35b-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2021-midterm-89a35b#1",
+      "bindings": {
+        "mp-uexam-022392-2021-midterm-89a35b#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E8%A2%81%E4%B8%9A%E9%A3%9E%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "94f84ceca6063d35b0bd7f5704c88a928ff7a222c2e753c8aface269c4aa51d7",
+          "bytes": 356349,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E8%A2%81%E4%B8%9A%E9%A3%9E%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95.pdf",
+          "locator": "原文件",
+          "observed": "卷首为 2021 年秋季第二次期中参考答案，6 页，逐题对应 5 题。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2020-midterm-2cbd08-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-midterm-2cbd08#0",
+      "bindings": {
+        "mp-uexam-022392-2020-midterm-2cbd08#0": "https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf"
+      },
+      "file": {
+        "role": "paper"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf",
+          "locator": "原文件",
+          "observed": "学年空缺，不能把「2020 年前」当作开考年份。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2020-midterm-2cbd08-2",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-midterm-2cbd08#2",
+      "bindings": {
+        "mp-uexam-022392-2020-midterm-2cbd08#2": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "3805e777ce994b35312bd163ea51ae06cab44474b54b5e8cd9cdee53253367f3",
+          "bytes": 746997,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "原文件",
+          "observed": "5 页，首题为分层折射率光路，第二题带电摆振动，与样卷一致。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2020-final-04cf91-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-final-04cf91#0",
+      "bindings": {
+        "mp-uexam-022392-2020-final-04cf91#0": "https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf"
+      },
+      "file": {
+        "role": "paper"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf",
+          "locator": "原文件",
+          "observed": "学年空缺，不能把「2020 年前」当作开考年份。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022392-2020-final-04cf91-2",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2020-final-04cf91#2",
+      "bindings": {
+        "mp-uexam-022392-2020-final-04cf91#2": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "a3f14e473a6beb4932a02c3eec9ad83d714e5ef18d0c6cc68536f314650623ac",
+          "bytes": 404294,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E6%A0%B7%E5%8D%B7%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "原文件",
+          "observed": "4 页，首题拉氏函数、后续正则变换等均对应样卷。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022171-2024-final-b1fc6b",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022171-2024-final-b1fc6b",
+      "bindings": {
+        "mp-uexam-022171-2024-final-b1fc6b#0": "https://ustcphyexam.github.io/USTC/24SpStellarFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/24SpStellarFinal.pdf",
+          "locator": "卷头及正文",
+          "observed": "卷头为 2023—2024 学年第二学期，课号 022171.01。目录的「2023 秋-2024 春」是学年范围。按卷头及目录核对，文件未附参考答案。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022171-2023-final-2c19a8",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022171-2023-final-2c19a8",
+      "bindings": {
+        "mp-uexam-022171-2023-final-2c19a8#0": "https://ustcphyexam.github.io/USTC/23SpStellarFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/23SpStellarFinal.pdf",
+          "locator": "卷头及正文",
+          "observed": "卷头为 2022—2023 学年第二学期，课号 022171.01。目录的「2022 秋-2023 春」是学年范围。按卷头及目录核对，文件未附参考答案。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022171-2021-final-decbda",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022171-2021-final-decbda",
+      "bindings": {
+        "mp-uexam-022171-2021-final-decbda#0": "https://ustcphyexam.github.io/USTC/21SpStellarFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21SpStellarFinal.pdf",
+          "locator": "第 2 页卷头",
+          "observed": "卷头为 2020—2021 学年第二学期，课号 022171.01。目录的「2020 秋-2021 春」是学年范围。按卷头及目录核对，文件未附参考答案。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022169-2026-final-846f02",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022169-2026-final-846f02",
+      "bindings": {
+        "mp-uexam-022169-2026-final-846f02#0": "https://ustcphyexam.github.io/USTC/26SpCMAMFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/26SpCMAMFinal.pdf",
+          "locator": "卷头及正文",
+          "observed": "卷首日期 2026-06-23，共 6 页。「解答题」是题型，原件只有试题，未附解答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022007-2026-final-a5f1a6",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022007-2026-final-a5f1a6",
+      "bindings": {
+        "mp-uexam-022007-2026-final-a5f1a6#0": "https://ustcphyexam.github.io/USTC/26SpObsAstroFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/26SpObsAstroFinal.pdf",
+          "locator": "卷头及正文",
+          "observed": "卷首日期 2026-06-17，共 2 页。「解答题」是题型，原件只有试题，未附解答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022171-2025-final-205160",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022171-2025-final-205160",
+      "bindings": {
+        "mp-uexam-022171-2025-final-205160#0": "https://ustcphyexam.github.io/USTC/25SpStellarFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/25SpStellarFinal.pdf",
+          "locator": "卷头及正文",
+          "observed": "卷头为 2024—2025 学年第二学期，课号 022171.01。目录的「2024 秋-2025 春」是学年范围。按卷头及目录核对，文件未附参考答案。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-022171-2022-final-085a29",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022171-2022-final-085a29",
+      "bindings": {
+        "mp-uexam-022171-2022-final-085a29#0": "https://ustcphyexam.github.io/USTC/22SpStellarFinal.pdf"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/22SpStellarFinal.pdf",
+          "locator": "卷头及正文",
+          "observed": "卷头为 2021—2022 学年第二学期，课号 022171.01。目录的「2021 秋-2022 春」是学年范围。第 1—2 页为题面，第 3 页起附答案和评分标准。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022171-2022-final-085a29-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022171-2022-final-085a29#0",
+      "bindings": {
+        "mp-uexam-022171-2022-final-085a29#0": "https://ustcphyexam.github.io/USTC/22SpStellarFinal.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/22SpStellarFinal.pdf",
+          "locator": "原文件",
+          "observed": "前两页为试卷，第 3 页起为答案和评分标准。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-computing-projects-gh-ustc-cod-sp24-011145",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-projects-gh-ustc-cod-sp24-011145",
+      "bindings": {
+        "computing-projects-gh-ustc-cod-sp24-011145#0": "https://github.com/lrel7/USTC-COD-SP24/tree/master/"
+      },
+      "set": {
+        "term": "spring"
+      },
+      "teacher": ["卢建良"],
+      "evidence": [
+        {
+          "level": "entry",
+          "url": "https://github.com/lrel7/USTC-COD-SP24/tree/master/",
+          "locator": "README 第 1 行",
+          "observed": "README 明确 2024 春卢建良班，2023.1 为项目依赖版本。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-feixu-math1006-exams-3a562b",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-math1006-exams-3a562b",
+      "bindings": {
+        "mp-feixu-math1006-exams-3a562b#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf"
+      },
+      "set": {
+        "term": "fall",
+        "exam_year": 2019
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
+          "locator": "第 1、2 页",
+          "observed": "2019—2020 第一学期期中，封面日期 2019-11-16；以上传文件名「2020秋」推断年份会误判。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-feixu-math1006-exams-3a562b-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-feixu-math1006-exams-3a562b#0",
+      "bindings": {
+        "mp-feixu-math1006-exams-3a562b#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf"
+      },
+      "file": {
+        "role": "combined",
+        "snapshot": {
+          "sha256": "b4d903f1f490d0597689a6593c7ce08f61710cb27ab20046a8642df5fb3e669e",
+          "bytes": 336990,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
+          "locator": "原文件",
+          "observed": "第 1 页题面，随后是解答与评分细则。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-gh-fandahao17-math1009-exams-7379",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-gh-fandahao17-math1009-exams-7379",
+      "bindings": {
+        "mp-gh-fandahao17-math1009-exams-7379#0": "https://raw.githubusercontent.com/fandahao17/USTC-CS-Courses-Resource/master/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0B1/2016%E2%80%942017%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0B1%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+      },
+      "set": {
+        "term": "fall",
+        "paper": "A"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://raw.githubusercontent.com/fandahao17/USTC-CS-Courses-Resource/master/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0B1/2016%E2%80%942017%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E3%80%8A%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0B1%E3%80%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "线性代数 B1，2016—2017 第一学期期终试卷 A 卷。文件名中的第二学期和「及答案」均与扫描件不符。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-math1004-2023-final-677391",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-math1004-2023-final-677391",
+      "members": ["mp-uexam-math1004-2023-final-459e47"],
+      "bindings": {
+        "mp-uexam-math1004-2023-final-677391#0": "https://ustcmathexam.github.io/USTC/2023LAA1final.pdf",
+        "mp-uexam-math1004-2023-final-459e47#0": "https://ustcmathexam.github.io/USTC/2023LAA1finalsol.pdf"
+      },
+      "why": "2023 春 A/B 卷的 1a、1b、2a、2b、5b、6b 等题号、条件与答案逐一对应，非 2024 春附件。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2023LAA1final.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2023 春 A/B 卷的 1a、1b、2a、2b、5b、6b 等题号、条件与答案逐一对应，非 2024 春附件。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2023LAA1finalsol.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-math1004-2023-final-459e47-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-math1004-2023-final-459e47#0",
+      "bindings": {
+        "mp-uexam-math1004-2023-final-459e47#0": "https://ustcmathexam.github.io/USTC/2023LAA1finalsol.pdf"
+      },
+      "file": {
+        "role": "solution"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2023LAA1finalsol.pdf",
+          "locator": "原文件",
+          "observed": "第 5b 题双曲线与第 6b 题矩阵构造均对应 A/B 题卷。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-math1004-2024-final-fff2d8",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-math1004-2024-final-fff2d8",
+      "members": ["mp-uexam-math1004-2024-final-c3b235", "intake-login-MATH1004-5916e080e1dd29a6"],
+      "bindings": {
+        "mp-uexam-math1004-2024-final-fff2d8#0": "https://ustcmathexam.github.io/USTC/2024LAA1final.pdf",
+        "mp-uexam-math1004-2024-final-c3b235#0": "https://ustcmathexam.github.io/USTC/2024LAA1final1.pdf",
+        "intake-login-MATH1004-5916e080e1dd29a6#0": "https://icourse.club/course/13221/#review-85795"
+      },
+      "why": "2023—2024 第二学期线性代数 A1 期末。原帖与公开整理版同一作者和标题；仅按帖文归入同场，不认定附件字节相同。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024LAA1final.pdf",
+          "locator": "首页",
+          "observed": "2023—2024 第二学期 B 卷，开头为 Smith 标准形和实对称矩阵。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024LAA1final1.pdf",
+          "locator": "首页",
+          "observed": "苏和杨整理，封面日期 2024-07-13，题号与题序对应。"
+        },
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/13221/#review-85795",
+          "locator": "review-85795",
+          "observed": "发帖人自述整理该学年试题和答案。本次未读登录附件。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-la1-2024-answers",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-math1004-2024-final-c3b235#0",
+      "bindings": {
+        "mp-uexam-math1004-2024-final-c3b235#0": "https://ustcmathexam.github.io/USTC/2024LAA1final1.pdf"
+      },
+      "file": {
+        "role": "solution"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024LAA1final1.pdf",
+          "locator": "首页",
+          "observed": "对应 2024 春 B 卷的六题解答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-math1007-2020-final-4b8c37",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-math1007-2020-final-4b8c37",
+      "members": ["mp-feixu-math1007-exams-f60b1b"],
+      "bindings": {
+        "mp-uexam-math1007-2020-final-4b8c37#0": "https://ustcmathexam.github.io/USTC/2020MAB2final.pdf",
+        "mp-feixu-math1007-exams-f60b1b#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "why": "2020 春数学分析 B2 期末 6 页，两份文件 SHA-256 不同，但 96 dpi 渲染逐页像素相同，题解合一。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2020MAB2final.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2020 春数学分析 B2 期末 6 页，两份文件 SHA-256 不同，但 96 dpi 渲染逐页像素相同，题解合一。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-math1007-2020-final-4b8c37-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-math1007-2020-final-4b8c37#0",
+      "bindings": {
+        "mp-uexam-math1007-2020-final-4b8c37#0": "https://ustcmathexam.github.io/USTC/2020MAB2final.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2020MAB2final.pdf",
+          "locator": "原文件",
+          "observed": "与另一入口全卷逐页渲染相同，均含题目与解答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-math2004-2025-final-434fe2",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-math2004-2025-final-434fe2",
+      "members": ["mp-feixu-math2004-exams-3fe7ac"],
+      "bindings": {
+        "mp-uexam-math2004-2025-final-434fe2#0": "https://ustcmathexam.github.io/USTC/2025alg1final.pdf",
+        "mp-feixu-math2004-exams-3fe7ac#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf"
+      },
+      "why": "2025 代数学基础期末 8 页，两份文件 SHA-256 不同，但 96 dpi 渲染逐页像素相同，题解合一。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2025alg1final.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2025 代数学基础期末 8 页，两份文件 SHA-256 不同，但 96 dpi 渲染逐页像素相同，题解合一。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-math2004-2025-final-434fe2-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-math2004-2025-final-434fe2#0",
+      "bindings": {
+        "mp-uexam-math2004-2025-final-434fe2#0": "https://ustcmathexam.github.io/USTC/2025alg1final.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2025alg1final.pdf",
+          "locator": "原文件",
+          "observed": "与另一入口全卷逐页渲染相同，均含题目与解答。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-017063-2024-final-2024sstatfinal",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-017063-2024-final-2024sstatfinal",
+      "members": ["intake-login-017063-867527d74002485a", "intake-login-017063-46016a07833db6e5"],
+      "bindings": {
+        "mp-uexam-017063-2024-final-2024sstatfinal#0": "https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf",
+        "intake-login-017063-867527d74002485a#0": "https://icourse.club/course/25111/#review-92610",
+        "intake-login-017063-46016a07833db6e5#0": "https://icourse.club/course/25111/#review-92610"
+      },
+      "why": "2024-06-28 数理统计期末。公开文件含题面与参考答案；同一原帖列出当年试卷和答案。保留两份登录附件的独立取样，不据此认定为同文件。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2024-06-28 数理统计期末。公开文件含题面与参考答案；同一原帖列出当年试卷和答案。保留两份登录附件的独立取样，不据此认定为同文件。"
+        },
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/25111/#review-92610",
+          "locator": "公开原帖",
+          "observed": "仅据公开原帖的明确对应说明与既有核验，未重新读取登录附件。"
+        },
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/25111/#review-92610",
+          "locator": "公开原帖",
+          "observed": "仅据公开原帖的明确对应说明与既有核验，未重新读取登录附件。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-017063-2024-final-2024sstatfinal-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-017063-2024-final-2024sstatfinal#0",
+      "bindings": {
+        "mp-uexam-017063-2024-final-2024sstatfinal#0": "https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf",
+          "locator": "原文件",
+          "observed": "8 页参考答案含原题，卷首 2024-06-28。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-hum-017144-exam-2021-2",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "hum-017144-exam-2021-2",
+      "members": ["hum-017144-exam-2021-2-solutions"],
+      "bindings": {
+        "hum-017144-exam-2021-2#0": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2020-2021%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
+        "hum-017144-exam-2021-2-solutions#0": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%20B%202020-2021%20%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7%E8%A7%A3%E7%AD%94.pdf"
+      },
+      "why": "随机过程 B，2021-07-05，判断填空、复合 Poisson、马氏链和随机游走题序与独立解答对应。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2020-2021%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
+          "locator": "题目与版本比对",
+          "observed": "随机过程 B，2021-07-05，判断填空、复合 Poisson、马氏链和随机游走题序与独立解答对应。"
+        },
+        {
+          "level": "body",
+          "url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%20B%202020-2021%20%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7%E8%A7%A3%E7%AD%94.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-hum-017144-exam-2021-2-solutions-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "hum-017144-exam-2021-2-solutions#0",
+      "bindings": {
+        "hum-017144-exam-2021-2-solutions#0": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%20B%202020-2021%20%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7%E8%A7%A3%E7%AD%94.pdf"
+      },
+      "file": {
+        "role": "solution"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%20B%202020-2021%20%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7%E8%A7%A3%E7%AD%94.pdf",
+          "locator": "原文件",
+          "observed": "独立解答共 5 页，2023-07-07 是解答整理日。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-computing-exam-guch-011040-gt2019f-pdf",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "computing-exam-guch-011040-gt2019f-pdf",
+      "members": [
+        "computing-exam-feixu-011040-2019",
+        "computing-exam-guch-011040-graphtheory2019ans-pdf"
+      ],
+      "bindings": {
+        "computing-exam-guch-011040-gt2019f-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2019F.pdf",
+        "computing-exam-feixu-011040-2019#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "computing-exam-feixu-011040-2019#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88.pptx",
+        "computing-exam-guch-011040-graphtheory2019ans-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GraphTheory2019Ans.pdf"
+      },
+      "why": "两份回忆卷字节相同，17 页复习讲义中的平面图、匹配等七题对应。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2019F.pdf",
+          "locator": "题目与版本比对",
+          "observed": "两份回忆卷字节相同，17 页复习讲义中的平面图、匹配等七题对应。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-011040-2019-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011040-2019#0",
+      "bindings": {
+        "computing-exam-feixu-011040-2019#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "14acfc2dafa6e94272af9e43fcb7fd47bfb4ca21d349bba89aa072d75c911076",
+          "bytes": 353771,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+          "locator": "原文件",
+          "observed": "与另一来源的同套题面逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-guch-011040-gt2019f-pdf-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-guch-011040-gt2019f-pdf#0",
+      "bindings": {
+        "computing-exam-guch-011040-gt2019f-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2019F.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "14acfc2dafa6e94272af9e43fcb7fd47bfb4ca21d349bba89aa072d75c911076",
+          "bytes": 353771,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2019F.pdf",
+          "locator": "原文件",
+          "observed": "与另一来源的同套题面逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-011040-2019-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011040-2019#1",
+      "bindings": {
+        "computing-exam-feixu-011040-2019#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88.pptx"
+      },
+      "file": {
+        "role": "solution"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88.pptx",
+          "locator": "原文件",
+          "observed": "17 张图论分享幻灯片，配套回忆卷。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-guch-011040-graphtheory2019ans-pdf-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-guch-011040-graphtheory2019ans-pdf#0",
+      "bindings": {
+        "computing-exam-guch-011040-graphtheory2019ans-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GraphTheory2019Ans.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "05379bb6ed3ebbbc1120dd93b886f7683147fd9eabd14aaf6de0f115c2160a83",
+          "bytes": 654695,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GraphTheory2019Ans.pdf",
+          "locator": "原文件",
+          "observed": "17 页图论分享讲义，与七题对应。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-011146-2023-2-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011146-2023-2#0",
+      "bindings": {
+        "computing-exam-feixu-011146-2023-2#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "fbc0f62886eb9c156474a8c42318f1ab8ee159428e0c0bcb82ebee1ce7b021e4",
+          "bytes": 56910,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf",
+          "locator": "原文件",
+          "observed": "与另一来源的同套题面逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-guch-011146-algo2023mid-pdf-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-guch-011146-algo2023mid-pdf#0",
+      "bindings": {
+        "computing-exam-guch-011146-algo2023mid-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/Algo2023Mid.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "fbc0f62886eb9c156474a8c42318f1ab8ee159428e0c0bcb82ebee1ce7b021e4",
+          "bytes": 56910,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/Algo2023Mid.pdf",
+          "locator": "原文件",
+          "observed": "与另一来源的同套题面逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-011146-2023-2-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011146-2023-2#1",
+      "bindings": {
+        "computing-exam-feixu-011146-2023-2#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89%E6%B0%91%E9%97%B4%E7%AD%94%E6%A1%88.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "650cdc3b33da7243b9ccbf02eddfa6fd76fc08e974121a016a8d306a56b03e5d",
+          "bytes": 279763,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89%E6%B0%91%E9%97%B4%E7%AD%94%E6%A1%88.pdf",
+          "locator": "原文件",
+          "observed": "4 页民间解答，对应期中 A 卷九题。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-011040-2018-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011040-2018#0",
+      "bindings": {
+        "computing-exam-feixu-011040-2018#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "b81ecb03ae408541cda4727a4d98aa45dd9142bc940db10c5240ffa5e0fe79a1",
+          "bytes": 62316,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+          "locator": "原文件",
+          "observed": "与另一来源的同套题面逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-guch-011040-gt2018f-pdf-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-guch-011040-gt2018f-pdf#0",
+      "bindings": {
+        "computing-exam-guch-011040-gt2018f-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2018F.pdf"
+      },
+      "file": {
+        "role": "paper",
+        "snapshot": {
+          "sha256": "b81ecb03ae408541cda4727a4d98aa45dd9142bc940db10c5240ffa5e0fe79a1",
+          "bytes": 62316,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2018F.pdf",
+          "locator": "原文件",
+          "observed": "与另一来源的同套题面逐字节相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-011040-2018-2",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011040-2018#2",
+      "bindings": {
+        "computing-exam-feixu-011040-2018#2": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%262020%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88ppt.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "e294f42af2a56fc337089c94136f0af1bcd31b6fbd3da2b0114888aafee51d4a",
+          "bytes": 1165831,
+          "checked_at": "2027-01-01"
+        },
+        "completeness": "partial"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%262020%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88ppt.pdf",
+          "locator": "原文件",
+          "observed": "合订讲义第 23—29 页讲解 2018 部分，未覆盖全部小问。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-computing-exam-feixu-cs1003-2020-2-1",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-cs1003-2020-2#1",
+      "bindings": {
+        "computing-exam-feixu-cs1003-2020-2#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83sxl%E7%AD%94%E6%A1%88.pdf"
+      },
+      "file": {
+        "role": "solution",
+        "snapshot": {
+          "sha256": "aa76365c10b3bd0ec35b3543b7ba965300d1e0443dbcaf490b107c4ea061b158",
+          "bytes": 4165055,
+          "checked_at": "2027-01-01"
+        }
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83sxl%E7%AD%94%E6%A1%88.pdf",
+          "locator": "原文件",
+          "observed": "孙旭磊整理的 12 页答案，对应计算机程序设计 A 卷。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-computing-exam-feixu-011146-2023-2",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "computing-exam-feixu-011146-2023-2",
+      "members": ["computing-exam-guch-011146-algo2023mid-pdf"],
+      "bindings": {
+        "computing-exam-feixu-011146-2023-2#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf",
+        "computing-exam-feixu-011146-2023-2#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89%E6%B0%91%E9%97%B4%E7%AD%94%E6%A1%88.pdf",
+        "computing-exam-guch-011146-algo2023mid-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/Algo2023Mid.pdf"
+      },
+      "why": "2023 春陈雪班期中 A 卷，公开题面均为 56,910 字节且 SHA-256 相同，另有民间解答。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2023 春陈雪班期中 A 卷，公开题面均为 56,910 字节且 SHA-256 相同，另有民间解答。"
+        },
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/Algo2023Mid.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-computing-exam-guch-011040-gt2018f-pdf",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "computing-exam-guch-011040-gt2018f-pdf",
+      "members": ["computing-exam-feixu-011040-2018"],
+      "bindings": {
+        "computing-exam-guch-011040-gt2018f-pdf#0": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2018F.pdf",
+        "computing-exam-feixu-011040-2018#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+        "computing-exam-feixu-011040-2018#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%262020%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88markdown.pdf",
+        "computing-exam-feixu-011040-2018#2": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%262020%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E7%AD%94%E6%A1%88ppt.pdf"
+      },
+      "why": "GT2018F.pdf 与「我的科大」回忆题面字节一致，另附讲义的 2018 部分；保留独立跨年汇编。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2018F.pdf",
+          "locator": "题目与版本比对",
+          "observed": "GT2018F.pdf 与「我的科大」回忆题面字节一致，另附讲义的 2018 部分；保留独立跨年汇编。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-math1006-2023-midterm-113679",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-math1006-2023-midterm-113679",
+      "members": ["mp-feixu-math1006-exams-41825e"],
+      "bindings": {
+        "mp-uexam-math1006-2023-midterm-113679#0": "https://ustcmathexam.github.io/USTC/2023MAB1mid.pdf",
+        "mp-feixu-math1006-exams-41825e#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf"
+      },
+      "why": "数分 B1 期中共七题，与合订文件第 1—4 页逐题对应，第 5—8 页为另一场期末答案。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2023MAB1mid.pdf",
+          "locator": "题目与版本比对",
+          "observed": "数分 B1 期中共七题，与合订文件第 1—4 页逐题对应，第 5—8 页为另一场期末答案。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-feixu-math1006-exams-e7883d",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-feixu-math1006-exams-e7883d",
+      "members": ["mp-uexam-math1006-2024-final-5790a2"],
+      "bindings": {
+        "mp-feixu-math1006-exams-e7883d#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+        "mp-uexam-math1006-2024-final-5790a2#0": "https://ustcmathexam.github.io/USTC/2024MAB1final.pdf"
+      },
+      "why": "2024—2025 第一学期数分 B1 期末 A 卷，八题对应，两份均含解答；分值标注不同，分别保留。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2024—2025 第一学期数分 B1 期末 A 卷，八题对应，两份均含解答；分值标注不同，分别保留。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024MAB1final.pdf",
+          "locator": "题目与版本比对",
+          "observed": "与主条目按卷首、题目顺序或整件摘要对照。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-math1006-2024-final-5790a2-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-math1006-2024-final-5790a2#0",
+      "bindings": {
+        "mp-uexam-math1006-2024-final-5790a2#0": "https://ustcmathexam.github.io/USTC/2024MAB1final.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024MAB1final.pdf",
+          "locator": "原文件",
+          "observed": "7 页参考解答，含分步评分说明，不作为空白原卷。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-math1009-2024-final-134691",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-math1009-2024-final-134691",
+      "members": ["intake-login-MATH1009-0f090b8a80f954da"],
+      "bindings": {
+        "mp-uexam-math1009-2024-final-134691#0": "https://ustcmathexam.github.io/USTC/2024SLAB1final.pdf",
+        "intake-login-MATH1009-0f090b8a80f954da#0": "https://icourse.club/course/5481/#review-85352"
+      },
+      "why": "2024 春期末题卷；原帖明确列本学期期末答案，保留需登录的原帖入口，不将附件认作同一字节。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024SLAB1final.pdf",
+          "locator": "题目与版本比对",
+          "observed": "2024 春期末题卷；原帖明确列本学期期末答案，保留需登录的原帖入口，不将附件认作同一字节。"
+        },
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/5481/#review-85352",
+          "locator": "公开原帖",
+          "observed": "仅据公开原帖的明确对应说明与既有核验，未重新读取登录附件。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-mp-uexam-math1009-2024-final-134691",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-math1009-2024-final-134691",
+      "bindings": {
+        "mp-uexam-math1009-2024-final-134691#0": "https://ustcmathexam.github.io/USTC/2024SLAB1final.pdf"
+      },
+      "set": {
+        "term": "spring",
+        "solutions": "separate",
+        "has_solutions": true
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcmathexam.github.io/USTC/2024SLAB1final.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "公开试卷标 2023—2024 第二学期；原帖另列期末参考答案，下载需登录。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-file-mp-uexam-022062-2021-final-62984f-0",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022062-2021-final-62984f#0",
+      "bindings": {
+        "mp-uexam-022062-2021-final-62984f#0": "https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf"
+      },
+      "file": {
+        "role": "combined"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf",
+          "locator": "原文件",
+          "observed": "2021 春期末原件 8 页含试题和解答；与登录原帖的同卷关系待证。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-mp-feixu-math1006-exams-ef8c66-intake-login-MATH1006-1ffd18bef435c2aa",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "mp-feixu-math1006-exams-ef8c66",
+      "to": "intake-login-MATH1006-1ffd18bef435c2aa",
+      "bindings": {
+        "mp-feixu-math1006-exams-ef8c66#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+        "mp-feixu-math1006-exams-ef8c66#1": "https://ustcmathexam.github.io/USTC/2023MAB1final.pdf",
+        "intake-login-MATH1006-1ffd18bef435c2aa#0": "https://icourse.club/course/13486/#review-69910"
+      },
+      "note": "题源学期分别是 2023 秋和 2022 秋，后者于 2023 年 2 月考，题目不同。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "题源学期分别是 2023 秋和 2022 秋，后者于 2023 年 2 月考，题目不同。"
+        },
+        {
+          "level": "entry",
+          "url": "https://icourse.club/course/13486/#review-69910",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-computing-exam-feixu-011146-2020-2-computing-exam-feixu-011146-2020",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "computing-exam-feixu-011146-2020-2",
+      "to": "computing-exam-feixu-011146-2020",
+      "bindings": {
+        "computing-exam-feixu-011146-2020-2#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
+        "computing-exam-feixu-011146-2020#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2020%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf"
+      },
+      "note": "两者虽同标 A 卷，简答第 4 题分为最近点对与网络流；综合题首题、题序也有差异。保留独立版本。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "两者虽同标 A 卷，简答第 4 题分为最近点对与网络流；综合题首题、题序也有差异。保留独立版本。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2020%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-computing-exam-feixu-011146-2021-2-computing-exam-feixu-011146-2021",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "computing-exam-feixu-011146-2021-2",
+      "to": "computing-exam-feixu-011146-2021",
+      "bindings": {
+        "computing-exam-feixu-011146-2021-2#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2021%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E8%A1%A5%E8%80%83%E5%8D%B7%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%EF%BC%88%E7%AD%94%E6%A1%88%EF%BC%89.pdf",
+        "computing-exam-feixu-011146-2021#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2021%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf"
+      },
+      "note": "补考和正考的递推式、综合题均不同。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2021%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E8%A1%A5%E8%80%83%E5%8D%B7%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%EF%BC%88%E7%AD%94%E6%A1%88%EF%BC%89.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "补考和正考的递推式、综合题均不同。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2021%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-ustcguide-022392-2021-final-solutions-mp-uexam-022392-2020-final-488048",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "ustcguide-022392-2021-final-solutions",
+      "to": "mp-uexam-022392-2020-final-488048",
+      "bindings": {
+        "ustcguide-022392-2021-final-solutions#0": "https://easylink.cc/ltmkyn",
+        "mp-uexam-022392-2020-final-488048#0": "https://ustcphyexam.github.io/USTC/20FaTMAFinalZJJ.pdf",
+        "mp-uexam-022392-2020-final-488048#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62020%E7%A7%8B%E6%9C%B1%E7%95%8C%E6%9D%B0%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf"
+      },
+      "note": "朱界杰 2021 秋答案卷首为 2022 年 1 月；候选是 2020 秋于 2021 年 3 月举行的考试。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://easylink.cc/ltmkyn",
+          "locator": "对应题面或来源说明",
+          "observed": "朱界杰 2021 秋答案卷首为 2022 年 1 月；候选是 2020 秋于 2021 年 3 月举行的考试。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/20FaTMAFinalZJJ.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-ustcguide-022392-2021-final-solutions-mp-uexam-022392-2021-final-00b004",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "ustcguide-022392-2021-final-solutions",
+      "to": "mp-uexam-022392-2021-final-00b004",
+      "bindings": {
+        "ustcguide-022392-2021-final-solutions#0": "https://easylink.cc/ltmkyn",
+        "mp-uexam-022392-2021-final-00b004#0": "https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf"
+      },
+      "note": "另一条为李毅自命题部分，仅三题；与朱界杰班六题不同。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://easylink.cc/ltmkyn",
+          "locator": "对应题面或来源说明",
+          "observed": "另一条为李毅自命题部分，仅三题；与朱界杰班六题不同。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-computing-exam-feixu-cs1003-2020-2-computing-exam-feixu-cs1003-2020",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "computing-exam-feixu-cs1003-2020-2",
+      "to": "computing-exam-feixu-cs1003-2020",
+      "bindings": {
+        "computing-exam-feixu-cs1003-2020-2#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83.pdf",
+        "computing-exam-feixu-cs1003-2020-2#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83sxl%E7%AD%94%E6%A1%88.pdf",
+        "computing-exam-feixu-cs1003-2020-2#2": "https://icourse.club/course/25828/#review-103950",
+        "computing-exam-feixu-cs1003-2020#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E2%85%A0%202020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83.pdf"
+      },
+      "note": "12 页计算机程序设计 A 卷和 8 页程序设计Ⅰ卷题型、题数不同。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "12 页计算机程序设计 A 卷和 8 页程序设计Ⅰ卷题型、题数不同。"
+        },
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E2%85%A0%202020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-distinct-mp-feixu-stat2002-exams-3be156-mp-uexam-stat2002-2023-final-4f605a",
+      "kind": "relation",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "type": "different_set",
+      "from": "mp-feixu-stat2002-exams-3be156",
+      "to": "mp-uexam-stat2002-2023-final-4f605a",
+      "bindings": {
+        "mp-feixu-stat2002-exams-3be156#0": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A12022-2023%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+        "mp-feixu-stat2002-exams-3be156#1": "https://ustcphyexam.github.io/USTC/22FaProbStatFinal.pdf",
+        "mp-uexam-stat2002-2023-final-4f605a#0": "https://ustcphyexam.github.io/USTC/23SpProbStatFinal.pdf"
+      },
+      "note": "2 月 22 日和 6 月 27 日分别是第一、第二学期，同一年但不同试卷。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A12022-2023%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "2 月 22 日和 6 月 27 日分别是第一、第二学期，同一年但不同试卷。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/23SpProbStatFinal.pdf",
+          "locator": "对应题面或来源说明",
+          "observed": "与另一条对照，保留独立入口。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-fact-computing-exam-feixu-011146-2023-2",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "computing-exam-feixu-011146-2023-2",
+      "bindings": {
+        "computing-exam-feixu-011146-2023-2#0": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf",
+        "computing-exam-feixu-011146-2023-2#1": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89%E6%B0%91%E9%97%B4%E7%AD%94%E6%A1%88.pdf"
+      },
+      "teacher": ["陈雪"],
+      "set": {
+        "term": "spring",
+        "paper": "A"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "卷首明确写 BY 陈雪、2023 年 4 月 24 日。README 的陈雪、邵帅是课程行信息，并非该卷联名。"
+        },
+        {
+          "level": "body",
+          "url": "https://raw.githubusercontent.com/guch8017/USTC_CS_EXAM/master/Exams/Algo2023Mid.pdf",
+          "locator": "首页",
+          "observed": "第 1 页载明陈雪，题面与另一入口整件 SHA-256 相同。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-022392-2021-midterm-155112",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-022392-2021-midterm-155112",
+      "members": ["intake-login-022392-d256a4d4722a16ac"],
+      "bindings": {
+        "mp-uexam-022392-2021-midterm-155112#0": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf",
+        "intake-login-022392-d256a4d4722a16ac#0": "https://icourse.club/course/19015/#review-42365"
+      },
+      "why": "袁业飞第一次期中，登录附件 mid1_2021-ans.pdf 与公开版三页解压内容流指纹逐页匹配。第二次和 11 月卷分开保留。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://icourse.club/course/19015/#review-42365",
+          "locator": "授权会话内对照，不保留下载地址",
+          "observed": "原帖 mid1_2021-ans.pdf 完整摘要与旧取样一致，三页内容流 SHA-256 前缀为 464a97d046108e21、853a6554f7f70b15、c1902e23cc75cba1。"
+        },
+        {
+          "level": "body",
+          "url": "https://easylink.cc/uomaxt",
+          "locator": "卷头及三页内容流",
+          "observed": "文件标题为 2021 秋第一次期中参考答案，三页内容流指纹与原帖对应。四题为回转面、变分、转盘单摆和磁场首积分。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf",
+          "locator": "首页",
+          "observed": "2021-10-22，第一次期中，四题与公开答案一致。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-group-mp-uexam-022062-2021-final-62984f",
+      "kind": "group",
+      "checked_at": "2027-01-01",
+      "round": 3,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "primary": "mp-uexam-022062-2021-final-62984f",
+      "members": ["intake-login-022062-18268ade8f3700e3"],
+      "bindings": {
+        "mp-uexam-022062-2021-final-62984f#0": "https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf",
+        "mp-uexam-022062-2021-final-62984f#1": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E6%9C%9F%E6%9C%AB2021.pdf",
+        "intake-login-022062-18268ade8f3700e3#0": "https://icourse.club/course/4123/#review-32813"
+      },
+      "why": "热统 2021 春期末，原帖附件与公开含解答版整件字节一致，原帖仍标需登录。",
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://icourse.club/course/4123/#review-32813",
+          "locator": "授权会话内整件摘要",
+          "observed": "热统期末答案-2021.pdf，1,229,336 字节，SHA-256 11e7fe11d74eb51d0506af3c04310f466279897a375456479cd0bbe8c33ff849，与公开 PDF 完全一致。"
+        },
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf",
+          "locator": "第 1—8 页",
+          "observed": "8 页试题与答案合一。"
+        }
+      ]
+    },
+    {
+      "id": "jan27-answers-mp-uexam-022392-2021-midterm-155112",
+      "kind": "fact",
+      "checked_at": "2027-01-01",
+      "round": 2,
+      "actor": {
+        "kind": "model",
+        "name": "OpenAI assistant"
+      },
+      "ref": "mp-uexam-022392-2021-midterm-155112",
+      "bindings": {
+        "mp-uexam-022392-2021-midterm-155112#0": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf"
+      },
+      "set": {
+        "has_solutions": true,
+        "solutions": "separate"
+      },
+      "evidence": [
+        {
+          "level": "body",
+          "url": "https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf",
+          "locator": "卷首及原站目录",
+          "observed": "10 月 22 日第一次期中，另有原帖对应解答。"
         }
       ]
     }
