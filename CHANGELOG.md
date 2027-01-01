@@ -1,5 +1,9 @@
 # 更新日志
 
+## 2027-01-01
+
+- 新增 `data/agent/course-hashes.json`，按课号记录单课 JSON 完整文件字节的 SHA-256，供下游只重新拉取新增或内容变化的课程。
+
 ## 2026-12-09
 
 - 公告栏「衍生项目」更名为「与本项目相关的项目」，并在公告栏和 README 收录[科大校园工作台](https://github.com/TwinJades/dsh-ustc-campus)，可在插件内用 AI 查找也西书架的课程资料。
