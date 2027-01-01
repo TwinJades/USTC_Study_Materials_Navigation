@@ -3,11 +3,12 @@
  * 离线构建：先验证数据，再生成
  *   data/with-resources/<code>.json、data/without-resources/<code>.json
  *   docs/sources-and-search.md（来源、检索记录与致谢）
- *   data/agent/（课程名索引与逐课资料；同时发布到 dist/data/agent/）
+ *   data/agent/（课程名索引、计数与内容哈希、逐课资料；同时发布到 dist/data/agent/）
  *   dist/（站点、首页索引、单课详情与 sources.html）
  *
  * 只增删自有目录内的产物；不联网、不抓取资料、不执行来源项目代码。
  */
+import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -123,9 +124,13 @@ function issueLine(issue) {
   return `${location ? `${location}: ` : ''}${issue?.message ?? String(issue)}`;
 }
 
+function serializeJson(value) {
+  return `${JSON.stringify(value, null, 2)}\n`;
+}
+
 async function writeJson(filePath, value) {
   await mkdir(path.dirname(filePath), { recursive: true });
-  await writeFile(filePath, `${JSON.stringify(value, null, 2)}\n`, 'utf8');
+  await writeFile(filePath, serializeJson(value), 'utf8');
 }
 
 async function writeText(filePath, value) {
@@ -1041,6 +1046,48 @@ function buildCourseCountsIndex(catalog) {
   };
 }
 
+function buildAgentFiles(catalog) {
+  const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
+  const courseFiles = catalog.courses.map((course) => {
+    const sources = Object.fromEntries(
+      course.resources.flatMap(({ locations }) =>
+        locations.map(({ source_id }) => [source_id, sourceNames.get(source_id)]),
+      ),
+    );
+    const content = serializeJson({
+      schema_version: 1,
+      ...course,
+      sources,
+    });
+    return {
+      code: course.code,
+      file: `data/agent/courses/${encodeURIComponent(course.code)}.json`,
+      content,
+      sha256: createHash('sha256').update(content, 'utf8').digest('hex'),
+    };
+  });
+  const courseHashes = {
+    schema_version: 1,
+    hashes: Object.fromEntries(courseFiles.map(({ code, sha256 }) => [code, sha256])),
+  };
+  return [
+    [
+      'data/agent/index.json',
+      serializeJson({
+        schema_version: 1,
+        courses: catalog.courses.map(({ code, name, has_resources }) => ({
+          code,
+          name,
+          has_resources,
+        })),
+      }),
+    ],
+    ['data/agent/course-counts.json', serializeJson(buildCourseCountsIndex(catalog))],
+    ['data/agent/course-hashes.json', serializeJson(courseHashes)],
+    ...courseFiles.map(({ file, content }) => [file, content]),
+  ];
+}
+
 async function main() {
   const dataset = await loadRepository(ROOT);
   try {
@@ -1124,36 +1171,7 @@ async function main() {
   const docs = renderDocs(report);
   const sourcesHtml = renderSourcesHtml(report);
 
-  const agentFiles = [
-    [
-      'data/agent/index.json',
-      {
-        schema_version: 1,
-        courses: catalog.courses.map(({ code, name, has_resources }) => ({
-          code,
-          name,
-          has_resources,
-        })),
-      },
-    ],
-    ['data/agent/course-counts.json', buildCourseCountsIndex(catalog)],
-  ];
-  const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
-  for (const course of catalog.courses) {
-    const sources = Object.fromEntries(
-      course.resources.flatMap(({ locations }) =>
-        locations.map(({ source_id }) => [source_id, sourceNames.get(source_id)]),
-      ),
-    );
-    agentFiles.push([
-      `data/agent/courses/${encodeURIComponent(course.code)}.json`,
-      {
-        schema_version: 1,
-        ...course,
-        sources,
-      },
-    ]);
-  }
+  const agentFiles = buildAgentFiles(catalog);
 
   const siteFiles = await listSiteFiles();
   const generated = [
@@ -1174,8 +1192,8 @@ async function main() {
   for (const file of partitions.files) {
     await writeJson(absolute(toPosix(file.path)), file.data);
   }
-  for (const [file, data] of agentFiles) {
-    await writeJson(absolute(file), data);
+  for (const [file, content] of agentFiles) {
+    await writeText(absolute(file), content);
     const target = absolute(`dist/${file}`);
     await mkdir(path.dirname(target), { recursive: true });
     await copyFile(absolute(file), target);
@@ -1253,4 +1271,11 @@ if (isMain) {
   });
 }
 
-export { buildCatalog, buildCourseCountsIndex, buildReport, renderDocs, renderSourcesHtml };
+export {
+  buildAgentFiles,
+  buildCatalog,
+  buildCourseCountsIndex,
+  buildReport,
+  renderDocs,
+  renderSourcesHtml,
+};
