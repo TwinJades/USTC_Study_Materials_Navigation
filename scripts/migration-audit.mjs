@@ -66,7 +66,7 @@ function evidenceSummary(migration) {
   const rows = migration.resources.flatMap((resource) => resource.evidence ?? []);
   return {
     records: rows.length,
-    resources: migration.resources.filter((resource) => resource.coverage?.review_url).length,
+    resources: migration.resources.filter((resource) => resource.evidence.length).length,
     entry: rows.filter((item) => item.level === 'entry').length,
     body: rows.filter((item) => item.level === 'body').length,
   };
@@ -91,7 +91,7 @@ function buildReport(dataset, review) {
     actions[key] = (actions[key] ?? 0) + 1;
   }
   return {
-    migration,
+    events: casebook.events,
     report: {
       schema_version: 1,
       counts: reconciliation.counts,
@@ -106,6 +106,13 @@ function buildReport(dataset, review) {
         message: issue.message,
       })),
       review_queue: reviewQueue.length,
+      pending: reviewQueue.map(({ id, code, refs, next, message }) => ({
+        id,
+        code,
+        refs,
+        next,
+        message,
+      })),
       evidence: evidenceSummary(migration),
       casebook: {
         events: casebook.events.length,
@@ -139,7 +146,7 @@ function printText(report) {
       `覆盖条目 ${report.evidence.resources} 个`,
   );
   console.log(`  升审队列 ${report.escalations.length} 条，待复核 ${report.review_queue} 条`);
-  for (const issue of report.escalations) {
+  for (const issue of [...report.escalations, ...report.pending]) {
     console.log(`    - [${issue.code}] ${issue.refs.join('、')}：${issue.message}`);
   }
   console.log(
@@ -167,13 +174,9 @@ if (options.help) {
 const dataset = loadRepository();
 dataset.resources = withEvidence(dataset.resources, await readEvidence(ROOT));
 const review = loadReview();
-const { migration, report } = buildReport(dataset, review);
+const { events, report } = buildReport(dataset, review);
 
 if (options.caseLog) {
-  const events = consolidateEvents([
-    { origin: 'scripts/lib/migration.mjs', events: ledgerToCaseEvents(migration.ledger) },
-    ...review.batches,
-  ]).events;
   const lines = [...events]
     .sort((a, b) => String(a.id).localeCompare(String(b.id)))
     .map((event) => JSON.stringify(event));

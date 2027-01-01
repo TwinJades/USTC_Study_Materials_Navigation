@@ -45,6 +45,7 @@ export const RELATION_TYPES = Object.freeze([
   'errata_for',
   'other_version_of',
   'same_bytes_as',
+  'different_set',
 ]);
 export const REVIEW_KINDS = Object.freeze([
   'fact',
@@ -282,15 +283,21 @@ function extractTermSignals(resource) {
       if (name) scan(name, `locations.${field}`);
     }
   }
-  for (const field of ['notes', 'coverage.note']) {
-    const value = text(resource[field]);
+  for (const [field, raw] of [
+    ['notes', resource.notes],
+    ['coverage.note', resource.coverage?.note],
+  ]) {
+    const value = text(raw);
     for (const match of value.matchAll(
       /(?:卷面(?:\/首页)?|首页|卷头)学期[：:]\s*([^；;。\n]{4,40})/g,
     )) {
       scan(match[1], `${field}「卷面学期」`);
     }
-    for (const match of value.matchAll(/行年份[：:]\s*(\d{4})\s*(春|秋|夏)/g)) {
-      scan(match[0], `${field}「行年份」`);
+    // 「2023 秋-2024 春」是整行的学年范围，不能只取前半段断定考试在秋季。
+    for (const match of value.matchAll(
+      /行年份[：:]\s*(\d{4}\s*(?:春|秋|夏))(?=\s*(?:[;；。\n]|$))/g,
+    )) {
+      scan(match[1], `${field}「行年份」`);
     }
   }
   return signals;
@@ -514,7 +521,7 @@ function validateRecord(record) {
 function mergeFact(target, patch) {
   for (const [key, value] of Object.entries(patch)) {
     if (value === undefined) continue;
-    if (key === 'teacher') target.teacher = unique([...target.teacher, ...asArray(value)]);
+    if (key === 'teacher') target.teacher = unique([...asArray(target.teacher), ...asArray(value)]);
     else if (key === 'set' || key === 'file' || key === 'entry') {
       target[key] = { ...(target[key] ?? {}), ...value };
     } else target[key] = value;
@@ -522,7 +529,7 @@ function mergeFact(target, patch) {
 }
 
 function emptyFact() {
-  return { teacher: [], set: {}, file: {}, entry: {} };
+  return { set: {}, file: {}, entry: {} };
 }
 
 /* ------------------------------------------------------------------ */
@@ -567,6 +574,23 @@ export function migrate(dataset) {
         code: 'review-invalid',
         refs: [String(record?.id ?? '')],
         message: `手工证据记录无效：${error}`,
+      });
+      continue;
+    }
+    if (
+      record.bindings &&
+      Object.entries(record.bindings).some(([ref, url]) => {
+        const target = parseRef(ref);
+        const location = legacyById.get(target?.resource_id)?.locations?.[target?.index];
+        return !location || locationUrl(location) !== url;
+      })
+    ) {
+      addIssue({
+        code: 'review-source-changed',
+        severity: 'escalate',
+        next: 'second_review',
+        refs: [record.id],
+        message: `旧入口已变化，暂停使用核验记录「${record.id}」`,
       });
       continue;
     }
@@ -666,13 +690,15 @@ export function migrate(dataset) {
   }
 
   /* 4. 定案（decision）关闭的冲突 */
-  const resolvedConflicts = new Set();
+  const resolvedConflicts = new Map();
   const adoptedFacts = [];
   for (const record of review.filter((item) => item.kind === 'decision')) {
     for (const id of record.resolves) {
       const target = reviewById.get(id);
-      if (target?.kind === 'conflict') resolvedConflicts.add(id);
-      else {
+      if (target?.kind === 'conflict') {
+        if (!resolvedConflicts.has(id)) resolvedConflicts.set(id, []);
+        resolvedConflicts.get(id).push(record.id);
+      } else {
         addIssue({
           code: 'decision-dangling',
           refs: [record.id, String(id)],
@@ -680,7 +706,8 @@ export function migrate(dataset) {
         });
       }
     }
-    if (record.adopt) adoptedFacts.push({ record, fact: record.adopt });
+    if (record.adopt && record.resolves.every((id) => reviewById.get(id)?.kind === 'conflict'))
+      adoptedFacts.push({ record, fact: record.adopt });
   }
 
   /* 5. 事实表：ref → fact */
@@ -778,11 +805,20 @@ export function migrate(dataset) {
         : null;
     const attachments = asArray(location.attachment_snapshots).filter(isSnapshot);
     const name = fact.file?.name ?? nameHint ?? null;
-    const key = snapshot ? `sha256:${snapshot.sha256}` : `url:${entry.id}`;
+    // 同一原帖可同时挂题面和答案。入口按 URL 共用，附件组按实测摘要区分。
+    const attachmentKey = attachments
+      .map(({ sha256 }) => sha256)
+      .sort()
+      .join(':');
+    const key = snapshot ? `sha256:${snapshot.sha256}` : `url:${entry.id}:${attachmentKey}`;
     let file = filesByKey.get(key);
     if (!file) {
       file = {
-        id: snapshot ? stableId('file', snapshot.sha256) : stableId('file', entry.id),
+        id: snapshot
+          ? stableId('file', snapshot.sha256)
+          : attachmentKey
+            ? stableId('file', entry.id, attachmentKey)
+            : stableId('file', entry.id),
         name,
         names: name ? [name] : [],
         format: fact.file?.format ?? formatOf(name ?? ''),
@@ -916,7 +952,7 @@ export function migrate(dataset) {
 
     const fact = facts.get(id) ?? emptyFact();
     for (const source of factSources.get(id) ?? []) evidenceRefs.add(source);
-    const explicitTeacher = fact.teacher.length ? fact.teacher : teacherNames(coverage.teacher);
+    const explicitTeacher = fact.teacher ?? teacherNames(coverage.teacher);
 
     const terms = unique(termSignals.map((signal) => signal.term));
     const coverageTerm =
@@ -954,7 +990,17 @@ export function migrate(dataset) {
               signal.year !== coverageYear &&
               !(signal.term === 'fall' && signal.year + 1 === coverageYear),
           );
-    if (yearMismatch.length) {
+    const yearConfirmed =
+      coverageYear !== null &&
+      fact.set.exam_year === coverageYear &&
+      (factSources.get(id) ?? []).some((ref) => {
+        const record = reviewById.get(ref);
+        const adopted = record.adopt ?? record;
+        return (
+          adopted.set?.exam_year === coverageYear && record.evidence.some((e) => e.level === 'body')
+        );
+      });
+    if (yearMismatch.length && !yearConfirmed) {
       issueIds.push(
         addIssue({
           code: 'term-year-mismatch',
@@ -972,7 +1018,9 @@ export function migrate(dataset) {
     }
 
     let teacher = explicitTeacher;
-    if (explicitTeacher.length) basis.teacher = `review:${(factSources.get(id) ?? []).join(',')}`;
+    // 审核明确给出 [] 表示无可靠教师署名，不能从班级或课程名补猜。
+    if (fact.teacher || explicitTeacher.length)
+      basis.teacher = `review:${(factSources.get(id) ?? []).join(',')}`;
     else {
       const nameSets = unique(
         teacherSignals
@@ -1037,8 +1085,8 @@ export function migrate(dataset) {
     }
 
     if (coverage.review_url) {
-      if (teacher.length) basis.teacher = 'review:' + coverage.review_url;
-      if (term) basis.term = 'review:' + coverage.review_url;
+      if (teacher.length && !fact.teacher) basis.teacher = 'review:' + coverage.review_url;
+      if (coverageTerm && !fact.set.term) basis.term = 'review:' + coverage.review_url;
       if (coverage.answer_role) basis.answer_role = 'review:' + coverage.review_url;
     }
     coverage.teacher = teacher;
@@ -1055,8 +1103,9 @@ export function migrate(dataset) {
     for (const { legacyId, index } of locations) {
       const location = asArray(legacyById.get(legacyId).locations)[index];
       const ref = refOf(legacyId, index);
-      const factRef = refOf(id, index);
-      const locationFact = facts.get(ref) ?? facts.get(factRef) ?? emptyFact();
+      // 只有拆分后才按新条目 ID 取事实。合并成员的 #0 不能继承主条目的 #0。
+      const factRef = part ? refOf(id, index) : ref;
+      const locationFact = facts.get(factRef) ?? facts.get(ref) ?? emptyFact();
       const locationSources = unique([
         ...(factSources.get(ref) ?? []),
         ...(factSources.get(factRef) ?? []),
@@ -1099,7 +1148,7 @@ export function migrate(dataset) {
             })
           : null;
       if (file) {
-        fileByLegacyRef.set(factRef, file.id);
+        if (part) fileByLegacyRef.set(factRef, file.id);
         if (!file.resource_ids.includes(id)) file.resource_ids.push(id);
         if (!entry.file_ids.includes(file.id)) entry.file_ids.push(file.id);
         if (!versionIds.includes(file.id)) {
@@ -1116,7 +1165,7 @@ export function migrate(dataset) {
         file?.role === 'solution' &&
         file.role_source === 'review' &&
         location.access === 'public' &&
-        legacyIds.length > 1
+        (legacyIds.length > 1 || locations.length > 1)
       )
         projected.role = 'solution';
       resource.locations.push(projected);
@@ -1377,8 +1426,14 @@ export function migrate(dataset) {
   }
 
   for (const record of review.filter((item) => item.kind === 'conflict')) {
-    const targets = record.refs.map(resolveRef).filter(Boolean);
+    const targets = unique(
+      record.refs
+        .map(resolveRef)
+        .filter(Boolean)
+        .map((target) => target.resource_id),
+    );
     const resolved = resolvedConflicts.has(record.id);
+    const decisions = resolvedConflicts.get(record.id) ?? [];
     const issueId = addIssue({
       code: 'conflict',
       refs: record.refs,
@@ -1390,10 +1445,10 @@ export function migrate(dataset) {
       resolved,
     });
     for (const target of targets) {
-      const host = resourceById.get(target.resource_id);
+      const host = resourceById.get(target);
       if (!host) continue;
       if (!host.review.issue_ids.includes(issueId)) host.review.issue_ids.push(issueId);
-      host.review.evidence_refs.push(record.id);
+      host.review.evidence_refs = unique([...host.review.evidence_refs, record.id, ...decisions]);
       if (!resolved) host.review.state = 'escalated';
     }
   }
@@ -1421,7 +1476,9 @@ export function migrate(dataset) {
     const years = resource.coverage.years;
     const kind = resource.coverage.exam_kind;
     if (years.length !== 1 || !['midterm', 'final'].includes(kind)) continue;
-    const solutionText = SOLUTION_PATTERN.test(text(resource.title));
+    // 已核实含题面的卷套仍可接收其他版本，但不是另一场的独立答案。
+    const hasPaper = ['combined', 'separate'].includes(resource.coverage.solutions);
+    const solutionText = !hasPaper && SOLUTION_PATTERN.test(text(resource.title));
     for (const code of resource.course_codes) {
       const key = `${code}|${years[0]}|${kind}`;
       const bucket = candidateBuckets.get(key) ?? [];
@@ -1435,16 +1492,25 @@ export function migrate(dataset) {
     const solutions = bucket.filter((item) => item.solutionText);
     if (!papers.length || !solutions.length) continue;
     for (const solution of solutions) {
+      const candidates = papers.filter(
+        ({ resource }) =>
+          !solution.resource.relations.some(
+            (r) =>
+              r.type === 'different_set' &&
+              (r.from.resource_id === resource.id || r.to.resource_id === resource.id),
+          ),
+      );
+      if (!candidates.length) continue;
       const issueId = addIssue({
         code: 'candidate-set',
-        refs: [solution.resource.id, ...papers.map((item) => item.resource.id)],
+        refs: [solution.resource.id, ...candidates.map((item) => item.resource.id)],
         severity: 'review',
         next: 'review',
-        message: `疑似同套（${key.replaceAll('|', ' / ')}）：「${solution.resource.title}」可能是「${papers
+        message: `疑似同套（${key.replaceAll('|', ' / ')}）：「${solution.resource.title}」可能是「${candidates
           .map((item) => item.resource.title)
           .join('」「')}」的解答；需正文证据才合并`,
       });
-      for (const item of [solution, ...papers]) {
+      for (const item of [solution, ...candidates]) {
         const host = item.resource;
         if (!host.review.issue_ids.includes(issueId)) host.review.issue_ids.push(issueId);
       }
@@ -1497,6 +1563,7 @@ export function migrate(dataset) {
         const issue = issues.find((item) => item.id === issueId);
         if (issue?.severity === 'escalate' && issue.next === 'second_review')
           event.next = 'second_review';
+        else if (issue?.severity === 'review' && !event.next) event.next = 'review';
       }
     }
     ledger.push(event);

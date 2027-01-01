@@ -10,42 +10,6 @@
   "has_resources": true,
   "resources": [
     {
-      "id": "mp-uexam-phys1002a-2025-final-b16567",
-      "type": "exams",
-      "title": "热学 2025 期末",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：预考（朱弘）(A)；文件：25SpThermApreFinalZH.pdf",
-      "coverage": {
-        "years": [
-          2026
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "recollection",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：预考（朱弘）(A)；文件：25SpThermApreFinalZH.pdf；卷面/首页学期：2026 春；首页可见日期 2026 年 6 月；年份按首页考试日期 2026 年 6 月；文本层可读；抽读前 3 页（共 5 页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/JuniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "32a2b22c06150aa5f68e38fedd5dca21ea4f14c4f30e86739dcf052097cfc30f",
-            "bytes": 421405,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-uexam-phys1002a-2026-final-40f843",
       "type": "exams",
       "title": "热学 2026 期末",
@@ -80,6 +44,42 @@
         }
       ],
       "verified_at": "2026-11-18"
+    },
+    {
+      "id": "mp-uexam-phys1002a-2025-final-b16567",
+      "type": "exams",
+      "title": "热学 A 2026 春期末预考回忆版（朱弘班）",
+      "authors": [],
+      "notes": "预考回忆版，不是正式期末试卷。",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "recollection",
+        "has_solutions": null,
+        "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
+        "note": "第 1 页注明 2026 年 6 月 10 日预考，授课教师朱弘，Liuk 整理。文件名中的 25Sp 与卷首不符；作者注明题目和数据与原卷有出入。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/JuniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "32a2b22c06150aa5f68e38fedd5dca21ea4f14c4f30e86739dcf052097cfc30f",
+            "bytes": 421405,
+            "checked_at": "2026-11-19"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-phys1002a-2025-final-fff3f2",
