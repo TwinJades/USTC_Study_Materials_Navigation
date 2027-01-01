@@ -29,7 +29,7 @@
 
    如果格式检查没通过，运行 `npm run format`，确认改动后再提交。哪些文件会被格式化，见 [代码格式](docs/development.md#代码格式)。
 
-   `npm test` 包含 Chrome / Edge 浏览器回归测试，可用 `CHROME_PATH` 或 `EDGE_PATH` 指定浏览器路径；本地预览可运行 `npm run serve`。
+   `npm test` 包含 Chrome / Edge 浏览器回归测试，可用 `CHROME_PATH` 或 `EDGE_PATH` 指定路径。Windows 请先阅读[浏览器测试安全要求](docs/development.md#测试)，在专用账户或虚拟机验证，避免锁定日常账户。本地预览可运行 `npm run serve`。
 
 5. 同步最新 `main`，通过 `PR checks` 和 `Review gate`，解决所有审核讨论。普通（低风险）PR 无需人工批准即可合并；高风险 PR 须贴 `high-risk`，并由一位有写权限的非作者维护者批准当前版本。风险判断见 [协作流程](docs/workflow.md)。
 

@@ -1,0 +1,163 @@
+# 检索记录 · GEOL
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 29 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/GEOL.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 1 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL3003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25599/#review-97699>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL4002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E4%BB%AA%E5%99%A8%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95%20USTC&type=repositories>
+  - 查询：仪器分析方法 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22548/>
+  - 查询：仪器分析方法
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 仪器分析方法（周根陶, 倪怀玮），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%BB%AA%E5%99%A8%E5%88%86%E6%9E%90%E6%96%B9%E6%B3%95%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："仪器分析方法" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：仪器信息网-领先的科学仪器、分析仪器、检测及测试设备 ...; 仪器_百度百科; 仪器网 - 专业检测仪器、分析仪器、科学及实验室仪器设备 .
+  - 课程代码：GEOL3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E4%BB%AA%E5%99%A8%E5%88%86%E6%9E%90%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：仪器分析实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/19001/>
+  - 查询：仪器分析实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 10 条；打开课程页 仪器分析实验，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%BB%AA%E5%99%A8%E5%88%86%E6%9E%90%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："仪器分析实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：仪器信息网-领先的科学仪器、分析仪器、检测及测试设备 ...; 仪器_百度百科; 仪器网 - 专业检测仪器、分析仪器、科学及实验室仪器设备 .
+  - 课程代码：GEOL3002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B2%A9%E7%9F%B3%E5%AD%A6%20USTC&type=repositories>
+  - 查询：岩石学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22001/>
+  - 查询：岩石学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 10 条；打开课程页 岩石学（洪吉安, 夏琼霞），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B2%A9%E7%9F%B3%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："岩石学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：2000s Floral Design - Pinteres; 2000s Floral Pattern royalty-f; 2000s Floral Print - Etsy
+  - 课程代码：GEOL3003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B2%A9%E7%9B%B8%E5%AD%A6%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：岩相学实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25742/>
+  - 查询：岩相学实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 4 条；打开课程页 岩相学实验（洪吉安），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL3004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B2%A9%E7%9B%B8%E5%AD%A6%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："岩相学实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：红玫瑰与白玫瑰结尾是什么意思？为什么振宝突然改邪归正了？; 张爱玲《红玫瑰与白玫瑰》结尾处是什么意思？ - 知乎; 为什么张爱玲小说里的人物的名字都特别奇怪? - 知乎
+  - 课程代码：GEOL3004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E9%87%8E%E5%A4%96%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：地球化学野外综合实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23001/>
+  - 查询：地球化学野外综合实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 地球化学野外综合实习（戴立群），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E9%87%8E%E5%A4%96%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球化学野外综合实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：有没有大佬帮我解释一下AI infra到底是干啥的？ - 知; Soulflare - 知乎; infra工程师 是什么? - 百度知道
+  - 课程代码：GEOL4002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E9%87%8E%E5%A4%96%E5%88%9B%E6%96%B0%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：地球化学野外创新实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27058/>
+  - 查询：地球化学野外创新实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 地球化学野外创新实习（赵子福, 陈仁旭, 陈启），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL4003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E9%87%8E%E5%A4%96%E5%88%9B%E6%96%B0%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球化学野外创新实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：百度一下，你就知道 - Baidu; Baidu; 百度一下，你就知道 - Baidu
+  - 课程代码：GEOL4003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%AE%9D%E7%9F%B3%E5%AD%A6%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：宝石学基础 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23629/>
+  - 查询：宝石学基础
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 宝石学基础（高晓英），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL4004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%AE%9D%E7%9F%B3%E5%AD%A6%E5%9F%BA%E7%A1%80%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："宝石学基础" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：
+  - 课程代码：GEOL4004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%8E%AF%E5%A2%83%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E5%8E%9F%E7%90%86%20USTC&type=repositories>
+  - 查询：环境地球化学原理 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/4341/>
+  - 查询：环境地球化学原理
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 环境地球化学原理（谢周清），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL4005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%8E%AF%E5%A2%83%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E5%8E%9F%E7%90%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："环境地球化学原理" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：有哪些信、达、不雅的翻译？ - 知乎; persona为什么会被翻译成女神异闻录？ - 知乎; 空之轨迹中的ATS，ADF，DEX，AGL，MOV，RNG各
+  - 课程代码：GEOL4005
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E5%88%86%E6%9E%90%20USTC&type=repositories>
+  - 查询：地球化学分析 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：GEOL4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27059/>
+  - 查询：地球化学分析
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 地球化学分析（李王晔, 陈伊翔），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：GEOL4006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%9C%B0%E7%90%83%E5%8C%96%E5%AD%A6%E5%88%86%E6%9E%90%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："地球化学分析" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Grok4.5和GPT5.6相继推出，能否改变Anthrop; 怎么看 Grok Bot 在 0.18.0 因为 Curso; SpaceXAI 发布 Grok 4.5，和 Cursor
+  - 课程代码：GEOL4006

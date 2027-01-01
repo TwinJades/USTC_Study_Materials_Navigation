@@ -1,0 +1,362 @@
+# 检索记录 · AI
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 62 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/AI.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-12-12 · GitHub · 已查看 · <https://github.com/ChangshuoShen/USTC-AI3002-25fall>
+  - 查询：#60 AI3002 2025 秋课程实验与书面作业仓库核对
+  - 检查范围：GitHub API 仓库元数据、README、完整文件树；HW1.pdf 与 LABs/Final-Project/final-project.pdf 首页；LAB1/README.md
+  - 说明：新增来源 gh-changshuoshen-ustc-ai3002-25fall，登记 3 条（书面作业 HW0—HW3、实验 LAB1—LAB3、强化学习大作业）；仓库匿名可访问、标 Apache-2.0，仅覆盖仓库自有内容；与已收 xinchengo/autoresearch-gomoku 为不同仓库，未合并；未核实有作业标答。
+  - 来源 ID：gh-changshuoshen-ustc-ai3002-25fall
+  - 课程代码：AI3002
+- 2026-12-12 · 公开网页 · 已查看 · <https://advancedguideforsds.gitbook.io/advancedguide/pei-yang-fang-an-jie-xi/da-er-chun-ji-xue-qi/shen-du-xue-xi-ji-chu-zhuan-ye-he-xin>
+  - 查询：#61 深度学习基础 2026 春实验和书面作业说明页核对
+  - 检查范围：指南页面全文；评课社区课程页 26300 的课程号与教师
+  - 说明：新增来源 advancedguide-sds-gitbook，登记 1 条学习资料（课程经验与实验作业概览）；页面非官方任务书，不含实验参数、原题附件或标答，不标为试卷或题库。课号依据页面课程简介与官方简介一致、2026 春两个平行课堂与评课社区 AI300302（何向南）及冯福利、王文杰班相符。
+  - 来源 ID：advancedguide-sds-gitbook、icourse-club
+  - 课程代码：AI3003
+- 2026-11-30 · 公开网页 · 已查看 · <https://git.ustc.edu.cn/ai1001b.05.2026fa/MBRS/-/blob/main/MBRS%E5%AE%9E%E9%AA%8C%E4%BB%8B%E7%BB%8D.pdf>
+  - 查询：#19 2026 秋 AI1001B.05 MBRS 图像数字水印实验
+  - 检查范围：课程群组、MBRS 仓库文件树和实验讲义第 11 章；匿名请求核对完整 PDF 字节与 SHA-256；与已收 CNN/GNN 条目比较。
+  - 说明：内容和文件入口独立，单独收录讲义，不登记原论文转载或云盘数据集。
+  - 来源 ID：ustcgit-ai1001b-2026fa-05
+  - 课程代码：AI1001B
+- 2026-11-23 · 公开网页 · 已查看 · <https://git.ustc.edu.cn/ai1001b.05.2026fa/CNN/-/raw/main/README.md>
+  - 查询：人工智能数学原理与算法B：CNN 与 GNN 综合实验（2026 秋 05 班）
+  - 检查范围：两个 README 均标明 AI1001B.05 与 2026 秋，并核读两份讲义的 LaTeX 源码。不同于已收录的 2025 年实验版本。
+  - 说明：登记公开原站入口；仅链接，不转载文件。
+  - 来源 ID：ustcgit-ai1001b-2026fa-05
+  - 课程代码：AI1001B
+- 2026-11-23 · 公开网页 · 已查看 · <https://git.ustc.edu.cn/zengyoucheng/ustc-ai-math-experiments-26fall-b/-/blob/main/README.md>
+  - 查询：人工智能数学原理与算法B：Python 与决策树实验（2026 秋）
+  - 检查范围：README 明确中国科大、课程全名和 2026 秋；核读实验 01 讲义正文及实验 02 说明。区别于 CNN/GNN 综合实验。
+  - 说明：仅登记公开实验入口，不转载课程文件。
+  - 来源 ID：ustcgit-zengyoucheng-ai1001b-26fall
+  - 课程代码：AI1001B
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/26224/#review-97235>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（2 件）；同一匿名原帖 2 个附件，整件 SHA-256 与字节数逐个实测；取样页 1/2/3。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26225/#review-98231>
+  - 查询：人工智能数学原理与算法B：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001B
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25963/#review-104676>
+  - 查询：人工智能导论A：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI2001A
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26224/#review-97204>
+  - 查询：机器学习A 第二讲：线性回归课件
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26224/#review-97204>
+  - 查询：机器学习A 第一次作业
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26106/#review-97655>
+  - 查询：人工智能与机器学习基础 Lab1 讲解
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26106/#review-97214>
+  - 查询：人工智能与机器学习基础 课程笔记
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26883/#review-106166>
+  - 查询：人工智能与机器学习基础 附加实验设计思路
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26299/#review-105018>
+  - 查询：深度学习基础 大作业报告
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26873/#review-106009>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：公开页面匿名可访问并已核对内容。
+  - 来源 ID：icourse-club、gh-lunarknight-ai-notes
+  - 课程代码：AI1001A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26873/#review-106009>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：助教个人主页（课程信息页），无具体学习材料
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001A
+- 2026-11-19 · 评课社区 · 重复或镜像 · <https://icourse.club/course/26873/#review-106009>
+  - 查询：评课包历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 duplicate。 主要理由：同一套 AI 课程笔记的静态阅读站点，仓库条目已收录，不重复计；与同一入口的首条候选重复（同页/同文件）。
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001A
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/26879/#review-106646>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：该点评未出现在课程匿名页，无法确认匿名可见。；匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001B
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26875/#review-106029>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：视频或录播页面，不构成可独立检索的学习资料。；点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。；站点首页、个人主页或院系介绍等通用页面，未提供该课具体学习内容。
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001B
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26227/#review-97021>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material；review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：AI1501
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 18 条候选，覆盖 1 个课程页、3 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 15 条、登录占位/无法匿名核验受阻 3 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：AI2001A
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/>
+  - 查询：评课社区 2026-10 快照点评资料回查（分片 01）
+  - 检查范围：分片 01 中本课 2 条候选，覆盖 1 个课程页、1 条点评；按公开 DOM 判据逐条核 href/src，登录占位附件计入受阻。
+  - 说明：公开 DOM 可直接定位 0 条、判非资料或重复 2 条、登录占位/无法匿名核验受阻 0 条；未使用包内直链反查。
+  - 来源 ID：icourse-club
+  - 课程代码：AI2001B
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/26224/#review-97235>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 4 条候选；有效或补入口 0 条；结果 blocked。 主要理由：anonymous_dom_login_placeholder
+  - 来源 ID：icourse-club
+  - 课程代码：AI3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26224/#review-97252>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。
+  - 来源 ID：icourse-club、gh-stardust-math-ml-a
+  - 课程代码：AI3001
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26224/#review-97242>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 11 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 11 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：AI3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26106/#review-97655>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 2 条；结果 reviewed。 主要理由：匿名回查原点评可见，目标公开可达，内容与课程相符。
+  - 来源 ID：icourse-club、gh-xinchengo-autoresearch-gomoku、gh-wanglulu-aiml26
+  - 课程代码：AI3002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26106/#review-97655>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 11 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 11 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：匿名访问返回 404，或为重复的项目演示页，无法作为材料入口。；逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。；在线工具、软件下载或平台文档，非课程学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/26106/#review-97655>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/26299/#review-105018>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名点评页对附件仅显示文件名与登录弹窗（data-target=#signin），未公开直链；未在独立公开原址核到同件，按规则不转交该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26300/#review-101682>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。
+  - 来源 ID：icourse-club、gh-cbyybc-deeplearning
+  - 课程代码：AI3003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26299/#review-101916>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：点评正文内嵌图片，内容为聊天记录、成绩分布、梗图或课堂照片等，非独立学习资料。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26885/#review-106049>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：逐张查看为点评随文插图（聊天记录、成绩截图、课件片段、梗图或照片），非卷面/图版笔记等独立学习材料。
+  - 来源 ID：icourse-club
+  - 课程代码：AI3004
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E7%AE%97%E6%B3%95A%20USTC&type=repositories>
+  - 查询：人工智能数学原理与算法A USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：AI1001A
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E7%AE%97%E6%B3%95B%20USTC&type=repositories>
+  - 查询：人工智能数学原理与算法B USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（repository search，仅第一页）已查看
+  - 说明：检索到候选仓库 Aster-Letter/ustc-ai-math-experiments-26fall-b，未逐一核验其课程归属，未登记为正式资源
+  - 课程代码：AI1001B
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E7%94%9F%E6%88%90%E5%BC%8F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A6%82%E8%BF%B0%20USTC&type=repositories>
+  - 查询：生成式人工智能概述 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：AI1501
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E5%8A%A8%E6%89%8B%E5%AD%A6%20AI%EF%BC%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%80%9A%E8%AF%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：动手学 AI：人工智能通识与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：AI1502M
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BAA%20USTC&type=repositories>
+  - 查询：人工智能导论A USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog、duxiaoyang-creator/USTC-Course-Materials
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog、eng-github-duxiaoyang-materials
+  - 课程代码：AI2001A
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BAB%20USTC&type=repositories>
+  - 查询：人工智能导论B USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页 + 已登记种子仓库完整 tree 按课程名/代码匹配；命中 15172658790/Blog、duxiaoyang-creator/USTC-Course-Materials
+  - 说明：命中的种子仓库目录已用于资源条目；搜索首页另见候选仓库 0 个
+  - 来源 ID：gh-15172658790-blog、eng-github-duxiaoyang-materials
+  - 课程代码：AI2001B
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0A%20USTC&type=repositories>
+  - 查询：机器学习A USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 来源 ID：gh-guidongnan、gh-ustc-cs-resources、eng-github-melmaphother、gh-ustc-ai-sgy-ustc-ai-sgy-io、gh-wloner0809
+  - 课程代码：AI3001
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：人工智能与机器学习基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：AI3002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/search?q=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：深度学习基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（repository search，仅第一页）已查看
+  - 说明：检索到候选仓库 muziyue1118/USTCpython-Lab2，未逐一核验其课程归属，未登记为正式资源
+  - 课程代码：AI3003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：优化理论基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：AI3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E7%AE%97%E6%B3%95A>
+  - 查询：人工智能数学原理与算法A
+  - 检查范围：搜索页返回 10 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 4 条
+  - 说明：同名课程页：人工智能数学原理与算法A、人工智能数学原理与算法A（唐建）、人工智能数学原理与算法A（周熠）、人工智能数学原理与算法A（李勇）；icourse-nos 证据 3 页：https://icourse.club/course/25135/；https://icourse.club/course/26293/；https://icourse.club/course/26295/；课程号前缀匹配 2/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E7%AE%97%E6%B3%95B>
+  - 查询：人工智能数学原理与算法B
+  - 检查范围：搜索页返回 10 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 10 条
+  - 说明：同名课程页：人工智能数学原理与算法B（唐建）、人工智能数学原理与算法B（陈晓辉）、人工智能数学原理与算法B（程万）、人工智能数学原理与算法B（康奇宇）；icourse-nos 证据 3 页：https://icourse.club/course/26877/；https://icourse.club/course/26296/；https://icourse.club/course/26226/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI1001B
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%94%9F%E6%88%90%E5%BC%8F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A6%82%E8%BF%B0>
+  - 查询：生成式人工智能概述
+  - 检查范围：搜索页返回 4 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 4 条
+  - 说明：同名课程页：生成式人工智能概述（李志慧, 张岸）、生成式人工智能概述（杨勋, 刘武, 常晓军）、生成式人工智能概述（李志慧, 张岸, 于灵云）、生成式人工智能概述（杨勋, 刘武, 常晓军...）；icourse-nos 证据 3 页：https://icourse.club/course/26227/；https://icourse.club/course/26052/；https://icourse.club/course/26525/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI1501
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%8A%A8%E6%89%8B%E5%AD%A6%20AI%EF%BC%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%80%9A%E8%AF%86%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：动手学 AI：人工智能通识与实践
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：动手学 AI：人工智能通识与实践（慕课教师）；icourse-nos 证据 1 页：https://icourse.club/course/26880/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI1502M
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BAA>
+  - 查询：人工智能导论A
+  - 检查范围：搜索页返回 5 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 2 条
+  - 说明：同名课程页：人工智能导论A（於俊）、人工智能导论A（王子磊, 查正军, 熊志伟）；icourse-nos 证据 3 页：https://icourse.club/course/25963/；https://icourse.club/course/26881/；https://icourse.club/course/25840/；课程号前缀匹配 1/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI2001A
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BAB>
+  - 查询：人工智能导论B
+  - 检查范围：搜索页返回 3 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 2 条
+  - 说明：同名课程页：人工智能导论B（王子磊, 於俊）、人工智能导论B（陈晓辉, 秦晓卫）；icourse-nos 证据 3 页：https://icourse.club/course/26881/；https://icourse.club/course/25840/；https://icourse.club/course/26896/；课程号前缀匹配 2/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI2001B
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0A>
+  - 查询：机器学习A
+  - 检查范围：搜索页返回 10 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 3 条
+  - 说明：同名课程页：机器学习A（王杰）、机器学习A（常晓军, 李志慧）、机器学习A（王杰, 冯文杰）；icourse-nos 证据 3 页：https://icourse.club/course/26452/；https://icourse.club/course/25353/；https://icourse.club/course/26755/；课程号前缀匹配 0/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80>
+  - 查询：人工智能与机器学习基础
+  - 检查范围：搜索页返回 4 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 4 条
+  - 说明：同名课程页：人工智能与机器学习基础（张岸）、人工智能与机器学习基础（王翔）、人工智能与机器学习基础（王翔, 张岸）、人工智能与机器学习基础（冯文杰）；icourse-nos 证据 3 页：https://icourse.club/course/26883/；https://icourse.club/course/26882/；https://icourse.club/course/26106/；课程号前缀匹配 3/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80>
+  - 查询：深度学习基础
+  - 检查范围：搜索页返回 7 条同名课程，实际打开 3 个课程页读取课程号/教师；名称完全匹配 2 条
+  - 说明：同名课程页：深度学习基础（何向南）、深度学习基础（冯福利, 王文杰）；icourse-nos 证据 3 页：https://icourse.club/course/26300/；https://icourse.club/course/26299/；https://icourse.club/course/26337/；课程号前缀匹配 2/3，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80>
+  - 查询：优化理论基础
+  - 检查范围：搜索页返回 1 条同名课程，实际打开 1 个课程页读取课程号/教师；名称完全匹配 1 条
+  - 说明：同名课程页：优化理论基础（陈景润）；icourse-nos 证据 1 页：https://icourse.club/course/26885/；课程号前缀匹配 1/1，未匹配页仅作同名课程参考、不当作该课程代码证据（课程号可含教学班后缀）
+  - 来源 ID：icourse-club
+  - 课程代码：AI3004
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E7%AE%97%E6%B3%95A%22%20site%3Austc.edu.cn>
+  - 查询："人工智能数学原理与算法A" site:ustc.edu.cn; "人工智能数学原理与算法A" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（github.com），未逐一打开，未确认为资源
+  - 课程代码：AI1001A
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%95%B0%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E7%AE%97%E6%B3%95B%22%20site%3Austc.edu.cn>
+  - 查询："人工智能数学原理与算法B" site:ustc.edu.cn; "人工智能数学原理与算法B" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「人工智能数学原理与算法B USTC 课件」两查询；实际打开 mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「人工智能数学原理与算法B」；搜索另命中 5 个 ustc/github 结果
+  - 课程代码：AI1001B
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%94%9F%E6%88%90%E5%BC%8F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%A6%82%E8%BF%B0%22%20site%3Austc.edu.cn>
+  - 查询："生成式人工智能概述" site:ustc.edu.cn; "生成式人工智能概述" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（saids.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：AI1501
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8A%A8%E6%89%8B%E5%AD%A6%20AI%EF%BC%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%80%9A%E8%AF%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："动手学 AI：人工智能通识与实践" site:ustc.edu.cn; "动手学 AI：人工智能通识与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：AI1502M
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BAA%22%20site%3Austc.edu.cn>
+  - 查询："人工智能导论A" site:ustc.edu.cn; "人工智能导论A" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：AI2001A
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%BC%E8%AE%BAB%22%20site%3Austc.edu.cn>
+  - 查询："人工智能导论B" site:ustc.edu.cn; "人工智能导论B" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：AI2001B
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0A%22%20site%3Austc.edu.cn>
+  - 查询："机器学习A" site:ustc.edu.cn; "机器学习A" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「机器学习A USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：AI3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E4%B8%8E%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："人工智能与机器学习基础" site:ustc.edu.cn; "人工智能与机器学习基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「人工智能与机器学习基础 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 4 个 ustc/github 结果
+  - 课程代码：AI3002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："深度学习基础" site:ustc.edu.cn; "深度学习基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「深度学习基础 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「」；搜索另命中 7 个 ustc/github 结果
+  - 课程代码：AI3003
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："优化理论基础" site:ustc.edu.cn; "优化理论基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（zsb.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：AI3004

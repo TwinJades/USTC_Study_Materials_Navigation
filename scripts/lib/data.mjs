@@ -1017,6 +1017,7 @@ function mirrorCoverageSignature(coverage) {
   return JSON.stringify({
     years,
     academic_years: academicYears,
+    offering_year: coverage.offering_year ?? null,
     exam_kind: coverage.exam_kind ?? null,
     exam_form: coverage.exam_form ?? null,
     has_solutions: coverage.has_solutions ?? null,
@@ -1422,6 +1423,7 @@ function validateSourcesList(sources, collector) {
 const COVERAGE_KEYS = Object.freeze([
   'years',
   'academic_years',
+  'offering_year',
   'exam_kind',
   'exam_form',
   'has_solutions',
@@ -1471,6 +1473,17 @@ function validateCoverage(coverage, resourceType, file, pathText, collector) {
         }
         seen.add(value);
       }
+    }
+  }
+
+  // 可选开课年：实际开课的公历年，不是考试年，也不是学年起始年；未知时整个省略，不写 null。
+  if (coverage.offering_year !== undefined) {
+    if (
+      !Number.isInteger(coverage.offering_year) ||
+      coverage.offering_year < 1900 ||
+      coverage.offering_year > 2100
+    ) {
+      collector.error(file, `${pathText}.offering_year`, '开课年必须是 1900—2100 的整数');
     }
   }
 

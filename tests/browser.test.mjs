@@ -5,7 +5,8 @@
  * DevTools 协议（Node 内置 WebSocket）执行页面脚本并读取计算样式。
  * 合成 catalog 只存在于内存与临时 HTTP 服务中，不写入仓库或 dist。
  */
-import test from 'node:test';
+import test, { after } from 'node:test';
+import { browserArgs, browserSuite } from './support/browser-session.mjs';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { createReadStream, existsSync } from 'node:fs';
@@ -316,7 +317,10 @@ async function startSiteServer(catalog, { failDataPath, prefix = '', onDataReque
       sendText(response, 400, 'bad request');
       return;
     }
-    if (pathname === failDataPath) return sendText(response, 503, 'data unavailable');
+    if (pathname === failDataPath) {
+      failDataPath = null;
+      return sendText(response, 503, 'data unavailable');
+    }
     const course = courseFiles.get(pathname.slice(1));
     if (pathname === '/data/site/index.json' || course) {
       const body = JSON.stringify(course ? courseData(course) : index);
@@ -401,7 +405,7 @@ const delay = (milliseconds) => new Promise((resolve) => setTimeout(resolve, mil
 function launchBrowser(executable, userDataDir) {
   const child = spawn(
     executable,
-    [
+    browserArgs([
       '--headless=new',
       '--disable-gpu',
       '--hide-scrollbars',
@@ -420,7 +424,7 @@ function launchBrowser(executable, userDataDir) {
       `--user-data-dir=${userDataDir}`,
       '--window-size=1280,900',
       'about:blank',
-    ],
+    ]),
     { stdio: ['ignore', 'ignore', 'pipe'], windowsHide: true },
   );
   let stderr = '';
@@ -438,7 +442,7 @@ function launchBrowser(executable, userDataDir) {
   };
 }
 
-async function waitForDevToolsPort(portFile, browser) {
+async function waitForDevToolsUrl(portFile, browser) {
   const deadline = Date.now() + 20000;
   while (Date.now() < deadline) {
     if (browser.launchError()) {
@@ -449,42 +453,17 @@ async function waitForDevToolsPort(portFile, browser) {
     }
     try {
       const content = await readFile(portFile, 'utf8');
-      const [portLine] = content.trim().split(/\r?\n/u);
+      const [portLine, endpoint] = content.trim().split(/\r?\n/u);
       const port = Number(portLine);
-      if (Number.isInteger(port) && port > 0) return port;
+      if (Number.isInteger(port) && port > 0 && endpoint?.startsWith('/devtools/browser/')) {
+        return `ws://127.0.0.1:${port}${endpoint}`;
+      }
     } catch {
       // 端口文件尚未生成。
     }
     await delay(50);
   }
   throw new Error(`等待 DevTools 端口超时：${browser.stderr()}`);
-}
-
-async function fetchJson(url) {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`HTTP ${response.status}：${url}`);
-  return response.json();
-}
-
-async function waitForPageTarget(port, browser) {
-  const deadline = Date.now() + 10000;
-  while (Date.now() < deadline) {
-    try {
-      const targets = await fetchJson(`http://127.0.0.1:${port}/json/list`);
-      const page = targets.find((target) => target.type === 'page' && target.webSocketDebuggerUrl);
-      if (page) return page;
-    } catch {
-      // 浏览器尚未就绪。
-    }
-    if (browser.launchError()) {
-      throw new Error(`浏览器启动失败：${browser.launchError().message}`);
-    }
-    if (browser.child.exitCode !== null) {
-      throw new Error(`浏览器提前退出（code=${browser.child.exitCode}）：${browser.stderr()}`);
-    }
-    await delay(50);
-  }
-  throw new Error(`等待页面 target 超时：${browser.stderr()}`);
 }
 
 function createCdpClient(webSocket) {
@@ -502,6 +481,7 @@ function createCdpClient(webSocket) {
     const entry = pending.get(message.id);
     if (!entry) return;
     pending.delete(message.id);
+    clearTimeout(entry.timer);
     if (message.error) {
       entry.reject(new Error(`${message.error.message}（code=${message.error.code}）`));
     } else {
@@ -510,18 +490,29 @@ function createCdpClient(webSocket) {
   });
 
   webSocket.addEventListener('close', () => {
-    for (const entry of pending.values()) entry.reject(new Error('CDP 连接已关闭。'));
+    for (const entry of pending.values()) {
+      clearTimeout(entry.timer);
+      entry.reject(new Error('CDP 连接已关闭。'));
+    }
     pending.clear();
   });
 
-  function send(method, params = {}) {
+  function send(method, params = {}, sessionId) {
     return new Promise((resolve, reject) => {
-      const id = (nextId += 1);
-      pending.set(id, { resolve, reject });
-      webSocket.send(JSON.stringify({ id, method, params }));
+      if (webSocket.readyState !== WebSocket.OPEN) throw new Error('共享浏览器已断开，不再重启。');
+      const id = ++nextId;
+      const timer = setTimeout(() => {
+        pending.delete(id);
+        reject(new Error(`CDP 命令超时：${method}`));
+      }, 20000);
+      pending.set(id, { resolve, reject, timer });
+      webSocket.send(JSON.stringify({ id, method, params, sessionId }));
     });
   }
+  return { send, session: (id) => pageClient((method, params) => send(method, params, id)) };
+}
 
+function pageClient(send) {
   async function evaluate(expression) {
     const result = await send('Runtime.evaluate', {
       expression,
@@ -556,16 +547,24 @@ function createCdpClient(webSocket) {
     );
   }
 
-  return { send, evaluate, waitFor, close: () => webSocket.close() };
+  return { send, evaluate, waitFor };
 }
 
 function connectWebSocket(url) {
   return new Promise((resolve, reject) => {
     const webSocket = new WebSocket(url);
-    webSocket.addEventListener('open', () => resolve(webSocket), { once: true });
-    webSocket.addEventListener('error', () => reject(new Error(`WebSocket 连接失败：${url}`)), {
-      once: true,
-    });
+    const timer = setTimeout(() => {
+      reject(new Error('浏览器调试连接超时'));
+      webSocket.close();
+    }, 10000);
+    webSocket.onopen = () => {
+      clearTimeout(timer);
+      resolve(webSocket);
+    };
+    webSocket.onerror = () => {
+      clearTimeout(timer);
+      reject(new Error(`WebSocket 连接失败：${url}`));
+    };
   });
 }
 
@@ -574,7 +573,7 @@ function connectWebSocket(url) {
 /* ------------------------------------------------------------------ */
 
 async function stopBrowser(browser) {
-  if (!browser || !browser.child.pid || browser.child.exitCode !== null) return;
+  if (!browser?.child.pid || browser.child.exitCode !== null || browser.child.signalCode) return;
   if (process.platform === 'win32') {
     spawnSync('taskkill', ['/pid', String(browser.child.pid), '/T', '/F'], {
       stdio: 'ignore',
@@ -603,36 +602,7 @@ test(
     timeout: 90000,
   },
   async (t) => {
-    const catalog = createFixtureCatalog();
-    const { server, origin } = await startSiteServer(catalog);
-    const userDataDir = await mkdtemp(path.join(os.tmpdir(), 'ustc-nav-browser-'));
-    let browser = null;
-    let cdp = null;
-
-    t.after(async () => {
-      try {
-        cdp?.close();
-      } catch {
-        // 已关闭。
-      }
-      await stopBrowser(browser);
-      await new Promise((resolve) => server.close(resolve));
-      await rm(userDataDir, {
-        recursive: true,
-        force: true,
-        maxRetries: 10,
-        retryDelay: 200,
-      }).catch(() => {});
-    });
-
-    browser = launchBrowser(BROWSER_PATH, userDataDir);
-    const port = await waitForDevToolsPort(path.join(userDataDir, 'DevToolsActivePort'), browser);
-    const target = await waitForPageTarget(port, browser);
-    const webSocket = await connectWebSocket(target.webSocketDebuggerUrl);
-    cdp = createCdpClient(webSocket);
-    await cdp.send('Page.enable');
-    await cdp.send('Runtime.enable');
-
+    const { origin, cdp } = await openBrowserEnv(t);
     const courseUrl = `${origin}/course.html?code=${encodeURIComponent(COURSE_CODE)}`;
     await cdp.send('Page.navigate', { url: courseUrl });
     try {
@@ -804,53 +774,40 @@ test(
   },
 );
 
+let browser;
+let socket;
+let userDataDir;
+const openContext = browserSuite(async () => {
+  userDataDir = await mkdtemp(path.join(os.tmpdir(), 'ustc-nav-browser-'));
+  browser = launchBrowser(BROWSER_PATH, userDataDir);
+  const url = await waitForDevToolsUrl(path.join(userDataDir, 'DevToolsActivePort'), browser);
+  socket = await connectWebSocket(url);
+  return createCdpClient(socket);
+});
+
+after(async () => {
+  try {
+    socket?.close();
+    await stopBrowser(browser);
+  } finally {
+    if (userDataDir) {
+      await rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 });
+    }
+  }
+});
+
 async function openBrowserEnv(t, options = {}) {
+  const openTab = await openContext(t);
   const catalog = options.catalog ?? createFixtureCatalog();
   const { server, origin } = await startSiteServer(catalog, options);
-  const userDataDir = await mkdtemp(path.join(os.tmpdir(), 'ustc-nav-browser-'));
-  const browser = launchBrowser(BROWSER_PATH, userDataDir);
-  const port = await waitForDevToolsPort(path.join(userDataDir, 'DevToolsActivePort'), browser);
-  const target = await waitForPageTarget(port, browser);
-  const webSocket = await connectWebSocket(target.webSocketDebuggerUrl);
-  const cdp = createCdpClient(webSocket);
-  await cdp.send('Page.enable');
-  await cdp.send('Runtime.enable');
-
-  const extraClients = [];
-  t.after(async () => {
-    for (const client of extraClients) {
-      try {
-        client.close();
-      } catch {
-        // 已关闭。
-      }
-    }
-    try {
-      cdp.close();
-    } catch {
-      // 已关闭。
-    }
-    await stopBrowser(browser);
-    await new Promise((resolve) => server.close(resolve));
-    await rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 200 }).catch(
-      () => {},
-    );
-  });
-
-  async function openTab(url) {
-    const { targetId } = await cdp.send('Target.createTarget', { url });
-    const targets = await fetchJson(`http://127.0.0.1:${port}/json/list`);
-    const found = targets.find((entry) => entry.id === targetId && entry.webSocketDebuggerUrl);
-    if (!found) throw new Error(`找不到新建标签页 target：${targetId}`);
-    const ws = await connectWebSocket(found.webSocketDebuggerUrl);
-    const client = createCdpClient(ws);
-    extraClients.push(client);
-    await client.send('Page.enable');
-    await client.send('Runtime.enable');
-    return client;
-  }
-
-  return { origin, cdp, openTab };
+  t.after(
+    () =>
+      new Promise((resolve) => {
+        server.close(resolve);
+        server.closeAllConnections();
+      }),
+  );
+  return { origin, cdp: await openTab('about:blank'), openTab };
 }
 
 test(
@@ -1157,7 +1114,9 @@ test(
 
     for (const viewport of [
       { width: 320, height: 720, deviceScaleFactor: 2, mobile: true },
+      { width: 385, height: 800, deviceScaleFactor: 2, mobile: true },
       { width: 390, height: 844, deviceScaleFactor: 2, mobile: true },
+      { width: 417, height: 844, deviceScaleFactor: 2, mobile: true },
       { width: 800, height: 900, deviceScaleFactor: 1, mobile: false },
       { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false },
     ]) {
@@ -1255,11 +1214,15 @@ test(
   async (t) => {
     const { origin, cdp } = await openBrowserEnv(t, { failDataPath: '/data/site/index.json' });
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(`document.querySelector('#load-error')?.textContent.includes('请刷新页面')`);
+    await cdp.waitFor(
+      `document.querySelector('#load-error')?.textContent.includes('课程目录加载失败')`,
+    );
     assert.equal(
       await cdp.evaluate(`document.querySelector('#load-error').checkVisibility()`),
       true,
     );
+    await cdp.evaluate(`document.querySelector('#load-error button').click()`);
+    await cdp.waitFor(`document.querySelectorAll('#course-list li').length === 2`);
   },
 );
 
@@ -1319,6 +1282,8 @@ test(
       `document.querySelector('#load-error')?.textContent.startsWith('课程详情加载失败')`,
     );
     assert.equal(await cdp.evaluate(`document.querySelector('#not-found').hidden`), true);
+    await cdp.evaluate(`document.querySelector('#load-error button').click()`);
+    await cdp.waitFor(`document.querySelector('#course-title')?.textContent.includes('数学分析')`);
   },
 );
 
@@ -1786,7 +1751,7 @@ test(
 );
 
 test(
-  '课程详情筛选联动计数与隐藏、默认仅看含解答、零解答兜底与持久化记忆',
+  '课程详情默认显示全部，手动筛选联动计数与隐藏、零解答兜底与持久化记忆',
   {
     skip: BROWSER_PATH
       ? false
@@ -2151,7 +2116,7 @@ test(
     // 模拟不提供 Map.groupBy 的浏览器，页面仍须渲染和筛选试卷分组。
     await cdp.send('Page.addScriptToEvaluateOnNewDocument', { source: 'delete Map.groupBy;' });
 
-    // 先验证零解答课程即使首次默认「仅看含解答」，也不会隐藏已有资料。
+    // 零解答课程不隐藏已有资料。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=NOSOL2002` });
     await cdp.waitFor(
       `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
@@ -2164,7 +2129,7 @@ test(
       '无解答资料课程不应被默认「仅看含解答」全部藏掉',
     );
 
-    // 打开有混合解答与需登录资料的课程：默认开启「仅看含解答」。
+    // 有混合解答与需登录资料的课程，首次也应展示全部。
     await cdp.send('Page.navigate', { url: `${origin}/course.html?code=EXAM2001` });
     await cdp.waitFor(
       `document.readyState === 'complete' && document.querySelector('[data-filter-kind="only-solution"]') !== null`,
@@ -2205,6 +2170,10 @@ test(
       };
     })()`;
 
+    const initial = await cdp.evaluate(readCourseDetail);
+    assert.equal(initial.solPressed, 'false');
+    assert.equal(initial.visibleItems, 10);
+    await cdp.evaluate(`document.querySelector('[data-filter-kind="only-solution"]').click()`);
     const state1 = await cdp.evaluate(readCourseDetail);
     assert.equal(state1.solPressed, 'true');
     assert.equal(state1.openPressed, 'false');
@@ -2287,6 +2256,58 @@ test(
 );
 
 test(
+  '同源标签在不同用例上下文中隔离，同一上下文共享存储',
+  { skip: !BROWSER_PATH, timeout: 60000 },
+  async (t) => {
+    const { origin, cdp, openTab } = await openBrowserEnv(t);
+    await cdp.send('Page.navigate', { url: origin });
+    await cdp.waitFor(`document.body?.dataset.page === 'index'`);
+    await cdp.evaluate(`localStorage.setItem('isolation-test', 'first')`);
+    const same = await openTab(origin);
+    const other = await (await openContext(t))(origin);
+    for (const page of [same, other]) await page.waitFor(`document.body?.dataset.page === 'index'`);
+    assert.equal(await same.evaluate(`localStorage.getItem('isolation-test')`), 'first');
+    assert.equal(await other.evaluate(`localStorage.getItem('isolation-test')`), null);
+  },
+);
+
+test(
+  '浏览全部包含未收录课，浏览器后退与面包屑都恢复翻页位置',
+  { skip: !BROWSER_PATH, timeout: 60000 },
+  async (t) => {
+    const data = createFixtureDataset();
+    for (let i = 0; i < 90; i++) {
+      const code = 'Z' + String(i).padStart(3, '0');
+      data.courses.push({ code, name: '无资料课程 ' + i });
+      data.courseMetadata[code] = { kind: 'common', tags: ['math'] };
+    }
+    const { origin, cdp } = await openBrowserEnv(t, { catalog: buildCatalog(data) });
+    await cdp.send('Page.navigate', { url: origin });
+    await cdp.waitFor(`document.querySelector('#hero-pulse')?.hidden === false`);
+    await cdp.evaluate(`document.querySelector('#hero-browse-all').click()`);
+    await cdp.waitFor(`document.querySelector('#page-status').textContent.includes('93 门')`);
+    await cdp.evaluate(`document.querySelector('#next-page').click()`);
+    const restored = `document.querySelector('#page-status')?.textContent.includes('第 2 / 2 页')`;
+    await cdp.waitFor(restored);
+    const first = await cdp.evaluate(`document.querySelector('#course-list .course-link').href`);
+    for (const back of ['history.back()', 'document.querySelector(".breadcrumb a").click()']) {
+      await cdp.evaluate(`window.scrollTo({top:900,behavior:'instant'})`);
+      await cdp.waitFor(`scrollY === 900`);
+      await cdp.evaluate(`document.querySelector('#course-list .course-link').click()`);
+      await cdp.waitFor(
+        `document.body?.dataset.page === 'course' && document.querySelector('.breadcrumb a')?.search.includes('page=2')`,
+      );
+      await cdp.evaluate(back);
+      await cdp.waitFor(restored + ' && Math.abs(scrollY - 900) <= 1');
+      assert.equal(
+        await cdp.evaluate(`document.querySelector('#course-list .course-link').href`),
+        first,
+      );
+    }
+  },
+);
+
+test(
   '从课程详情页点击「返回课程目录」保留首页搜索框内容与筛选条件',
   {
     skip: BROWSER_PATH
@@ -2301,6 +2322,21 @@ test(
       `document.readyState === 'complete' && document.querySelectorAll('#course-list li').length === 2`,
     );
 
+    // 输入法确认前不提交中间串，确认后才更新地址和筛选结果。
+    await cdp.evaluate(`(() => {
+      const q = document.querySelector('#q');
+      q.dispatchEvent(new CompositionEvent('compositionstart'));
+      q.value = 'shu';
+      q.dispatchEvent(new InputEvent('input', {isComposing:true,bubbles:true}));
+      q.form.requestSubmit();
+    })()`);
+    assert.equal(await cdp.evaluate('location.search'), '');
+    await cdp.evaluate(`(() => {
+      const q = document.querySelector('#q');
+      q.value = '数学分析';
+      q.dispatchEvent(new CompositionEvent('compositionend'));
+    })()`);
+    await cdp.waitFor(`new URLSearchParams(location.search).get('q') === '数学分析'`);
     // 在首页输入搜索词，筛选出单门课程。
     await cdp.evaluate(`(() => {
       const input = document.querySelector('#q');

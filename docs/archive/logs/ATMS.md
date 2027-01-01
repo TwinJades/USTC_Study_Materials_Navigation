@@ -1,0 +1,135 @@
+# 检索记录 · ATMS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 24 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/ATMS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%AF%AD%E8%A8%80%E5%92%8C%E7%A7%91%E5%AD%A6%E5%BB%BA%E6%A8%A1%20USTC&type=repositories>
+  - 查询：计算机语言和科学建模 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21998/>
+  - 查询：计算机语言和科学建模
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 计算机语言和科学建模（赵纯），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%AF%AD%E8%A8%80%E5%92%8C%E7%A7%91%E5%AD%A6%E5%BB%BA%E6%A8%A1%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："计算机语言和科学建模" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：在线计算器 - 科学计算器; 计算机（用于高速计算的电子机器）_百度百科; 计算器 - 科学计算器在线使用 - 网页在线计算机
+  - 课程代码：ATMS4001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%A7%E6%B0%94%E7%A7%91%E5%AD%A6%E5%9F%BA%E7%A1%80%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：大气科学基础实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21792/>
+  - 查询：大气科学基础实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 大气科学基础实习（郑建秋, 韩於利），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%A7%E6%B0%94%E7%A7%91%E5%AD%A6%E5%9F%BA%E7%A1%80%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："大气科学基础实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：【免费下载】 SunloginClient向日葵官方最新包w; 向日葵远程控制操作方法 远程控制向日葵快速上手-电脑 ...; 向日葵远程桌面 - 贝锐向日葵官网
+  - 课程代码：ATMS4002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=Python%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96%E5%8F%8A%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E5%BA%94%E7%94%A8%20USTC&type=repositories>
+  - 查询：Python数据可视化及地球科学应用 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22491/>
+  - 查询：Python数据可视化及地球科学应用
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 Python数据可视化及地球科学应用（周任君），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22Python%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96%E5%8F%8A%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6%E5%BA%94%E7%94%A8%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："Python数据可视化及地球科学应用" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Welcome to Python.org; Download Python \| Python.org; Python 基础教程 \| 菜鸟教程
+  - 课程代码：ATMS4003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%85%A8%E7%90%83%E5%8F%98%E5%8C%96I%20USTC&type=repositories>
+  - 查询：全球变化I USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21999/>
+  - 查询：全球变化I
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 全球变化I（张晓林），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%85%A8%E7%90%83%E5%8F%98%E5%8C%96I%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："全球变化I" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Surfshark官网全解：2025年选VPN，你得避开的坑; Surfshark: identity & scam pro; Surfshark VPN - Download and i
+  - 课程代码：ATMS4004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%85%A8%E7%90%83%E5%8F%98%E5%8C%96II%20USTC&type=repositories>
+  - 查询：全球变化II USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22492/>
+  - 查询：全球变化II
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 全球变化II（朱仁斌），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%85%A8%E7%90%83%E5%8F%98%E5%8C%96II%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："全球变化II" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：我在网上用软件批量抢购秒杀商品是否犯法？ - 知乎; 闲鱼上售卖的代拍秒杀软件安全吗。? - 知乎; 淘宝演唱会代拍是怎么保证高成功率的。？ - 知乎
+  - 课程代码：ATMS4005
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%8F%A4%E6%B0%94%E5%80%99%E5%AD%A6%E5%8E%9F%E7%90%86%20USTC&type=repositories>
+  - 查询：古气候学原理 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22493/>
+  - 查询：古气候学原理
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 古气候学原理（周鑫），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%8F%A4%E6%B0%94%E5%80%99%E5%AD%A6%E5%8E%9F%E7%90%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："古气候学原理" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：如何评价 Gemini 3.6 Flash？ - 知乎; 26年1月31日，你们的Gemini还能用吗？ - 知乎; How to Get in Good with Your B
+  - 课程代码：ATMS4006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%B0%94%E5%80%99%E5%AD%A6%E6%A6%82%E8%AE%BA%20USTC&type=repositories>
+  - 查询：气候学概论 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4009
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23479/>
+  - 查询：气候学概论
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 气候学概论（马明, 仲雷），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4009
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%B0%94%E5%80%99%E5%AD%A6%E6%A6%82%E8%AE%BA%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："气候学概论" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Download DeepSeek; DeepSeek \| 深度求索; DeepSeek \| 深度求索AI大模型 - DeepSee
+  - 课程代码：ATMS4009
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%A7%E6%B0%94%E7%A7%91%E5%AD%A6%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：大气科学综合实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：ATMS4010
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22995/>
+  - 查询：大气科学综合实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 大气科学综合实习（马明），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：ATMS4010
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%A7%E6%B0%94%E7%A7%91%E5%AD%A6%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："大气科学综合实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：原创动画｜检查身体,动漫,动画短片,好看视频; 体检的里番漫画_漫画搜索_动漫屋; 盘点动漫里那些体检的名场面 - 爱奇艺
+  - 课程代码：ATMS4010

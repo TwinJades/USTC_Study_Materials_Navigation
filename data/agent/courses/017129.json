@@ -19,11 +19,12 @@
           2026
         ],
         "academic_years": [],
+        "offering_year": 2026,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2026；文件：2026SPfinal.pdf；完整文件 SHA-256 53ce73acf2664c9a…，1003308 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2026；文件：2026SPfinal.pdf；完整文件 SHA-256 53ce73acf2664c9a…，1003308 字节；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2026春 行「期末考试」的文件链接与授课教师栏（冯群强），不据此认定命题人。"
       },
       "locations": [
         {
@@ -42,7 +43,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2026-midterm-2026spmid",
@@ -55,11 +56,12 @@
           2026
         ],
         "academic_years": [],
+        "offering_year": 2026,
         "exam_kind": "midterm",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2026；文件：2026SPmid.pdf；完整文件 SHA-256 6be7dd9195e67169…，61281 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2026；文件：2026SPmid.pdf；完整文件 SHA-256 6be7dd9195e67169…，61281 字节；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2026春 行「期中考试」的文件链接与授课教师栏（冯群强），不据此认定命题人。"
       },
       "locations": [
         {
@@ -78,7 +80,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2025-final-2025spfinal",
@@ -91,11 +93,12 @@
           2025
         ],
         "academic_years": [],
+        "offering_year": 2025,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2025；文件：2025SPfinal.pdf；完整文件 SHA-256 34cf37c27ef62d92…，373037 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2025；文件：2025SPfinal.pdf；完整文件 SHA-256 34cf37c27ef62d92…，373037 字节；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2025春 行「期末考试」的文件链接与授课教师栏（冯群强），不据此认定命题人。"
       },
       "locations": [
         {
@@ -114,7 +117,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2023-final-2023spfinal",
@@ -127,11 +130,12 @@
           2023
         ],
         "academic_years": [],
+        "offering_year": 2023,
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2023；文件：2023SPfinal.pdf；完整文件 SHA-256 71f2c825c0631eca…，3521462 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2023；文件：2023SPfinal.pdf；完整文件 SHA-256 71f2c825c0631eca…，3521462 字节；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2023春 行「期末考试」的文件链接与授课教师栏（胡太忠），不据此认定命题人。"
       },
       "locations": [
         {
@@ -150,7 +154,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2023-midterm-2023spmid",
@@ -163,11 +167,12 @@
           2023
         ],
         "academic_years": [],
+        "offering_year": 2023,
         "exam_kind": "midterm",
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2023；文件：2023SPmid.pdf；完整文件 SHA-256 f8bac49822f972a8…，3525031 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2023；文件：2023SPmid.pdf；完整文件 SHA-256 f8bac49822f972a8…，3525031 字节；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2023春 行「期中考试」的文件链接与授课教师栏（胡太忠），不据此认定命题人。"
       },
       "locations": [
         {
@@ -186,7 +191,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2022-final-2022spfinal",
@@ -311,7 +316,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2013；文件：2020Fstochfinal.pdf；完整文件 SHA-256 85b7307f57a34324…，556338 字节；最终年份取 2020（按链接标签或卷面）"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2013；文件：2020Fstochfinal.pdf；完整文件 SHA-256 85b7307f57a34324…，556338 字节；最终年份取 2020（按链接标签或卷面）；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2013、15、16、17-20秋 行「期末考试」的文件链接与授课教师栏（胡太忠），不据此认定命题人。"
       },
       "locations": [
         {
@@ -330,7 +335,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2020-midterm-2020fstochmid",
@@ -347,7 +352,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2013；文件：2020Fstochmid.pdf；完整文件 SHA-256 fd6334b033f28919…，148744 字节；最终年份取 2020（按链接标签或卷面）"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2013；文件：2020Fstochmid.pdf；完整文件 SHA-256 fd6334b033f28919…，148744 字节；最终年份取 2020（按链接标签或卷面）；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2013、15、16、17-20秋 行「期中考试」的文件链接与授课教师栏（胡太忠），不据此认定命题人。"
       },
       "locations": [
         {
@@ -366,7 +371,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2019-midterm-2019fstoch",
@@ -383,7 +388,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2013；文件：2019Fstoch.pdf；完整文件 SHA-256 9f6ebf8737f2c5d4…，1471042 字节；最终年份取 2019（按链接标签或卷面）"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2013；文件：2019Fstoch.pdf；完整文件 SHA-256 9f6ebf8737f2c5d4…，1471042 字节；最终年份取 2019（按链接标签或卷面）；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2013、15、16、17-20秋 行「期中考试」的文件链接与授课教师栏（胡太忠），不据此认定命题人。"
       },
       "locations": [
         {
@@ -402,7 +407,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2015-midterm-2015fstochmid",
@@ -419,7 +424,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2013；文件：2015Fstochmid.pdf；完整文件 SHA-256 1e6bf2dcf6683328…，2250084 字节；最终年份取 2015（按链接标签或卷面）"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2013；文件：2015Fstochmid.pdf；完整文件 SHA-256 1e6bf2dcf6683328…，2250084 字节；最终年份取 2015（按链接标签或卷面）；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2013、15、16、17-20秋 行「期中考试」的文件链接与授课教师栏（胡太忠），不据此认定命题人。"
       },
       "locations": [
         {
@@ -438,7 +443,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "mp-uexam-017129-2011-midterm-2011fstochmid",
@@ -455,7 +460,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2011；文件：2011Fstochmid.pdf；完整文件 SHA-256 d1b46cc34fb3271b…，1435056 字节"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2011；文件：2011Fstochmid.pdf；完整文件 SHA-256 d1b46cc34fb3271b…，1435056 字节；2026-12-12 核对数学试卷站 ProbStat / 实用随机过程（管院统计系） · 2011、12、14、16秋 行「期中考试」的文件链接与授课教师栏（冯群强），不据此认定命题人。"
       },
       "locations": [
         {
@@ -474,7 +479,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-23"
+      "verified_at": "2026-12-12"
     },
     {
       "id": "intake-login-017129-c0e8bb43d54b68bf",

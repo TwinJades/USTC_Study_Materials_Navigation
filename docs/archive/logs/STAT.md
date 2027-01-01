@@ -1,0 +1,557 @@
+# 检索记录 · STAT
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 94 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/STAT.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-22 · GitHub · 已查看 · <https://github.com/DDNdles/USTC-Question-Bank/releases/tag/v0.5.0>
+  - 查询：DDNdles/USTC-Question-Bank v0.5.0 STAT2002 概率论与数理统计
+  - 检查范围：courses/STAT2002/{meta.json,taxonomy.json,questions.jsonl,assets/*}, manifest.json (v0.5.0), NOTICE.md
+  - 说明：仓库 v0.5.0 新增概率论与数理统计（STAT2002，431 题，48 个知识点节点，2002–2026 学年共 36 套真题，含 1 张桥式电路 SVG 配图）；已核对 meta.json、taxonomy.json、questions.jsonl、assets/ 及 Release v0.5.0 SQLite 产物，并同步全 10 门课 download_page 至 v0.5.0。
+  - 来源 ID：gh-ddndles-ustc-question-bank
+  - 课程代码：STAT2002
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/27256/#review-105992>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点；核对附件完整 SHA-256 与字节数。
+  - 说明：203 页中取样前两段：第 1 段 91 字符含课程码 STAT2002、「参考答案」与「2026」字样，第 2 段 588 字符含「参考答案」「习题」「讲义」；按习题与参考答案汇编登记，不当作考试卷，不据此新增年份；解答覆盖范围、是否为某版教材配套、全文是否完整均未逐页核验。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-78579>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/25449/#review-93164>
+  - 查询：评课原帖附件正文取样及课程归属复核
+  - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
+  - 说明：匿名核对原帖锚点；整件 SHA-256 与字节数逐个实测（1 件）；匿名原帖附件；整件 SHA-256 与字节数实测；取样页 按理由所述成员/正文。DOCX 全文共 6 部分（数据类型、数据结构、数据存取与 dplyr、基本绘图、ggplot2、控制流），无明确开课年份标识。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Wloner0809/ustc-course-resource/blob/main/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/HW%20answer.pdf>
+  - 查询：概率论与数理统计作业答案（54 页）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：mp-gh-stat2002-homework-c920cd。
+  - 来源 ID：gh-wloner0809
+  - 课程代码：STAT2002
+- 2026-11-19 · GitHub · 已查看 · <https://github.com/Wloner0809/ustc-course-resource/blob/main/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%90%9C%E5%87%BA%E6%9D%A5%E7%9A%84%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89/%E4%B9%A0%E9%A2%98%E8%AF%BE1.pdf>
+  - 查询：第一次习题课讲义（含第三周作业参考答案）
+  - 检查范围：按作业原页、文件或可读部分的逐条复核记录裁定，不代表逐页通读。
+  - 说明：补已有资料的具体入口：mp-gh-stat2002-lectures-c920cd。
+  - 来源 ID：gh-wloner0809
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-43506>
+  - 查询：概统往年题2003-2021
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3859/#review-91500>
+  - 查询：概率论与数理统计：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3854/#review-87488>
+  - 查询：评课原帖附件正文取样
+  - 检查范围：复用匿名原帖定位证据；核对完整附件及 PDF 前两页可提取文本。
+  - 说明：已核验本资料 1/1 个附件的完整字节及 PDF 前两页可提取文本；文本支持课程及资料类型，未逐页核验，不据此新增年份、卷别或解答声明。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3854/#review-87488>
+  - 查询：概统习题第一章1-15
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21831/#review-96744>
+  - 查询：概统试卷和参考答案2023
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3854/#review-88202>
+  - 查询：概率论与数理统计：试题与解析（3 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23792/#review-79892>
+  - 查询：概率论与数理统计：试题与解析（3 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21053/#review-105446>
+  - 查询：期末-概率论部分总结
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3859/#review-91500>
+  - 查询：概率论与数理统计 往年真题
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21052/#review-39545>
+  - 查询：概率论与数理统计：作业与习题（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21830/#review-85049>
+  - 查询：概率论与数理统计：试题与解析（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-90448>
+  - 查询：概率论与数理统计课件(刘杰_2024F)
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3860/#review-56400>
+  - 查询：概率论与数理统计：试题与解析（3 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21048/#review-79734>
+  - 查询：概统2023秋试卷及答案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21052/#review-105456>
+  - 查询：概统试卷和参考答案2026春
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-78579>
+  - 查询：概率论与数理统计：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21053/#review-103976>
+  - 查询：近十年概统往年题合集
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3855/#review-98594>
+  - 查询：概率论与数理统计：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3860/#review-57241>
+  - 查询：概率论与数理统计：试题与解析（3 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21053/#review-40210>
+  - 查询：概率论与数理统计 教案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3854/#review-88202>
+  - 查询：概率论部分复习资料-2026.1.5
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23792/#review-79892>
+  - 查询：概率论与数理统计习题集
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-78579>
+  - 查询：概率统计习题册
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21053/#review-103976>
+  - 查询：概统答案-习题答案、知识和思路(包含在remark部分)
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-43506>
+  - 查询：概率论与数理统计习题集及答案
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21053/#review-103976>
+  - 查询：概率论与数理统计：学习资料（2 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3847/#review-43506>
+  - 查询：概率论与数理统计：学习资料（4 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21831/#review-96744>
+  - 查询：概率论与数理统计：学习资料（4 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3855/#review-79302>
+  - 查询：概统试卷和参考答案202401
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/3855/#review-98594>
+  - 查询：概率论与数理统计 大题备考
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22067/#review-99219>
+  - 查询：机器学习方法：试题与解析（5 个附件）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/18336/#review-25685>
+  - 查询：实用统计软件 R 项目压缩包
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/18336/#review-25685>
+  - 查询：实用统计软件作业压缩包
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/18336/#review-25685>
+  - 查询：实用统计软件课件压缩包
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22668/#review-96344>
+  - 查询：统计算法基础课件压缩包（2024 秋）
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22668/#review-98667>
+  - 查询：评课原帖附件正文取样
+  - 检查范围：复用匿名原帖定位证据；核对完整附件及 PDF 前两页可提取文本。
+  - 说明：已核验本资料 1/1 个附件的完整字节及 PDF 前两页可提取文本；文本支持课程及资料类型，未逐页核验，不据此新增年份、卷别或解答声明。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22668/#review-98667>
+  - 查询：统计算法基础 2025 期末试卷
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-19 · GitHub · 重复或镜像 · <https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/notes>
+  - 查询：旧库历史资料逐条复核（duplicate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：旧库复核 1 条候选；有效或补入口 1 条；结果 duplicate。 主要理由：既有 STAT2002 study 条目指向课程目录；补 P&MS 复习提纲 PDF 文件级入口（README 为说明页不单列）。
+  - 来源 ID：gh-ustc-resource
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评未匿名呈现该附件链接，无法确认公开链接与关联，不转交
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2001
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/21046/#review-39993>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 36 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 36 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：not_course_material_or_generic_page；copyright_textbook_or_book；review_image_not_study_material
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/21829/#review-79461>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 3 条候选；有效或补入口 3 条；结果 reviewed。
+  - 来源 ID：icourse-club、staff-ustc-zwp-probstat、gh-stardust-math-refans、gh-wloner0809
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 待核验 · <https://icourse.club/course/21050/#review-40007>
+  - 查询：评课包历史资料逐条复核（candidate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 candidate。 主要理由：匿名页附件名为登录提示，文件无可抽取文本，无法确认卷别/年份
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/21048/#review-79734>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 63 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 63 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22067/#review-75674>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：教材中文翻译站点，非权利方公开教材
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3001
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22067/#review-99219>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 6 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 6 条候选；有效或补入口 0 条；结果 blocked。 主要理由：点评页以登录弹窗（data-target=#signin）列出该附件，匿名不可见、无可核对链接；按规则不转交
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3001
+- 2026-11-19 · 评课社区 · 待核验 · <https://icourse.club/course/22067/#review-75674>
+  - 查询：评课包历史资料逐条复核（candidate）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 candidate。 主要理由：缺少原页内容或归属核验证据，移出最终提案
+  - 来源 ID：icourse-club、esl-solution-yuhangzhou
+  - 课程代码：STAT3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/22067/#review-75674>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：公开页面匿名可访问并已核对内容。
+  - 来源 ID：icourse-club、esl-solution-yuhangzhou
+  - 课程代码：STAT3001
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/26508/#review-102652>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。 主要理由：匿名回查原点评可见，目标公开可达，内容与课程相符。
+  - 来源 ID：icourse-club、gh-lunarkn1ght-lol-esports
+  - 课程代码：STAT3002
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/18336/#review-25685>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 9 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 9 条候选；有效或补入口 0 条；结果 blocked。 主要理由：原点评匿名页对附件仅显示登录下载入口（或登录占位提示），未在独立公开原址核到同件；按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/18336/#review-25685>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 5 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 5 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：校外教师教学页，非本课程材料。；校外课程页面，非本课程材料。；匿名访问返回 404，或为重复的项目演示页，无法作为材料入口。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/22668/#review-97149>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：review_image_fragment_not_standalone_material
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/22668/#review-96344>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 2 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 2 条候选；有效或补入口 0 条；结果 blocked。 主要理由：匿名页仅显示登录占位（“Please login to download the attachment”）或未给出可点击链接；未在独立公开原址核到同件，按规则不转交、不公开该链接。
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/20464/#review-64858>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：网页/聊天/软件界面截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：STAT4001
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98.pdf>
+  - 查询：我的科大：/数学类/概率论与数理统计/概率论与数理统计历年真题.pdf
+  - 检查范围：公开目录、唯一文件路径及已登记资源的文件名。
+  - 说明：对应正式条目文件级入口：mp-feixu-stat2002-exams-04de78。
+  - 来源 ID：feixu-alist
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A12022-2023%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：我的科大：/数学类/概率论与数理统计/概率论与数理统计2022-2023第一学期试题及答案.pdf
+  - 检查范围：公开目录、唯一文件路径及已登记资源的文件名。
+  - 说明：对应正式条目文件级入口：mp-feixu-stat2002-exams-3be156。
+  - 来源 ID：feixu-alist
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E7%AC%94%E8%AE%B0.md>
+  - 查询：我的科大：/数学类/概率论与数理统计/概率论与数理统计笔记.md
+  - 检查范围：公开目录、唯一文件路径及已登记资源的文件名。
+  - 说明：对应正式条目文件级入口：mp-feixu-stat2002-notes-33cbbe。
+  - 来源 ID：feixu-alist
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%85%AC%E5%BC%8F.doc>
+  - 查询：我的科大：/数学类/概率论与数理统计/概率论与数理统计公式.doc
+  - 检查范围：公开目录、唯一文件路径及已登记资源的文件名。
+  - 说明：对应正式条目文件级入口：mp-feixu-stat2002-notes-79a97b。
+  - 来源 ID：feixu-alist
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E7%AC%94%E8%AE%B0.pdf>
+  - 查询：我的科大：/数学类/概率论与数理统计/概率论与数理统计笔记.pdf
+  - 检查范围：公开目录、唯一文件路径及已登记资源的文件名。
+  - 说明：对应正式条目文件级入口：mp-feixu-stat2002-notes-833a2d。
+  - 来源 ID：feixu-alist
+  - 课程代码：STAT2002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E6%80%9D%E7%BB%B4%20USTC&type=repositories>
+  - 查询：数据思维 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：STAT2001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21045/>
+  - 查询：数据思维
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 6 条；打开课程页 数据思维（李勇军），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E6%80%9D%E7%BB%B4%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："数据思维" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：数据（计算机术语）_百度百科; 国家数据; 数据 - 国家统计局
+  - 课程代码：STAT2001
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guidongnan/ustc_ds_undergraduate_course>
+  - 查询：概率论与数理统计 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流）；改以已克隆 26 个 USTC 资料库文件树检索，命中 8 条；例：guidongnan-ustc_ds_undergraduate_course/试卷及复习资料/概率论与数理统计/midstat2020.pdf
+  - 来源 ID：gh-guidongnan、gh-kobe972、gh-li-qi-lin、gh-ustc-resource、gh-wloner0809
+  - 课程代码：STAT2002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/21051/>
+  - 查询：概率论与数理统计
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 10 条；打开课程页 概率论与数理统计（丁浩），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1>
+  - 查询：share.feixu.site 数学类/物理类目录
+  - 检查范围：AList /api/fs/list 逐目录读取课程资料目录与文件列表
+  - 说明：该课目录下 5 个文件条目，已按目录/文件名映射
+  - 来源 ID：feixu-alist
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 访问受限 · <https://raw.githubusercontent.com/li-qi-lin/USTC-Course-Materials-Sharing/master/3-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E8%AF%BE%E6%9C%AC-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E4%B9%A0%E9%A2%98%E9%9B%86%E5%8F%8A%E7%AD%94%E6%A1%88.pdf>
+  - 查询：概率论与数理统计 习题集及答案 USTC
+  - 检查范围：文件首页：统计学在线资源 概率论与数理统计习题集 中国科学技术大学统计与金融系编 高等教育出版社 2018年1月；143页
+  - 说明：已出版教材（习题集）的整本扫描，未见再分发授权，按方案不收录教材下载，未作为正式资料
+  - 来源 ID：gh-li-qi-lin
+  - 课程代码：STAT2002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95%20USTC&type=repositories>
+  - 查询：机器学习方法 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：STAT3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22067/>
+  - 查询：机器学习方法
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 机器学习方法（崔文泉），附件标题 6 个（下载需登录），外链 2 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3001
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/22067/>
+  - 查询：机器学习方法
+  - 检查范围：课程页附件标题 6 个；下载链接为 #（需登录）
+  - 说明：附件需登录，未核验卷面/年份/解答：17机器学习方法期末.pdf；18机器学习方法期末.pdf；19机器学习方法期末.pdf；试卷讲解.pdf；25机器学习方法期末.pdf；ESL-Solutions.pdf
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："机器学习方法" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Sign in or create an account \|; claude.ai; LLM ATT&CK Navigator - assets.
+  - 课程代码：STAT3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%AE%9E%E7%94%A8%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6%20USTC&type=repositories>
+  - 查询：实用统计软件 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：STAT3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/9235/>
+  - 查询：实用统计软件
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 8 条；打开课程页 实用统计软件，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%AE%9E%E7%94%A8%E7%BB%9F%E8%AE%A1%E8%BD%AF%E4%BB%B6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："实用统计软件" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：DeepSeek \| 深度求索; DeepSeek \| 深度求索AI大模型 - DeepSee; DeepSeek
+  - 课程代码：STAT3002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%BB%9F%E8%AE%A1%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：统计算法基础 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：STAT3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/22668/>
+  - 查询：统计算法基础
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 统计算法基础（曾靖），附件标题 2 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-18 · 评课社区 · 待核验 · <https://icourse.club/course/22668/>
+  - 查询：统计算法基础
+  - 检查范围：课程页附件标题 2 个；下载链接为 #（需登录）
+  - 说明：附件需登录，未核验卷面/年份/解答：25统计算法基础期末试卷.pdf；2024秋统计算法基础PPT.zip
+  - 来源 ID：icourse-club
+  - 课程代码：STAT3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%BB%9F%E8%AE%A1%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："统计算法基础" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：搜狗输入法官网 \| 官方正版下载、跨屏协同、让表达更智慧; 搜狗输入法纯净版下载：官方正版 · 零弹窗 · 极简体验 ·; 【搜狗输入法15.8正式版】Windows版安装教程，AI打
+  - 课程代码：STAT3003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%B1%9E%E6%80%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%20USTC&type=repositories>
+  - 查询：属性数据分析 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：STAT4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/10400/>
+  - 查询：属性数据分析
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 8 条；打开课程页 属性数据分析，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT4001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%B1%9E%E6%80%A7%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："属性数据分析" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：属性（词语）_百度百科; 属性 - 维基百科，自由的百科全书; 属性 - 维基百科，自由的百科全书
+  - 课程代码：STAT4001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%BB%9F%E8%AE%A1%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：统计研究实践 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：STAT4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/23793/>
+  - 查询：统计研究实践
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 统计研究实践（王学钦），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：STAT4002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%BB%9F%E8%AE%A1%E7%A0%94%E7%A9%B6%E5%AE%9E%E8%B7%B5%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："统计研究实践" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：本轮检索已看；其中疑似相关 3 条，另记 candidate，未确认资源
+  - 课程代码：STAT4002
+- 2026-11-18 · 公开网页 · 待核验 · <https://github.com/>
+  - 查询："统计研究实践" 中科大 课程
+  - 检查范围：Bing 结果中的疑似 USTC 页面，仅看标题/URL，未打开
+  - 说明：疑似相关 3 条，例：GitHub · Change is constant. GitHub keeps you ahea；未打开核验
+  - 课程代码：STAT4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/uploads/files/0252e1c7aa3469536b0aeaadc8f09e9a4c6f38bf.pdf>
+  - 查询：旧索引概率论 2022 版合集：逐页目录与答案说明
+  - 检查范围：108 页全文件；第 2 页目录 1.1–1.27、2.1–2.2、3.1 共 30 场；首页答案说明；icourse/guch/feixu 三份字节一致（sha256 0372ac…）
+  - 说明：作者页 404；未保存 feixu 临时签名地址。
+  - 来源 ID：icourse-club、feixu-alist、eng-github-guch8017
+  - 课程代码：STAT2002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ProbabilityAndStatistics2023.pdf>
+  - 查询：旧索引 2023 概率论试卷及答案
+  - 检查范围：4 页全读；卷面 2022—2023 第一学期、2023-02-22；第 3–4 页答案；guch/ustcphy/ustcmath 三份字节一致（sha256 ee62bb…）
+  - 说明：与 2023 春期末为不同场次。
+  - 来源 ID：eng-github-guch8017、ustc-phy-exam、ustc-math-exam
+  - 课程代码：STAT2002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ProbabilityAndStatistics202401.pdf>
+  - 查询：旧索引 2024 年 1 月概率论试卷及答案
+  - 检查范围：4 页全读；卷面 2023—2024 第一学期、2024-01-17；第 3–4 页答案；guch/ustcphy/ustcmath 三份字节一致（sha256 c1928d…）
+  - 说明：考试清单的 2024-01-12 与卷面不符，应以 2024-01-17 为准。
+  - 来源 ID：eng-github-guch8017、ustc-phy-exam、ustc-math-exam
+  - 课程代码：STAT2002
+- 2026-11-18 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ProbabilityAndStatistics202501.pdf>
+  - 查询：旧索引 2025 年 1 月概率论试卷及答案
+  - 检查范围：4 页全读；卷面 2024—2025 第一学期、2025-01-10；第 3–4 页答案；guch/ustcphy/ustcmath 三份字节一致（sha256 0ce62a…）
+  - 来源 ID：eng-github-guch8017、ustc-phy-exam、ustc-math-exam
+  - 课程代码：STAT2002
+- 2026-11-18 · 公开网页 · 已查看 · <https://ustcmathexam.github.io/USTC/2025Sprobstatmid.pdf>
+  - 查询：旧索引 2025 春概率论期中
+  - 检查范围：2 页全读；卷面 2024—2025 第二学期；无答案；与本地文件字节一致（sha256 83ba71…）
+  - 说明：正式条目 has_solutions=true 与文件不符，应改 false；卷面未写 B。
+  - 来源 ID：ustc-math-exam
+  - 课程代码：STAT2002

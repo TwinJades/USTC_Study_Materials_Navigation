@@ -42,6 +42,40 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "intake-CS4025-icourse-2025spring-final-recollection",
+      "type": "exams",
+      "title": "并行计算A 2025 春期末回忆版（孙经纬班，不完整）",
+      "authors": [
+        "Celesy"
+      ],
+      "notes": "只链接公开点评原帖；正文为考试当晚回忆的题目要点，不是原卷，未附答案。",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [],
+        "offering_year": 2025,
+        "exam_kind": "final",
+        "exam_form": "recollection",
+        "has_solutions": null,
+        "evidence_url": "https://icourse.club/course/25195/#review-93764",
+        "note": "课程页 25195 标课程号 CS402501（孙经纬），点评标 2025 春；正文列出 El Capitan 架构、LINPACK、三种加速比、立方体多播、矩阵乘法、MPI/OpenMP/CUDA 等考点，多处缺题干与参数；原帖无附件与配图。"
+      },
+      "locations": [
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/25195/#review-93764",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
+          "attribution": "USTC评课社区",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
       "id": "computing-exam-guch-cs4025-parallelcompute2020-pdf",
       "type": "exams",
       "title": "并行计算 2020 试卷",
@@ -175,6 +209,7 @@
     }
   ],
   "sources": {
-    "eng-github-guch8017": "guch8017/USTC_CS_EXAM（跨课试卷索引）"
+    "eng-github-guch8017": "guch8017/USTC_CS_EXAM（跨课试卷索引）",
+    "icourse-club": "USTC 评课社区"
   }
 }

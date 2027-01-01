@@ -1,0 +1,159 @@
+# 检索记录 · IS
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 28 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/IS.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/25834/#review-106546>
+  - 查询：评课包历史资料逐条复核（reviewed）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 1 条；结果 reviewed。
+  - 来源 ID：icourse-club、git-ustc-antonio-liz
+  - 课程代码：IS3002
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26398/#review-102477>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：附件仅有哈希文件名，公开上下文不足以确认具体内容
+  - 来源 ID：icourse-club
+  - 课程代码：IS3004
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/26399/#review-103503>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：评课正文未把配图明确为独立学习材料，或仅为单题/成绩/安排截图，内容无法匿名确证为可复用资料
+  - 来源 ID：icourse-club
+  - 课程代码：IS3005
+- 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/25273/#review-92632>
+  - 查询：评课包历史资料逐条复核（no_relevant_result）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 no_relevant_result。 主要理由：成绩/分数/分布截图，不是学习资料
+  - 来源 ID：icourse-club
+  - 课程代码：IS4006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E7%9A%84%E8%89%BA%E6%9C%AF%20USTC&type=repositories>
+  - 查询：信息安全的艺术 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：IS1901
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%85%B6%E5%AE%89%E5%85%A8%E5%BA%94%E7%94%A8%20USTC&type=repositories>
+  - 查询：机器学习及其安全应用 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：IS3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%8D%E6%9D%82%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%20USTC&type=repositories>
+  - 查询：复杂系统分析 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：IS3002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%AF%86%E7%A0%81%E5%B7%A5%E7%A8%8B%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：密码工程原理与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：IS3003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E6%95%B0%E6%8D%AE%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80%20USTC&type=repositories>
+  - 查询：数据建模与分析基础 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：IS3004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：网络安全设计与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页请求受限
+  - 说明：HTTP 429；改慢速重试仍受限，同日不再重复请求
+  - 课程代码：IS3005
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：信息安全设计与实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：IS3006
+- 2026-11-18 · GitHub · 无相关结果 · <https://github.com/search?q=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80%E5%AE%9E%E8%B7%B5%20USTC&type=repositories>
+  - 查询：网络安全基础实践 USTC（type=repositories）
+  - 检查范围：GitHub 仓库搜索首页（name/description）与已登记种子仓库完整 tree
+  - 说明：未检索到可确认属于该课程的公开仓库；种子仓库tree无同名目录
+  - 课程代码：IS4006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E7%9A%84%E8%89%BA%E6%9C%AF>
+  - 查询：信息安全的艺术
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：信息安全的艺术（司虎）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS1901
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%85%B6%E5%AE%89%E5%85%A8%E5%BA%94%E7%94%A8>
+  - 查询：机器学习及其安全应用
+  - 检查范围：搜索页返回 4 条同名课程；名称完全匹配 4 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：机器学习及其安全应用（毛震东, 张磊）、机器学习及其安全应用（宋彦, 毛震东）、机器学习及其安全应用（毛震东, 胡博）、机器学习及其安全应用（毛震东, 胡博, 张磊...）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%A4%8D%E6%9D%82%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90>
+  - 查询：复杂系统分析
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：复杂系统分析（吕琳媛, 潘黎明）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E5%AF%86%E7%A0%81%E5%B7%A5%E7%A8%8B%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：密码工程原理与实践
+  - 检查范围：搜索页返回 2 条同名课程；名称完全匹配 2 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：密码工程原理与实践（林璟锵）、密码工程原理与实践（林璟锵, 王伟）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E6%95%B0%E6%8D%AE%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80>
+  - 查询：数据建模与分析基础
+  - 检查范围：搜索页返回 3 条同名课程；名称完全匹配 3 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：数据建模与分析基础（王翔）、数据建模与分析基础（陈可江）、数据建模与分析基础（周鹏远）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：网络安全设计与实践
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：网络安全设计与实践（吴文涛, 程绍银, 胡红钢...）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS3005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5>
+  - 查询：信息安全设计与实践
+  - 检查范围：搜索页返回 4 条同名课程；名称完全匹配 4 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：信息安全设计与实践（吴文涛, 程绍银, 张卫明）、信息安全设计与实践I（吴文涛）、信息安全设计与实践II（吴文涛, 张卫明）、信息安全设计与实践（李卫海, 胡红钢, 周文柏...）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS3006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/search/?q=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80%E5%AE%9E%E8%B7%B5>
+  - 查询：网络安全基础实践
+  - 检查范围：搜索页返回 1 条同名课程；名称完全匹配 1 条；未取得课程页课程号证据（icourse-nos.json 无此码），仅搜索页同名结果
+  - 说明：同名课程页：网络安全基础实践（吴文涛）；同名结果可能含教学班编号，不能作为官方代码，未据此挂资源
+  - 来源 ID：icourse-club
+  - 课程代码：IS4006
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E7%9A%84%E8%89%BA%E6%9C%AF%22%20site%3Austc.edu.cn>
+  - 查询："信息安全的艺术" site:ustc.edu.cn; "信息安全的艺术" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 2 个 ustc/github 链接（github.com、catalog.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：IS1901
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E5%8F%8A%E5%85%B6%E5%AE%89%E5%85%A8%E5%BA%94%E7%94%A8%22%20site%3Austc.edu.cn>
+  - 查询："机器学习及其安全应用" site:ustc.edu.cn; "机器学习及其安全应用" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「机器学习及其安全应用 USTC 课件」两查询；实际打开 mooc.course.ustc.edu.cn 页面
+  - 说明：页面标题「机器学习与应用」；搜索另命中 2 个 ustc/github 结果
+  - 课程代码：IS3001
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%A4%8D%E6%9D%82%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90%22%20site%3Austc.edu.cn>
+  - 查询："复杂系统分析" site:ustc.edu.cn; "复杂系统分析" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 2 个 ustc/github 链接（www.teach.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：IS3002
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E5%AF%86%E7%A0%81%E5%B7%A5%E7%A8%8B%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："密码工程原理与实践" site:ustc.edu.cn; "密码工程原理与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「密码工程原理与实践 USTC 课件」两查询；实际打开 staff.ustc.edu.cn 页面
+  - 说明：页面标题「密码学理论与实践」；搜索另命中 3 个 ustc/github 结果
+  - 课程代码：IS3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E6%95%B0%E6%8D%AE%E5%BB%BA%E6%A8%A1%E4%B8%8E%E5%88%86%E6%9E%90%E5%9F%BA%E7%A1%80%22%20site%3Austc.edu.cn>
+  - 查询："数据建模与分析基础" site:ustc.edu.cn; "数据建模与分析基础" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」/「课程名 中科大 课程」查询
+  - 说明：结果页无 ustc.edu.cn 或 github.com 相关条目
+  - 课程代码：IS3004
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："网络安全设计与实践" site:ustc.edu.cn; "网络安全设计与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 3 个 ustc/github 链接（if.ustc.edu.cn、cybersec.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：IS3005
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："信息安全设计与实践" site:ustc.edu.cn; "信息安全设计与实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 1 个 ustc/github 链接（catalog.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：IS3006
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80%E5%AE%9E%E8%B7%B5%22%20site%3Austc.edu.cn>
+  - 查询："网络安全基础实践" site:ustc.edu.cn; "网络安全基础实践" USTC 课件
+  - 检查范围：Bing site:ustc.edu.cn 与「课程名 USTC 课件」两查询，查看结果页
+  - 说明：结果含 2 个 ustc/github 链接（if.ustc.edu.cn），未逐一打开，未确认为资源
+  - 课程代码：IS4006

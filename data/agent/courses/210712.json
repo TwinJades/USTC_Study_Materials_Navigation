@@ -10,6 +10,74 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "intake-210712-icourse-2025spring-final-recollection",
+      "type": "exams",
+      "title": "自然语言处理 2025 春期末回忆版（凌震华班，不完整）",
+      "authors": [
+        "蒸彩虹"
+      ],
+      "notes": "只链接公开点评原帖；正文为考点回忆，不是原卷，未附答案。",
+      "coverage": {
+        "years": [
+          2025
+        ],
+        "academic_years": [],
+        "offering_year": 2025,
+        "exam_kind": "final",
+        "exam_form": "recollection",
+        "has_solutions": null,
+        "evidence_url": "https://icourse.club/course/14092/#review-93303",
+        "note": "课程页 14092 标课程号 21071201（凌震华），点评标 2025 春；正文列出编辑距离、good-tuning 与困惑度、词性与先验似然、HMM、句法分析等考点，部分题目缺数值与选项；原帖无附件与配图。"
+      },
+      "locations": [
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/14092/#review-93303",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
+          "attribution": "USTC评课社区",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
+      "id": "intake-210712-icourse-2022autumn-final-recollection",
+      "type": "exams",
+      "title": "自然语言处理 2022 秋期末回忆版（凌震华班）",
+      "authors": [
+        "评课"
+      ],
+      "notes": "只链接公开点评原帖；正文自述为期末试题回忆版，不是原卷，未附答案。",
+      "coverage": {
+        "years": [
+          2022
+        ],
+        "academic_years": [],
+        "offering_year": 2022,
+        "exam_kind": "final",
+        "exam_form": "recollection",
+        "has_solutions": null,
+        "evidence_url": "https://icourse.club/course/14092/#review-56500",
+        "note": "课程页 14092 标课程号 21071201（凌震华），点评标 2022 秋；正文列出 FSA、最小编辑距离、CFG 转 CNF 与 CYK、PPMI/LSA/skip-gram、朴素贝叶斯、HMM 等考点，并注明可能漏小问；原帖无附件与配图。"
+      },
+      "locations": [
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/14092/#review-56500",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
+          "attribution": "USTC评课社区",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-12-12"
+    },
+    {
       "id": "computing-notes-gh-ustc-course-210712-notes",
       "type": "study",
       "title": "自然语言处理 期末复习 A4 纸（USTC-Course）",
@@ -108,7 +176,7 @@
     }
   ],
   "sources": {
-    "gh-ustc-resource": "USTC-Resource/USTC-Course",
-    "icourse-club": "USTC 评课社区"
+    "icourse-club": "USTC 评课社区",
+    "gh-ustc-resource": "USTC-Resource/USTC-Course"
   }
 }

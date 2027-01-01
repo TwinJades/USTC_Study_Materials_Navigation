@@ -1,0 +1,150 @@
+/* 来源页新增结构：来源分层、课程一览与按需检索档案。控件外观沿用 style.css。 */
+@layer components {
+  .source-group {
+    margin-block: 16px;
+  }
+
+  .source-tier-note {
+    margin: 4px 0 10px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  .source-entry h4 {
+    margin: 0 0 6px;
+    font-size: 15px;
+  }
+
+  .source-entry .link-button,
+  .source-row .link-button {
+    margin-block-start: 8px;
+  }
+
+  .source-tools,
+  .archive-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin-block: 12px;
+  }
+
+  .source-tools label,
+  .archive-form label {
+    font-size: 13px;
+    font-weight: 550;
+  }
+
+  .archive-form label {
+    display: grid;
+    gap: 4px;
+    flex: 1 1 13rem;
+    min-inline-size: 0;
+  }
+
+  .source-tools input,
+  .source-tools select,
+  .archive-form input,
+  .archive-form select {
+    min-inline-size: 0;
+    max-inline-size: 100%;
+  }
+
+  .source-count,
+  .archive-status {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  .archive-status:focus {
+    outline-offset: 3px;
+  }
+
+  .archive-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-self: end;
+  }
+
+  .source-compact,
+  .coverage-compact {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+  }
+
+  .source-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 12px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .source-row-meta {
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  .source-row-note {
+    flex-basis: 100%;
+    font-size: 12.5px;
+    color: var(--text-secondary);
+  }
+
+  .coverage-compact {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  }
+
+  .coverage-compact li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 12px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .coverage-compact li span {
+    color: var(--text-muted);
+    font-size: 12.5px;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .fact-list {
+    list-style: none;
+    margin: 10px 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .fact-list li {
+    padding: 6px 12px;
+    background: var(--surface-muted);
+    border-radius: var(--radius-xs);
+    font-size: 13px;
+  }
+
+  @media (forced-colors: active) {
+    .source-row,
+    .coverage-compact li {
+      border-color: CanvasText;
+    }
+  }
+}

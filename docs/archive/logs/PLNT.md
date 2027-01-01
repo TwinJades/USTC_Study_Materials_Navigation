@@ -1,0 +1,184 @@
+# 检索记录 · PLNT
+
+> 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
+
+本分片 33 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+站点按需分片：`dist/data/archive/logs/PLNT.json`；仓库原始记录：`data/research-log.jsonl`。
+
+- 2026-11-19 · 评课社区 · 已查看 · <https://icourse.club/course/23638/#review-84565>
+  - 查询：天体生物学 2023 秋平时作业题目辑录
+  - 检查范围：匿名回查原帖可定位；在正常登录的会话核对附件入口与标题，不读取文件正文。
+  - 说明：仅导航评课社区原帖；附件需登录下载。
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3006
+- 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/23638/#review-84565>
+  - 查询：评课包历史资料逐条复核（blocked）
+  - 检查范围：逐条重判 1 条候选的原页、附件与课程归属，核对公开可访问性
+  - 说明：评课包复核 1 条候选；有效或补入口 0 条；结果 blocked。 主要理由：无 Cookie 原点评 DOM 中文件名为 href=# data-target=#signin 登录占位或没有匿名 href；按门槛判 blocked，直链可取也不入案
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E5%9C%B0%E8%B4%A8%E5%AD%A6%20USTC&type=repositories>
+  - 查询：行星地质学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25860/>
+  - 查询：行星地质学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 行星地质学（邓正宾），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E5%9C%B0%E8%B4%A8%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星地质学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：高中学生考试成绩登记表合集_百度文库; 高中各科成绩登记表模板合集_百度文库; 高中学生课业考试 (考查)成绩学分登记表
+  - 课程代码：PLNT3001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E5%9C%B0%E8%B4%A8%E5%AD%A6%E5%AE%9E%E9%AA%8C%20USTC&type=repositories>
+  - 查询：行星地质学实验 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25861/>
+  - 查询：行星地质学实验
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 行星地质学实验（沈骥），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E5%9C%B0%E8%B4%A8%E5%AD%A6%E5%AE%9E%E9%AA%8C%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星地质学实验" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：過去のChatGPTの請求書はどこで確認できますか？ - O; 学術研究者向け ChatGPT - OpenAI Help ; Image prompting \| OpenAI API
+  - 课程代码：PLNT3002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E5%A4%A7%E6%B0%94%E6%BC%94%E5%8C%96%20USTC&type=repositories>
+  - 查询：行星大气演化 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/25862/>
+  - 查询：行星大气演化
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 行星大气演化（耿雷, 何超），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3003
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E5%A4%A7%E6%B0%94%E6%BC%94%E5%8C%96%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星大气演化" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：越南盾至人民币汇率。将 VND 兑换成 CNY - Wise; 越南盾兑人民币汇率 今日最新VND/CNY汇率走势图 实时汇; 人民币兑越南盾汇率 今日最新CNY/VND汇率走势图 实时汇
+  - 课程代码：PLNT3003
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E7%89%A9%E8%B4%A8%E7%A7%91%E5%AD%A6%20USTC&type=repositories>
+  - 查询：行星物质科学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3004
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26500/>
+  - 查询：行星物质科学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 行星物质科学（汤浩岚），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3004
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E7%89%A9%E8%B4%A8%E7%A7%91%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星物质科学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：搜狗五笔输入法; 搜狗输入法-官网; 搜狗输入法官网下载-搜狗输入法电脑版官方免费下载-PC下载网
+  - 课程代码：PLNT3004
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E5%86%85%E9%83%A8%E7%89%A9%E7%90%86%20USTC&type=repositories>
+  - 查询：行星内部物理 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3005
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26501/>
+  - 查询：行星内部物理
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 行星内部物理（王文忠），附件标题 0 个（下载需登录），外链 1 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3005
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E5%86%85%E9%83%A8%E7%89%A9%E7%90%86%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星内部物理" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：+樱 桃 邀 请 您 进 行 远 程 控 制 ss — Ya; www.lianfengfeiye.com; 李氏宗亲网
+  - 课程代码：PLNT3005
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E5%A4%A9%E4%BD%93%E7%94%9F%E7%89%A9%E5%AD%A6%20USTC&type=repositories>
+  - 查询：天体生物学 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3006
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/24772/>
+  - 查询：天体生物学
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 2 条；打开课程页 天体生物学（郝记华, 何超），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3006
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E5%A4%A9%E4%BD%93%E7%94%9F%E7%89%A9%E5%AD%A6%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："天体生物学" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：翻译补偿策略理论是谁提出的_百度知道; 搜狗浏览器怎么翻译网页 搜狗浏览器翻译网页教程_百度知道; 有哪些信、达、不雅的翻译？ - 知乎
+  - 课程代码：PLNT3006
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E7%A7%91%E5%AD%A6%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%20USTC&type=repositories>
+  - 查询：行星科学综合实习 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT3007
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27301/>
+  - 查询：行星科学综合实习
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 行星科学综合实习（郝记华, 方子遥），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT3007
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E7%A7%91%E5%AD%A6%E7%BB%BC%E5%90%88%E5%AE%9E%E4%B9%A0%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星科学综合实习" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：Sign in or create an account \|; claude.ai; LLM ATT&CK Navigator - assets.
+  - 课程代码：PLNT3007
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E7%B3%BB%E5%A4%96%E8%A1%8C%E6%98%9F%20USTC&type=repositories>
+  - 查询：系外行星 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT4001
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/26502/>
+  - 查询：系外行星
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 系外行星（严飞, 何超），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT4001
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E7%B3%BB%E5%A4%96%E8%A1%8C%E6%98%9F%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："系外行星" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：新澳彩 - 联系我们; 新澳彩 \| 新澳彩_彩票资讯_历史资料 - 新澳彩官网; 新澳彩论坛
+  - 课程代码：PLNT4001
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E9%81%A5%E6%84%9F%20USTC&type=repositories>
+  - 查询：行星遥感 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT4002
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/13669/>
+  - 查询：行星遥感
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 3 条；打开课程页 行星遥感，附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT4002
+- 2026-11-18 · 公开网页 · 无相关结果 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E9%81%A5%E6%84%9F%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星遥感" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：无 USTC 课程资料页；首条：向日葵远程控制的下载与安装如何操作-贝锐官网; 向日葵远程控制 - Windows官方下载 \| 微软应用商店; 向日葵13-国民远控，全面覆盖不同场景
+  - 课程代码：PLNT4002
+- 2026-11-18 · GitHub · 访问受限 · <https://github.com/search?q=%E8%A1%8C%E6%98%9F%E7%A7%91%E5%AD%A6%E7%A0%94%E8%AE%A8%E8%AF%BE%20USTC&type=repositories>
+  - 查询：行星科学研讨课 USTC
+  - 检查范围：GitHub 仓库搜索首10条（本次多有429）+ 26 个 USTC 资料库克隆文件树按课名/代码匹配
+  - 说明：GitHub 搜索返回 429（限流），同义一次仍 429；已克隆 26 个 USTC 资料库文件树无该课命中
+  - 课程代码：PLNT4003
+- 2026-11-18 · 评课社区 · 已查看 · <https://icourse.club/course/27246/>
+  - 查询：行星科学研讨课
+  - 检查范围：评课社区搜索页与课程页（课程名/教师/附件标题/外链）
+  - 说明：搜索 1 条；打开课程页 行星科学研讨课（方子遥, 庞冠宁, 胡敬雅），附件标题 0 个（下载需登录），外链 0 个
+  - 来源 ID：icourse-club
+  - 课程代码：PLNT4003
+- 2026-11-18 · 公开网页 · 已查看 · <https://www.bing.com/search?q=%22%E8%A1%8C%E6%98%9F%E7%A7%91%E5%AD%A6%E7%A0%94%E8%AE%A8%E8%AF%BE%22%20%E4%B8%AD%E7%A7%91%E5%A4%A7%20%E8%AF%BE%E7%A8%8B&mkt=zh-CN&setlang=zh-CN>
+  - 查询："行星科学研讨课" 中科大 课程
+  - 检查范围：Bing 中文首5条结果标题与URL
+  - 说明：本轮检索已看；其中疑似相关 1 条，另记 candidate，未确认资源
+  - 课程代码：PLNT4003
+- 2026-11-18 · 公开网页 · 待核验 · <https://github.com/diyibanzhu/fabu>
+  - 查询："行星科学研讨课" 中科大 课程
+  - 检查范围：Bing 结果中的疑似 USTC 页面，仅看标题/URL，未打开
+  - 说明：疑似相关 1 条，例：GitHub - diyibanzhu/fabu；未打开核验
+  - 课程代码：PLNT4003

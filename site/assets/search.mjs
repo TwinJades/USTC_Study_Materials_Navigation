@@ -6,6 +6,9 @@
  * 这里只处理检索顺序、筛选维度、年份与健康状态展示，不重新判断课程分类。
  */
 
+import { matchCourseAlias, normalizeLooseText } from './course-aliases.mjs';
+import { classifyHealth } from './health-evidence.mjs';
+
 /** 与 data 契约一致的固定顺序（展示与校验用）。 */
 export const KIND_IDS = ['common', 'general', 'professional'];
 /** 正式资料分类（五类），顺序即详情页分区顺序。 */
@@ -325,16 +328,31 @@ export function courseMatchesTags(course, tags) {
   return selected.some((tag) => own.has(tag));
 }
 
-/** 搜索匹配等级：1 精确代码、2 精确名称、3 前缀、4 包含；无匹配返回 null。 */
+/**
+ * 搜索匹配等级：1 精确代码、2 精确名称、3 前缀、4 包含、5 简称或英文缩写；无匹配返回 null。
+ *
+ * 比较用宽松键（NFKC、小写、去掉空白与括号），所以「数学分析 A1」「实分析（Ｈ）」都能命中，
+ * 但 `+`、课号前导 0 与 A/B/H 等级后缀原样保留：PHYS1008B+ 不会退化成 PHYS1008B，
+ * 复变函数A 也不会匹配到复变函数B。精确代码始终排在最前。
+ * 查询只剩空白或括号时沿用原样比较，不做无依据的放宽。
+ */
 export function matchQuery(course, query) {
-  const q = normalizeSearchText(query);
-  if (!q) return 0;
+  const raw = normalizeSearchText(query);
+  if (!raw) return 0;
   const code = normalizeSearchText(course?.code);
   const name = normalizeSearchText(course?.name);
-  if (code === q) return 1;
-  if (name === q) return 2;
-  if (code.startsWith(q) || name.startsWith(q)) return 3;
-  if (code.includes(q) || name.includes(q)) return 4;
+  const looseQuery = normalizeLooseText(query);
+  const looseCode = normalizeLooseText(course?.code);
+  const looseName = normalizeLooseText(course?.name);
+  const loose = looseQuery !== '';
+
+  if (code === raw || (loose && looseCode === looseQuery)) return 1;
+  if (name === raw || (loose && looseName === looseQuery)) return 2;
+  if (code.startsWith(raw) || name.startsWith(raw)) return 3;
+  if (loose && (looseCode.startsWith(looseQuery) || looseName.startsWith(looseQuery))) return 3;
+  if (code.includes(raw) || name.includes(raw)) return 4;
+  if (loose && (looseCode.includes(looseQuery) || looseName.includes(looseQuery))) return 4;
+  if (loose && matchCourseAlias(looseName, looseQuery)) return 5;
   return null;
 }
 
@@ -577,11 +595,19 @@ export function locationPageKind(location) {
   return classifyUrlKind(location?.page_url);
 }
 
-/** 等价 URL 的展示键：忽略片段、末尾斜杠、主机大小写与百分号编码差异。 */
+/** 评课社区同一课程页的不同 #review-* 锚点指向不同帖子，必须各自保留。 */
+const REVIEW_ANCHOR_HOSTS = new Set(['icourse.club', 'www.icourse.club']);
+const REVIEW_ANCHOR = /^#review-\d+$/u;
+
+/**
+ * 等价 URL 的展示键：忽略片段、末尾斜杠、主机大小写与百分号编码差异。
+ * 例外是评课社区的 `#review-编号` 锚点：同一课程页下的不同帖子不能合并成一条。
+ */
 export function canonicalUrlKey(value) {
   const safe = safeExternalUrl(value);
   if (!safe) return null;
   const parsed = new URL(safe);
+  const host = parsed.host.toLowerCase();
   let pathname = parsed.pathname;
   try {
     pathname = decodeURI(pathname);
@@ -589,7 +615,9 @@ export function canonicalUrlKey(value) {
     // 保留原路径。
   }
   pathname = pathname.replace(/\/+$/u, '') || '/';
-  return `${parsed.protocol}//${parsed.host.toLowerCase()}${pathname}${parsed.search}`;
+  const anchor =
+    REVIEW_ANCHOR_HOSTS.has(host) && REVIEW_ANCHOR.test(parsed.hash) ? parsed.hash : '';
+  return `${parsed.protocol}//${host}${pathname}${parsed.search}${anchor}`;
 }
 
 /** 同一位置的等价 URL 只保留一个，优先使用更明确的入口。 */
@@ -642,23 +670,37 @@ function entrySpecificity(entry) {
 }
 
 /**
+ * 入口优先级：越具体越靠前；已确认缺失（404/410）的入口排到最后。
+ * 缺失入口只是不再优先，不会从详情和等价键集合里消失，核验依据照常保留。
+ */
+function entryPreference(entry, links) {
+  const specificity = entrySpecificity(entry);
+  return links?.[entry.url] && classifyHealth(links[entry.url]) === 'missing'
+    ? specificity + 100
+    : specificity;
+}
+
+/**
  * 一条资料的链接计划：
  * - details：各位置去重后的全部入口，等价 URL 全资料只出现一次，标签取最具体的一种；
  * - compact：首个登记的原始出处，以及最直接的资料入口；相同网址只显示一次；
  * - keys：已出现的等价 URL 键，供核验依据等附加链接避免重复。
+ *
+ * `links` 可选，是 URL → 健康记录（`{ status, http_status, reason, checked_at }`）的映射，
+ * 与站点 `catalog.links` 同形；传入后已确认缺失的入口不再优先，只有它一条时照常返回。
  */
-export function resourceLinkPlan(resource) {
+export function resourceLinkPlan(resource, links) {
   const raw = resourceLocations(resource).map((location) => ({
     location,
     entries: locationLinkEntries(location),
   }));
+  const rank = (entry) => entryPreference(entry, links);
 
   const best = new Map();
   for (const { entries } of raw) {
     for (const entry of entries) {
       const current = best.get(entry.key);
-      if (!current || entrySpecificity(entry) < entrySpecificity(current))
-        best.set(entry.key, entry);
+      if (!current || rank(entry) < rank(current)) best.set(entry.key, entry);
     }
   }
   const preferred = (entry) => (entry ? (best.get(entry.key) ?? entry) : null);
@@ -677,7 +719,7 @@ export function resourceLinkPlan(resource) {
   let compact = null;
   for (const { location, entries } of raw) {
     for (const entry of entries) {
-      if (!compact || entrySpecificity(entry) < entrySpecificity(compact.entry)) {
+      if (!compact || rank(entry) < rank(compact.entry)) {
         compact = { location, entry };
       }
     }
