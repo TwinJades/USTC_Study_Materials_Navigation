@@ -510,6 +510,72 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "computing-exam-guch-210050-digitallogic2024-2025f-pdf",
+      "type": "exams",
+      "title": "数字逻辑电路 2024-2025 期末",
+      "authors": [
+        "guch8017"
+      ],
+      "notes": "README 2026-12-28 数字逻辑电路行新增（PR #6）；tree 中文件存在；下载 PDF 核对卷首为 2024-2025 学年第一学期数字逻辑电路试卷（3 页），无公历考试日期、无解答。",
+      "coverage": {
+        "years": [],
+        "academic_years": [
+          "2024-2025"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": false,
+        "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf",
+        "note": "卷首为 2024-2025 学年第一学期数字逻辑电路试卷（3 页），无解答；卷面无公历日期，years 置空，按 README 行不拆成两卷。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-guch8017",
+          "page_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf",
+          "download_page": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "无仓库级许可声明；README 说明资源多收集自评课社区，署名与授权边界需逐文件确认",
+          "attribution": "guch8017/USTC_CS_EXAM",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "computing-exam-guch-210050-digitallogic2025-2026f-pdf",
+      "type": "exams",
+      "title": "数字逻辑电路 2025-2026 期末",
+      "authors": [
+        "guch8017"
+      ],
+      "notes": "README 2026-12-28 数字逻辑电路行新增（PR #6）；tree 中文件存在；下载 PDF 核对卷首为 2025–2026 学年第一学期考试试卷（8 页），无公历考试日期、无解答。",
+      "coverage": {
+        "years": [],
+        "academic_years": [
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": false,
+        "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf",
+        "note": "卷首为中国科学技术大学 2025–2026 学年第一学期考试试卷·数字逻辑电路（8 页），无解答；卷面无公历日期，years 置空，按 README 行不拆成两卷。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-guch8017",
+          "page_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf",
+          "download_page": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "无仓库级许可声明；README 说明资源多收集自评课社区，署名与授权边界需逐文件确认",
+          "attribution": "guch8017/USTC_CS_EXAM",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "intake-login-210050-c31089ba00b727f1",
       "type": "exams",
       "title": "数字逻辑电路：试题与解析（3 个附件）",
@@ -698,6 +764,39 @@
         }
       ],
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "monitor-issue14-epihio-210050-qa-2026",
+      "type": "study",
+      "title": "数字逻辑电路 2026 秋答疑汇总（高源）",
+      "authors": [
+        "高源"
+      ],
+      "notes": "PDF 89 页；封面署名网络空间安全学院、课程数字逻辑电路、主编高源、完成时间 2026 年秋；目录分章列数制与码制、逻辑代数基础、门电路等答疑条目。",
+      "coverage": {
+        "years": [],
+        "academic_years": [
+          "2026-2027"
+        ],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf",
+        "note": "封面与目录已读取（89 页）；未逐页核对全部答疑正文。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-epihio-automation",
+          "page_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf",
+          "download_page": "https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+          "attribution": "EpiHio/USTC_Automation（主编高源）",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "gh-ddndles-qbank-210050",
@@ -959,6 +1058,7 @@
     "gh-li-qi-lin": "li-qi-lin/USTC-Course-Materials-Sharing",
     "feixu-alist": "feixu 学习资料分享站（AList）",
     "eng-github-guch8017": "guch8017/USTC_CS_EXAM（跨课试卷索引）",
+    "eng-github-epihio-automation": "EpiHio/USTC_Automation（自动化专业课程资料）",
     "gh-ddndles-ustc-question-bank": "DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）",
     "eng-github-ly382965-materials": "ly382965/USTC_learning_materials（6系课程资料）",
     "ustcguide-gitbook": "USTC 课程资料簿（GitBook）",

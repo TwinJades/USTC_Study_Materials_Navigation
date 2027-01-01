@@ -889,6 +889,35 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "computing-projects-gh-hwp-011174-nexos",
+      "type": "projects",
+      "title": "操作系统原理与设计 实验源码归档（NexOS-AI 与 lab1–lab4）",
+      "authors": [],
+      "notes": "仓库 Operating Systems 目录 2026-12-14 新增 NexOS-AI（AI 分支完整源码快照）与 NexOS-Labs（lab1–lab4 四个本地分支源码快照）；README 自述为操作系统课程实验的 RISC-V 教学内核，附 SOURCE/MANIFEST/SHA256SUMS；未编译或运行 QEMU 核验。",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Operating%20Systems",
+        "note": "README 自述操作系统课程实验 RISC-V 教学内核；仓库未标课号，按目录 Operating Systems 与既有操作系统课程映射归 011174；未编译、未运行 QEMU，未逐文件核验全部源码。"
+      },
+      "locations": [
+        {
+          "source_id": "gh-hwp-lab-ustc-courses-data",
+          "page_url": "https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Operating%20Systems",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开 GitHub 仓库；未见仓库级许可声明，仅登记原目录入口，版权归原作者或课程组",
+          "attribution": "hwp-lab/USTC-Courses-Data（计算机学院课程资料）",
+          "page_kind": "directory"
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "computing-projects-gh-course-materials-011174",
       "type": "projects",
       "title": "操作系统原理与设计（陈香兰班）实验与理论资料",
@@ -930,6 +959,7 @@
     "eng-github-ustcwpz-cs": "ustcwpz/USTC-CS-Courses-Resource（历史CS资料）",
     "ustc-os-docs": "USTC OS Docs（操作系统实验文档）",
     "gh-fluuuegel-os-lab-2022": "Fluuuegel/USTC-OS-Lab-2022（操作系统实验）",
+    "gh-hwp-lab-ustc-courses-data": "hwp-lab/USTC-Courses-Data（计算机学院课程资料）",
     "gh-tinyrubbish-course-materials": "TinyRubbish/Course-Materials"
   }
 }

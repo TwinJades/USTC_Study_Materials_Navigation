@@ -6,9 +6,9 @@
 ## 概览
 
 - 课程：1184 门（已收录 405 门，暂未收录 779 门）。
-- 资料：2784 条（分类与年份覆盖见下节）。
+- 资料：2792 条（分类与年份覆盖见下节）。
 - 来源：共 180 个，其中 170 个关联正式资料。
-- 检索记录：6762 条，覆盖 1184 门课程。
+- 检索记录：6774 条，覆盖 1184 门课程。
 - 检索覆盖：所有课程均已记录 GitHub、评课社区与公开网页三条检索路径的结果。
 - 外链巡检：本次离线构建未载入巡检快照。
 
@@ -1279,6 +1279,7 @@
   - 操作系统原理与设计 实验报告 2（NachOS Fork/Exec/Join/Shell，USTC-Course） —— USTC-Resource/USTC-Course；整理于 2026-11-19 https://raw.githubusercontent.com/USTC-Resource/USTC-Course/d091d4d43df88d6744e4c914825afa8f5019d95f/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/labs/Lyncien/Lab2_PB16020923.pdf
   - 操作系统原理与设计 实验报告 3（NachOS 文件系统，USTC-Course） —— USTC-Resource/USTC-Course；整理于 2026-11-19 https://raw.githubusercontent.com/USTC-Resource/USTC-Course/d091d4d43df88d6744e4c914825afa8f5019d95f/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/labs/Lyncien/Lab3_PB16020923.pdf
   - 操作系统原理与设计 实验代码（USTC-OS-Lab-2022，lab1–lab4） —— Fluuuegel/USTC-OS-Lab-2022（操作系统实验）；整理于 2026-11-19 https://github.com/Fluuuegel/USTC-OS-lab-2022（资料目录）
+  - 操作系统原理与设计 实验源码归档（NexOS-AI 与 lab1–lab4） —— hwp-lab/USTC-Courses-Data（计算机学院课程资料）；整理于 2027-01-01 https://github.com/hwp-lab/USTC-Courses-Data/tree/main/Operating%20Systems（资料目录）
   - 2025 年：操作系统原理与设计（陈香兰班）实验与理论资料 —— TinyRubbish/Course-Materials；整理于 2026-11-18 https://github.com/TinyRubbish/Course-Materials/tree/main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1-%E9%99%88%E9%A6%99%E5%85%B0
 
 ### 011179 Web信息处理与应用
@@ -2051,6 +2052,7 @@
 - **试题与解析**
   - 2026 年（期末、回忆版）：量子力学 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25FaQMAFinalSMJ.pdf
   - 2026 年（期末、回忆版）：量子力学 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25FaQMAFinalYXC.pdf
+  - 2026 年（期中、原题、含解答）：量子力学A 2026 秋期中（石名俊，含参考解答） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26FaQMAMidSMJ.pdf
   - 2025 年（期末）：量子力学 2024 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/24FaQMAFinalSMJ.pdf
   - 2025 年：量子力学A：试题与解析（2 个附件） —— USTC 评课社区 https://icourse.club/course/24102/#review-92596
   - 2024 年（期末）：量子力学 2023 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23FaQMAFinalSMJ.pdf
@@ -2378,6 +2380,8 @@
   - 2020—2021 学年（期末、原题、含解答）：数字逻辑电路 2020—2021 期末答案 —— guch8017/USTC_CS_EXAM（跨课试卷索引）、li-qi-lin/USTC-Course-Materials-Sharing https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2020-2021FAns.pdf
   - 2021—2022 学年（期末、原题、无解答）：数字逻辑电路 2021—2022 期末 —— guch8017/USTC_CS_EXAM（跨课试卷索引）、li-qi-lin/USTC-Course-Materials-Sharing https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2021-2022F.pdf
   - 2022—2023 学年（期末、原题、无解答）：数字逻辑电路 2022—2023 期末 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2022-2023F.pdf
+  - 2024—2025 学年（期末、原题、无解答）：数字逻辑电路 2024-2025 期末 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2024-2025F.pdf
+  - 2025—2026 学年（期末、原题、无解答）：数字逻辑电路 2025-2026 期末 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2025-2026F.pdf
   - 年份待确认：数字逻辑电路：试题与解析（3 个附件） —— USTC 评课社区 https://icourse.club/course/2787/#review-58317
   - 年份待确认（期末、模拟练习）：数字逻辑电路模拟卷 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E6%A8%A1%E6%8B%9F%E5%8D%B7.pdf（文件页）
   - 年份待确认（期中期末混合、回忆版）：数字逻辑电路真题回忆 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%9C%9F%E9%A2%98%E5%9B%9E%E5%BF%86.pdf（文件页）
@@ -2386,6 +2390,7 @@
   - 数字逻辑电路 习题课讲义与作业解答（USTC-Course-Materials-Sharing） —— li-qi-lin/USTC-Course-Materials-Sharing；整理于 2026-11-18 https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89
 - **学习资料**
   - 数电复习准备 v1.0 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/2787/#review-40068
+  - 2026—2027 学年：数字逻辑电路 2026 秋答疑汇总（高源） —— EpiHio/USTC_Automation（自动化专业课程资料）；整理于 2027-01-01 https://github.com/EpiHio/USTC_Automation/blob/main/2A%E7%A7%8B%20%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E5%A4%8D%E4%B9%A0/2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF%E7%AD%94%E7%96%91%E6%B1%87%E6%80%BB%EF%BC%88from%20%E9%AB%98%E6%BA%90%EF%BC%89.pdf
   - 数字逻辑电路 结构化题库、配图与知识点树（512 题 + 506 图，机读 JSONL/SQLite，需工具或脚本阅读） —— DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）；整理于 2026-11-23 https://github.com/DDNdles/USTC-Question-Bank/tree/main/courses/210050（资料目录）
   - 数字逻辑电路 资料（USTC_learning_materials） —— ly382965/USTC_learning_materials（6系课程资料）；整理于 2026-11-18 https://github.com/ly382965/USTC_learning_materials/tree/main/2FA%20Digital%20Logic%20Circuits
   - 2022—2023 学年：数字逻辑电路：两次习题课讲义（高源，2022 秋） —— USTC 课程资料簿（GitBook）；整理于 2026-11-23 https://easylink.cc/7l9j9v（文件页）
@@ -2895,6 +2900,7 @@
 通修课 · 计算机
 
 - **试题与解析**
+  - 2026 年（期末、原题、含解答）：计算机程序设计 2025 秋期末 A 卷（含修订参考答案） —— duxiaoyang-creator/USTC-Course-Materials（本科课程存档） https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/2026%E5%B9%B41%E6%9C%88%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7（资料目录）
   - 2021 年、2023 年、2024 年、2025 年、2026 年（期中期末混合）：计算机程序设计／计算机程序设计(L) 考试与复习合集 —— duxiaoyang-creator/USTC-Course-Materials（本科课程存档） https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1
   - 2023 年（模拟练习）：计算机程序设计 2023 秋考试说明与复习测试题 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%80%83%E8%AF%95%E8%AF%B4%E6%98%8E%E4%B8%8E%E5%A4%8D%E4%B9%A0%E7%94%A8%E6%B5%8B%E8%AF%95%E9%A2%982023%E7%A7%8B.pdf（文件页）
   - 2021 年（期末、原题、含解答）：计算机程序设计 2021 春补考（含答案） —— feixu 学习资料分享站（AList）、USTC 评课社区 https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12021%E6%98%A5%E5%AD%A3%E8%A1%A5%E8%80%83.pdf（文件页）
@@ -2929,6 +2935,7 @@
 通修课 · 计算机
 
 - **试题与解析**
+  - 2026 年（期末、原题、含解答）：计算机程序设计 2025 秋期末 A 卷（含修订参考答案） —— duxiaoyang-creator/USTC-Course-Materials（本科课程存档） https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/2026%E5%B9%B41%E6%9C%88%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7（资料目录）
   - 2021 年、2023 年、2024 年、2025 年、2026 年（期中期末混合）：计算机程序设计／计算机程序设计(L) 考试与复习合集 —— duxiaoyang-creator/USTC-Course-Materials（本科课程存档） https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1
   - 2025 年（原题）：计算机程序设计(L) 2025 秋机考二（唐建班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ProgramDesign2025LQuiz2.pdf
   - 2025 年（原题）：计算机程序设计(L) 2025 秋机考一（唐建班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/ProgramDesign2025LQuiz1.pdf
@@ -2981,7 +2988,7 @@
 专业课 · 数学 · 计算机
 
 - **试题与解析**
-  - 2026 年（期末、回忆版）：数理逻辑基础 2026 期末回忆版 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2026Final.md
+  - 2026 年（期末、回忆版）：数理逻辑基础 2026 春期末回忆版（许杨班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2026Final.md
   - 2025 年（期末、回忆版）：数理逻辑基础 2025 期末回忆版 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2025F.pdf
   - 2024 年（期末、回忆版）：数理逻辑基础 2024 期末回忆版 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2024F.pdf
   - 2023 年（期末）：数理逻辑（基础） 2023 期末 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/MathematicalLogic2023Final.pdf
@@ -3240,6 +3247,8 @@
 专业课 · 计算机 · 电子
 
 - **试题与解析**
+  - 2023 年、2025 年、2026 年（期末、原题、含解答）：计算机原理与嵌入式系统 2023/2025/2026 期末答案及解析（AI 生成，非官方） —— ly382965/USTC_learning_materials（6系课程资料） https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf
+  - 2023 年、2025 年、2026 年（期末、原题、无解答）：计算机原理与嵌入式系统 2023/2025/2026 期末试卷集（重排校核版） —— ly382965/USTC_learning_materials（6系课程资料） https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf
   - 2024 年：计算机原理与嵌入式系统 2024 试卷 —— USTC 评课社区 https://icourse.club/course/25202/#review-94948
   - 2020 年（期末、原题）：计算机原理与嵌入式系统 2019—2020 学年第 2 学期考试试卷（A 卷，卷面名微机原理与嵌入式系统） —— USTC 评课社区 https://icourse.club/course/25202/#review-92780
   - 2020 年（期末、原题）：计算机原理与嵌入式系统 2019—2020 学年第二学期期末试卷（A 卷，卷面旧名微机原理与嵌入式系统） —— EpiHio/USTC_Automation（自动化专业课程资料）、feixu 学习资料分享站（AList） https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%95%E5%8D%B7/2020%E6%98%A5%E5%BE%AE%E5%B5%8C%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7.pdf
@@ -3800,7 +3809,7 @@
 通识课 · 艺术
 
 - **大作业与考核作品**
-  - 电影音乐艺术《末代皇帝》展示材料与课程讲义 —— 电影音乐艺术《末代皇帝》展示材料（LuckytoeUSTC）；整理于 2026-11-18 https://github.com/LuckytoeUSTC/the-last-emperor-film-music
+  - 电影音乐艺术《末代皇帝》展示材料与课程讲义 —— 电影音乐艺术《末代皇帝》展示材料（LuckytoeUSTC）；整理于 2027-01-01 https://github.com/LuckytoeUSTC/the-last-emperor-film-music
 
 ### HS1577M 欧洲文明的现代历程
 
@@ -5686,7 +5695,7 @@
 - 维护者：duxiaoyang-creator
 - GitHub：duxiaoyang-creator/USTC-Course-Materials（分支 main）
 - 说明：README 按年级/学期列课程与部分授课教师；含课件、试卷、作业、实验与项目。个人本科课程作业/实验报告/复习资料存档；无许可声明（仓库无 LICENSE），版权归原作者，仅原页导航；目录内教材/教辅扫描已排除，不收录教材下载。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
-- 关联资料入口：84 处
+- 关联资料入口：85 处
 
 ### EpiHio/USTC_Automation（自动化专业课程资料）
 
@@ -5695,7 +5704,7 @@
 - 维护者：EpiHio
 - GitHub：EpiHio/USTC_Automation（分支 main）
 - 说明：README 声明为自动化专业本科课程资料，按学期+课程目录；含笔记/课本答案/作业/往年题/实验。本轮仅登记公开原页面。
-- 关联资料入口：41 处
+- 关联资料入口：42 处
 
 ### guch8017/USTC_CS_EXAM（跨课试卷索引）
 
@@ -5704,7 +5713,7 @@
 - 维护者：guch8017
 - GitHub：guch8017/USTC_CS_EXAM（分支 master）
 - 说明：README 按课程/教师/年份列试卷，资源大部分收集自 USTC 评课社区；无仓库级许可声明，署名与授权边界需逐文件确认。branch=master 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录，并检查 README 与 Exams 目录。
-- 关联资料入口：95 处
+- 关联资料入口：97 处
 
 ### ly382965/USTC_learning_materials（6系课程资料）
 
@@ -5713,7 +5722,7 @@
 - 维护者：ly382965
 - GitHub：ly382965/USTC_learning_materials（分支 main）
 - 说明：README 提供 35 个课程目录索引与资料类型说明，含课程 PPT/作业答案/真题；来源含评课社区、课程群与学长主页。含 Z-Library 教材下载，已排除不收录。6 系电子信息培养方案课程资料，毛概目录含 2021 版分章知识点、练习题与复习文档；无许可声明（仓库无 LICENSE），仅原页导航。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
-- 关联资料入口：73 处
+- 关联资料入口：75 处
 
 ### Melmaphother/ustc-course-resources
 
@@ -5998,7 +6007,7 @@
 - 维护者：ustcphyexam（学生运营）
 - GitHub：ustcphyexam/ustcphyexam.github.io（分支 main）
 - 说明：按课程分类的物理试卷站，文件在仓库 USTC/；站点模板 MIT 不覆盖试卷权利。
-- 关联资料入口：166 处
+- 关联资料入口：167 处
 
 ### USTC 教师个人主页（staff/faculty）
 
@@ -6266,7 +6275,7 @@
 - 维护者：hwp-lab
 - GitHub：hwp-lab/USTC-Courses-Data（分支 main）
 - 说明：评课社区 2026-10 快照点评中公开引用的课程资料仓库；2026-11-19 匿名核验仓库页可访问。
-- 关联资料入口：3 处
+- 关联资料入口：4 处
 
 ### 图论作业与资料
 
@@ -7163,6 +7172,21 @@
 
 ### 通用来源检索
 
+- 2027-01-01 · GitHub · 待核验 · <https://github.com/EpiHio/USTC_Automation/tree/main/4A%E7%A7%8B%20%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA>
+  - 查询：#14 EpiHio 4A秋智能机器人四份 PDF 归属核对
+  - 检查范围：compare f3a539f→2f539b3 的 4 份新增 PDF 完整下载并抽读：第一次作业答案.pdf（11 页）、智能机器人学AI陪练题.pdf（10 页，50 题单选）、智能机器人练习题.pdf（20 页，75 题）；核对 courses.json 固定本科目录与 README 目录说明。
+  - 说明：PDF 自题为机器人学，EpiHio README 仅列 4A秋 智能机器人，未见课程号、院系或任课教师；本站固定本科开课清单无“智能机器人/机器人学”对应本科课程（仅 ME2017 机器人学基础等不同名课程），归属证据不足，本轮不收录，保留线索。
+  - 来源 ID：eng-github-epihio-automation
+- 2027-01-01 · GitHub · 无相关结果 · <https://github.com/hwp-lab/USTC-Courses-Data/compare/f404076d6999b1a8e1470224feb71be930707458...e0587609c17f9402d0ceb82b40fcb1ef30b1765d>
+  - 查询：#14 hwp-lab URP 目录与根目录 PDF 删除核对
+  - 检查范围：compare 与 e058760 完整树：URP/README.md、URP/reading.md 与目录结构；根目录删除 ch7_part1.pdf、ch7_part2.pdf、ch8.pdf、ch8_part2.pdf、ch9_part1.pdf、ch9_part2.pdf、ch10_part1.pdf、ch10_part2.pdf；现有 5 条 hwp-lab 资料引用的 Graph Theory、Analog and Digital Circuits Lab、Data Structure、Introduction to Computer Science homework/labs 目录均仍存在。
+  - 说明：URP 是本科生研究计划（LLaVA 视觉 Token 裁剪复现实验）记录，非固定本科课程资料，不登记；被删 8 个根目录 PDF 未被现有资料条目引用，无需改链；两个 source_id 指向同一仓库。
+  - 来源 ID：gh-hwp-lab-ustc-courses-data、gh-hwp-lab-courses
+- 2027-01-01 · GitHub · 无相关结果 · <https://github.com/wanzhao-ysy/ustc-math-analysis-solutions/compare/0154aab1a5dc8f6fa4b4bd5992a2819e8aac99c5...707adc55f9d75bfd5f1ecd93d010189c71f3332c>
+  - 查询：#14 李清臣数学分析讲义习题解析仓库工作流改动核对
+  - 检查范围：compare 仅 .github/workflows/nightly.yaml（+20/-1）与 AGENTS.md（+1/-1）两个文件；未变更 Release、资料 PDF 或目录文件；复核既有 issue-29 条目仍指向相同仓库与 Release。
+  - 说明：变更仅调整 nightly 构建触发条件与 Agent 说明，未新增或修改公开习题解析资料，既有条目不改。
+  - 来源 ID：gh-wanzhao-math-analysis-solutions
 - 2026-11-30 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/ElvishScout/course-resources/-/tree/main/ai>
   - 查询：#19 Course Resources 人工智能课件与学生笔记
   - 检查范围：ai 目录下的 Agents、Problem solving search 课件及笔记，抽读 ai/02.md；对照已收人工智能导论课件入口。
@@ -12894,6 +12918,12 @@
 
 ### 006196 多媒体技术基础
 
+- 2027-01-01 · GitHub · 访问受限 · <https://github.com/guch8017/USTC_CS_EXAM/compare/57645848ed8749cdbb8fc693aa32d344d05325cc...1e2f4a054b400205874be350034fdd45e3c07d51>
+  - 查询：#14 guch8017 README 多媒体技术基础 2026 秋期末链接核对
+  - 检查范围：README 5764584→1e2f4a0 差异；链接的评课社区课程页 1750 review-107146 匿名访问（仅见课程页与登录提示）。
+  - 说明：README 仅新增多媒体技术基础（006196，俞能海、陈晓辉）2026秋期末回忆整理及参考答案的评课社区链接，仓库无对应文件；匿名页面未显示点评正文与附件，需登录，无法在本轮核验或新增资料。
+  - 来源 ID：eng-github-guch8017、icourse-club
+  - 课程代码：006196
 - 2026-11-19 · 评课社区 · 无相关结果 · <https://icourse.club/course/1750/#review-97789>
   - 查询：评课包历史资料逐条复核（no_relevant_result）
   - 检查范围：逐条重判 3 条候选的原页、附件与课程归属，核对公开可访问性
@@ -16509,6 +16539,12 @@
 
 ### 011174 操作系统原理与设计
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/hwp-lab/USTC-Courses-Data/compare/f5af640aab31fab53a339497a9963eb4fab5b5b0...f404076d6999b1a8e1470224feb71be930707458>
+  - 查询：#14 hwp-lab 操作系统课程资料新增核对
+  - 检查范围：compare 与 e058760 完整树：Operating Systems/NexOS-AI 与 NexOS-Labs（525 个新增文件）；读取 NexOS-AI README/SOURCE.json、NexOS-Labs README；两个 source_id 均指向同一仓库 hwp-lab/USTC-Courses-Data。
+  - 说明：新增为操作系统课程实验 RISC-V 教学内核源码归档（NexOS-AI 的 AI 分支快照与 lab1–lab4 四个分支快照，未编译或运行 QEMU）；未标课号，按目录与既有映射登记 computing-projects-gh-hwp-011174-nexos（011174）。
+  - 来源 ID：gh-hwp-lab-ustc-courses-data、gh-hwp-lab-courses
+  - 课程代码：011174
 - 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/13766/#review-93493>
   - 查询：评课原帖附件正文取样及课程归属复核
   - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
@@ -21548,6 +21584,12 @@
 
 ### 022148 量子力学A
 
+- 2027-01-01 · 公开网页 · 已查看 · <https://ustcphyexam.github.io/SeniorPhy/>
+  - 查询：#14 量子力学A 2026 秋期中（石名俊）
+  - 检查范围：上游 29ce916…030019d 变更中的 USTC/26FaQMAMidSMJ.pdf；_pages/SeniorPhy.md 2026秋行与 _pages/log.md 12.3 更新；完整下载 PDF（8 页，193343 字节，SHA-256 4c9e7ee2…）核对卷首、题目、参考解答与评分标准；与同课 2025/2026 既有条目去重。
+  - 说明：卷首为 2026 年秋季学期量子力学 A 期中考试，正文含参考解答与评分标准；石名俊见目录行；新登记 monitor-issue14-26faqmamidsmj。理论力学 A 第一次期中改名与第二次期中已由 #66 处理，本轮不重复；高道能 量子场论已由既有记录排除。
+  - 来源 ID：ustc-phy-exam
+  - 课程代码：022148
 - 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/12793/#review-77683>
   - 查询：评课原帖附件正文取样及课程归属复核
   - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
@@ -23583,6 +23625,18 @@
 
 ### 210050 数字逻辑电路
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/EpiHio/USTC_Automation/compare/f3a539fede85b86c7362a2924d2fd3724ecea73a...2f539b3b4f8e235198f7954c94b2d73ddbf89bed>
+  - 查询：#14 EpiHio 2026 秋数字逻辑电路答疑汇总核对
+  - 检查范围：compare 5 个改动文件；完整下载《2026年秋季学期数字逻辑电路答疑汇总（from 高源）.pdf》（89 页，16693974 字节，SHA-256 0d358a22…）并读取封面与目录；README diff；既有 210050 条目去重。
+  - 说明：封面署名网络空间安全学院、课程数字逻辑电路、主编高源、完成时间 2026 年秋；登记 study 条目 monitor-issue14-epihio-210050-qa-2026（课号 210050）。README 删除通用分类说明并新增 3B春/4A秋课程列表，无其他资料链接。
+  - 来源 ID：eng-github-epihio-automation
+  - 课程代码：210050
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/compare/1e2f4a054b400205874be350034fdd45e3c07d51...7c57fd98f6ec9d69e729cc9dc99725f4a36dc818>
+  - 查询：#14 guch8017 数字逻辑电路 2024-2025/2025-2026 期末与 README 更新核对
+  - 检查范围：README 1e2f4a0→7c57fd9 差异；新 PDF DigitalLogic2024-2025F.pdf（3 页）与 DigitalLogic2025-2026F.pdf（8 页）完整下载并核对卷首、页数与 SHA-256；既有 210050 条目去重。
+  - 说明：新增两套数字逻辑电路期末原卷（均无解答、卷面无公历日期，按 README 学年登记），分别登记 computing-exam-guch-210050-digitallogic2024-2025f-pdf 与 ...2025-2026f-pdf。README 另为数据结构行新增评课社区学生参考答案链接 review-107227（匿名仅见登录提示，未核验，不新增资料）。
+  - 来源 ID：eng-github-guch8017
+  - 课程代码：210050
 - 2026-11-23 · GitHub · 已查看 · <https://git.ustc.edu.cn/zzl_stella05/USTC-Question-Bank/-/raw/main/manifest.json>
   - 查询：DDNdles/USTC-Question-Bank 扩库复核：14 门 7,159 题
   - 检查范围：manifest.json 汇总（14 门、7,159 题、quarantined 35）；各课 meta.json 的 stats 与 assets 文件清单经镜像分页核到；210050 由 92 题增至 512 题（新增辅导书与自测试卷两批），PHYS1003A 配图为 20 个文件，新增 023181 线性电子线路与 EE2003 计算机原理与嵌入式系统。
@@ -27657,6 +27711,12 @@
 
 ### CS1003 计算机程序设计
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/duxiaoyang-creator/USTC-Course-Materials/compare/a5c1cdc1e6d464aa7eb5037a79bf8e3dceae536c...0884496752ea82b54f21b9e43d0864be84b46c21>
+  - 查询：#14 duxiaoyang 大一上计算机程序设计目录大批新增核对
+  - 检查范围：新旧完整树 diff：目录 66→1172 文件（新增 1107，删除误拼 REDEME.md）；读取 2026年1月考试试卷/计算机程序设计2025秋A卷修订参考答案(1).pdf（3 页）并抽看试卷照片第 5–6 页；读取 计算机程序设计L 期末复习 2025版与2024秋模拟 PDF 首页（注“勿外传”），2023秋汇编核对说明并与既有 feixu 2023 条目比对；读取 output/计算机程序设计-分章知识点与题解.md 与目录结构；核对 CS1003/CS1003L 既有条目。
+  - 说明：新增 2025 秋 A 卷修订参考答案与 6 张试卷照片，登记 monitor-issue14-cs1003-2025a-final，并更新目录条目 computing-projects-gh-ustc-course-materi-cs1003；计算机程序设计L 的 2025版/2024秋模拟等期末辅导资料标注“勿外传”，按受限资料不新增公开入口，仍保留既有登录条目；2023秋考试说明与复习用测试题与既有 computing-exam-feixu-cs1003-2023 同主题，不重复建条；output/ 与 tmp/ 为期末辅导整理与构建产物，不单独建条；删除的 REDEME.md 为拼写文件，无影响。
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：CS1003、CS1003L
 - 2026-11-21 · GitHub · 已查看 · <https://github.com/DDNdles/USTC-Question-Bank/releases/tag/v0.3.0>
   - 查询：DDNdles/USTC-Question-Bank v0.3.0 CS1003 & PHYS1001A
   - 检查范围：courses/{CS1003,PHYS1001A}/{meta.json,taxonomy.json,questions.jsonl}, courses/PHYS1001A/assets/*.webp, manifest.json (v0.3.0), NOTICE.md
@@ -27743,6 +27803,12 @@
 
 ### CS1003L 计算机程序设计(L)
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/duxiaoyang-creator/USTC-Course-Materials/compare/a5c1cdc1e6d464aa7eb5037a79bf8e3dceae536c...0884496752ea82b54f21b9e43d0864be84b46c21>
+  - 查询：#14 duxiaoyang 大一上计算机程序设计目录大批新增核对
+  - 检查范围：新旧完整树 diff：目录 66→1172 文件（新增 1107，删除误拼 REDEME.md）；读取 2026年1月考试试卷/计算机程序设计2025秋A卷修订参考答案(1).pdf（3 页）并抽看试卷照片第 5–6 页；读取 计算机程序设计L 期末复习 2025版与2024秋模拟 PDF 首页（注“勿外传”），2023秋汇编核对说明并与既有 feixu 2023 条目比对；读取 output/计算机程序设计-分章知识点与题解.md 与目录结构；核对 CS1003/CS1003L 既有条目。
+  - 说明：新增 2025 秋 A 卷修订参考答案与 6 张试卷照片，登记 monitor-issue14-cs1003-2025a-final，并更新目录条目 computing-projects-gh-ustc-course-materi-cs1003；计算机程序设计L 的 2025版/2024秋模拟等期末辅导资料标注“勿外传”，按受限资料不新增公开入口，仍保留既有登录条目；2023秋考试说明与复习用测试题与既有 computing-exam-feixu-cs1003-2023 同主题，不重复建条；output/ 与 tmp/ 为期末辅导整理与构建产物，不单独建条；删除的 REDEME.md 为拼写文件，无影响。
+  - 来源 ID：eng-github-duxiaoyang-materials
+  - 课程代码：CS1003、CS1003L
 - 2026-11-25 · GitHub · 已查看 · <https://github.com/DDNdles/USTC-Question-Bank/compare/4c3dac9a8fec91bdf05b43f74088bab4ea098337...1a11953afe65e3cb0718aa0d69535dce41a9607e>
   - 查询：#14 DDNdles 题库 v0.9.0 → v0.18.0
   - 检查范围：两个版本的 manifest、完整 Git 树的课程文件、#14 七段新增文件列表、仓库 NOTICE 与官方课号清单。
@@ -28019,6 +28085,12 @@
 
 ### CS2002 数理逻辑基础
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/guch8017/USTC_CS_EXAM/compare/6a5c4a9a1bf996135695149422f002debaf447aa...57645848ed8749cdbb8fc693aa32d344d05325cc>
+  - 查询：#14 guch8017 README 数理逻辑基础 2026 春行核对
+  - 检查范围：README 6a5c4a9→5764584 差异；Exams/MathematicalLogic2026Final.md 存在；既有 computing-exam-guch-cs2002-mathematicallogic2026final-md 条目。
+  - 说明：README 将数理逻辑基础 2026 春期末回忆版从 TBA 行拆出单列为许杨班；同步更新既有条目标题、学期与教师说明，无新增文件。
+  - 来源 ID：eng-github-guch8017
+  - 课程代码：CS2002
 - 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/22510/#review-104342>
   - 查询：评课原帖附件正文取样及课程归属复核
   - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。
@@ -29771,6 +29843,12 @@
 
 ### EE2003 计算机原理与嵌入式系统
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/ly382965/USTC_learning_materials/compare/f612c14528dd5d034772d61951a0579d7aac9de0...5aeab389ea372072abd5803eb984e852e0952d8f>
+  - 查询：#14 ly382965 计嵌试卷真题集与答案册更新核对
+  - 检查范围：compare 仅两份 PDF 修改；新旧版本完整下载并核对 git blob SHA、页数与首页；试题册 55→54 页、答案册 53→52 页，模板化重排，内容仍为 EE2003 的 2022-2023、2024-2025、2025-2026 学年第 2 学期期末卷；逐页核对卷首与目录。
+  - 说明：试题册按原卷校核重排（非扫描），答案册为 GPT 6 Astra Generation 生成的 148 题解析，首页明确非教师标准答案；分别登记 monitor-issue14-ly382965-ee2003-2023-2026-papers 与 ...-ai-answers，后者标注 AI 生成与需自行核对，未逐题核验正确性。旧版 55/53 页为模板调整前版本，不另建条目。
+  - 来源 ID：eng-github-ly382965-materials
+  - 课程代码：EE2003
 - 2026-11-23 · GitHub · 已查看 · <https://git.ustc.edu.cn/zzl_stella05/USTC-Question-Bank/-/raw/main/manifest.json>
   - 查询：DDNdles/USTC-Question-Bank 扩库复核：14 门 7,159 题
   - 检查范围：manifest.json 汇总（14 门、7,159 题、quarantined 35）；各课 meta.json 的 stats 与 assets 文件清单经镜像分页核到；210050 由 92 题增至 512 题（新增辅导书与自测试卷两批），PHYS1003A 配图为 20 个文件，新增 023181 线性电子线路与 EE2003 计算机原理与嵌入式系统。
@@ -34836,6 +34914,12 @@
 
 ### HS1560 电影音乐艺术
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/LuckytoeUSTC/the-last-emperor-film-music/commit/a13c4827eee1ccca46fd9c5ee37a41e029718053>
+  - 查询：#14 LuckytoeUSTC 电影音乐艺术仓库 v10 复核
+  - 检查范围：GitHub API 仓库树与 README（a13c4827）；原 e291f637 已被替换且与新版无共同祖先（force-push/重写历史）；展示/成品/听见末代皇帝_v10.pdf 与 pptx、逐页讲稿、课程讲义链接。
+  - 说明：新版为公开匿名版 v10，README 仍自述电影音乐艺术课程展示材料并提供 v10 PDF/PPT/逐页讲稿；现有条目 hum-HS1560-projects-film-music 指向仓库根目录仍有效，更新其说明与核验日期，不重复建条。
+  - 来源 ID：github-luckytoe-film-music
+  - 课程代码：HS1560
 - 2026-11-19 · 评课社区 · 访问受限 · <https://icourse.club/course/20135/#review-44363>
   - 查询：评课包历史资料逐条复核（blocked）
   - 检查范围：逐条重判 4 条候选的原页、附件与课程归属，核对公开可访问性
@@ -49918,6 +50002,7 @@
 
 ## 待复核与未收录记录
 
+- 通用来源 · GitHub · 待核验 · <https://github.com/EpiHio/USTC_Automation/tree/main/4A%E7%A7%8B%20%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA>：PDF 自题为机器人学，EpiHio README 仅列 4A秋 智能机器人，未见课程号、院系或任课教师；本站固定本科开课清单无“智能机器人/机器人学”对应本科课程（仅 ME2017 机器人学基础等不同名课程），归属证据不足，本轮不收录，保留线索。
 - 通用来源 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/ElvishScout/course-resources/-/tree/main/ai>：AIMA 章节主题有重叠，不能据此认定为同文件或区分 AI2001A/B；缺少课程归属证据，本轮不收录。
 - 通用来源 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/tangmq/database-lab>：短视频共享站的学生设计报告；代码说明与测试未完成，未见课号。本轮只保留线索，不挂课、不收录。
 - 通用来源 · 公开网页 · 待核验 · <https://git.ustc.edu.cn/yinghuaustc/aicourse>：讲义与骨架可匿名读取，但未标明课程版本或班次；维护者有 A、B 及未分型课程记录，不能据此定课。README 同时写明供内部交流。本轮不收录，不逐一登记同源 forks。
@@ -50210,6 +50295,7 @@
 - 课程 006125 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
 - 课程 006174 · 评课社区 · 访问受限 · <https://icourse.club/>：公开 DOM 可直接定位 0 条、判非资料或重复 1 条、登录占位/无法匿名核验受阻 2 条；未使用包内直链反查。
 - 课程 006174 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
+- 课程 006196 · GitHub · 访问受限 · <https://github.com/guch8017/USTC_CS_EXAM/compare/57645848ed8749cdbb8fc693aa32d344d05325cc...1e2f4a054b400205874be350034fdd45e3c07d51>：README 仅新增多媒体技术基础（006196，俞能海、陈晓辉）2026秋期末回忆整理及参考答案的评课社区链接，仓库无对应文件；匿名页面未显示点评正文与附件，需登录，无法在本轮核验或新增资料。
 - 课程 006196 · 评课社区 · 待核验 · <https://icourse.club/course/1750/#review-97789>：评课包复核 1 条候选；有效或补入口 0 条；结果 candidate。 主要理由：缺少原页内容或归属核验证据，移出最终提案
 - 课程 006196 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
 - 课程 006197 · 公开网页 · 访问受限 · <https://ustcguide.gitbook.io/coursedata/llms.txt>：课程资料簿目录无该课页；通用web检索受阻（Bing返回无关结果、DDG 202、Brave 429、faculty索引重建、teach无服务端结果）。未获公开课程/教师主页，不宣称全网零结果。
