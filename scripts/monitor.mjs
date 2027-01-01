@@ -584,7 +584,10 @@ async function writeLocalHistory(filePath, history) {
 }
 
 function removeRetiredBaselines(repositories, sources) {
-  const registered = new Set(sources.map(({ id }) => id));
+  const registered = new Set();
+  for (const source of sources) {
+    if (source.github) registered.add(source.id);
+  }
   for (const id of Object.keys(repositories)) {
     if (!registered.has(id)) delete repositories[id];
   }
@@ -759,8 +762,7 @@ export async function runMonitor(options = {}) {
   let issueNumber = baseline.issue_number ?? null;
   let notifications = { posted: 0, skipped: 0 };
   let repositories = applyBaselineUpdates(baseline.repositories, repoResults, { mode, nowIso });
-  // Baselines for deregistered sources are removed: the monitoring schema
-  // requires every repository key to exist in data/sources.json.
+  // A source can remain in the research history after repository tracking ends.
   removeRetiredBaselines(repositories, sources);
 
   if (mode === 'publish' && !writeSkipped) {

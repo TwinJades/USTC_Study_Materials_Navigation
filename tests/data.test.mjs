@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
@@ -44,7 +45,12 @@ import {
   validateRepository,
   writeJsonAtomic,
 } from '../scripts/lib/data.mjs';
-import { buildCatalog, buildCourseCountsIndex, cleanOwnedOutputs } from '../scripts/build.mjs';
+import {
+  buildAgentFiles,
+  buildCatalog,
+  buildCourseCountsIndex,
+  cleanOwnedOutputs,
+} from '../scripts/build.mjs';
 import { buildPageData } from '../scripts/lib/page-data.mjs';
 import { filterCourses } from '../site/assets/search.mjs';
 
@@ -1506,6 +1512,83 @@ test('buildCourseCountsIndex 仅输出有资料课程的课号与资料条数', 
       'PHYS1008B+': 1,
     },
   });
+});
+
+test('buildAgentFiles 为全部课程生成与单课 JSON 字节一致的内容哈希', () => {
+  const data = validData();
+  data.resources = [makeResource({ id: 'r1', course_codes: ['001001'] })];
+  const files = new Map(buildAgentFiles(buildCatalog(data)));
+  const hashesText = files.get('data/agent/course-hashes.json');
+  const hashes = JSON.parse(hashesText);
+  assert.equal(hashes.schema_version, 1);
+  assert.deepEqual(Object.keys(hashes.hashes), ['001001', '001002', 'CS0101', 'PHYS1008B+']);
+  for (const [code, hash] of Object.entries(hashes.hashes)) {
+    const content = files.get(`data/agent/courses/${encodeURIComponent(code)}.json`);
+    assert.match(hash, /^[0-9a-f]{64}$/u);
+    assert.equal(hash, createHash('sha256').update(content, 'utf8').digest('hex'));
+  }
+  assert.deepEqual(JSON.parse(files.get('data/agent/course-counts.json')), {
+    schema_version: 1,
+    counts: { '001001': 1 },
+  });
+  assert.deepEqual(JSON.parse(files.get('data/agent/index.json')), {
+    schema_version: 1,
+    courses: [
+      { code: '001001', name: '数学分析', has_resources: true },
+      { code: '001002', name: '高等数学', has_resources: false },
+      { code: 'CS0101', name: '计算机程序设计', has_resources: false },
+      { code: 'PHYS1008B+', name: '大学物理B+', has_resources: false },
+    ],
+  });
+  const rebuilt = new Map(buildAgentFiles(buildCatalog(structuredClone(data))));
+  assert.equal(rebuilt.get('data/agent/course-hashes.json'), hashesText);
+  assert.equal(
+    rebuilt.get('data/agent/courses/PHYS1008B%2B.json'),
+    files.get('data/agent/courses/PHYS1008B%2B.json'),
+  );
+});
+
+test('course-hashes 区分等条数内容修改与新增课程，未变课程哈希不变', () => {
+  const data = validData();
+  data.resources = [makeResource({ id: 'r1', course_codes: ['001001'], title: '原题面' })];
+  const agentFiles = (dataset) => new Map(buildAgentFiles(buildCatalog(dataset)));
+  const hashesOf = (dataset) =>
+    JSON.parse(agentFiles(dataset).get('data/agent/course-hashes.json')).hashes;
+  const countsOf = (dataset) =>
+    JSON.parse(agentFiles(dataset).get('data/agent/course-counts.json')).counts;
+  const baseHashes = hashesOf(data);
+  const baseCounts = countsOf(data);
+
+  const modified = structuredClone(data);
+  modified.resources[0].title = '修正题面';
+  const modifiedHashes = hashesOf(modified);
+  assert.equal(countsOf(modified)['001001'], baseCounts['001001']);
+  assert.notEqual(modifiedHashes['001001'], baseHashes['001001']);
+  for (const code of ['001002', 'CS0101', 'PHYS1008B+']) {
+    assert.equal(modifiedHashes[code], baseHashes[code]);
+  }
+
+  const added = structuredClone(modified);
+  added.courses.push({ code: 'NEW0101', name: '新增课程' });
+  added.courseMetadata['NEW0101'] = {
+    kind: 'professional',
+    tags: ['cs'],
+    basis_url: 'https://catalog.ustc.edu.cn/query/lesson',
+    basis_note: '官方本科开课：新增课程。',
+  };
+  const addedHashes = hashesOf(added);
+  assert.deepEqual(Object.keys(addedHashes), [
+    '001001',
+    '001002',
+    'CS0101',
+    'NEW0101',
+    'PHYS1008B+',
+  ]);
+  for (const code of ['001001', '001002', 'CS0101', 'PHYS1008B+']) {
+    assert.equal(addedHashes[code], modifiedHashes[code]);
+  }
+  assert.match(addedHashes['NEW0101'], /^[0-9a-f]{64}$/u);
+  assert.deepEqual(countsOf(added), countsOf(modified));
 });
 
 test('首页可筛公历试题年份；单课文件保留所需巡检而不带别课资料', () => {

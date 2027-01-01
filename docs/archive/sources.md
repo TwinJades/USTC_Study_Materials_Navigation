@@ -92,16 +92,6 @@
 - 关联资料入口：58 处
 - 检索记录：26 条
 
-## DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）
-
-- 类型：资料库
-- 地址：<https://github.com/DDNdles/USTC-Question-Bank>
-- 维护者：DDNdles
-- GitHub：DDNdles/USTC-Question-Bank（分支 main）
-- 说明：中科大本科课程结构化题库，提供 JSONL 题目、知识点树与配图，不是在线刷题站或原卷网盘。v0.18.0 的清单列 47 门、18,512 题。原仓库按课号组织并标注出处和解答来源；AI 解答请核对。代码、Schema 与元数据采用 MIT，第三方试题、教材习题和引用解答不适用该许可，详见 NOTICE.md。
-- 关联资料入口：47 处
-- 检索记录：9 条
-
 ## EpiHio/USTC_Automation（自动化专业课程资料）
 
 - 类型：资料库
@@ -1661,6 +1651,15 @@
 - 说明：branch=master 经 GitHub API repos 元数据核验；无许可声明；2024 春卢建良班计算机组成原理课程实验。2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：1 处
 - 检索记录：0 条
+
+## DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）
+
+- 类型：工具
+- 地址：<https://github.com/DDNdles/USTC-Question-Bank>
+- 维护者：DDNdles
+- 说明：下游项目。DDNdles 参考也西书架等索引整理的结构化题库，仅保留项目入口和历史核验记录，不作为课程资料来源。第三方试题、教材习题和引用解答不适用项目的 MIT 许可，详见 NOTICE.md。
+- 关联资料入口：0 处
+- 检索记录：9 条
 
 ## 查理大学图论课程讲义
 
