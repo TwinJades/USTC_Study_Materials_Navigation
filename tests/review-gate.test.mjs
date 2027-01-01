@@ -53,39 +53,45 @@ function fixture() {
   return { api, pr, other, reviews, writes };
 }
 
-test('high-risk gate passes on two distinct qualified approvals and fails after dismissal or a new head', async () => {
+test('high-risk gate passes on one qualified approval and fails after dismissal or a new head', async () => {
   const { api, pr, reviews, writes } = fixture();
   reviews.push(
     makeReview(1),
-    makeReview(2),
-    makeReview(2),
+    makeReview(2, 'APPROVED', NEW_HEAD),
     makeReview(4),
     makeReview(5, 'APPROVED', HEAD, 'Bot'),
   );
   await publishReviewGate(api, HEAD, RUN);
   assert.equal(writes.at(-1).state, 'failure');
-  assert.match(writes.at(-1).description, /1\/2/);
+  assert.match(writes.at(-1).description, /0\/1/);
 
-  const second = makeReview(3);
-  reviews.push(second, makeReview(3, 'COMMENTED', NEW_HEAD));
+  const approval = makeReview(3);
+  reviews.push(approval, makeReview(3, 'COMMENTED', NEW_HEAD));
   await publishReviewGate(api, HEAD, RUN);
   assert.deepEqual(writes.at(-1), {
     path: `/statuses/${HEAD}`,
     context: 'Review gate',
     state: 'success',
-    description: 'All high-risk PRs at this head have two valid approvals',
+    description: 'All high-risk PRs at this head have a valid approval',
     target_url: RUN,
   });
 
-  second.state = 'DISMISSED';
+  approval.state = 'DISMISSED';
   await publishReviewGate(api, HEAD, RUN);
   assert.equal(writes.at(-1).state, 'failure');
-  assert.match(writes.at(-1).description, /1\/2/);
+  assert.match(writes.at(-1).description, /0\/1/);
 
+  reviews.push(makeReview(2));
+  await publishReviewGate(api, HEAD, RUN);
+  assert.equal(writes.at(-1).state, 'success');
+  reviews.push(makeReview(2, 'CHANGES_REQUESTED'));
+  await publishReviewGate(api, HEAD, RUN);
+  assert.equal(writes.at(-1).state, 'failure');
+  reviews.push(makeReview(3));
   pr.head.sha = NEW_HEAD;
   await publishReviewGate(api, NEW_HEAD, RUN);
   assert.equal(writes.at(-1).path, `/statuses/${NEW_HEAD}`);
-  assert.match(writes.at(-1).description, /0\/2/);
+  assert.match(writes.at(-1).description, /0\/1/);
 });
 
 test('standard risk passes without manual approval', async () => {
@@ -101,7 +107,7 @@ test('a moved high-risk PR leaves the old head standard without carrying approva
   reviews.push(makeReview(2), makeReview(3));
   const get = api.get;
   api.get = async (path) => {
-    if (path.endsWith('/user3/permission')) pr.head.sha = NEW_HEAD;
+    if (path.endsWith('/user2/permission')) pr.head.sha = NEW_HEAD;
     return get(path);
   };
   await publishReviewGate(api, HEAD, RUN);
@@ -111,13 +117,12 @@ test('a moved high-risk PR leaves the old head standard without carrying approva
   await publishReviewGate(api, NEW_HEAD, RUN);
   assert.equal(writes.at(-1).path, `/statuses/${NEW_HEAD}`);
   assert.equal(writes.at(-1).state, 'failure');
-  assert.match(writes.at(-1).description, /PR #28 has 0\/2/);
+  assert.match(writes.at(-1).description, /PR #28 has 0\/1/);
 });
 
 test('a new high-risk label blocks a shared head in the same refresh', async () => {
-  const { api, pr, reviews, writes } = fixture();
+  const { api, pr, writes } = fixture();
   pr.labels = [];
-  reviews.push(makeReview(2));
   const list = api.list;
   let snapshots = 0;
   api.list = (path) => {
@@ -129,7 +134,7 @@ test('a new high-risk label blocks a shared head in the same refresh', async () 
     writes.map(({ state }) => state),
     ['failure'],
   );
-  assert.match(writes.at(-1).description, /PR #28 has 1\/2/);
+  assert.match(writes.at(-1).description, /PR #28 has 0\/1/);
 });
 
 test('a high-risk set that changes again during the recount does not publish a verdict', async () => {
@@ -183,11 +188,10 @@ test('ordinary PR events and scheduled checks reconcile the current heads withou
       conclusion: 'success',
     },
   };
-  reviews.push(makeReview(2));
   for (const sha of await resolveHeadShas(api, 'workflow_run', event))
     await publishReviewGate(api, sha, RUN);
   assert.equal(writes.length, 1);
-  assert.match(writes[0].description, /1\/2/);
+  assert.match(writes[0].description, /0\/1/);
   for (const sha of await resolveHeadShas(api, 'schedule', {}))
     await publishReviewGate(api, sha, RUN);
   assert.equal(writes.length, 1);
@@ -227,8 +231,7 @@ test('unrelated or skipped workflow signals do not recount PRs', async () => {
 });
 
 test('an ordinary PR sharing a head cannot clear the block of a high-risk PR', async () => {
-  const { api, pr, other, reviews, writes } = fixture();
-  reviews.push(makeReview(2));
+  const { api, pr, writes } = fixture();
   const signal = {
     workflow_run: {
       event: 'pull_request',
@@ -239,7 +242,7 @@ test('an ordinary PR sharing a head cannot clear the block of a high-risk PR', a
   let [sha] = await resolveHeadShas(api, 'workflow_run', signal);
   await publishReviewGate(api, sha, RUN);
   assert.equal(writes.at(-1).state, 'failure');
-  assert.match(writes.at(-1).description, /PR #28 has 1\/2/);
+  assert.match(writes.at(-1).description, /PR #28 has 0\/1/);
 
   pr.head.sha = NEW_HEAD;
   const shas = await resolveHeadShas(api, 'workflow_run', signal);
