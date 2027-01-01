@@ -270,19 +270,21 @@
     {
       "id": "mp-uexam-stat2002-2023-final-4f605a",
       "type": "exams",
-      "title": "概率论与数理统计 2023 期末",
+      "title": "概率论与数理统计 2023 春期末（含解答）",
       "authors": [],
       "notes": "课程目录页：https://ustcphyexam.github.io/Math/；表头列：春季期末考试；行年份：2023 年；单元格：2023 春；文件：23SpProbStatFinal.pdf",
       "coverage": {
         "years": [
           2023
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2022-2023"
+        ],
         "exam_kind": "final",
         "exam_form": "original",
-        "has_solutions": null,
+        "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/Math/",
-        "note": "课程目录页：https://ustcphyexam.github.io/Math/；表头列：春季期末考试；行年份：2023 年；单元格：2023 春；文件：23SpProbStatFinal.pdf；卷面/首页学期：2022—2023 学年第二学期；首页可见日期 2023 年 6 月；年份按首页考试日期 2023 年 6 月；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
+        "note": "卷头为 2022—2023 学年第二学期，考试时间 2023-06-27，与当年 2 月举行的第一学期期末不是同一套。"
       },
       "locations": [
         {
@@ -301,7 +303,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "intake-login-STAT2002-4f9ac10bbb775caf",

@@ -669,19 +669,21 @@
     {
       "id": "mp-feixu-022057-exams-70261e",
       "type": "exams",
-      "title": "2017 期末考试",
+      "title": "电动力学 2017 春期末试题与参考解答",
       "authors": [],
       "notes": "目录：物理类/电动力学；2017期末考试.pdf；课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：17 春；文件：17SpEDAFinalYHX.pdf；课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：17 春；文件：17SpEDAFinalPHJ.pdf",
       "coverage": {
         "years": [
           2017
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2016-2017"
+        ],
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：物理类/电动力学；2017期末考试.pdf；卷面/首页学期：2016—2017 学年第二学期；文本层可读；抽读前 3 页（共 5 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "卷首为 2016—2017 学年第二学期期末考试参考答案。潘海俊与杨焕雄名下的 PDF 字节相同；未署任课教师，不指定单一教师。"
       },
       "locations": [
         {
@@ -710,24 +712,26 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-feixu-022057-exams-01d6dd",
       "type": "exams",
-      "title": "2016 期末考试",
+      "title": "电动力学 2016 春期末试题与参考解答",
       "authors": [],
       "notes": "目录：物理类/电动力学；2016期末考试.pdf；课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2020 年前；单元格：16 春核院（A）；文件：16SpEDAFinalPHJ.pdf；课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2020 年前；单元格：16 春；文件：16SpEDAFinalYHX.pdf",
       "coverage": {
         "years": [
           2016
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2015-2016"
+        ],
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2016%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：物理类/电动力学；2016期末考试.pdf；卷面/首页学期：2015—2016 学年第二学期；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "卷头明确为 2015—2016 学年第二学期期末考试参考答案，含题干与解答。目录期中、期末两列共用该文件，不能把它算作期中。教师未在卷面署名。"
       },
       "locations": [
         {
@@ -756,7 +760,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-022057-2015-final-2625b6",

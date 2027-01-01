@@ -192,7 +192,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2023%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98%EF%BC%88%E9%99%88%E9%9B%AA%E7%8F%AD%EF%BC%89.pdf",
-        "note": "按目录文件名核验年份与卷型"
+        "note": "2023 年 4 月 24 日期中 A 卷，卷首署陈雪。题卷与 Algo2023Mid.pdf 字节一致，另有 4 页民间解答。"
       },
       "locations": [
         {
@@ -216,7 +216,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-guch-011146-algo2023final-pdf",
@@ -400,7 +400,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2021%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E8%A1%A5%E8%80%83%E5%8D%B7%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%EF%BC%88%E7%AD%94%E6%A1%88%EF%BC%89.pdf",
-        "note": "按目录文件名核验年份与卷型"
+        "note": "4 页补考卷与 9 页正考 A 卷首题、综合题均不同，部分判断题重合，不能配作正考答案。"
       },
       "locations": [
         {
@@ -414,7 +414,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-feixu-011146-2021",
@@ -516,9 +516,9 @@
       "verified_at": "2026-11-18"
     },
     {
-      "id": "computing-exam-feixu-011146-2020-2",
+      "id": "computing-exam-feixu-011146-2020",
       "type": "exams",
-      "title": "算法基础 2020 期末答案",
+      "title": "算法基础 2020 秋期末 A 卷（含部分作答）",
       "authors": [
         "share.feixu.site 投稿者"
       ],
@@ -531,41 +531,8 @@
         "exam_kind": "final",
         "exam_form": "original",
         "has_solutions": true,
-        "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
-        "note": "按目录文件名核验年份与卷型"
-      },
-      "locations": [
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
-          "download_page": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
-          "download_url": null,
-          "access": "public",
-          "license_note": "站内声明仅可学习不得商用；文件权利未单独声明",
-          "attribution": "share.feixu.site 投稿者",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "computing-exam-feixu-011146-2020",
-      "type": "exams",
-      "title": "算法基础 2020 秋期末",
-      "authors": [
-        "share.feixu.site 投稿者"
-      ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
-      "coverage": {
-        "years": [
-          2020
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "original",
-        "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2020%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
-        "note": "按目录文件名核验年份与卷型"
+        "note": "共 7 页，第 4 页最小生成树题下附作答。同目录 5 页参考答案题目不同，不按完整配套处理。"
       },
       "locations": [
         {
@@ -579,7 +546,40 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "computing-exam-feixu-011146-2020-2",
+      "type": "exams",
+      "title": "算法基础 2020 秋期末 A 卷参考答案（题目有差异）",
+      "authors": [
+        "share.feixu.site 投稿者"
+      ],
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
+      "coverage": {
+        "years": [
+          2020
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
+        "note": "与同目录 7 页题卷部分重合，但简答第 4 题分别为最近点对与网络流，综合题题号和题面也不一致。不能作为整卷配套答案。"
+      },
+      "locations": [
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
+          "download_page": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "站内声明仅可学习不得商用；文件权利未单独声明",
+          "attribution": "share.feixu.site 投稿者",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-guch-011146-fundamentalalgorithms-2019-autumn-pdf",

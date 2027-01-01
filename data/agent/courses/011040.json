@@ -521,7 +521,7 @@
     {
       "id": "computing-exam-feixu-011040-2019",
       "type": "exams",
-      "title": "图论 2019 秋期末试题与答案",
+      "title": "图论 2019 秋期末回忆版（附解答讲义）",
       "authors": [
         "share.feixu.site 投稿者"
       ],
@@ -532,10 +532,10 @@
         ],
         "academic_years": [],
         "exam_kind": "final",
-        "exam_form": "unknown",
+        "exam_form": "recollection",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
-        "note": "按目录文件名核验年份与卷型；同名课程在 guch8017 README 标注为回忆版，本文件未逐页核验卷面"
+        "note": "题面与 GT2019F.pdf 逐字节一致，上游明确标为回忆版。17 页图论分享讲义与回忆题七道题对应。"
       },
       "locations": [
         {
@@ -559,7 +559,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-guch-011040-gt2018f-pdf",
@@ -597,7 +597,7 @@
     {
       "id": "computing-exam-feixu-011040-2018",
       "type": "exams",
-      "title": "图论 2018 秋期末试题与答案",
+      "title": "图论 2018 秋期末回忆版（附解答讲义）",
       "authors": [
         "share.feixu.site 投稿者"
       ],
@@ -608,10 +608,10 @@
         ],
         "academic_years": [],
         "exam_kind": "final",
-        "exam_form": "unknown",
+        "exam_form": "recollection",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
-        "note": "按目录文件名核验年份与卷型；同名课程在 guch8017 README 标注为回忆版，本文件未逐页核验卷面"
+        "note": "题面与 GT2018F.pdf 逐字节一致，上游明确标为回忆版。合订讲义第 23—29 页为 2018 部分，并非逐题完整解答。"
       },
       "locations": [
         {
@@ -645,7 +645,7 @@
           "page_kind": "file"
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "intake-login-011040-a65ff6e3d2fdfd72",

@@ -10,7 +10,7 @@
 - 来源：共 180 个，其中 169 个关联正式资料。
 - 检索记录：6774 条，覆盖 1184 门课程。
 - 检索覆盖：所有课程均已记录 GitHub、评课社区与公开网页三条检索路径的结果。
-- 外链巡检：本次离线构建未载入巡检快照。
+- 外链巡检：最近检查于 2026-11-23T18:04:59.848Z（详见「外链可用性巡检」）。
 
 ## 已收录课程与资料清单
 
@@ -1022,9 +1022,9 @@
   - 2020 年（期末、含解答）：图论 2020 秋期末试题 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2020%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf（文件页）
   - 2019 年（期末、回忆版、含解答）：图论 2019 答案 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GraphTheory2019Ans.pdf
   - 2019 年（期末、回忆版）：图论 2019 期末回忆版 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2019F.pdf
-  - 2019 年（期末、含解答）：图论 2019 秋期末试题与答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf（文件页）
+  - 2019 年（期末、回忆版、含解答）：图论 2019 秋期末回忆版（附解答讲义） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2019%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf（文件页）
   - 2018 年（期末、回忆版）：图论 2018 期末回忆版（许胤龙、吕敏班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/GT2018F.pdf
-  - 2018 年（期末、含解答）：图论 2018 秋期末试题与答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf（文件页）
+  - 2018 年（期末、回忆版、含解答）：图论 2018 秋期末回忆版（附解答讲义） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E5%9B%BE%E8%AE%BA/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E5%9B%BE%E8%AE%BA%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf（文件页）
   - 年份待确认（期末）：图论 历年试题合订 —— USTC 评课社区 https://icourse.club/course/20656/#review-100874
   - 年份待确认（期末）：图论 期末回忆版 —— USTC 评课社区 https://icourse.club/course/1458/#review-11055
   - 年份待确认（回忆版、无解答）：图论：手写整理试题（7 道大题） —— USTC 评课社区 https://icourse.club/course/1457/#review-16934
@@ -1148,7 +1148,7 @@
 - **大作业与考核作品**
   - 计算机组成原理 实验（USTC-Course） —— USTC-Resource/USTC-Course；整理于 2026-11-19 https://github.com/USTC-Resource/USTC-Course/tree/master/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/codes
   - 计算机组成原理：实验与项目（2 个附件） —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/6251/#review-1596
-  - 2023 年：计算机组成原理（卢建良班）2024 春实验（USTC-COD-SP24） —— lrel7/USTC-COD-SP24；整理于 2026-11-18 https://github.com/lrel7/USTC-COD-SP24/tree/master/
+  - 2024 年：计算机组成原理（卢建良班）2024 春实验（USTC-COD-SP24） —— lrel7/USTC-COD-SP24；整理于 2027-01-01 https://github.com/lrel7/USTC-COD-SP24/tree/master/
   - 2023 年、2025 年：计算机组成原理（卢建良班）实验与理论资料 —— TinyRubbish/Course-Materials；整理于 2026-11-18 https://github.com/TinyRubbish/Course-Materials/tree/main/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86-%E5%8D%A2%E5%BB%BA%E8%89%AF
 
 ### 011146 算法基础
@@ -1171,8 +1171,8 @@
   - 2021 年（期末、原题）：算法基础 2021 秋期末 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2021%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
   - 2021 年（期中）：算法基础 2021 秋期中（徐云班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/FundamentalAlgorithms%202021%20Autumn%20Mid.pdf
   - 2021 年：算法基础 2021 秋试卷（徐云班） —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/FundamentalAlgorithms%202021%20Autumn.pdf
-  - 2020 年（期末、原题、含解答）：算法基础 2020 期末答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf（文件页）
-  - 2020 年（期末、原题）：算法基础 2020 秋期末 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2020%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
+  - 2020 年（期末、原题、含解答）：算法基础 2020 秋期末 A 卷（含部分作答） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/2020%20%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
+  - 2020 年（期末、原题、含解答）：算法基础 2020 秋期末 A 卷参考答案（题目有差异） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/20%E6%9C%9F%E6%9C%AB%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2019 年：算法基础 2019 秋试卷 —— guch8017/USTC_CS_EXAM（跨课试卷索引） https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/FundamentalAlgorithms%202019%20Autumn.pdf
   - 2018 年（期末、原题）：算法基础 2018 秋期末试题 —— USTC-Resource/USTC-Course、guch8017/USTC_CS_EXAM（跨课试卷索引）、feixu 学习资料分享站（AList） https://github.com/USTC-Resource/USTC-Course/blob/master/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/exams/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98-%E5%BE%90%E4%BA%91.pdf
   - 2018 年（期中、原题）：算法基础 2018 秋期中试题 —— USTC-Resource/USTC-Course、guch8017/USTC_CS_EXAM（跨课试卷索引）、feixu 学习资料分享站（AList） https://github.com/USTC-Resource/USTC-Course/blob/master/%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80/exams/2018%E5%B9%B4%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%E7%AE%97%E6%B3%95%E5%9F%BA%E7%A1%80%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98-%E5%BE%90%E4%BA%91.pdf
@@ -1460,9 +1460,9 @@
   - 2025 年（期中、原题）：数理统计 2025 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025Sstatmid.pdf
   - 2025 年（期中）：数理统计 2025 期中试卷（11 页） —— USTC 评课社区 https://icourse.club/course/25111/#review-92610
   - 2024 年（期中）：期中考试试卷分析（2024.4.19） (1) (1) —— USTC 评课社区 https://icourse.club/course/24080/#review-85525
+  - 2024 年（期末、原题、含解答）：数理统计 2024 春期末（含原题与参考答案） —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf
   - 2024 年（期中、原题、无解答）：数理统计 2024 春期中考试试卷（2024-04-19 原卷） —— USTC 评课社区、USTC 数学课程往年试卷 https://icourse.club/course/24080/#review-83800
   - 2024 年（期末、原题、含解答）：数理统计 2024 年春季学期期末考试参考答案（含原题） —— USTC 评课社区 https://icourse.club/course/25111/#review-92610
-  - 2024 年（期末、原题）：数理统计 2024 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf
   - 2024 年（期末）：数理统计 2024 期末试卷（8 页） —— USTC 评课社区 https://icourse.club/course/25111/#review-92610
   - 2024 年（期中）：数理统计 2024 期中试卷（9 页） —— USTC 评课社区 https://icourse.club/course/25111/#review-92610
   - 2023 年（期末）：数理统计 2023 期末残卷（6 页） —— USTC 评课社区、USTC 数学课程往年试卷 https://icourse.club/course/25111/#review-92610
@@ -1856,7 +1856,7 @@
 专业课 · 天文 · 物理
 
 - **试题与解析**
-  - 2026 年（期末、原题、含解答）：专业必修 2026 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpObsAstroFinal.pdf
+  - 2026 年（期末、原题、无解答）：实测天体物理学 2026 春期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpObsAstroFinal.pdf
 - **学习资料**
   - 实测天体物理课程内容大纲 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/2074/#review-33965
 
@@ -1913,8 +1913,8 @@
   - 2020 年（期末）：电动力学 2020 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/20SpEDAFinal.pdf
   - 2019 年（期末）：2019 期末考试王少杰 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2019%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%8E%8B%E5%B0%91%E6%9D%B0.pdf（文件页）
   - 2019 年（期末）：电动力学 2019 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/19SpEDAFinalWSJ.pdf
-  - 2017 年（期末、原题、含解答）：2017 期末考试 —— feixu 学习资料分享站（AList）、USTC 物理课程往年试卷 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
-  - 2016 年（期末、原题、含解答）：2016 期末考试 —— feixu 学习资料分享站（AList）、USTC 物理课程往年试卷 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2016%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
+  - 2017 年（期末、原题、含解答）：电动力学 2017 春期末试题与参考解答 —— feixu 学习资料分享站（AList）、USTC 物理课程往年试卷 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2017%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
+  - 2016 年（期末、原题、含解答）：电动力学 2016 春期末试题与参考解答 —— feixu 学习资料分享站（AList）、USTC 物理课程往年试卷 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E5%8A%A8%E5%8A%9B%E5%AD%A6/2016%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
   - 2015 年（期末、原题、含解答）：电动力学 2015 期末 —— USTC 物理课程往年试卷、USTC 课程资料簿（GitBook） https://ustcphyexam.github.io/USTC/15SpEDAFinalPHJ.pdf
   - 2014 年（期末、原题、含解答）：电动力学 2014 期末 —— USTC 物理课程往年试卷、USTC 课程资料簿（GitBook） https://ustcphyexam.github.io/USTC/14SpEDAFinalPHJ.pdf
   - 年份待确认（期末、原题）：电动力学 2024 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24FaEDAFinal.pdf
@@ -1969,19 +1969,19 @@
   - 2023 年（期中、原题）：热力学与统计物理 2023 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpTDAMid.pdf
   - 2022 年（期末）：热力学与统计物理 2022 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/22SpTDAFinal.pdf
   - 2022 年（期中、原题）：热力学与统计物理 2022 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/22SpTDAMid.pdf
-  - 2021 年（期末、原题）：热力学与统计物理 2021 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf
   - 2021 年（期末）：热力学与统计物理 2021 期末答案 —— USTC 评课社区 https://icourse.club/course/4123/#review-32813
-  - 2021 年（期中、原题）：热力学与统计物理 2021 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf
-  - 2020 年（期中）：热力学与统计物理 2020 春期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf
-  - 2020 年（期末）：热力学与统计物理 2020 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf
+  - 2021 年（期末、原题、含解答）：热力学与统计物理 A 2021 春期末（含解答） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/21SpTDAFinal.pdf
+  - 2021 年（期中、原题、含解答）：热力学与统计物理 A 2021 春期中（题卷及含解答版） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/21SpTDAMid.pdf
+  - 2020 年（期末、含解答）：热力学与统计物理 A 2020 春期末 B 卷（含解答） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/20SpTDAFinal.pdf
   - 2019 年（期末、原题）：热力学与统计物理 2019 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/19SpTDAFinal.pdf
   - 2019 年（期中、原题）：热力学与统计物理 2019 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/19SpTDAMid.pdf
   - 2018 年、2019 年（期中期末混合、原题、含解答）：热力学与统计物理A 历年试卷与课件压缩包（16 个成员） —— USTC 评课社区 https://icourse.club/course/12612/#review-73703
   - 2018 年（期末）：热力学与统计物理 2018 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/18SpTDAFinal.pdf
   - 2018 年（期中、原题）：热力学与统计物理 2018 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/18SpTDAMid.pdf
   - 2017 年（期末）：热力学与统计物理 2017 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/17SpTDAFinal.pdf
+  - 2017 年（期中）：热力学与统计物理 A 2017 春期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf
+  - 2017 年（期中）：热力学与统计物理 A 2017 春期中（原目录误标 2020） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/20SpTDAMid.pdf
   - 2016 年（期末、原题）：热力学与统计物理 2016 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/16SpTDAFinal.pdf
-  - 年份待确认（期中）：热力学与统计物理 2017 春期中（来源标注） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/17SpTDAMid.pdf
 - **作业、习题与小测**
   - 2024 年（小测、含解答）：热力学与统计物理（2024 春）第二次小测验参考答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%8A%9B%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E7%89%A9%E7%90%86/%E7%83%AD%E7%BB%9F%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%9C%9F%E4%B8%AD2024.pdf（文件页）
 - **学习资料**
@@ -2101,7 +2101,7 @@
 专业课 · 天文 · 力学
 
 - **试题与解析**
-  - 2026 年（期末、原题、含解答）：专业必修 2026 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpCMAMFinal.pdf
+  - 2026 年（期末、原题、无解答）：天体力学与天体测量基础 2026 春期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpCMAMFinal.pdf
 - **学习资料**
   - 天体力学与天体测量基础 笔记 —— USTC 评课社区；整理于 2026-11-19 https://icourse.club/course/1970/#review-73881
 
@@ -2110,11 +2110,11 @@
 专业课 · 天文 · 物理
 
 - **试题与解析**
-  - 2025 年（期末、原题）：专业必修 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25SpStellarFinal.pdf
-  - 2024 年（期末）：专业必修 2024 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24SpStellarFinal.pdf
-  - 2023 年（期末）：专业必修 2023 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpStellarFinal.pdf
-  - 2022 年（期末、原题）：专业必修 2022 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/22SpStellarFinal.pdf
-  - 2021 年（期末）：专业必修 2021 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/21SpStellarFinal.pdf
+  - 2025 年（期末、原题、无解答）：恒星物理基础 2025 春期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25SpStellarFinal.pdf
+  - 2024 年（期末、无解答）：恒星物理基础 2024 春期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24SpStellarFinal.pdf
+  - 2023 年（期末、无解答）：恒星物理基础 2023 春期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpStellarFinal.pdf
+  - 2022 年（期末、原题、含解答）：恒星物理基础 2022 春期末（含答案和评分标准） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/22SpStellarFinal.pdf
+  - 2021 年（期末、无解答）：恒星物理基础 2021 春期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/21SpStellarFinal.pdf
 - **学习资料**
   - 恒星物理基础 手写课程笔记（29 页） —— USTC 评课社区；整理于 2026-11-20 https://icourse.club/course/13087/#review-46272
 
@@ -2144,30 +2144,30 @@
   - 2025 年（期末、回忆版）：理论力学 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25FaTMAFinalFC.pdf
   - 2025 年（期末、原题、含解答）：理论力学 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25FaTMAFinalYYF.pdf
   - 2025 年（期中、回忆版、含解答）：理论力学 2025 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25FaTMAMidZJJ.pdf
-  - 2024 年（期中、原题）：理论力学 2024 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf
   - 2024 年（期中、原题）：理论力学 2024 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/24FaTMAMidPHJ.pdf
+  - 2024 年（期中、原题、含解答）：理论力学 A 2024 秋第一次期中（袁业飞，含解答） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/24FaTMAMidYYF1.pdf
   - 2023 年（期末）：理论力学 2023 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpTMAFinalCLM.pdf
   - 2022 年（期末、含解答）：理论力学 2022 春期末考试参考答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62022%E6%98%A5%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
+  - 2022 年（期末、原题、含解答）：理论力学A 2021 秋期末参考答案（朱界杰） —— USTC 课程资料簿（GitBook） https://easylink.cc/ltmkyn
   - 2022 年（含解答）：理论力学A 试卷与参考答案（2022 年） —— USTC 评课社区 https://icourse.club/course/19015/#review-42365
   - 2021 年（期末、原题）：理论力学 2020 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/20FaTMAFinalZJJ.pdf
-  - 2021 年（期末）：理论力学 2021 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf
-  - 2021 年（期中、原题）：理论力学 2021 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf
-  - 2021 年（期中、原题）：理论力学 2021 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf
   - 2021 年（期中期末混合）：理论力学 2021 秋期中、期末考试（潘海俊） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62021%E7%A7%8B%E6%BD%98%E6%B5%B7%E4%BF%8A%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%26%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
-  - 2021 年（期中）：理论力学A 2021 期中考试参考答案 —— USTC 评课社区 https://icourse.club/course/19015/#review-42365
+  - 2021 年（期中、原题、含解答）：理论力学 A 2021 秋第二次期中（袁业飞，附参考答案） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/21FaTMAMidYYF2.pdf
+  - 2021 年（期中、原题、无解答）：理论力学 A 2021 秋第一次期中（袁业飞） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/21FaTMAMidYYF1.pdf
+  - 2021 年（期末、无解答）：理论力学 A 2021 秋期末（李毅自命题部分） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/21FaTMAFinalLY.pdf
+  - 2021 年（期中、含解答）：理论力学A 2021 期中考试参考答案 —— USTC 评课社区 https://icourse.club/course/19015/#review-42365
   - 2021 年（期中）：理论力学A 2021 期中试题（11 月卷） —— USTC 评课社区 https://icourse.club/course/20689/#review-44348
-  - 2021 年（期末、原题、含解答）：理论力学A 2021 秋期末参考答案（朱界杰） —— USTC 课程资料簿（GitBook） https://easylink.cc/ltmkyn
-  - 2020 年（期末、模拟练习）：理论力学 2020 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf
   - 2020 年（期末、原题）：理论力学 2020 期末 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/20FaTMAFinalYYF.pdf
-  - 2020 年（期中、模拟练习）：理论力学 2020 期中 —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf
-  - 2020 年（期中、原题）：理论力学 2020 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/20FaTMAMidYYF1.pdf
   - 2020 年（期末）：理论力学 2020 秋期末考试（潘海俊） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62020%E7%A7%8B%E6%BD%98%E6%B5%B7%E4%BF%8A%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf（文件页）
+  - 2020 年（期中、原题、无解答）：理论力学 A 2020 秋第一次期中（袁业飞） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/20FaTMAMidYYF1.pdf
   - 2019 年（期末、原题）：理论力学 2019 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/19FaTMAFinalYYC.pdf
   - 2019 年（期中）：理论力学 2019 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/19FaTMAMidZJJ.pdf
   - 2019 年（期末、含解答）：理论力学 2019 秋期末考试（袁业飞） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62019%E7%A7%8B%E8%A2%81%E4%B8%9A%E9%A3%9E%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2018 年（期末、原题）：理论力学 2018 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/18FaTMAFinalPHJ.pdf
   - 2018 年（期中、原题、含解答）：理论力学A 2018 秋期中（潘海俊，含答案） —— USTC 课程资料簿（GitBook） https://easylink.cc/pwnqyu
   - 2016 年（期末、含解答）：理论力学 2016 秋期末考试及参考答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A62016%E7%A7%8B%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%8A%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
+  - 年份待确认（期末、模拟练习、含解答）：理论力学 A 期末样卷（朱界杰，附独立参考答案） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/SampleTMAFinalZJJ.pdf
+  - 年份待确认（期中、模拟练习、含解答）：理论力学 A 期中样卷（朱界杰，附独立参考答案） —— USTC 物理课程往年试卷、feixu 学习资料分享站（AList） https://ustcphyexam.github.io/USTC/SampleTMAMidZJJ.pdf
   - 年份待确认（原题、无解答）：理论力学A 2019—2020 学年第一学期考试试卷（A 卷，原卷） —— USTC 评课社区 https://icourse.club/course/4526/#review-40430
   - 年份待确认：理论力学A 考卷照片（2022 秋） —— USTC 评课社区 https://icourse.club/uploads/images/82706a20a51ba3a16006b4affefcd8b0e0066c53.jpg
   - 年份待确认（原题、无解答）：理论力学A 考试试卷（6 题原卷，年份及卷别正文未标） —— USTC 评课社区 https://icourse.club/course/4526/#review-40430
@@ -4114,13 +4114,13 @@
   - 2025 年（期末、原题）：线性代数A1 2025 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025LAA1final.pdf
   - 2025 年（期末、原题）：线性代数A1 2025 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025LAA1finalsol.pdf
   - 2025 年（期中、原题）：线性代数A1 2025 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025LAA1mid1.pdf
+  - 2024 年（期末、含解答）：线性代数 A1 2024 春期末答案（苏和杨整理） —— USTC 评课社区 https://icourse.club/course/13221/#review-85795
   - 2024 年（期末、原题、含解答）：线性代数A1 2024 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024LAA1final1.pdf
   - 2024 年（期末、原题）：线性代数A1 2024 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024LAA1final.pdf
   - 2024 年（期中）：线性代数A1 2024 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024LAA1mid.pdf
   - 2023 年（期末、含解答）：线性代数A1 2023 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2023LAA1finalsol.pdf
   - 2023 年（期末、原题）：线性代数A1 2023 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2023LAA1final.pdf
   - 2023 年（期中）：线性代数A1 2023 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2023LAA1mid.pdf
-  - 2023 年（期末）：中国科学技术大学 2023—2024 学年线性代数A1 期末考试答案 —— USTC 评课社区 https://icourse.club/course/13221/#review-85795
   - 2021 年（期末、原题）：2021 线性代数(A1)期末 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98/2021%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A1%29%E6%9C%9F%E6%9C%AB.pdf（文件页）
   - 2021 年（期中、原题）：2021 线性代数(A1)期中 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98/2021%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A1%29%E6%9C%9F%E4%B8%AD.pdf（文件页）
   - 2019 年（期末、原题）：2019 线性代数(A1)期末 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98/2019%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0%28A1%29%E6%9C%9F%E6%9C%AB.pdf（文件页）
@@ -4171,13 +4171,13 @@
   - 2025 年（期末）：2025 数学分析B1 期末考试参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2025%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2025 年（期中）：2025 数学分析B1 期中考试参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2025%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2025 年（模拟练习）：数分 B 真题集 2025 版 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/%E6%95%B0%E5%88%86B%E7%9C%9F%E9%A2%98%E9%9B%862025%E7%89%88.pdf（文件页）
+  - 2025 年（期末、含解答）：数学分析 B1 2024 秋期末 A 卷（含解答与点评） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
+  - 2025 年（期末、含解答）：数学分析 B1 2024 秋期末 A 卷参考解答（含评分点） —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024MAB1final.pdf
   - 2025 年（期中、原题、含解答）：数学分析(B1):2025 秋期中考试参考答案 —— USTC 评课社区 https://icourse.club/course/19512/#review-100047
-  - 2024 年（期末）：2024 数学分析B1 期末考试参考答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2024 年（期中）：2024 数学分析B1 期中考试参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
-  - 2024 年（期末）：数学分析B1 2024 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024MAB1final.pdf
   - 2023 年（期末、含解答）：2022 秋数学分析(B1)期末考试简答 —— USTC 评课社区 https://icourse.club/course/13486/#review-69910
   - 2023 年（期末）：2023 秋数学分析B1 期末参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
-  - 2023 年（期中）：2023 秋数学分析B1 期中参考答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
+  - 2023 年（期中、含解答）：数学分析 B1 2023 秋期中参考答案（第 1—4 页） —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2023 年（期中、原题）：数学分析B1 2023 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2023MAB1mid.pdf
   - 2022 年（期末、原题、含解答）：2022 秋数学分析(B1)期末考试解析与评分细则 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf（文件页）
   - 2022 年（期中、原题）：2022 秋数学分析(B1)期中考试解析与评分细则 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf（文件页）
@@ -4252,8 +4252,8 @@
   - 2024 年（期中）：数学分析B2 2024 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024MAB2mid.pdf
   - 2023 年（期末、原题）：数学分析B2 2023 期末 —— USTC 数学课程往年试卷、USTC 评课社区 https://ustcmathexam.github.io/USTC/2023MAB2final.pdf
   - 2023 年（期中、原题、含解答）：数学分析B2 2023 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2023MAB2mid.pdf
-  - 2022 年（期末）：2022 春数学分析(B2)期末参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷、USTC 评课社区 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2022 年（期中）：2022 春数学分析(B2)期中参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷、USTC 评课社区 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
+  - 2022 年（期末、含解答）：数学分析 B2 2022 春期末试题与参考解答 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷、USTC 评课社区 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2021 年（期末）：2021 春数学分析(B2)期末参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2021 年（期中）：2021 春数学分析(B2)期中参考答案 —— feixu 学习资料分享站（AList）、USTC 数学课程往年试卷、USTC 评课社区 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
   - 2020 年（期末）：2020 春数学分析(B2)期末参考答案 —— feixu 学习资料分享站（AList） https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf（文件页）
@@ -4320,8 +4320,8 @@
   - 2025 年（期末、含解答）：线性代数B1 2025 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025FLAB1final.pdf（资料目录）
   - 2025 年（期中、原题、含解答）：线性代数B1 2025 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025FLAB1mid.pdf（资料目录）
   - 2025 年（期中、原题、含解答）：线性代数B1 2025 期中 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2025SLAB1mid.pdf（资料目录）
+  - 2024 年（期末、含解答）：线性代数 B1 2024 春期末参考答案 —— USTC 评课社区 https://icourse.club/course/5481/#review-85352
   - 2024 年（期末）：线性代数B1 2024 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2024SLAB1final.pdf
-  - 2024 年（期末）：线性代数B1 2024F final ans —— USTC 评课社区 https://icourse.club/course/5481/#review-85352
   - 2022 年、2023 年（期中期末混合）：线性代数(B1)：试题与解析（3 个附件） —— USTC 评课社区 https://icourse.club/course/5483/#review-80978
   - 2020 年（期末）：线性代数B1 2020 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2020FLAB1final.pdf
   - 2019 年（期末）：线性代数B1 2019 期末 —— USTC 数学课程往年试卷 https://ustcmathexam.github.io/USTC/2019FLAB1final.pdf
@@ -5035,8 +5035,8 @@
 通修课 · 力学 · 物理
 
 - **试题与解析**
-  - 2024 年（期中、原题）：力学 2024 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24FaMechALMid1.pdf
-  - 2024 年（期中、原题）：力学 2024 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24FaMechALMid2.pdf
+  - 2024 年（期中、原题、无解答）：力学 A(L) 2024 秋期中卷 I —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24FaMechALMid1.pdf
+  - 2024 年（期中、原题、无解答）：力学 A(L) 2024 秋期中卷 II —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24FaMechALMid2.pdf
 
 ### PHYS1001B 力学B
 
@@ -5078,8 +5078,8 @@
 通修课 · 物理 · 热能
 
 - **试题与解析**
-  - 2026 年（期末、回忆版）：热学 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf
   - 2026 年（期末、回忆版）：热学 2026 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpThermAFinal.pdf
+  - 2026 年（期末、回忆版）：热学 A 2026 春期末预考回忆版（朱弘班） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf
   - 2025 年（期末、回忆版）：热学 2025 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/25SpThermAFinal.pdf
   - 2024 年（期末、回忆版）：热学 2024 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24SpThermAFinal.pdf
   - 2022 年（期末、原题）：热学 2022 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/22SpThermAFinal.pdf
@@ -5166,10 +5166,10 @@
 
 - **试题与解析**
   - 2026 年（期末、回忆版）：电磁学 2026 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpEMAFinalTXP.pdf
-  - 2026 年（期末）：电磁学 2026 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpEMAFinalPHJ.pdf
   - 2026 年（期中、原题）：电磁学 2026 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpEMAMidLS.pdf
   - 2026 年（期中、回忆版）：电磁学 2026 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpEMAMidTXP.pdf
   - 2026 年（期中、回忆版）：电磁学 2026 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpEMAMidDYJ.pdf
+  - 2026 年（期末、无解答）：电磁学 A 2026 春期末（目录标注潘海俊、邓友金） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/26SpEMAFinalPHJ.pdf
   - 2024 年（期中）：电磁学 2024 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24SpEMAMidLS.pdf
   - 2023 年（期中、原题）：电磁学 2023 期中 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpEMAMid.pdf
   - 2021 年（期中、原题）：2021 春电磁学A 期中试题 —— feixu 学习资料分享站（AList）、USTC 物理课程往年试卷 https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%94%B5%E7%A3%81%E5%AD%A6/2021%E6%98%A5%E7%94%B5%E7%A3%81%E5%AD%A6A%E6%9C%9F%E4%B8%AD%E8%AF%95%E9%A2%98.pdf（文件页）
@@ -5462,7 +5462,7 @@
   - 2024 年（期末、原题）：概率论与数理统计 2024 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/24SpProbStatFinal.pdf
   - 2024 年：概统试卷和参考答案 202401 —— USTC 评课社区 https://icourse.club/course/3855/#review-79302
   - 2023 年（期末、原题、含解答）：概率论与数理统计 2022—2023 第一学期试题及答案 —— feixu 学习资料分享站（AList）、USTC 物理课程往年试卷 https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A12022-2023%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf（文件页）
-  - 2023 年（期末、原题）：概率论与数理统计 2023 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpProbStatFinal.pdf
+  - 2023 年（期末、原题、含解答）：概率论与数理统计 2023 春期末（含解答） —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/23SpProbStatFinal.pdf
   - 2023 年：概统 2023 秋试卷及答案 —— USTC 评课社区 https://icourse.club/course/21048/#review-79734
   - 2023 年：概统试卷和参考答案 2023 —— USTC 评课社区 https://icourse.club/course/21831/#review-96744
   - 2022 年（期末、原题）：概率论与数理统计 2022 期末 —— USTC 物理课程往年试卷 https://ustcphyexam.github.io/USTC/22SpProbStatFinal.pdf
@@ -51229,4 +51229,8 @@
 
 ## 外链可用性巡检
 
-- 本次离线构建未包含巡检快照，定时巡检结果随站点发布更新。
+- 最近检查：2026-11-23T18:04:59.848Z
+- 巡检范围：全站共 3136 条外链，其中 3108 条有巡检记录。
+- 巡检结果：已响应 3038 条、需登录或认证 23 条、请求无响应 47 条、从未检查 28 条。
+- 另有 28 条新增外链待下次定时巡检纳入。
+- 说明：定时巡检通过匿名请求记录外链访问状态：收到 HTTP 响应记为「已响应」，需要登录或返回 401/403 记为「需登录或认证」，确认返回 404/410 记为失效。

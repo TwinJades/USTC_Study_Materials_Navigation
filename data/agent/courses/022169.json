@@ -12,19 +12,21 @@
     {
       "id": "mp-uexam-022169-2026-final-846f02",
       "type": "exams",
-      "title": "专业必修 2026 期末",
+      "title": "天体力学与天体测量基础 2026 春期末",
       "authors": [],
       "notes": "课程目录页：https://ustcphyexam.github.io/Other/；表头列：天体力学与天体测量基础；行年份：2025 秋-2026 春；单元格：期末考试；文件：26SpCMAMFinal.pdf",
       "coverage": {
         "years": [
           2026
         ],
-        "academic_years": [],
+        "academic_years": [
+          "2025-2026"
+        ],
         "exam_kind": "final",
         "exam_form": "original",
-        "has_solutions": true,
+        "has_solutions": false,
         "evidence_url": "https://ustcphyexam.github.io/Other/",
-        "note": "课程目录页：https://ustcphyexam.github.io/Other/；表头列：天体力学与天体测量基础；行年份：2025 秋-2026 春；单元格：期末考试；文件：26SpCMAMFinal.pdf；卷面/首页学期：2026 春；首页可见日期 2026 年 6 月；年份按首页考试日期 2026 年 6 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
+        "note": "卷首日期 2026-06-23，共 6 页。「解答题」是题型，原件只有试题，未附解答。"
       },
       "locations": [
         {
@@ -43,7 +45,7 @@
           }
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "intake-login-022169-1c898a86402fde1b",
