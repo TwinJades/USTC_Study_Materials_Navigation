@@ -1309,6 +1309,28 @@ function renderResource(resource, labels) {
     labels.links,
   );
   const markers = [...resourceMarkers(resource, { examForm: labels.examForm })];
+  if (resource.disputed) markers.push('证据有冲突，待复核');
+  if (resource.coverage?.solutions === 'answers_only') markers.push('仅有解答');
+  if (resource.versions && plan.compact) {
+    const combined = plan.details.find(
+      ({ location }) =>
+        location.access === 'public' &&
+        location.download_url &&
+        resource.versions.some(
+          (file) =>
+            file.id === location.file_id &&
+            file.role === 'combined' &&
+            file.role_source === 'review' &&
+            file.completeness !== 'partial',
+        ),
+    );
+    const direct = combined?.entries.find((entry) => entry.url === combined.location.download_url);
+    if (direct) {
+      const original = plan.compact.original;
+      plan.compact = { location: combined.location, entry: { ...direct, label: '打开题解合一版' } };
+      if (original && original.entry.key !== direct.key) plan.compact.original = original;
+    }
+  }
   const access = plan.compact
     ? accessMarker(plan.compact.location?.access, { access: labels.access })
     : '';
@@ -1346,7 +1368,7 @@ function renderResource(resource, labels) {
   head.append(titleWrap);
   head.append(
     renderCompactLinks(plan, labels, {
-      exerciseTitle: solutionLinks.length > 0 ? resource.title : '',
+      exerciseTitle: solutionLinks.length > 0 && !resource.versions ? resource.title : '',
       solutionLinks,
     }),
   );
