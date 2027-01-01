@@ -1,0 +1,63 @@
+name: Windows Edge isolated audit
+on:
+  push:
+    branches: [audit/windows-edge]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Audit one Edge session
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:RUNNER_ENVIRONMENT -ne 'github-hosted') { throw 'Hosted VM required' }
+          node --test tests/browser-session.test.mjs
+          if ($LASTEXITCODE) { throw 'Browser launch tests failed' }
+          $env:CHROME_PATH = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
+          (Get-Item $env:CHROME_PATH).VersionInfo.ProductVersion
+          $policy = auditpol /get /subcategory:'{0CCE9215-69AE-11D9-BED3-505054503030}'
+          $policy
+          if ($LASTEXITCODE -or ($policy -join ' ') -notmatch 'Failure') { throw 'Logon failure auditing not enabled' }
+          $start = (Get-WinEvent -LogName Security -MaxEvents 1).RecordId
+          $query = "*[System[(EventID=4625 or EventID=4740) and EventRecordID > $start]]"
+          function Check-Log {
+            $reader = [System.Diagnostics.Eventing.Reader.EventLogReader]::new([System.Diagnostics.Eventing.Reader.EventLogQuery]::new('Security','LogName',$query))
+            try { if ($reader.ReadEvent()) { throw 'Authentication failure or lockout observed; stopping' } } finally { $reader.Dispose() }
+          }
+          Check-Log
+          $log = Join-Path $env:RUNNER_TEMP 'edge-regression.txt'
+          $proc = Start-Process node -ArgumentList '--test','--test-reporter=spec','tests/browser.test.mjs' -PassThru -RedirectStandardOutput $log -NoNewWindow
+          $seen = @{}
+          try {
+            while (!$proc.HasExited) {
+              Check-Log
+              foreach ($edge in Get-CimInstance Win32_Process -Filter "Name='msedge.exe'") {
+                $line = $edge.CommandLine
+                if ($line -notmatch 'ustc-nav-browser-' -or $line -match '--type=') { continue }
+                $seen[$edge.ProcessId] = $true
+                $flags = [regex]::Matches($line,'--disable-features=([^\s"]+)')
+                if ($flags.Count -ne 1 -or $seen.Count -ne 1) { throw 'Unexpected launch count or duplicate flag' }
+                $values = $flags[0].Groups[1].Value.Split(',')
+                if ($values -notcontains 'AutofillAiWalletPrivatePasses' -or $values -notcontains 'AutofillAmbientAutofill') { throw 'Missing Autofill safeguards' }
+              }
+              Start-Sleep -Milliseconds 150
+            }
+            $proc.WaitForExit()
+            Check-Log
+            $report = Get-Content $log -Raw
+            $report -split "`n" | Select-String 'pass |fail |skipped |✖' | Select-Object -First 24
+            if ($proc.ExitCode -or $report -notmatch 'skipped 0' -or $seen.Count -ne 1) { throw 'Regression or process audit incomplete' }
+            'Edge main processes: 1; both safeguards active in one flag; 4625: 0; 4740: 0'
+          } finally {
+            if (!$proc.HasExited) { taskkill /PID $proc.Id /T /F }
+          }
