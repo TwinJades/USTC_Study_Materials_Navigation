@@ -65,6 +65,14 @@
 - [科大校园工作台（dsh-ustc-campus）](https://github.com/TwinJades/dsh-ustc-campus)：DeepSeek Harness（DSH）和词元工坊的非官方校园插件，可在 AI 对话中查也西书架的课程资料，也可查看课表、报名二课、提交作业和预约图书馆。
 - [USTC Question Bank](https://github.com/DDNdles/USTC-Question-Bank)：参考也西书架等索引整理的本科课程题库，按课程和知识点组织题目与解析，提供 JSONL 数据。
 
+[napgu](https://github.com/napgu) 为三门课做了期末复习网站，点击课名即可进入：
+
+| 课程                                                        | 复习内容                                                     |
+| ----------------------------------------------------------- | ------------------------------------------------------------ |
+| [计算机系统概论 H（ICS）](https://ics-review.water555.com/) | 跟着 LC-3 指令逐步推演寄存器变化，做配套练习，回看错题。     |
+| [电磁学 C](https://dianci-review.water555.com/)             | 查公式和适用条件，按专题练习 2021—2023 年期末真题。          |
+| [数据结构 A](https://ds-review.water555.com/)               | 按重要性和难度选题，结合知识点讲解、历年真题和速记清单复习。 |
+
 也欢迎[推荐相关项目](https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml)在站内公告栏展示。
 
 ## 文档与许可

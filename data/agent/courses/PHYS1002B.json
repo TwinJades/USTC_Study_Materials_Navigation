@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "热学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025春；单元格：2025春 (B)；文件：25SpThermBFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 春；单元格：2025 春（B）；文件：25SpThermBFinal.pdf",
       "coverage": {
         "years": [
           2025
@@ -24,7 +24,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025春；单元格：2025春 (B)；文件：25SpThermBFinal.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 春；单元格：2025 春（B）；文件：25SpThermBFinal.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25SpThermBFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "baa0074d68337f872561051f0b7c19489137caee4059079b798bd361bc98154c",
@@ -48,7 +48,7 @@
     {
       "id": "intake-login-PHYS1002B-042c0df46f668070",
       "type": "exams",
-      "title": "热学B 试卷(2021)",
+      "title": "热学B 试卷（2021）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -86,7 +86,7 @@
     {
       "id": "intake-login-PHYS1002B-076f3d20c1869d7d",
       "type": "exams",
-      "title": "2019力热春期中考试参考答案",
+      "title": "2019 力热春期中考试参考答案",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -98,7 +98,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/19599/#review-36830",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -127,7 +127,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/20195/#review-50046",
-        "note": "核验原帖 2/2 个附件。两页题卷核对第 1–8 题编号；八页配套件抽查第 1、2、3、8 页，含对应题文及多处解答标记。两件摘要不同，按一套试卷展示；年份和解答的完整性未核实。"
+        "note": "核验原帖 2/2 个附件。两页题卷核对第 1—8 题编号；八页配套件抽查第 1、2、3、8 页，含对应题文及多处解答标记。两件摘要不同，按一套试卷展示；年份和解答的完整性未核实。"
       },
       "locations": [
         {
@@ -187,7 +187,7 @@
     {
       "id": "intake-login-PHYS1002B-adc0d877586238cf",
       "type": "homework",
-      "title": "《热学(第二版)》教材习题解答(v1.0)",
+      "title": "《热学(第二版)》教材习题解答（v1.0）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -197,7 +197,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/20194/#review-85779",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为《热学(第二版)》习题解答说明页，含2018版与2024版排版说明及v1.0更新日志；第2–3页为第1章教材课后习题1.1至1.4题目与完整求解过程。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为《热学(第二版)》习题解答说明页，含 2018 版与 2024 版排版说明及 v1.0 更新日志；第 2—3 页为第 1 章教材课后习题 1.1 至 1.4 题目与完整求解过程。"
       },
       "locations": [
         {
@@ -223,7 +223,7 @@
     {
       "id": "intake-login-PHYS1002B-f6e9606e29683055",
       "type": "homework",
-      "title": "热学B第二次习题课",
+      "title": "热学B 第二次习题课",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -290,7 +290,7 @@
     {
       "id": "intake-login-PHYS1002B-80edb2c2e9aec4d1",
       "type": "study",
-      "title": "热学B 考前手写复习大抄(两页)",
+      "title": "热学B 考前手写复习大抄（两页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -300,7 +300,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/20194/#review-85779",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。第1页手写整理温度、分布函数、最概然/平均/方均根速率、自由度与能量均分原理、热传导与扩散、范德瓦尔斯气体、平均自由程与卡诺循环等；第2页手写整理物理常数、热一、焓与迈耶公式、热二表述与卡诺定理、各类过程及多方过程、热力学基本方程、熵增及压强统计解释。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。第 1 页手写整理温度、分布函数、最概然/平均/方均根速率、自由度与能量均分原理、热传导与扩散、范德瓦尔斯气体、平均自由程与卡诺循环等；第 2 页手写整理物理常数、热一、焓与迈耶公式、热二表述与卡诺定理、各类过程及多方过程、热力学基本方程、熵增及压强统计解释。"
       },
       "locations": [
         {
@@ -326,7 +326,7 @@
     {
       "id": "intake-login-PHYS1002B-bcfd60a80d3381e1",
       "type": "study",
-      "title": "热学B A4 复习纸(第 1–4 章知识点汇总)",
+      "title": "热学B A4 复习纸（第 1—4 章知识点汇总）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -336,7 +336,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/19598/#review-33910",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。第1页排版整理第一章（热力学基础知识与温度）、第二章（热力学第一定律，含循环功与热机效率示例）及第三章开头；第2页续整理第三章（热力学第二定律与熵、TS图）与第四章（麦克斯韦－波尔兹曼分布律、泻流、能量均分定理），页尾带中科大整理落款。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。第 1 页排版整理第一章（热力学基础知识与温度）、第二章（热力学第一定律，含循环功与热机效率示例）及第三章开头；第 2 页续整理第三章（热力学第二定律与熵、TS 图）与第四章（麦克斯韦－波尔兹曼分布律、泻流、能量均分定理），页尾带中科大整理落款。"
       },
       "locations": [
         {

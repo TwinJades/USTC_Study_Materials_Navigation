@@ -8,25 +8,25 @@
 ## 概览
 
 - 课程：1184 门（已收录 406 门，暂未收录 778 门）。
-- 资料：2801 条，最近核验于 2026-12-12（逐课清单见「已收录课程与资料清单」分片）。
+- 资料：2809 条，最近核验于 2027-01-01（逐课清单见「已收录课程与资料清单」分片）。
 - 来源：共 183 个，其中 172 个关联正式资料。
-- 检索记录：6,772 条，覆盖 1,184 门课程；其中待复核与未收录 1,277 条。
+- 检索记录：6,784 条，覆盖 1,184 门课程；其中待复核与未收录 1,279 条。
 - 检索覆盖：所有课程均已记录 GitHub、评课社区与公开网页三条检索路径的结果。
 - 外链巡检：本次离线构建未载入巡检快照。
 
 ## 重点来源
 
-- USTC 评课社区（<https://icourse.club/>）：网站，引用 1202 处，检索记录 3487 条
+- USTC 评课社区（<https://icourse.club/>）：网站，引用 1202 处，检索记录 3488 条
 - feixu 学习资料分享站（AList）（<https://share.feixu.site/>）：网站，引用 603 处，检索记录 537 条
 - USTC 数学课程往年试卷（<https://ustcmathexam.github.io/>）：网站，引用 404 处，检索记录 122 条
-- USTC 物理课程往年试卷（<https://ustcphyexam.github.io/>）：网站，引用 167 处，检索记录 26 条
-- guch8017/USTC_CS_EXAM（跨课试卷索引）（<https://github.com/guch8017/USTC_CS_EXAM>）：资料库，引用 95 处，检索记录 26 条
-- duxiaoyang-creator/USTC-Course-Materials（本科课程存档）（<https://github.com/duxiaoyang-creator/USTC-Course-Materials>）：资料库，引用 84 处，检索记录 34 条
+- USTC 物理课程往年试卷（<https://ustcphyexam.github.io/>）：网站，引用 168 处，检索记录 27 条
+- guch8017/USTC_CS_EXAM（跨课试卷索引）（<https://github.com/guch8017/USTC_CS_EXAM>）：资料库，引用 97 处，检索记录 29 条
+- duxiaoyang-creator/USTC-Course-Materials（本科课程存档）（<https://github.com/duxiaoyang-creator/USTC-Course-Materials>）：资料库，引用 85 处，检索记录 35 条
 - USTC-Resource/USTC-Course（<https://github.com/USTC-Resource/USTC-Course>）：资料库，引用 80 处，检索记录 60 条
-- ly382965/USTC_learning_materials（6系课程资料）（<https://github.com/ly382965/USTC_learning_materials>）：资料库，引用 76 处，检索记录 40 条
+- ly382965/USTC_learning_materials（6系课程资料）（<https://github.com/ly382965/USTC_learning_materials>）：资料库，引用 78 处，检索记录 41 条
 - li-qi-lin/USTC-Course-Materials-Sharing（<https://github.com/li-qi-lin/USTC-Course-Materials-Sharing>）：资料库，引用 58 处，检索记录 26 条
 - DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）（<https://github.com/DDNdles/USTC-Question-Bank>）：资料库，引用 47 处，检索记录 9 条
-- EpiHio/USTC_Automation（自动化专业课程资料）（<https://github.com/EpiHio/USTC_Automation>）：资料库，引用 41 处，检索记录 20 条
+- EpiHio/USTC_Automation（自动化专业课程资料）（<https://github.com/EpiHio/USTC_Automation>）：资料库，引用 42 处，检索记录 22 条
 - Igor Kortchemski 教学页（<https://igor-kortchemski.perso.math.cnrs.fr/USTC/>）：网站，引用 27 处，检索记录 9 条
 - Kobe972/ustc_course_plus（<https://github.com/Kobe972/ustc_course_plus>）：资料库，引用 26 处，检索记录 31 条
 - Wloner0809/ustc-course-resource（<https://github.com/Wloner0809/ustc-course-resource>）：资料库，引用 24 处，检索记录 27 条
@@ -39,7 +39,7 @@
 
 - [资料来源与致谢](archive/sources.md)：共 183 个来源，其中 172 个关联正式资料。
 - [已收录课程与资料清单](archive/coverage/)：406 门课程，按课号前缀分为 54 个分片。
-- [检索记录索引](archive/logs.md)：6,772 条记录，按结果、渠道、日期与课号分组统计，逐条正文在 `archive/logs/` 下。
+- [检索记录索引](archive/logs.md)：6,784 条记录，按结果、渠道、日期与课号分组统计，逐条正文在 `archive/logs/` 下。
 
 ### 已收录课程分片
 

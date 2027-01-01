@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "应用随机过程（数院） 2020 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2017-2026；单元格：2020；文件：2020appliedstochmid.pdf",
+      "notes": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2017—2026；单元格：2020；文件：2020appliedstochmid.pdf",
       "coverage": {
         "years": [
           2020
@@ -24,7 +24,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2017-2026；单元格：2020；文件：2020appliedstochmid.pdf；文本层编码不可读；已读全1页；2026-12-12 核对数学试卷站 ProbStat / 应用随机过程（数院） · 2017-2026 行「期中考试」的文件链接与授课教师栏（翟建梁），不据此认定命题人。"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期中考试；行年份：2017—2026；单元格：2020；文件：2020appliedstochmid.pdf；文本层编码不可读；已读全 1 页；2026-12-12 核对数学试卷站 ProbStat / 应用随机过程（数院） · 2017-2026 行「期中考试」的文件链接与授课教师栏（翟建梁），不据此认定命题人。"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020appliedstochmid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "f34192ac6f3ca7d44003daacb176f31afdd9cfc2a426a33483af0c20fe904d5d",
@@ -60,7 +60,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2016；单元格：2016；文件：2016appliedstochfinal.pdf；无文本层（扫描件）；已读全1页；2026-12-12 核对数学试卷站 ProbStat / 应用随机过程（数院） · 2016 行「期末考试」的文件链接与授课教师栏（王冉），不据此认定命题人。"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2016；单元格：2016；文件：2016appliedstochfinal.pdf；无文本层（扫描件）；已读全 1 页；2026-12-12 核对数学试卷站 ProbStat / 应用随机过程（数院） · 2016 行「期末考试」的文件链接与授课教师栏（王冉），不据此认定命题人。"
       },
       "locations": [
         {
@@ -70,7 +70,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2016appliedstochfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "ee12dda696a34c02fd8b3ef91ae89cf3700b3d0c8dda39158c9a81bf68b74deb",

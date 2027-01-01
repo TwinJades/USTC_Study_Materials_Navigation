@@ -2,9 +2,15 @@
 
 > 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
 
-本分片 392 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+本分片 393 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
 站点按需分片：`dist/data/archive/logs/HS.json`；仓库原始记录：`data/research-log.jsonl`。
 
+- 2027-01-01 · GitHub · 已查看 · <https://github.com/LuckytoeUSTC/the-last-emperor-film-music/commit/a13c4827eee1ccca46fd9c5ee37a41e029718053>
+  - 查询：#14 LuckytoeUSTC 电影音乐艺术仓库 v10 复核
+  - 检查范围：GitHub API 仓库树与 README（a13c4827）；原 e291f637 已被替换且与新版无共同祖先（force-push/重写历史）；展示/成品/听见末代皇帝_v10.pdf 与 pptx、逐页讲稿、课程讲义链接。
+  - 说明：新版为公开匿名版 v10，README 仍自述电影音乐艺术课程展示材料并提供 v10 PDF/PPT/逐页讲稿；现有条目 hum-HS1560-projects-film-music 指向仓库根目录仍有效，更新其说明与核验日期，不重复建条。
+  - 来源 ID：github-luckytoe-film-music
+  - 课程代码：HS1560
 - 2026-11-20 · 评课社区 · 已查看 · <https://icourse.club/course/20896/#review-84222>
   - 查询：评课原帖附件正文取样及课程归属复核
   - 检查范围：匿名核对原帖锚点与可见附件名；核对附件完整 SHA-256 与字节数。

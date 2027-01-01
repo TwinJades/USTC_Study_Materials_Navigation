@@ -51,7 +51,7 @@
       "type": "exams",
       "title": "光学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025秋；单元格：2025秋 (A)；文件：25FaOpticsAfinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：2025 秋（A）；文件：25FaOpticsAfinal.pdf",
       "coverage": {
         "years": [
           2025
@@ -61,7 +61,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025秋；单元格：2025秋 (A)；文件：25FaOpticsAfinal.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：2025 秋（A）；文件：25FaOpticsAfinal.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -71,7 +71,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaOpticsAfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "8bb57ce0a81dfb452e6fa9facf26a1666814a5152a7b16fdc3ae0fc2249fa27e",
@@ -87,7 +87,7 @@
       "type": "exams",
       "title": "光学 2024 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024秋；单元格：2024秋 (A)；文件：24FaOpticsAfinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：2024 秋（A）；文件：24FaOpticsAfinal.pdf",
       "coverage": {
         "years": [
           2024
@@ -97,7 +97,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024秋；单元格：2024秋 (A)；文件：24FaOpticsAfinal.pdf；卷面/首页学期：2024秋；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：2024 秋（A）；文件：24FaOpticsAfinal.pdf；卷面/首页学期：2024 秋；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -107,7 +107,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaOpticsAfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "8f61d5c96815034d78725ab13dfcaaff3d951ac423353c17ef33e97e0493a646",
@@ -123,7 +123,7 @@
       "type": "exams",
       "title": "光学 2023 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023秋；单元格：2023秋 (A)；文件：23FaOpticsAfinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：2023 秋（A）；文件：23FaOpticsAfinal.pdf",
       "coverage": {
         "years": [
           2023
@@ -133,7 +133,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023秋；单元格：2023秋 (A)；文件：23FaOpticsAfinal.pdf；卷面/首页学期：2023秋；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：2023 秋（A）；文件：23FaOpticsAfinal.pdf；卷面/首页学期：2023 秋；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -143,7 +143,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/23FaOpticsAfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "5a17f978d7ce2b5015d634b94db912727a0361560974bd3cf955832130ff447e",
@@ -176,7 +176,7 @@
       "type": "exams",
       "title": "光学 2022 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022秋；单元格：2022秋 (A)；文件：22FaOpticsAfinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022 秋；单元格：2022 秋（A）；文件：22FaOpticsAfinal.pdf",
       "coverage": {
         "years": [
           2022
@@ -186,7 +186,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022秋；单元格：2022秋 (A)；文件：22FaOpticsAfinal.pdf；无文本层（扫描件）；抽读前3页（共7页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022 秋；单元格：2022 秋（A）；文件：22FaOpticsAfinal.pdf；无文本层（扫描件）；抽读前 3 页（共 7 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -196,7 +196,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/22FaOpticsAfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "997f8c0e5bc25022e53b64797116971e480ad376babfabdba21e0d3d22a91e62",
@@ -270,9 +270,9 @@
     {
       "id": "mp-feixu-phys1003a-exams-d8c90c",
       "type": "exams",
-      "title": "光学A2021-2022学年第一学期期末考试试卷及答案",
+      "title": "光学A2021-2022 学年第一学期期末考试试卷及答案",
       "authors": [],
-      "notes": "目录：物理类/光学；光学A2021-2022学年第一学期期末考试试卷及答案.pdf；课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2021秋；单元格：2021秋 (A)；文件：21FaOpticsAfinal.pdf",
+      "notes": "目录：物理类/光学；光学A2021-2022学年第一学期期末考试试卷及答案.pdf；课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2021 秋；单元格：2021 秋（A）；文件：21FaOpticsAfinal.pdf",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -282,7 +282,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A2021-2022%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/光学；光学A2021-2022学年第一学期期末考试试卷及答案.pdf；仅有学年/学期标注，无公历考试日期，年份留空；无文本层（扫描件）；抽读前3页（共6页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；扫描件首页图像已核：中国科学技术大学 2021-2022学年第一学期期末考试试卷(A卷) 参考答案与评分标准，课程编号 PHYS1003A"
+        "note": "目录：物理类/光学；光学A2021-2022学年第一学期期末考试试卷及答案.pdf；仅有学年/学期标注，无公历考试日期，年份留空；无文本层（扫描件）；抽读前 3 页（共 6 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一；扫描件首页图像已核：中国科学技术大学 2021—2022 学年第一学期期末考试试卷（A 卷）参考答案与评分标准，课程编号 PHYS1003A"
       },
       "locations": [
         {
@@ -302,7 +302,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/21FaOpticsAfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "bc797d852f67969dbed82920c3685a639a5d7cddda8daf7e6d5b07e3153002fc",
@@ -316,7 +316,7 @@
     {
       "id": "mp-feixu-phys1003a-exams-1c6317",
       "type": "exams",
-      "title": "光学A2022-2023学年第一学期期末考试试卷及答案",
+      "title": "光学A2022-2023 学年第一学期期末考试试卷及答案",
       "authors": [],
       "notes": "目录：物理类/光学；光学A2022-2023学年第一学期期末考试试卷及答案.pdf",
       "coverage": {
@@ -329,7 +329,7 @@
         "exam_form": "unknown",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A2022-2023%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/光学；光学A2022-2023学年第一学期期末考试试卷及答案.pdf；仅有学年/学期标注，无公历考试日期，年份留空；仅有学年/学期标注，无公历考试日期，年份留空；未取得文件正文（仅目录/文件名信息）；2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 e40d6cc279502ea51ab8d085b9e42b42699879c99a215ed03338c06497894466，22950236 字节（该入口未登记直链，故不写文件快照）。"
+        "note": "目录：物理类/光学；光学A2022-2023学年第一学期期末考试试卷及答案.pdf；仅有学年/学期标注，无公历考试日期，年份留空；未取得文件正文（仅目录/文件名信息）；2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。2026-12-12 完整文件取样：sha256 e40d6cc279502ea51ab8d085b9e42b42699879c99a215ed03338c06497894466，22950236 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -348,7 +348,7 @@
     {
       "id": "mp-feixu-phys1003a-exams-88bda4",
       "type": "exams",
-      "title": "光学A2023-2024学年第一学期期末考试试卷及答案",
+      "title": "光学A2023-2024 学年第一学期期末考试试卷及答案",
       "authors": [],
       "notes": "目录：物理类/光学；光学A2023-2024学年第一学期期末考试试卷及答案.pdf",
       "coverage": {
@@ -361,7 +361,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A2023-2024%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/光学；光学A2023-2024学年第一学期期末考试试卷及答案.pdf；卷面/首页学期：2023秋；仅有学年/学期标注，无公历考试日期，年份留空；文本层可读；抽读前3页（共6页），全文未逐页核验；2026-12-12 抽看原件第 1、6 页。2023 秋光学 A 期末原件第一题有手写选项，第 6 页可见光栅题手写计算。2026-12-12 完整文件取样：sha256 c61106978600368ded7b5b84866758436a0833f597ae1f2d4b226b0977ba9927，1992704 字节（该入口未登记直链，故不写文件快照）。"
+        "note": "目录：物理类/光学；光学A2023-2024学年第一学期期末考试试卷及答案.pdf；卷面/首页学期：2023 秋；仅有学年/学期标注，无公历考试日期，年份留空；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验；2026-12-12 抽看原件第 1、6 页。2023 秋光学 A 期末原件第一题有手写选项，第 6 页可见光栅题手写计算。2026-12-12 完整文件取样：sha256 c61106978600368ded7b5b84866758436a0833f597ae1f2d4b226b0977ba9927，1992704 字节（该入口未登记直链，故不写文件快照）。"
       },
       "locations": [
         {
@@ -380,7 +380,7 @@
     {
       "id": "mp-feixu-phys1003a-exams-ff8c37",
       "type": "exams",
-      "title": "光学A2024-2025学年第一学期期末考试试卷及答案",
+      "title": "光学A2024-2025 学年第一学期期末考试试卷及答案",
       "authors": [],
       "notes": "目录：物理类/光学；光学A2024-2025学年第一学期期末考试试卷及答案.pdf",
       "coverage": {
@@ -392,7 +392,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A2024-2025%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：物理类/光学；光学A2024-2025学年第一学期期末考试试卷及答案.pdf；卷面/首页学期：2024秋；仅有学年/学期标注，无公历考试日期，年份留空；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "目录：物理类/光学；光学A2024-2025学年第一学期期末考试试卷及答案.pdf；卷面/首页学期：2024 秋；仅有学年/学期标注，无公历考试日期，年份留空；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -427,6 +427,35 @@
         {
           "source_id": "icourse-club",
           "page_url": "https://icourse.club/course/24002/#review-76343",
+          "download_page": null,
+          "download_url": null,
+          "access": "login",
+          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
+          "attribution": "USTC 评课社区原帖",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-11-19"
+    },
+    {
+      "id": "intake-login-PHYS1003A-98082eedf8ddd22d",
+      "type": "homework",
+      "title": "光学A 习题集",
+      "authors": [],
+      "notes": "",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://icourse.club/course/21012/#review-90459",
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
+      },
+      "locations": [
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/21012/#review-90459",
           "download_page": null,
           "download_url": null,
           "access": "login",
@@ -474,35 +503,6 @@
       "verified_at": "2026-11-20"
     },
     {
-      "id": "intake-login-PHYS1003A-98082eedf8ddd22d",
-      "type": "homework",
-      "title": "光学A习题集",
-      "authors": [],
-      "notes": "",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://icourse.club/course/21012/#review-90459",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
-      },
-      "locations": [
-        {
-          "source_id": "icourse-club",
-          "page_url": "https://icourse.club/course/21012/#review-90459",
-          "download_page": null,
-          "download_url": null,
-          "access": "login",
-          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
-          "attribution": "USTC 评课社区原帖",
-          "page_kind": "page"
-        }
-      ],
-      "verified_at": "2026-11-19"
-    },
-    {
       "id": "intake-login-PHYS1003A-a930172ced7f01cb",
       "type": "study",
       "title": "复习光学",
@@ -530,6 +530,35 @@
         }
       ],
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "mp-feixu-phys1003a-notes-082e1d",
+      "type": "study",
+      "title": "光学A 笔记",
+      "authors": [],
+      "notes": "目录：物理类/光学；光学A笔记.pdf",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A%E7%AC%94%E8%AE%B0.pdf",
+        "note": "文件：光学A笔记.pdf"
+      },
+      "locations": [
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A%E7%AC%94%E8%AE%B0.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2026-11-18"
     },
     {
       "id": "gh-ddndles-qbank-phys1003a",
@@ -561,6 +590,35 @@
         }
       ],
       "verified_at": "2026-11-23"
+    },
+    {
+      "id": "intake-login-PHYS1003A-0b89b00c8180f19c",
+      "type": "study",
+      "title": "光学A 知识点整理",
+      "authors": [],
+      "notes": "",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://icourse.club/course/21013/#review-43504",
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
+      },
+      "locations": [
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/21013/#review-43504",
+          "download_page": null,
+          "download_url": null,
+          "access": "login",
+          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
+          "attribution": "USTC 评课社区原帖",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-11-19"
     },
     {
       "id": "intake-PHYS1003A-0487cf972e47ae62",
@@ -625,7 +683,7 @@
       "type": "study",
       "title": "光学A：学习资料（3 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：光学复习指导、光学公式2016秋、光学提纲。",
+      "notes": "原帖附件主题：光学复习指导、光学公式 2016 秋、光学提纲。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -639,64 +697,6 @@
         {
           "source_id": "icourse-club",
           "page_url": "https://icourse.club/course/21013/#review-39224",
-          "download_page": null,
-          "download_url": null,
-          "access": "login",
-          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
-          "attribution": "USTC 评课社区原帖",
-          "page_kind": "page"
-        }
-      ],
-      "verified_at": "2026-11-19"
-    },
-    {
-      "id": "mp-feixu-phys1003a-notes-082e1d",
-      "type": "study",
-      "title": "光学A笔记",
-      "authors": [],
-      "notes": "目录：物理类/光学；光学A笔记.pdf",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A%E7%AC%94%E8%AE%B0.pdf",
-        "note": "文件：光学A笔记.pdf"
-      },
-      "locations": [
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A%E7%AC%94%E8%AE%B0.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "intake-login-PHYS1003A-0b89b00c8180f19c",
-      "type": "study",
-      "title": "光学A知识点整理",
-      "authors": [],
-      "notes": "",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://icourse.club/course/21013/#review-43504",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
-      },
-      "locations": [
-        {
-          "source_id": "icourse-club",
-          "page_url": "https://icourse.club/course/21013/#review-43504",
           "download_page": null,
           "download_url": null,
           "access": "login",

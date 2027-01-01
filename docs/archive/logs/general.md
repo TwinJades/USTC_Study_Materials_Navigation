@@ -2,9 +2,24 @@
 
 > 本文件由 `npm run build` 生成，勿直接编辑。完整目录见 [来源、检索记录与致谢](../../sources-and-search.md)。
 
-本分片 246 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
+本分片 249 条记录，按首个已登记课号的分组归入；跨组课号见各条记录的课程代码。
 站点按需分片：`dist/data/archive/logs/general.json`；仓库原始记录：`data/research-log.jsonl`。
 
+- 2027-01-01 · GitHub · 待核验 · <https://github.com/EpiHio/USTC_Automation/tree/main/4A%E7%A7%8B%20%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BA>
+  - 查询：#14 EpiHio 4A秋智能机器人四份 PDF 归属核对
+  - 检查范围：compare f3a539f→2f539b3 的 4 份新增 PDF 完整下载并抽读：第一次作业答案.pdf（11 页）、智能机器人学AI陪练题.pdf（10 页，50 题单选）、智能机器人练习题.pdf（20 页，75 题）；核对 courses.json 固定本科目录与 README 目录说明。
+  - 说明：PDF 自题为机器人学，EpiHio README 仅列 4A秋 智能机器人，未见课程号、院系或任课教师；本站固定本科开课清单无“智能机器人/机器人学”对应本科课程（仅 ME2017 机器人学基础等不同名课程），归属证据不足，本轮不收录，保留线索。
+  - 来源 ID：eng-github-epihio-automation
+- 2027-01-01 · GitHub · 无相关结果 · <https://github.com/hwp-lab/USTC-Courses-Data/compare/f404076d6999b1a8e1470224feb71be930707458...e0587609c17f9402d0ceb82b40fcb1ef30b1765d>
+  - 查询：#14 hwp-lab URP 目录与根目录 PDF 删除核对
+  - 检查范围：compare 与 e058760 完整树：URP/README.md、URP/reading.md 与目录结构；根目录删除 ch7_part1.pdf、ch7_part2.pdf、ch8.pdf、ch8_part2.pdf、ch9_part1.pdf、ch9_part2.pdf、ch10_part1.pdf、ch10_part2.pdf；现有 5 条 hwp-lab 资料引用的 Graph Theory、Analog and Digital Circuits Lab、Data Structure、Introduction to Computer Science homework/labs 目录均仍存在。
+  - 说明：URP 是本科生研究计划（LLaVA 视觉 Token 裁剪复现实验）记录，非固定本科课程资料，不登记；被删 8 个根目录 PDF 未被现有资料条目引用，无需改链；两个 source_id 指向同一仓库。
+  - 来源 ID：gh-hwp-lab-ustc-courses-data、gh-hwp-lab-courses
+- 2027-01-01 · GitHub · 无相关结果 · <https://github.com/wanzhao-ysy/ustc-math-analysis-solutions/compare/0154aab1a5dc8f6fa4b4bd5992a2819e8aac99c5...707adc55f9d75bfd5f1ecd93d010189c71f3332c>
+  - 查询：#14 李清臣数学分析讲义习题解析仓库工作流改动核对
+  - 检查范围：compare 仅 .github/workflows/nightly.yaml（+20/-1）与 AGENTS.md（+1/-1）两个文件；未变更 Release、资料 PDF 或目录文件；复核既有 issue-29 条目仍指向相同仓库与 Release。
+  - 说明：变更仅调整 nightly 构建触发条件与 Agent 说明，未新增或修改公开习题解析资料，既有条目不改。
+  - 来源 ID：gh-wanzhao-math-analysis-solutions
 - 2026-12-12 · GitHub · 待核验 · <https://github.com/ly382965/USTC_learning_materials/tree/main/3FA%20Digital%20Signal%20Processing>
   - 查询：#62 数字信号处理目录三份试卷 PDF 页首核对
   - 检查范围：目录文件清单；2021-2022有答案.pdf、DSP期末2023回忆版.pdf、数字信号处理2021-2022秋期末考试（热血回忆版）.pdf 完整下载与页首；评课社区课程页 25882 匿名页

@@ -23,7 +23,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2025；单元格：期末统考；文件：2025PDE1finalsol.pdf；卷面/首页学期：2025—2026学年第一学期；文本层可读；抽读前3页（共14页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2025；单元格：期末统考；文件：2025PDE1finalsol.pdf；卷面/首页学期：2025—2026 学年第一学期；文本层可读；抽读前 3 页（共 14 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -33,7 +33,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025PDE1finalsol.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "85cdef44b8026af7e245789b1b7712caf09a7177f200d8245898976a58e47761",
@@ -61,7 +61,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2024；单元格：宁吴庆；文件：2024PDE1finalA.pdf；文本层几无中文；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2024；单元格：宁吴庆；文件：2024PDE1finalA.pdf；文本层几无中文；已读全 2 页"
       },
       "locations": [
         {
@@ -71,7 +71,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024PDE1finalA.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b91f9dba729c7ac7601c7389205333426d9d2c8ad8781b5f9f69513451e30bfb",
@@ -99,7 +99,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2024；单元格：赵立丰；文件：2024PDE1finalB.pdf；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2024；单元格：赵立丰；文件：2024PDE1finalB.pdf；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -109,7 +109,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024PDE1finalB.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "9bc17549176710252bd5162b51a801764dfac38ef316de97c65594f9f8943469",
@@ -137,7 +137,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2022；单元格：宁吴庆；文件：2022PDE1finalA.pdf；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2022；单元格：宁吴庆；文件：2022PDE1finalA.pdf；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -147,7 +147,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022PDE1finalA.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "ea214cd20b452b7f76ba653f5e1b55a98840e84bd4cb65a9d5c77a261ba0a32f",
@@ -175,7 +175,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2022；单元格：赵立丰；文件：2022PDE1finalB.pdf；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2022；单元格：赵立丰；文件：2022PDE1finalB.pdf；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -185,7 +185,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022PDE1finalB.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "5359410e0f6faec0b56ba1a878732086daf708acdec2ac00b65f6ec86aa39c9d",
@@ -213,7 +213,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2020；单元格：赵立丰；文件：2020PDE1final.pdf；文本层可读；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2020；单元格：赵立丰；文件：2020PDE1final.pdf；文本层可读；已读全 1 页"
       },
       "locations": [
         {
@@ -223,7 +223,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020PDE1final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "9120247a814f54e8f267edf936a5853dbebf5cb7b531aca541eefc09f8204960",
@@ -461,7 +461,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2025；单元格：小测-章俊彦；文件：2025PDE1midA.pdf；卷面/首页学期：2025秋；首页可见日期 2025年12月；年份按首页考试日期 2025年12月；文本层可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2025；单元格：小测-章俊彦；文件：2025PDE1midA.pdf；卷面/首页学期：2025 秋；首页可见日期 2025 年 12 月；年份按首页考试日期 2025 年 12 月；文本层可读；抽读前 3 页（共 5 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -471,7 +471,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025PDE1midA.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "fbd03bf6b5ca4641c0aac6689a723aa2daaa3f9575f04aad9db523c84ee2e37c",
@@ -497,7 +497,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/APDE/",
-        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2025；单元格：小测-赵立丰；文件：2025PDE1midB.pdf；卷面/首页学期：2025秋；文本层可读；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/APDE/；表头列：偏微分方程；行年份：2025；单元格：小测-赵立丰；文件：2025PDE1midB.pdf；卷面/首页学期：2025 秋；文本层可读；已读全 1 页"
       },
       "locations": [
         {
@@ -507,7 +507,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025PDE1midB.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "d5db57e7f9fcad8eccbcc837a246a1322110447abfdad35018710a5f3dab767b",
