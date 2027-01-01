@@ -14,7 +14,7 @@
       "type": "study",
       "title": "人工智能数学原理与算法 课程笔记（USTC-AI-Notes）",
       "authors": [],
-      "notes": "仓库说明为「USTC 人工智能数学原理与算法笔记仓库」，目录按 00-公共基础、00-数学基础、01-人工智能概述 … 07-强化学习 分章；点评称为助教笔记。2026-11-19 匿名核验可访问。",
+      "notes": "仓库说明为「USTC 人工智能数学原理与算法笔记仓库」，目录按 00-公共基础、00-数学基础、01-人工智能概述… 07-强化学习 分章；点评称为助教笔记。2026-11-19 匿名核验可访问。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -55,7 +55,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ustc-ai-sgy/ustc-ai-sgy.github.io/tree/main/source/slides",
-        "note": "课程站点标注2025春季"
+        "note": "课程站点标注 2025 春季"
       },
       "locations": [
         {

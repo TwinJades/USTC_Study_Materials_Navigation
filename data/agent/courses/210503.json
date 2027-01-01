@@ -15,7 +15,7 @@
       "authors": [
         "li-qi-lin/USTC-Course-Materials-Sharing"
       ],
-      "notes": "PDF 正文分“数据结构部分”与“数据库部分”，对应课程 210503 数据结构与数据库；卷面无年份与期中/期末标识，故 years=[]、kind=unknown；未含答案。",
+      "notes": "PDF 正文分「数据结构部分」与「数据库部分」，对应课程 210503 数据结构与数据库；卷面无年份与期中/期末标识，故 years=[]、kind=unknown；未含答案。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -32,7 +32,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/test.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -46,7 +46,7 @@
       "authors": [
         "中国科学技术大学教师课程网站"
       ],
-      "notes": "实际打开页面，标题「index.knit」，页面列出 23 个课件/讲义类文件（如 课件&amp;作业,zip格式、课件&amp;作业&amp;实验&amp;往年试卷,zip格式、课本和学习指南,zip格式）",
+      "notes": "实际打开页面，标题「index.knit」，页面列出 23 个课件/讲义类文件（如 课件&作业,zip格式、课件&作业&实验&往年试卷,zip格式、课本和学习指南,zip格式）",
       "coverage": {
         "years": [
           2016

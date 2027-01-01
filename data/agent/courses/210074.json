@@ -32,7 +32,7 @@
           "download_page": "https://github.com/ly382965/USTC_learning_materials/tree/main/2SP%20Electronic%20Technology%20Experiment%20II",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系课程资料整理，README 说明含课程 PPT/作业答案/真题",
+          "license_note": "无许可声明；6 系课程资料整理，README 说明含课程 PPT/作业答案/真题",
           "attribution": "ly382965/USTC_learning_materials",
           "page_kind": null
         }
@@ -46,7 +46,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "101 与 112 为实验室房间号，不是课程号；两份均为实验一“常用电子仪器使用”讲义（101：32 页；112：16 页）。电子技术实验 I/II 共用，故同时列 210073、210074。",
+      "notes": "101 与 112 为实验室房间号，不是课程号；两份均为实验一「常用电子仪器使用」讲义（101：32 页；112：16 页）。电子技术实验 I/II 共用，故同时列 210073、210074。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -83,7 +83,7 @@
     {
       "id": "intake-login-210074-527a85f13d22a201",
       "type": "study",
-      "title": "电子技术实验II讲义（扫描版）",
+      "title": "电子技术实验II 讲义（扫描版）",
       "authors": [],
       "notes": "",
       "coverage": {

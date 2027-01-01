@@ -63,9 +63,38 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "mp-feixu-022012-homework-86ff32",
+      "type": "homework",
+      "title": "计算物理A 新作业",
+      "authors": [],
+      "notes": "目录：物理类/计算物理；计算物理A新作业.pdf",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86A%E6%96%B0%E4%BD%9C%E4%B8%9A.pdf",
+        "note": "文件：计算物理A新作业.pdf"
+      },
+      "locations": [
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86A%E6%96%B0%E4%BD%9C%E4%B8%9A.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
+          "attribution": "share.feixu.site 公开分享目录",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2026-11-18"
+    },
+    {
       "id": "intake-login-022012-69e4e31652af65c1",
       "type": "homework",
-      "title": "计算物理A 作业(2017,38 页)",
+      "title": "计算物理A 作业（2017,38 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -103,7 +132,7 @@
     {
       "id": "intake-login-022012-b134768423629be2",
       "type": "homework",
-      "title": "计算物理A 作业(2017,4 页)",
+      "title": "计算物理A 作业（2017,4 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -139,38 +168,9 @@
       "verified_at": "2026-11-20"
     },
     {
-      "id": "mp-feixu-022012-homework-86ff32",
-      "type": "homework",
-      "title": "计算物理A新作业",
-      "authors": [],
-      "notes": "目录：物理类/计算物理；计算物理A新作业.pdf",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86A%E6%96%B0%E4%BD%9C%E4%B8%9A.pdf",
-        "note": "文件：计算物理A新作业.pdf"
-      },
-      "locations": [
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86A%E6%96%B0%E4%BD%9C%E4%B8%9A.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "站点页脚声明资料仅供学习、不得商用；文件权利归原作者/教师，站点声明不构成逐文件再分发许可",
-          "attribution": "share.feixu.site 公开分享目录",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-gh-022012-homework-b2cae4",
       "type": "homework",
-      "title": "计算物理A作业（蒙特卡洛/伊辛模型等）",
+      "title": "计算物理A 作业（蒙特卡洛/伊辛模型等）",
       "authors": [],
       "notes": "Zhichenzzz/Computational-Physics-A：README 明示 USTC Computational Physics A",
       "coverage": {
@@ -223,7 +223,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/Rainzor/Computational-Physics/blob/master/Assignments/%E8%AE%B2%E4%B9%891.pdf",
-        "note": "压缩包内 Assignments/讲义1.pdf 首页：'《计算物理》(丁泽军) 概论'；同目录另有 讲义2.pdf、讲义3.pdf，Note/ 下有 Note1_MonteCarlo方法基础.pdf、Note2_重要抽样MonteCarlo方法.pdf 与两份 cheat sheet。"
+        "note": "压缩包内 Assignments/讲义1.pdf 首页：「《计算物理》(丁泽军) 概论」；同目录另有 讲义2.pdf、讲义3.pdf，Note/ 下有 Note1_MonteCarlo方法基础.pdf、Note2_重要抽样MonteCarlo方法.pdf 与两份 cheat sheet。"
       },
       "locations": [
         {
@@ -242,7 +242,7 @@
     {
       "id": "intake-login-022012-15f7b583924f0eed",
       "type": "study",
-      "title": "计算物理A 复习小抄(分子动力学与有限元,2024秋)",
+      "title": "计算物理A 复习小抄（分子动力学与有限元，2024 秋）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -254,7 +254,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/24623/#review-88056",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。第1页（全1页）页眉有中国科学技术大学校徽及名称，页脚标注「计算物理 A」「2024 秋」；正文梳理随机模拟与分子动力学方法、密度与对关联函数、周期性边界条件、Lennard-Jones势、NVE/NVT系综模拟及有限元分析基本原理与实例。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1。第 1 页（全 1 页）页眉有中国科学技术大学校徽及名称，页脚标注「计算物理 A」「2024 秋」；正文梳理随机模拟与分子动力学方法、密度与对关联函数、周期性边界条件、Lennard-Jones 势、NVE/NVT 系综模拟及有限元分析基本原理与实例。"
       },
       "locations": [
         {
@@ -280,7 +280,7 @@
     {
       "id": "intake-login-022012-f2dc0eb9defbed0d",
       "type": "study",
-      "title": "计算物理A 复习小抄(四页全套)",
+      "title": "计算物理A 复习小抄（四页全套）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -290,7 +290,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18357/#review-62027",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。第1页整理Monte Carlo方法、随机数检验、抽样法、Brown运动、随机行走、DLA、逾渗模型与正则系综/Markov链及Ising模型；第2页整理Ising精确解、XY/Heisenberg/Potts/自旋玻璃模型、混沌（KAM/Li-Yorke/Lorenz/Julia/M集）、分形维数、L系统、IFS与元胞自动机。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。第 1 页整理 Monte Carlo 方法、随机数检验、抽样法、Brown 运动、随机行走、DLA、逾渗模型与正则系综/Markov链及Ising模型；第 2 页整理 Ising 精确解、XY/Heisenberg/Potts/自旋玻璃模型、混沌（KAM/Li-Yorke/Lorenz/Julia/M 集）、分形维数、L 系统、IFS 与元胞自动机。"
       },
       "locations": [
         {
@@ -321,7 +321,7 @@
     {
       "id": "intake-login-022012-008ab75ff5f1e312",
       "type": "study",
-      "title": "计算物理A 讲义与作业(2017,28 页)",
+      "title": "计算物理A 讲义与作业（2017,28 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -333,7 +333,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6307/#review-9010",
-        "note": "28 页，第 1 页文本层 561 字符含课程码 022012、「作业」与 2017，第 2 页 OCR 1,122/文本 1,234 字符出现「讲义」，第 3–4 页仍有正文；全文未逐页核验。与同帖另两份纯作业文件按角色分开登记。"
+        "note": "28 页，第 1 页文本层 561 字符含课程码 022012、「作业」与 2017，第 2 页 OCR 1,122/文本 1,234 字符出现「讲义」，第 3—4 页仍有正文；全文未逐页核验。与同帖另两份纯作业文件按角色分开登记。"
       },
       "locations": [
         {
@@ -359,7 +359,7 @@
     {
       "id": "intake-login-022012-8bbb51acd48e4250",
       "type": "study",
-      "title": "计算物理A 手写课程总结笔记(30页扫描版)",
+      "title": "计算物理A 手写课程总结笔记（30 页扫描版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -369,7 +369,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18357/#review-28143",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。30页中文手写计算物理A复习笔记（随机数、抽样与蒙特卡罗方法），无出版信息、年份或个人隐私。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。30 页中文手写计算物理A 复习笔记（随机数、抽样与蒙特卡罗方法），无出版信息、年份或个人隐私。"
       },
       "locations": [
         {

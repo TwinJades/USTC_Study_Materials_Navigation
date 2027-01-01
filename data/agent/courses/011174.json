@@ -81,7 +81,7 @@
       "authors": [
         "guch8017"
       ],
-      "notes": "与 2017/2018 陈香兰卷一致，按 icourse 2680 的课程号 01117401 归 011174；不因 README 的 (H) 标签挂 011705。",
+      "notes": "与 2017/2018 陈香兰卷一致，按 icourse 2680 的课程号 01117401 归 011174；不因 README 的（H）标签挂 011705。",
       "coverage": {
         "years": [
           2021
@@ -91,7 +91,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/OS2021.pdf",
-        "note": "guch README 将该文件列在“操作系统(H) 陈香兰”行，但 README 同行的 icourse 链接 2680 实际为“操作系统原理与设计（陈香兰）”、课程号 01117401；卷面无课程名与期中/期末标识，故按课程页归 011174，form=recollection、kind=unknown。"
+        "note": "guch README 将该文件列在「操作系统(H) 陈香兰」行，但 README 同行的 icourse 链接 2680 实际为「操作系统原理与设计（陈香兰）」、课程号 01117401；卷面无课程名与期中/期末标识，故按课程页归 011174，form=recollection、kind=unknown。"
       },
       "locations": [
         {
@@ -114,7 +114,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [
           2021
@@ -155,7 +155,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/13766/#review-23009",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -179,7 +179,7 @@
         "share.feixu.site 投稿者",
         "guch8017/USTC_CS_EXAM"
       ],
-      "notes": "PDF 标题为“2018年春季学期《操作系统原理与设计》期末试题”；题卷本身不含答案，has_solutions=false；参考答案另见 computing-exam-guch-011174-2018-answers；同目录 2018期末试卷.md 为 secon 回忆版，另建独立条目。",
+      "notes": "PDF 标题为「2018年春季学期《操作系统原理与设计》期末试题」；题卷本身不含答案，has_solutions=false；参考答案另见 computing-exam-guch-011174-2018-answers；同目录 2018期末试卷.md 为 secon 回忆版，另建独立条目。",
       "coverage": {
         "years": [
           2018
@@ -189,7 +189,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/exams/2018%E5%B9%B4%E6%98%A5%E5%AD%A3%E5%AD%A6%E6%9C%9F%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
-        "note": "PDF 标题为“2018年春季学期《操作系统原理与设计》期末试题”；题卷本身不含答案，has_solutions=false；guch 答案文件另建独立条目。相同试题字节见 USTC-Course、guch OS2018 与 feixu。"
+        "note": "PDF 标题为「2018年春季学期《操作系统原理与设计》期末试题」；题卷本身不含答案，has_solutions=false；guch 答案文件另建独立条目。相同试题字节见 USTC-Course、guch OS2018 与 feixu。"
       },
       "locations": [
         {
@@ -232,7 +232,7 @@
       "authors": [
         "guch8017/USTC_CS_EXAM"
       ],
-      "notes": "guch 独立答案文件 OS2018Solution.pdf，首页标题同为“2018年春季学期《操作系统原理与设计》期末试题”，含填空/解答答案；与题卷不同字节，独立成条。",
+      "notes": "guch 独立答案文件 OS2018Solution.pdf，首页标题同为「2018年春季学期《操作系统原理与设计》期末试题」，含填空/解答答案；与题卷不同字节，独立成条。",
       "coverage": {
         "years": [
           2018
@@ -242,7 +242,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/OS2018Solution.pdf",
-        "note": "guch 独立答案文件 OS2018Solution.pdf，首页标题同为“2018年春季学期《操作系统原理与设计》期末试题”，含填空/解答答案；与题卷不同字节，独立成条。"
+        "note": "guch 独立答案文件 OS2018Solution.pdf，首页标题同为「2018年春季学期《操作系统原理与设计》期末试题」，含填空/解答答案；与题卷不同字节，独立成条。"
       },
       "locations": [
         {
@@ -275,7 +275,7 @@
         "exam_form": "recollection",
         "has_solutions": false,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/2018%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7.md",
-        "note": "正文标题“2018 期末试卷回忆”，作者 secon；回忆版，非原卷；不含答案。"
+        "note": "正文标题「2018 期末试卷回忆」，作者 secon；回忆版，非原卷；不含答案。"
       },
       "locations": [
         {
@@ -299,7 +299,7 @@
         "share.feixu.site 投稿者",
         "guch8017/USTC_CS_EXAM"
       ],
-      "notes": "三处文件字节摘要相同（51534 字节）；guch README 标“操作系统(H) 陈香兰”，与 USTC-Course 的 011174 目录及卷面课程名冲突，按卷面归 011174 并在检索日志记录冲突；卷面无公历日期，不按学年猜 2017。",
+      "notes": "三处文件字节摘要相同（51534 字节）；guch README 标「操作系统(H) 陈香兰」，与 USTC-Course 的 011174 目录及卷面课程名冲突，按卷面归 011174 并在检索日志记录冲突；卷面无公历日期，不按学年猜 2017。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -307,7 +307,7 @@
         "exam_form": "recollection",
         "has_solutions": false,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/exams/2017%E5%B9%B4%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1%E8%AF%95%E5%8D%B7%EF%BC%88%E5%9B%9E%E5%BF%86%E7%89%88%EF%BC%89.pdf",
-        "note": "PDF 首页为“2016-2017学年第二学期考试试卷／考试科目：操作系统原理与设计”，未标期中/期末，也无公历考试日期，故 years=[]、kind=unknown、form=recollection；相同字节见 USTC-Course、guch 与 feixu。"
+        "note": "PDF 首页为「2016-2017学年第二学期考试试卷／考试科目：操作系统原理与设计」，未标期中/期末，也无公历考试日期，故 years=[]、kind=unknown、form=recollection；相同字节见 USTC-Course、guch 与 feixu。"
       },
       "locations": [
         {
@@ -539,7 +539,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/notes/mbinary",
-        "note": "目录含 deadlock.md、linux-file-io.md、multiprocessor.md；deadlock.md 头信息“title: 『现代操作系统』死锁 … tags: [操作系统,读书笔记]”，date 2018-06-08。"
+        "note": "目录含 deadlock.md、linux-file-io.md、multiprocessor.md；deadlock.md 头信息「title: 『现代操作系统』死锁 … tags: [操作系统,读书笔记]」，date 2018-06-08。"
       },
       "locations": [
         {
@@ -802,7 +802,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/labs/Lyncien/Lab2_PB16020923.pdf",
-        "note": "读取 PDF 首页与正文，标题“操作系统实验报告 2”，作者林祥 [学号]；按目录归 011174 操作系统原理与设计。"
+        "note": "读取 PDF 首页与正文，标题「操作系统实验报告 2」，作者林祥 [学号]；按目录归 011174 操作系统原理与设计。"
       },
       "locations": [
         {
@@ -838,7 +838,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/blob/master/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%8E%9F%E7%90%86%E4%B8%8E%E8%AE%BE%E8%AE%A1/labs/Lyncien/Lab3_PB16020923.pdf",
-        "note": "读取 PDF 首页与正文，标题“操作系统实验报告 3”，作者林祥 [学号]；按目录归 011174 操作系统原理与设计。"
+        "note": "读取 PDF 首页与正文，标题「操作系统实验报告 3」，作者林祥 [学号]；按目录归 011174 操作系统原理与设计。"
       },
       "locations": [
         {
@@ -864,7 +864,7 @@
       "type": "projects",
       "title": "操作系统原理与设计 实验代码（USTC-OS-Lab-2022，lab1–lab4）",
       "authors": [],
-      "notes": "仓库按 lab1–lab4 组织 2022 年操作系统实验代码；点评出现在操作系统原理与设计课程页并以“我的实验”指向该仓库，按该课归属。匿名核对仓库页与目录结构可访问；未逐份运行或核验实验报告。",
+      "notes": "仓库按 lab1–lab4 组织 2022 年操作系统实验代码；点评出现在操作系统原理与设计课程页并以「我的实验」指向该仓库，按该课归属。匿名核对仓库页与目录结构可访问；未逐份运行或核验实验报告。",
       "coverage": {
         "years": [],
         "academic_years": [],
