@@ -198,7 +198,16 @@ function projectResource(resource) {
     authors: [...(resource.authors ?? [])],
     notes: resource.notes ?? '',
     ...(resource.exercise_source ? { exercise_source: resource.exercise_source } : {}),
+    ...(resource.versions
+      ? {
+          versions: resource.versions,
+          legacy_ids: resource.legacy_ids,
+          relations: resource.relations,
+          disputed: resource.review.state === 'escalated',
+        }
+      : {}),
     coverage: {
+      ...(resource.versions ? resource.coverage : {}),
       years: [...(resource.coverage?.years ?? [])],
       academic_years: [...(resource.coverage?.academic_years ?? [])],
       exam_kind: resource.coverage?.exam_kind ?? null,
@@ -208,6 +217,7 @@ function projectResource(resource) {
       note: resource.coverage?.note ?? '',
     },
     locations: (resource.locations ?? []).map((location) => ({
+      ...(location.file_id ? { file_id: location.file_id } : {}),
       source_id: location.source_id,
       page_url: location.page_url,
       download_page: location.download_page ?? null,
@@ -1166,7 +1176,17 @@ async function main() {
   }
 
   const catalog = buildCatalog(dataset);
-  const pageData = buildPageData(catalog);
+  let pageCatalog = catalog;
+  if (process.argv.includes('--preview-materials')) {
+    const { migrate, loadReview, reconcileLedger } = await import('./lib/migration.mjs');
+    const { readEvidence, withEvidence } = await import('./lib/evidence.mjs');
+    const resources = withEvidence(dataset.resources, await readEvidence(ROOT));
+    const result = migrate({ ...dataset, resources, review: loadReview(ROOT) });
+    const ledger = reconcileLedger(dataset.resources, result);
+    if (!ledger.ok) throw Error(`重整对账失败：${JSON.stringify(ledger.problems.slice(0, 5))}`);
+    pageCatalog = buildCatalog({ ...dataset, resources: result.resources });
+  }
+  const pageData = buildPageData(pageCatalog);
   const report = buildReport(dataset, catalog, partitions);
   const docs = renderDocs(report);
   const sourcesHtml = renderSourcesHtml(report);
