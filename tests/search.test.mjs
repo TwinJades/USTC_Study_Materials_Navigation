@@ -511,15 +511,12 @@ test('分页：每页 50 门，页码收敛且不改变顺序', () => {
 test('首页筛选结构：顶栏圆按钮、单一清除叉、学科抽屉与收录状态复选', async () => {
   const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
   assert.match(html, /<p class="intro mode-detail">/);
-  assert.match(html, /<div class="filter-groups mode-detail">/);
+  assert.match(html, /<div class="filter-groups">/);
   assert.match(
     html,
     /<button\s+type="button"\s+id="tag-toggle"\s+class="tag-drawer-toggle"\s+aria-expanded="false"\s+aria-controls="tag-drawer"\s*>/,
   );
-  assert.match(
-    html,
-    /<div id="tag-drawer" class="tag-drawer mode-detail" data-open="false" hidden>/,
-  );
+  assert.match(html, /<div id="tag-drawer" class="tag-drawer" data-open="false" hidden>/);
   assert.match(
     html,
     /<div\s+id="tag-options"\s+class="tag-options"\s+role="group"\s+aria-labelledby="tag-group-label"\s*><\/div>/,

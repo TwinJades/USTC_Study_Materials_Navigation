@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>收录看板 · 也西书架</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/discovery.css" />
+    <link rel="stylesheet" href="assets/archive.css" />
+    <script type="module" src="assets/mode.mjs"></script>
+    <script type="module" src="assets/insights.mjs"></script>
+  </head>
+  <body data-page="insights">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <p class="brand">
+          <a href="./"
+            ><img
+              class="brand-logo"
+              src="assets/logo.png"
+              width="24"
+              height="24"
+              alt=""
+            />也西书架</a
+          >
+        </p>
+        <nav class="site-nav" aria-label="主导航">
+          <div class="nav-icon-group"><button type="button" data-theme-toggle>外观</button></div>
+          <a href="./">课程目录</a><a href="shelf.html">我的书架</a
+          ><a href="sources.html">来源与致谢</a
+          ><a href="insights.html" aria-current="page">收录看板</a>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <h1>收录看板</h1>
+      <p id="updated" class="source-note"></p>
+      <div class="overview-cards" id="stats"></div>
+      <details class="log-details">
+        <summary>查看全站核验与覆盖统计</summary>
+        <dl id="quality" class="overview-cards"></dl>
+        <p>核验日期不等于上架日期。入口响应不代表文件可下载，自动对账不代表已经读过正文。</p>
+      </details>
+      <search class="tools" id="slice">
+        <label>查找 <input type="search" name="query" placeholder="课程名或课号" /></label>
+      </search>
+      <h2 id="results" tabindex="-1">课程缺口</h2>
+      <p role="status" id="status">正在读取看板…</p>
+      <div id="rows"></div>
+      <button type="button" id="more" class="secondary" hidden>显示更多</button>
+    </main>
+  </body>
+</html>
