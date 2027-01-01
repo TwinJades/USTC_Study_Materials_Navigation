@@ -10,6 +10,87 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "monitor-issue14-ly382965-ee2003-2023-2026-ai-answers",
+      "type": "exams",
+      "title": "计算机原理与嵌入式系统 2023/2025/2026 期末答案及解析（AI 生成，非官方）",
+      "authors": [
+        "GPT 6 Astra Generation",
+        "mmdustc",
+        "ly382965"
+      ],
+      "notes": "《计嵌试卷真题答案及解析》52 页；首页自述为 GPT 6 Astra Generation 生成的学习解析，覆盖三套期末共 148 题，明确不是任课教师发布的标准答案；使用前需自行核对。",
+      "coverage": {
+        "years": [
+          2023,
+          2025,
+          2026
+        ],
+        "academic_years": [
+          "2022-2023",
+          "2024-2025",
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+        "note": "配套《计嵌试卷真题集》三套期末的独立 AI 解析，非教师标准答案；已核对首页声明、目录与生成日期（2026-09-21），未逐题核验解析正确性。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-ly382965-materials",
+          "page_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+          "download_page": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E5%8F%8A%E8%A7%A3%E6%9E%90%EF%BC%88GPT%206%20Astra%20Generation%EF%BC%89.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+          "attribution": "ly382965/USTC_learning_materials（整理人 mmdustc）",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
+      "id": "monitor-issue14-ly382965-ee2003-2023-2026-papers",
+      "type": "exams",
+      "title": "计算机原理与嵌入式系统 2023/2025/2026 期末试卷集（重排校核版）",
+      "authors": [
+        "mmdustc",
+        "ly382965"
+      ],
+      "notes": "《计嵌试卷真题集》54 页；依据 2022-2023、2024-2025、2025-2026 学年第 2 学期三份原卷逐页核对后重排（非原卷扫描），卷末列校核说明；不含解答。2026-11-30 上游更新为模板化重排版（原 55 页）。",
+      "coverage": {
+        "years": [
+          2023,
+          2025,
+          2026
+        ],
+        "academic_years": [
+          "2022-2023",
+          "2024-2025",
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": false,
+        "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+        "note": "三套均为期末卷：2022–2023 学年第 2 学期（闭卷，课程编号 EE2003）、2024–2025 学年第 2 学期（半开卷 A 卷）、2025–2026 学年第 2 学期（半开卷）；系按原卷校核后的重排电子版，非原卷扫描；无解答。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-ly382965-materials",
+          "page_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+          "download_page": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E8%AE%A1%E5%B5%8C%E8%AF%95%E5%8D%B7%E7%9C%9F%E9%A2%98%E9%9B%86.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；未见再分发许可声明，仅导航原页面。",
+          "attribution": "ly382965/USTC_learning_materials（整理人 mmdustc）",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "intake-login-EE2003-495095a53cd17cda",
       "type": "exams",
       "title": "计算机原理与嵌入式系统 2024 试卷",
@@ -50,7 +131,7 @@
     {
       "id": "intake-login-EE2003-5eae698306922c45",
       "type": "exams",
-      "title": "计算机原理与嵌入式系统 2019—2020 学年第 2 学期考试试卷(A 卷,卷面名微机原理与嵌入式系统)",
+      "title": "计算机原理与嵌入式系统 2019—2020 学年第 2 学期考试试卷（A 卷，卷面名微机原理与嵌入式系统）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -62,7 +143,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/25202/#review-92780",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1–3 页为《中国科学技术大学 2019~2020 学年第 2 学期考试试卷（A 卷）》，考试科目“微机原理与嵌入式系统”，包含填空、单选、判断、简答、汇编及 STM32 综合设计题与附录 1。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1—3 页为《中国科学技术大学 2019~2020 学年第 2 学期考试试卷（A 卷）》，考试科目「微机原理与嵌入式系统」，包含填空、单选、判断、简答、汇编及 STM32 综合设计题与附录 1。"
       },
       "locations": [
         {
@@ -92,7 +173,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "公开仓库文件页；feixu 与 EpiHio 2020春微嵌期末试卷.pdf 题目相同，合并为镜像；卷面旧课程名“微机原理与嵌入式系统”，按现有 EE2003 归档，不再单列 210076。",
+      "notes": "公开仓库文件页；feixu 与 EpiHio 2020春微嵌期末试卷.pdf 题目相同，合并为镜像；卷面旧课程名「微机原理与嵌入式系统」，按现有 EE2003 归档，不再单列 210076。",
       "coverage": {
         "years": [
           2020
@@ -104,7 +185,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%95%E5%8D%B7/2020%E6%98%A5%E5%BE%AE%E5%B5%8C%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7.pdf",
-        "note": "feixu 355562 字节与 EpiHio 2020春微嵌期末试卷.pdf 117222 字节题目相同、版式不同；卷面课程名为“微机原理与嵌入式系统”，现有条目已按 EE2003 归档；A 卷。"
+        "note": "feixu 355562 字节与 EpiHio 2020春微嵌期末试卷.pdf 117222 字节题目相同、版式不同；卷面课程名为「微机原理与嵌入式系统」，现有条目已按 EE2003 归档；A 卷。"
       },
       "locations": [
         {
@@ -121,6 +202,49 @@
           "source_id": "feixu-alist",
           "page_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F2019-2020%E7%9C%9F%E9%A2%98.pdf",
           "download_page": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F2019-2020%E7%9C%9F%E9%A2%98.pdf",
+          "download_url": null,
+          "access": "public",
+          "license_note": "站内声明仅可学习不得商用；文件权利未单独声明",
+          "attribution": "share.feixu.site 投稿者",
+          "page_kind": "file"
+        }
+      ],
+      "verified_at": "2026-11-18"
+    },
+    {
+      "id": "eng-exam-ee2003-7eb40d35",
+      "type": "exams",
+      "title": "计算机原理与嵌入式系统 2023—2024 学年（公历年份未确认）试卷（样卷/模拟）",
+      "authors": [
+        "EpiHio"
+      ],
+      "notes": "公开仓库文件页；feixu 为同题样卷的另一版本；卷面明确不提供参考答案，修正 has_solutions。",
+      "coverage": {
+        "years": [],
+        "academic_years": [
+          "2023-2024"
+        ],
+        "exam_kind": "unknown",
+        "exam_form": "practice",
+        "has_solutions": false,
+        "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%95%E5%8D%B7/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7%281%29.pdf",
+        "note": "feixu 文件 765564 字节与 EpiHio 题形示意卷(1).pdf 729041 字节内容相同但版式/字节不同；卷面明确「样卷不提供参考答案」，故 has_solutions=false。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-epihio-automation",
+          "page_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%95%E5%8D%B7/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7%281%29.pdf",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "公开仓库页面；再分发许可未见明确声明，仅导航原页面。",
+          "attribution": "EpiHio",
+          "page_kind": null
+        },
+        {
+          "source_id": "feixu-alist",
+          "page_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7.pdf",
+          "download_page": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7.pdf",
           "download_url": null,
           "access": "public",
           "license_note": "站内声明仅可学习不得商用；文件权利未单独声明",
@@ -164,49 +288,6 @@
           "source_id": "feixu-alist",
           "page_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E5%B5%8C2023%E6%9C%9F%E6%9C%AB.pdf",
           "download_page": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E5%B5%8C2023%E6%9C%9F%E6%9C%AB.pdf",
-          "download_url": null,
-          "access": "public",
-          "license_note": "站内声明仅可学习不得商用；文件权利未单独声明",
-          "attribution": "share.feixu.site 投稿者",
-          "page_kind": "file"
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "eng-exam-ee2003-7eb40d35",
-      "type": "exams",
-      "title": "计算机原理与嵌入式系统 2023—2024学年（公历年份未确认） 试卷（样卷/模拟）",
-      "authors": [
-        "EpiHio"
-      ],
-      "notes": "公开仓库文件页；feixu 为同题样卷的另一版本；卷面明确不提供参考答案，修正 has_solutions。",
-      "coverage": {
-        "years": [],
-        "academic_years": [
-          "2023-2024"
-        ],
-        "exam_kind": "unknown",
-        "exam_form": "practice",
-        "has_solutions": false,
-        "evidence_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%95%E5%8D%B7/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7%281%29.pdf",
-        "note": "feixu 文件 765564 字节与 EpiHio 题形示意卷(1).pdf 729041 字节内容相同但版式/字节不同；卷面明确“样卷不提供参考答案”，故 has_solutions=false。"
-      },
-      "locations": [
-        {
-          "source_id": "eng-github-epihio-automation",
-          "page_url": "https://github.com/EpiHio/USTC_Automation/blob/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AF%95%E5%8D%B7/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7%281%29.pdf",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "公开仓库页面；再分发许可未见明确声明，仅导航原页面。",
-          "attribution": "EpiHio",
-          "page_kind": null
-        },
-        {
-          "source_id": "feixu-alist",
-          "page_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7.pdf",
-          "download_page": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E8%AE%A1%E5%B5%8C-%E5%8D%8A%E5%BC%80%E5%8D%B7-%E9%A2%98%E5%9E%8B%E7%A4%BA%E6%84%8F%E5%8D%B7.pdf",
           "download_url": null,
           "access": "public",
           "license_note": "站内声明仅可学习不得商用；文件权利未单独声明",
@@ -283,7 +364,7 @@
       "authors": [
         "li-qi-lin"
       ],
-      "notes": "ex_chapter-1至3 docx。",
+      "notes": "ex_chapter-1 至 3 docx。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -291,7 +372,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/4-%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F",
-        "note": "ex_chapter-1至3 docx。"
+        "note": "ex_chapter-1 至 3 docx。"
       },
       "locations": [
         {
@@ -390,11 +471,11 @@
     {
       "id": "eng-open_book-ee2003-f03bc984",
       "type": "study",
-      "title": "计嵌大抄（A4排版）",
+      "title": "计嵌大抄（A4 排版）",
       "authors": [
         "ly382965"
       ],
-      "notes": "半开卷大抄PDF。",
+      "notes": "半开卷大抄 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -402,7 +483,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E5%A4%A7%E6%8A%84inA4.pdf",
-        "note": "半开卷大抄PDF。"
+        "note": "半开卷大抄 PDF。"
       },
       "locations": [
         {
@@ -421,11 +502,11 @@
     {
       "id": "eng-notes-ee2003-34d6d8ad",
       "type": "study",
-      "title": "计嵌复习提要（2024-05-23 版与 2025-05-22 v2）",
+      "title": "计嵌复习提要（2024-05—23 版与 2025-05-22 v2）",
       "authors": [
         "ly382965"
       ],
-      "notes": "现有 2024-05-23 版与 feixu 2025-05-22 v2 为同名不同版本，合并为两个文件入口；未逐页比对差异。",
+      "notes": "现有 2024-05—23 版与 feixu 2025-05-22 v2 为同名不同版本，合并为两个文件入口；未逐页比对差异。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -433,7 +514,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/%E3%80%8A%E8%AE%A1%E5%B5%8C%E3%80%8B%E5%A4%8D%E4%B9%A0%E6%8F%90%E8%A6%8120240523.pdf",
-        "note": "2024-05-23 版 + feixu 2025-05-22 v2；版本不同，未逐页比对。"
+        "note": "2024-05—23 版 + feixu 2025-05-22 v2；版本不同，未逐页比对。"
       },
       "locations": [
         {
@@ -462,7 +543,7 @@
     {
       "id": "intake-login-EE2003-e82f6bffcd4d56b7",
       "type": "study",
-      "title": "计算机原理与嵌入式系统 复习大抄(2.0 版)",
+      "title": "计算机原理与嵌入式系统 复习大抄（2.0 版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -472,7 +553,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/25202/#review-94948",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。全 2 页复习提要，涵盖第 1–5 章与第 8 章体系结构、总线、Cortex-M3/M4 内核及外设核心知识点与 AHB 时序图，无年份或个人信息。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。全 2 页复习提要，涵盖第 1—5 章与第 8 章体系结构、总线、Cortex-M3/M4 内核及外设核心知识点与 AHB 时序图，无年份或个人信息。"
       },
       "locations": [
         {
@@ -565,7 +646,7 @@
       "type": "study",
       "title": "计算机原理与嵌入式系统：学习资料（12 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：《计嵌》复习提要（2023-06-05 版）、计嵌大抄 v3、计嵌大钞（半开卷资料）、计嵌复习提纲、计嵌概念解释、微嵌考点细化、计嵌第三章习题课、计嵌 2025 习题课（第 1—2 章）、计嵌 2025 习题课（第 5 章）、计嵌 2025 习题课（第 4 章）、计嵌第一章讲义（2025-02-26）、计嵌第二章讲义（2025-02-28）。",
+      "notes": "原帖附件主题：《计嵌》复习提要（2023-06—05 版）、计嵌大抄 v3、计嵌大钞（半开卷资料）、计嵌复习提纲、计嵌概念解释、微嵌考点细化、计嵌第三章习题课、计嵌 2025 习题课（第 1—2 章）、计嵌 2025 习题课（第 5 章）、计嵌 2025 习题课（第 4 章）、计嵌第一章讲义（2025-02-26）、计嵌第二章讲义（2025-02-28）。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -687,7 +768,7 @@
       "authors": [
         "EpiHio"
       ],
-      "notes": "复习提要2025版等。",
+      "notes": "复习提要 2025 版等。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -695,7 +776,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/EpiHio/USTC_Automation/tree/main/2B%E6%98%A5%20%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F/%E5%A4%8D%E4%B9%A0",
-        "note": "复习提要2025版等。"
+        "note": "复习提要 2025 版等。"
       },
       "locations": [
         {
@@ -747,7 +828,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "计嵌第1-6章PDF。",
+      "notes": "计嵌第 1—6 章 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -755,7 +836,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/tree/main/2SP%20Principles%20of%20Computers%20and%20Embedded%20Systems/ppt",
-        "note": "计嵌第1-6章PDF。"
+        "note": "计嵌第 1—6 章 PDF。"
       },
       "locations": [
         {
@@ -778,7 +859,7 @@
       "authors": [
         "duxiaoyang-creator"
       ],
-      "notes": "c&e chapter与练习PDF。",
+      "notes": "c&e chapter 与练习 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -786,7 +867,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%8E%9F%E7%90%86%E4%B8%8E%E5%B5%8C%E5%85%A5%E5%BC%8F%E7%B3%BB%E7%BB%9F",
-        "note": "c&e chapter与练习PDF。"
+        "note": "c&e chapter 与练习 PDF。"
       },
       "locations": [
         {
@@ -866,11 +947,11 @@
     }
   ],
   "sources": {
+    "eng-github-ly382965-materials": "ly382965/USTC_learning_materials（6系课程资料）",
     "icourse-club": "USTC 评课社区",
     "eng-github-epihio-automation": "EpiHio/USTC_Automation（自动化专业课程资料）",
     "feixu-alist": "feixu 学习资料分享站（AList）",
     "gh-li-qi-lin": "li-qi-lin/USTC-Course-Materials-Sharing",
-    "eng-github-ly382965-materials": "ly382965/USTC_learning_materials（6系课程资料）",
     "gh-ddndles-ustc-question-bank": "DDNdles/USTC-Question-Bank（中科大本科课程结构化题库）",
     "eng-github-duxiaoyang-materials": "duxiaoyang-creator/USTC-Course-Materials（本科课程存档）"
   }

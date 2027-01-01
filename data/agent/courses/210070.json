@@ -44,7 +44,7 @@
     {
       "id": "computing-exam-feixu-210070-2018-2019",
       "type": "exams",
-      "title": "数据结构及其算法 2018-2019 第一学期真题与参考答案",
+      "title": "数据结构及其算法 2018—2019 第一学期真题与参考答案",
       "authors": [
         "share.feixu.site 投稿者",
         "li-qi-lin/USTC-Course-Materials-Sharing"
@@ -59,7 +59,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952018-2019%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E7%9C%9F%E9%A2%98.pdf",
-        "note": "PDF 卷头：中国科学技术大学 数据结构及其算法 2018-2019 学年第一学期考试试卷（A 卷）2018.12.16；feixu 真题与 li-qi-lin 18-19.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        "note": "PDF 卷头：中国科学技术大学 数据结构及其算法 2018—2019 学年第一学期考试试卷（A 卷）2018.12.16；feixu 真题与 li-qi-lin 18-19.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
       },
       "locations": [
         {
@@ -68,7 +68,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/18-19.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         },
@@ -125,7 +125,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DataStructureMulti.pdf",
-        "note": "PDF 含 4 份“中国科学技术大学 数据结构及其算法”第一学期考试试卷：2008-2009、2009-2010、2017-2018（2017.12.17）、2018-2019（2018.12.16）；作者声明对少数题目表述做了修改。2008-2009、2009-2010 卷面无公历日期；其余两份按已知卷面日期登记。原挂 CS2502A 属同名误挂；guch 原链接 icourse 20697 为“数据结构及其算法（许小东）”、课程号 21007002，与卷面一致，改挂 210070。 已确认评课社区的公开 PDF 与 GitHub 复本逐字节一致；不另计试卷。"
+        "note": "PDF 含 4 份「中国科学技术大学 数据结构及其算法」第一学期考试试卷：2008—2009、2009—2010、2017—2018（2017.12.17）、2018—2019（2018.12.16）；作者声明对少数题目表述做了修改。2008—2009、2009—2010 卷面无公历日期；其余两份按已知卷面日期登记。原挂 CS2502A 属同名误挂；guch 原链接 icourse 20697 为「数据结构及其算法（许小东）」、课程号 21007002，与卷面一致，改挂 210070。已确认评课社区的公开 PDF 与 GitHub 复本逐字节一致；不另计试卷。"
       },
       "locations": [
         {
@@ -145,7 +145,7 @@
           "download_url": "https://icourse.club/uploads/files/002977f14f95315203fab654f3061b5b66d26cc6.pdf",
           "access": "public",
           "license_note": "原站公开访问；资料权利归原作者，未见逐份再分发许可。",
-          "attribution": "USTC评课社区",
+          "attribution": "USTC 评课社区",
           "page_kind": "page",
           "file_snapshot": {
             "sha256": "99ec6af4874a7ff7250755a04994d4985bfe6619b1b43d0947f5f8deb7295301",
@@ -159,7 +159,7 @@
     {
       "id": "computing-exam-feixu-210070-2017-2018",
       "type": "exams",
-      "title": "数据结构及其算法 2017-2018 第一学期真题与参考答案",
+      "title": "数据结构及其算法 2017—2018 第一学期真题与参考答案",
       "authors": [
         "share.feixu.site 投稿者",
         "li-qi-lin/USTC-Course-Materials-Sharing"
@@ -174,7 +174,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952017-2018%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E7%9C%9F%E9%A2%98.pdf",
-        "note": "PDF 卷头：中国科学技术大学 数据结构及其算法 2017-2018 学年第一学期考试试卷（A 卷）2017.12.17；feixu 真题与 li-qi-lin 17-18.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
+        "note": "PDF 卷头：中国科学技术大学 数据结构及其算法 2017—2018 学年第一学期考试试卷（A 卷）2017.12.17；feixu 真题与 li-qi-lin 17-18.pdf 字节摘要相同，合并 locations；题卷不含答案，has_solutions=false；参考答案另建独立条目。"
       },
       "locations": [
         {
@@ -183,7 +183,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/17-18.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         },
@@ -256,7 +256,7 @@
     {
       "id": "intake-login-210070-85f02c32eb56fa5f",
       "type": "exams",
-      "title": "数据结构复习模拟试卷(二)",
+      "title": "数据结构复习模拟试卷（二）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -266,7 +266,7 @@
         "exam_form": "practice",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/2948/#review-26684",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1–3 页标题「数据结构试卷（二）」，含选择 8 题、填空 8 题、应用 6 题及算法设计 2 题，全卷无年份与解答。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1—3 页标题「数据结构试卷（二）」，含选择 8 题、填空 8 题、应用 6 题及算法设计 2 题，全卷无年份与解答。"
       },
       "locations": [
         {
@@ -292,7 +292,7 @@
     {
       "id": "intake-login-210070-a4ad87ef854e8e1b",
       "type": "exams",
-      "title": "数据结构复习模拟试卷(一)",
+      "title": "数据结构复习模拟试卷（一）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -302,7 +302,7 @@
         "exam_form": "practice",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/2948/#review-26684",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1–3 页标题「数据结构试卷（一）」，含选择 10 题、填空 10 题、应用 5 题（含无向图配图）及算法设计 3 题，无年份与解答。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1—3 页标题「数据结构试卷（一）」，含选择 10 题、填空 10 题、应用 5 题（含无向图配图）及算法设计 3 题，无年份与解答。"
       },
       "locations": [
         {
@@ -328,7 +328,7 @@
     {
       "id": "computing-exam-feixu-210070-2017-2018-answers",
       "type": "exams",
-      "title": "数据结构及其算法 2017-2018 第一学期真题参考答案",
+      "title": "数据结构及其算法 2017—2018 第一学期真题参考答案",
       "authors": [
         "share.feixu.site 投稿者"
       ],
@@ -342,7 +342,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952017-2018%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "feixu 独立答案文件，对应 2017-2018 第一学期真题（卷面 2017.12.17）；答案文件本身无公历日期，years=[]。"
+        "note": "feixu 独立答案文件，对应 2017—2018 第一学期真题（卷面 2017.12.17）；答案文件本身无公历日期，years=[]。"
       },
       "locations": [
         {
@@ -371,11 +371,11 @@
     {
       "id": "computing-exam-feixu-210070-2018-2019-answers",
       "type": "exams",
-      "title": "数据结构及其算法 2018-2019 第一学期真题参考答案",
+      "title": "数据结构及其算法 2018—2019 第一学期真题参考答案",
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "feixu 独立答案文件，对应 2018-2019 第一学期真题（卷面 2018.12.16）；答案文件本身无公历日期，years=[]。",
+      "notes": "feixu 独立答案文件，对应 2018—2019 第一学期真题（卷面 2018.12.16）；答案文件本身无公历日期，years=[]。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -385,7 +385,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%952018-2019%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "feixu 独立答案文件，对应 2018-2019 第一学期真题（卷面 2018.12.16）；答案文件本身无公历日期，years=[]。"
+        "note": "feixu 独立答案文件，对应 2018—2019 第一学期真题（卷面 2018.12.16）；答案文件本身无公历日期，years=[]。"
       },
       "locations": [
         {
@@ -408,7 +408,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "合集文件，年份未逐卷拆分；已在 share.feixu.site /api/fs/list 实际列出目录与文件名（2个文件）",
+      "notes": "合集文件，年份未逐卷拆分；已在 share.feixu.site /api/fs/list 实际列出目录与文件名（2 个文件）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -528,7 +528,7 @@
           "download_page": "https://github.com/ly382965/USTC_learning_materials/tree/main/2FA%20Data%20Structure%20and%20Algorithm",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系课程资料整理，README 说明含课程 PPT/作业答案/真题",
+          "license_note": "无许可声明；6 系课程资料整理，README 说明含课程 PPT/作业答案/真题",
           "attribution": "ly382965/USTC_learning_materials",
           "page_kind": null
         }
@@ -559,7 +559,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/2-4-6-8%E4%B9%A0%E9%A2%98.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         },
@@ -569,7 +569,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/%E4%B9%A0%E9%A2%98%E8%AF%BE2-4-6-8.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         },
@@ -579,7 +579,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8F%8A%E5%85%B6%E7%AE%97%E6%B3%95/%E8%AF%95%E5%8D%B7%E5%8F%8A%E4%B9%A0%E9%A2%98/%E4%B9%A0%E9%A2%98%E8%AF%BE3-5-7-9.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -589,7 +589,7 @@
     {
       "id": "computing-guides-ustcguide-ds",
       "type": "study",
-      "title": "数据结构、数据结构及其算法 资料簿条目（USTC课程资料簿）",
+      "title": "数据结构、数据结构及其算法 资料簿条目（USTC 课程资料簿）",
       "authors": [
         "USTCGUIDE 贡献者"
       ],
@@ -624,7 +624,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -661,7 +661,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/2FA%20Data%20Structure%20and%20Algorithm/%E5%BE%80%E5%B9%B4%E9%A2%98%E5%8F%8A%E9%83%A8%E5%88%86%E7%AD%94%E6%A1%88/%E4%B9%A0%E9%A2%98%E8%AF%BE10.24.pdf",
-        "note": "PDF 首页：“第二~五章习题课 第二章作业：绪论”，逐题列错误选项并给正确答案（如 O(n^1/2)）。"
+        "note": "PDF 首页：「第二~五章习题课 第二章作业：绪论」，逐题列错误选项并给正确答案（如 O(n^1/2)）。"
       },
       "locations": [
         {
@@ -744,7 +744,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -773,7 +773,7 @@
       "type": "study",
       "title": "数据结构实验讲义（n_exp.pdf）",
       "authors": [],
-      "notes": "评课社区点评回查：评课社区公开点评（2022春）附件；首件 6 页；首屏文字核验为「实验一 约瑟夫问题求解 1 ） 内容 ： 约瑟夫 (Joseph) 问题的一种描述是 : 编号为 1」。",
+      "notes": "评课社区点评回查：评课社区公开点评（2022 春）附件；首件 6 页；首屏文字核验为「实验一 约瑟夫问题求解 1 ） 内容 ： 约瑟夫 (Joseph) 问题的一种描述是 : 编号为 1」。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -781,7 +781,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "http://staff.ustc.edu.cn/~ypb/exp/n_exp.pdf",
-        "note": "评课社区公开点评（2022春）附件；首件 6 页；首屏文字核验为「实验一 约瑟夫问题求解 1 ） 内容 ： 约瑟夫 (Joseph) 问题的一种描述是 : 编号为 1」。"
+        "note": "评课社区公开点评（2022 春）附件；首件 6 页；首屏文字核验为「实验一 约瑟夫问题求解 1 ） 内容 ： 约瑟夫 (Joseph) 问题的一种描述是 : 编号为 1」。"
       },
       "locations": [
         {
@@ -807,7 +807,7 @@
       "type": "projects",
       "title": "数据结构及其算法 实验题解与优秀代码（顾为兵班，2019 秋）",
       "authors": [],
-      "notes": "评课社区点评回查：评课社区公开点评（2019秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
+      "notes": "评课社区点评回查：评课社区公开点评（2019 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -815,7 +815,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/mhy98/DSACodes",
-        "note": "评课社区公开点评（2019秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
+        "note": "评课社区公开点评（2019 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
       },
       "locations": [
         {
@@ -836,7 +836,7 @@
       "type": "projects",
       "title": "数据结构及其算法 LAB5 马踏棋盘",
       "authors": [],
-      "notes": "评课社区点评回查：评课社区公开点评（2025秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
+      "notes": "评课社区点评回查：评课社区公开点评（2025 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -844,7 +844,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/invictus-z/Knight-Tour-Game",
-        "note": "评课社区公开点评（2025秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
+        "note": "评课社区公开点评（2025 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
       },
       "locations": [
         {

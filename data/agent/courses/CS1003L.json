@@ -9,13 +9,48 @@
   "has_resources": true,
   "resources": [
     {
+      "id": "monitor-issue14-cs1003-2025a-final",
+      "type": "exams",
+      "title": "计算机程序设计 2025 秋期末 A 卷（含修订参考答案）",
+      "authors": [
+        "duxiaoyang-creator"
+      ],
+      "notes": "目录 2026年1月考试试卷 含 6 张试卷照片与《计算机程序设计2025秋A卷修订参考答案(1).pdf》（3 页）；答案 PDF 注明由各班主讲教师确定评分标准并给出单选/多选/填空/读程序/程序填空等修订答案；同一文件亦存于 计算机程序设计L 目录。",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/2026%E5%B9%B41%E6%9C%88%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7",
+        "note": "2026年1月考试试卷 目录下 6 张照片与修订参考答案 PDF；PDF 3 页已完整读取；照片抽看为第 5–6 页，未逐页核验全部照片；2025 秋 A 卷按考试时间 2026 年 1 月登记 years=[2026]。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-duxiaoyang-materials",
+          "page_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/2026%E5%B9%B41%E6%9C%88%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "无许可声明；个人本科课程资料存档，仅链接原目录。",
+          "attribution": "duxiaoyang-creator/USTC-Course-Materials（README 注为唐建老师班资料）",
+          "page_kind": "directory"
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "computing-projects-gh-ustc-course-materi-cs1003",
       "type": "exams",
       "title": "计算机程序设计／计算机程序设计(L) 考试与复习合集",
       "authors": [
         "duxiaoyang-creator"
       ],
-      "notes": "66 个文件（tree 实际读取）；目录 大一上/计算机程序设计",
+      "notes": "目录现有 1172 个文件（2026-12-21 tree 实际读取；较 2026-11-18 的 66 个新增 1107 个，移除误拼的 计算机程序设计L/实验/REDEME.md）；新增 2026年1月考试试卷（6 张试卷照片与 2025 秋 A 卷修订参考答案）、计算机程序设计L 期末与机考资料、output/ 期末辅导资料包及 tmp/ 整理文件。",
       "coverage": {
         "years": [
           2021,
@@ -29,7 +64,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%80%E4%B8%8A/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1",
-        "note": "目录同时有计算机程序设计 A 卷、计算机程序设计(L) 机考及复习习题；以考试与复习为主，不是项目。"
+        "note": "目录同时有计算机程序设计 A 卷、计算机程序设计(L) 机考及复习习题；以考试与复习为主，不是项目；2026-12-21 新增 2025 秋 A 卷照片与修订答案、计算机程序设计L 期末/机考资料及 output/ 期末辅导包。"
       },
       "locations": [
         {
@@ -43,7 +78,7 @@
           "page_kind": null
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-guch-cs1003l-programdesign2025lquiz2-pdf",

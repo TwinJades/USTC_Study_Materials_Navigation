@@ -13,7 +13,7 @@
       "type": "exams",
       "title": "量子力学 2026 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：易为 (B)；文件：26FaQMBMidYW.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026 秋；单元格：易为（B）；文件：26FaQMBMidYW.pdf",
       "coverage": {
         "years": [
           2026
@@ -23,7 +23,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026秋；单元格：易为 (B)；文件：26FaQMBMidYW.pdf；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2026 秋；单元格：易为（B）；文件：26FaQMBMidYW.pdf；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -33,7 +33,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/26FaQMBMidYW.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "98415e5c13ad8f329ad080ff16fe9b8b38435481598edc182c87c5651fe59e10",
@@ -49,7 +49,7 @@
       "type": "exams",
       "title": "量子力学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025秋；单元格：易为 (B)；文件：25FaQMBFinalYW.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：易为（B）；文件：25FaQMBFinalYW.pdf",
       "coverage": {
         "years": [
           2025
@@ -59,7 +59,7 @@
         "exam_form": "recollection",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025秋；单元格：易为 (B)；文件：25FaQMBFinalYW.pdf；卷面/首页学期：2025秋；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：易为（B）；文件：25FaQMBFinalYW.pdf；卷面/首页学期：2025 秋；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -69,7 +69,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaQMBFinalYW.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "42c16092d2d5f44e3ac6bcd595b993ed70a6373abf787fd9b996b71aafd5a6f1",
@@ -85,7 +85,7 @@
       "type": "exams",
       "title": "量子力学 2025 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2025秋；单元格：易为 (B)；文件：25FaQMBMidYW.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2025 秋；单元格：易为（B）；文件：25FaQMBMidYW.pdf",
       "coverage": {
         "years": [
           2025
@@ -95,7 +95,7 @@
         "exam_form": "recollection",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2025秋；单元格：易为 (B)；文件：25FaQMBMidYW.pdf；卷面/首页学期：2025秋；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：期中考试；行年份：2025 秋；单元格：易为（B）；文件：25FaQMBMidYW.pdf；卷面/首页学期：2025 秋；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -105,7 +105,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaQMBMidYW.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "fbbc4d34ceb87c9595fed85b93d73f0fdb985abaaff76fa37ea7a815198db6a9",
@@ -119,7 +119,7 @@
     {
       "id": "intake-login-022059-0258326381d18da0",
       "type": "homework",
-      "title": "量子力学B 2025 秋作业与参考答案(hw1–hw10)",
+      "title": "量子力学B 2025 秋作业与参考答案（hw1–hw10）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -157,7 +157,7 @@
     {
       "id": "intake-login-022059-5e8c5875792f1321",
       "type": "homework",
-      "title": "量子力学B 作业选集(8 个附件)",
+      "title": "量子力学B 作业选集（8 个附件）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -248,7 +248,7 @@
     {
       "id": "intake-login-022059-50cfc46005063d6d",
       "type": "study",
-      "title": "量子力学 课堂手写笔记(部分3:氢原子)",
+      "title": "量子力学 课堂手写笔记（部分 3：氢原子）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -299,7 +299,7 @@
     {
       "id": "intake-login-022059-b668b0f03fe66e0b",
       "type": "study",
-      "title": "量子力学B 补充讲义:广义演化与广义测量、退相干(2026春)",
+      "title": "量子力学B 补充讲义：广义演化与广义测量、退相干（2026 春）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -311,7 +311,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6658/#review-99098",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页题为「补充内容——广义演化与广义测量、退相干」，阐述密度矩阵、CPTP映射、POVM广义测量定义及半正定/厄米性；第2–3页及chapters.txt涵盖量子信道完全正定性例题、Kraus算符退极化模型及Lindblad主方程（全8页）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页题为「补充内容——广义演化与广义测量、退相干」，阐述密度矩阵、CPTP 映射、POVM 广义测量定义及半正定/厄米性；第2–3页及chapters.txt 涵盖量子信道完全正定性例题、Kraus 算符退极化模型及 Lindblad 主方程（全 8 页）。"
       },
       "locations": [
         {
@@ -337,7 +337,7 @@
     {
       "id": "intake-login-022059-396a490dbc27aba0",
       "type": "study",
-      "title": "量子力学B 补充讲义:Baker-Campbell-Hausdorff 公式",
+      "title": "量子力学B 补充讲义：Baker-Campbell-Hausdorff 公式",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -375,7 +375,7 @@
     {
       "id": "intake-login-022059-217910183a84b139",
       "type": "study",
-      "title": "量子力学B 补充讲义:Rodrigues 公式",
+      "title": "量子力学B 补充讲义：Rodrigues 公式",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -413,7 +413,7 @@
     {
       "id": "intake-login-022059-53b1dcb877aad7ae",
       "type": "study",
-      "title": "量子力学B 复习讲义:两个双值量子系统 C^2⊗C^2 空间(2026春)",
+      "title": "量子力学B 复习讲义：两个双值量子系统 C^2⊗C^2 空间（2026 春）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -425,7 +425,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6658/#review-99098",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页封面题为「复习——两个双值量子系统 C^2⊗C^2 空间」；第2–3页目录及chapters.txt列出直积空间、矩阵操作、量子态/酉变换/测量及EPR问题与Mach-Zender干涉仪专题（全36页）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页封面题为「复习——两个双值量子系统 C^2⊗C^2 空间」；第2–3页目录及chapters.txt 列出直积空间、矩阵操作、量子态/酉变换/测量及EPR问题与Mach-Zender干涉仪专题（全 36 页）。"
       },
       "locations": [
         {
@@ -451,7 +451,7 @@
     {
       "id": "intake-login-022059-179f162e5de552e0",
       "type": "study",
-      "title": "量子力学B 复习讲义:C^2 空间中的量子力学",
+      "title": "量子力学B 复习讲义：C^2 空间中的量子力学",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -463,7 +463,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6658/#review-99098",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。35 页 Beamer 复习幻灯片，第 1–3 页渲染图与目录书签显示四章结构：1. 为什么需要量子力学；2. 描述量子力学；3. 量子力学中的变换与对称性；4. C^2 空间中的特殊结论；文件内未印年份，2026 年依据已核实的 2026 春课程原帖语境。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。35 页 Beamer 复习幻灯片，第 1—3 页渲染图与目录书签显示四章结构：1. 为什么需要量子力学；2. 描述量子力学；3. 量子力学中的变换与对称性；4. C^2 空间中的特殊结论；文件内未印年份，2026 年依据已核实的 2026 春课程原帖语境。"
       },
       "locations": [
         {
@@ -489,7 +489,7 @@
     {
       "id": "intake-login-022059-d3a78676a7d69f65",
       "type": "study",
-      "title": "量子力学B 复习讲义:C^2空间中的量子力学 II(2026春)",
+      "title": "量子力学B 复习讲义：C^2 空间中的量子力学 II（2026 春）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -501,7 +501,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6658/#review-99098",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页封面题为「复习——C^2 空间中的量子力学 II」；第2–3页目录及chapters.txt列出量子态时间演化一般结果与三大绘景、匀强/旋转磁场中自旋1/2粒子、绝热Berry相位与非绝热A-A相位（全41页）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页封面题为「复习——C^2 空间中的量子力学 II」；第2–3页目录及chapters.txt 列出量子态时间演化一般结果与三大绘景、匀强/旋转磁场中自旋1/2粒子、绝热 Berry 相位与非绝热 A-A 相位（全 41 页）。"
       },
       "locations": [
         {
@@ -527,7 +527,7 @@
     {
       "id": "intake-login-022059-05e21136e5c5222e",
       "type": "study",
-      "title": "量子力学B 期末复习讲义:无穷维空间的量子力学(2026春,105页)",
+      "title": "量子力学B 期末复习讲义：无穷维空间的量子力学（2026 春，105 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -539,7 +539,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6658/#review-99098",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页封面题为「期末复习——无穷维空间的量子力学」；第2–3页目录及chapters.txt完整涵盖一般描述、一维问题、角动量及三维问题四大专题（全105页）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页封面题为「期末复习——无穷维空间的量子力学」；第2–3页目录及chapters.txt 完整涵盖一般描述、一维问题、角动量及三维问题四大专题（全 105 页）。"
       },
       "locations": [
         {
@@ -565,7 +565,7 @@
     {
       "id": "intake-login-022059-d13d917d4f28cf17",
       "type": "study",
-      "title": "量子力学B 手写课堂笔记(部分1)",
+      "title": "量子力学B 手写课堂笔记（部分 1）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -575,7 +575,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6651/#review-38321",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。32 页手写量子力学B课堂笔记第 1 部分（考核大纲与黑体热辐射溯源），无个人隐私。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。32 页手写量子力学B 课堂笔记第 1 部分（考核大纲与黑体热辐射溯源），无个人隐私。"
       },
       "locations": [
         {
@@ -606,7 +606,7 @@
     {
       "id": "intake-login-022059-e273172c52e07efe",
       "type": "study",
-      "title": "量子力学B 手写课堂笔记(Quantum Mechanics Lecture Notes,43 页)",
+      "title": "量子力学B 手写课堂笔记（Quantum Mechanics Lecture Notes,43 页）",
       "authors": [],
       "notes": "",
       "coverage": {

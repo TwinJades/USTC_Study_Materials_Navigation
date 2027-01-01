@@ -11,7 +11,7 @@
     {
       "id": "computing-guides-ustcguide-ds",
       "type": "study",
-      "title": "数据结构、数据结构及其算法 资料簿条目（USTC课程资料簿）",
+      "title": "数据结构、数据结构及其算法 资料簿条目（USTC 课程资料簿）",
       "authors": [
         "USTCGUIDE 贡献者"
       ],
@@ -42,11 +42,11 @@
     {
       "id": "computing-lectures-web-cs2502b",
       "type": "study",
-      "title": "数据结构B 课程网站（�γ���Դ）",
+      "title": "数据结构B 课程网站（课程资源）",
       "authors": [
         "中国科学技术大学教师课程网站"
       ],
-      "notes": "实际打开页面，标题「�γ���Դ」，页面列出 40 个课件/讲义类文件（如 [���������㷨]、[VC6����win7/win8 64λ]、ϰ��）",
+      "notes": "实际打开页面，标题「课程资源」，页面列出 40 个课件/讲义类文件（如 [部分排序算法]、[VC6 兼容 win7/win8 64 位]、习题）",
       "coverage": {
         "years": [
           2015,
