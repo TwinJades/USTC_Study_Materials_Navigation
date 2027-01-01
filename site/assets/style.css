@@ -3318,7 +3318,8 @@
   li[data-resource-item] {
     scroll-margin-top: 5rem;
 
-    &:target > .resource {
+    &:target > .resource,
+    &.is-anchor-target > .resource {
       outline: 2px solid var(--focus);
       outline-offset: 2px;
     }

@@ -1496,6 +1496,7 @@ function initCoursePage(catalog, code) {
       }
       syncQuickFilters();
     }
+    target.classList.add('is-anchor-target');
     target.scrollIntoView();
   }
 }

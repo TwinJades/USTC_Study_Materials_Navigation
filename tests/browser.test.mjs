@@ -2574,17 +2574,20 @@ test(
       return document.body.dataset.page === 'course' && location.hash === ${JSON.stringify(`#${anchor}`)} && target && !target.hidden;
     })()`);
     const landing = await cdp.evaluate(`(() => {
-      const target = document.getElementById(${JSON.stringify(anchor)});
+      const anchor = ${JSON.stringify(anchor)};
+      const target = document.getElementById(anchor);
       const card = target?.querySelector('.resource');
       const back = document.querySelector('.breadcrumb a');
       return {
-        isTarget: document.querySelector(':target')?.id === ${JSON.stringify(anchor)},
+        hasAnchorClass: Boolean(target?.classList.contains('is-anchor-target')),
+        sameIdCount: document.querySelectorAll('[id="' + anchor + '"]').length,
         outlineStyle: card ? getComputedStyle(card).outlineStyle : '',
         backScope: back ? new URL(back.getAttribute('href'), location.origin).searchParams.get('scope') : null,
         backQ: back ? new URL(back.getAttribute('href'), location.origin).searchParams.get('q') : null,
       };
     })()`);
-    assert.equal(landing.isTarget, true, '原生 :target 命中资料卡片');
+    assert.equal(landing.hasAnchorClass, true, '深链目标卡片带有定位 class');
+    assert.equal(landing.sameIdCount, 1, '页面内资料锚点 id 唯一');
     assert.equal(landing.outlineStyle, 'solid', '定位卡片有高亮边框');
     assert.equal(landing.backScope, 'resources', '返回链接保留资料检索范围');
     assert.equal(landing.backQ, 'MATH1001 光学');
