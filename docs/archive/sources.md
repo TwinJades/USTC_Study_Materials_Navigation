@@ -9,7 +9,7 @@
 - 类型：网站
 - 地址：<https://icourse.club/>
 - 维护者：USTC评课社区（jenny42 等）
-- 说明：公开课程页可核对课程号和开课信息（课程号可能附教学班后缀）。评课社区原帖可公开定位、附件已通过正常登录核对的资料，可标为需登录并链接到原帖；不登记登录后才出现的附件直链，不转载文件。文件权利归原作者。 评课社区历史资料线索回查起点：2026-10-29T09:33:55Z（北京时间 2026-10-29 17:33:55）。以后增量回查从此刻（含）开始；此前不全站重复筛查。
+- 说明：公开课程页可核对课程号和开课信息（课程号可能附教学班后缀）。评课社区原帖可公开定位、附件已通过正常登录核对的资料，可标为需登录并链接到原帖；不登记登录后才出现的附件直链，不转载文件。文件权利归原作者。评课社区历史资料线索回查起点：2026-10-29T09:33:55Z（北京时间 2026-10-29 17:33:55）。以后增量回查从此刻（含）开始；此前不全站重复筛查。
 - 关联资料入口：1202 处
 - 检索记录：3487 条
 
@@ -18,7 +18,7 @@
 - 类型：网站
 - 地址：<https://share.feixu.site/>
 - 维护者：feixu.site 站长与投稿者
-- 说明：公开 AList 目录，数学类/物理类为本切片范围；页脚声明仅供学习、不得商用，不构成逐文件再分发许可；下载使用站点签名，本站不保存签名链接。 AList 公开分享站；站内注明资料仅供学习、不得商用，投稿说明不等于第三方文件再分发许可。本切片只用到“其他/有机化学A1”“其他/脑与认知科学导论”等目录。 公开 AList 目录；站内声明资料仅可学习、不得商用，站长说明不接收已出版书籍与课堂 PPT 投稿。文件权利未单独声明，本站只导航原页、不转存、不提供签名临时直链。2026-11-18 通过 /api/fs/list 实际读取「计算机类」24 个目录、196 条目。 AList 公开目录；站内声明仅供学习、不得商用；不保存 sign 临时直链；投稿说明不投稿已出版书籍/课堂 PPT，不构成再分发许可。
+- 说明：公开 AList 分享站，数学类/物理类为本切片范围；本切片只用到「其他/有机化学A1」「其他/脑与认知科学导论」等目录。页脚与站内声明资料仅供学习、不得商用，不构成逐文件再分发许可；文件权利未单独声明；站长说明不接收已出版书籍与课堂 PPT 投稿，此处只导航原页、不转存，也不保存站点 sign 临时直链。2026-11-18 通过 /api/fs/list 实际读取「计算机类」24 个目录、196 条目。
 - 关联资料入口：603 处
 - 检索记录：537 条
 
@@ -48,7 +48,7 @@
 - 地址：<https://github.com/guch8017/USTC_CS_EXAM>
 - 维护者：guch8017
 - GitHub：guch8017/USTC_CS_EXAM（分支 master）
-- 说明：README按课程/教师/年份列试卷；资源大部分收集自USTC评课社区。本轮检查README与Exams目录。 branch=master 经 GitHub API repos 元数据核验；无仓库级许可声明；README 说明资源多收集自评课社区，署名与授权边界需逐文件确认。2026-11-18 读取完整 git tree 核对目录。
+- 说明：README 按课程/教师/年份列试卷，资源大部分收集自 USTC 评课社区；无仓库级许可声明，署名与授权边界需逐文件确认。branch=master 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录，并检查 README 与 Exams 目录。
 - 关联资料入口：95 处
 - 检索记录：26 条
 
@@ -58,7 +58,7 @@
 - 地址：<https://github.com/duxiaoyang-creator/USTC-Course-Materials>
 - 维护者：duxiaoyang-creator
 - GitHub：duxiaoyang-creator/USTC-Course-Materials（分支 main）
-- 说明：README按年级/学期列课程与部分授课教师；含课件、试卷、作业、实验与项目。 branch=main 经 GitHub API repos 元数据核验；无许可声明；个人本科课程作业/实验报告/复习资料存档。2026-11-18 读取完整 git tree 核对目录。 本科课程作业与复习资料存档；仓库无 LICENSE，版权归原作者，仅原页导航；目录内教材/教辅扫描已排除，不收录教材下载。
+- 说明：README 按年级/学期列课程与部分授课教师；含课件、试卷、作业、实验与项目。个人本科课程作业/实验报告/复习资料存档；无许可声明（仓库无 LICENSE），版权归原作者，仅原页导航；目录内教材/教辅扫描已排除，不收录教材下载。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：84 处
 - 检索记录：34 条
 
@@ -68,7 +68,7 @@
 - 地址：<https://github.com/USTC-Resource/USTC-Course>
 - 维护者：USTC-Resource
 - GitHub：USTC-Resource/USTC-Course（分支 master）
-- 说明：跨课程资料库；数理方程、概率统计、计算方法、近世代数等目录；未见根 LICENSE。 README的CC声明不覆盖仓库内全部第三方文件；本轮仅登记已确认课程目录页。 branch=master 经 GitHub API repos 元数据核验；仓库声明：无特别声明资料按 CC BY-NC-SA 4.0 授权，第三方文件权利归原作者。2026-11-18 读取完整 git tree 核对目录。 学生原创笔记、总结与经验；README 声明无特别声明资料按 CC BY-NC-SA 4.0，第三方内容版权归原作者，仅原页导航。
+- 说明：跨课程资料库，数理方程、概率统计、计算方法、近世代数等目录；学生原创笔记、总结与经验。README 的 CC 声明不覆盖仓库内全部第三方文件：无特别声明资料按 CC BY-NC-SA 4.0 授权，第三方内容版权归原作者，仅原页导航。branch=master 经 GitHub API repos 元数据核验；未见根 LICENSE；本轮仅登记已确认课程目录页；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：80 处
 - 检索记录：60 条
 
@@ -78,7 +78,7 @@
 - 地址：<https://github.com/ly382965/USTC_learning_materials>
 - 维护者：ly382965
 - GitHub：ly382965/USTC_learning_materials（分支 main）
-- 说明：README提供35个课程目录索引与资料类型说明；来源含评课社区/课程群/学长主页。含Z-Library教材下载，已排除不收录。 branch=main 经 GitHub API repos 元数据核验；无许可声明；6系课程资料整理，README 说明含课程 PPT/作业答案/真题。2026-11-18 读取完整 git tree 核对目录。 电子信息培养方案课程资料；毛概目录含2021版分章知识点/练习题与复习文档；仓库无 LICENSE，仅原页导航。
+- 说明：README 提供 35 个课程目录索引与资料类型说明，含课程 PPT/作业答案/真题；来源含评课社区、课程群与学长主页。含 Z-Library 教材下载，已排除不收录。6 系电子信息培养方案课程资料，毛概目录含 2021 版分章知识点、练习题与复习文档；无许可声明（仓库无 LICENSE），仅原页导航。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：76 处
 - 检索记录：40 条
 
@@ -88,7 +88,7 @@
 - 地址：<https://github.com/li-qi-lin/USTC-Course-Materials-Sharing>
 - 维护者：li-qi-lin
 - GitHub：li-qi-lin/USTC-Course-Materials-Sharing（分支 master）
-- 说明：课程资料分享；含概统、复变函数、大物实验；未见根 LICENSE。 README声明为6系电子信息工程本科专业课程资料，未传完；含考试复习/半开卷资料。 branch=master 经 GitHub API repos 元数据核验；无许可声明；6系电子信息工程课程资料整理。2026-11-18 读取完整 git tree 核对目录。 电子信息工程本科资料库；仓库无 LICENSE，仅原页导航。
+- 说明：6 系电子信息工程本科资料库（未传完），含概统、复变函数、大物实验与考试复习/半开卷资料；仓库无 LICENSE、无许可声明，仅原页导航。branch=master 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：58 处
 - 检索记录：26 条
 
@@ -108,7 +108,7 @@
 - 地址：<https://github.com/EpiHio/USTC_Automation>
 - 维护者：EpiHio
 - GitHub：EpiHio/USTC_Automation（分支 main）
-- 说明：README声明为自动化专业本科课程资料，按学期+课程目录；含笔记/课本答案/作业/往年题/实验。本轮仅登记公开原页面。
+- 说明：README 声明为自动化专业本科课程资料，按学期+课程目录；含笔记/课本答案/作业/往年题/实验。本轮仅登记公开原页面。
 - 关联资料入口：41 处
 - 检索记录：20 条
 
@@ -127,7 +127,7 @@
 - 地址：<https://github.com/Kobe972/ustc_course_plus>
 - 维护者：Kobe972
 - GitHub：Kobe972/ustc_course_plus（分支 main）
-- 说明：个人课程资料补充；数理方程B、电磁学C、量子物理、概统；未见根 LICENSE。 课程补充资料/实验；含模拟与数字电路、量子物理等目录，课程代码未在目录名标注。 branch=main 经 GitHub API repos 元数据核验；README 声明除特别说明外可复制修改传播；涉及作业/实验的第三方内容仍属原作者。2026-11-18 读取完整 git tree 核对目录。 README 声明除特殊说明外可复制、修改、传播；作为课程资源补充，仅原页导航。
+- 说明：个人课程资料补充/实验，含模拟与数字电路、量子物理、数理方程B、电磁学C、概统等目录，课程代码未在目录名标注；README 声明除特殊说明外可复制、修改、传播，涉及作业/实验的第三方内容仍属原作者，仅原页导航。branch=main 经 GitHub API repos 元数据核验；未见根 LICENSE；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：26 处
 - 检索记录：31 条
 
@@ -137,7 +137,7 @@
 - 地址：<https://github.com/Wloner0809/ustc-course-resource>
 - 维护者：Wloner0809
 - GitHub：Wloner0809/ustc-course-resource（分支 main）
-- 说明：课程review/作业；数理方程B、概统、线代B1；未见根 LICENSE。 branch=main 经 GitHub API repos 元数据核验；无许可声明；README 仅说明维护者与最后更新时间。2026-11-18 读取完整 git tree 核对目录。 评课社区点评中公开分享的 USTC 课程资料仓库；匿名可访问。
+- 说明：评课社区点评中公开分享的 USTC 课程资料仓库，含课程 review/作业、数理方程B、概统、线代 B1；匿名可访问。branch=main 经 GitHub API repos 元数据核验；未见根 LICENSE、无许可声明；README 仅说明维护者与最后更新时间；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：24 处
 - 检索记录：27 条
 
@@ -146,7 +146,7 @@
 - 类型：索引
 - 地址：<https://ustcguide.gitbook.io/coursedata/>
 - 维护者：USTCGUIDE（施耀炜等贡献者）
-- 说明：课程经验索引（GitBook）；正文页面未取得，仅作原页导航，不含电子书/教材下载。关联仓库 USTCGUIDE/USTCGUIDE 的 Coursedata 分支（见 ustcguide-repository），本站页面本身无 GitHub 身份。 按课程组织的资料索引，条目多为 easylink.cc 短链跳转云盘；序言署名施耀炜（21级少年班），贡献者与致谢见 https://ustcguide.gitbook.io/coursedata/start/geng-xin-ri-zhi-yu-gong-xian-zhe-ming-dan.md ；序言声明含电子书扫描版（教材下载不收录）。 公开课程经验/资料索引，序署施耀炜（21级少年班）；无再分发许可，只做原页导航；本轮检查llms.txt目录与相关课程页。 课程资料索引；序署名施耀炜（21级少年班），贡献者名单见 https://ustcguide.gitbook.io/coursedata/start/geng-xin-ri-zhi-yu-gong-xian-zhe-ming-dan.md 。序说明含电子版教材扫描，按本站方案不收录教材下载。 序署名施耀炜（21级少年班）及公开贡献者；资料簿 llms.txt 无本切片课程专页；无再分发许可，仅原页导航。
+- 说明：课程经验/资料索引（GitBook），按课程组织，条目多为 easylink.cc 短链跳转云盘；正文页面未取得，仅作原页导航，不含电子书/教材下载。关联仓库 USTCGUIDE/USTCGUIDE 的 Coursedata 分支（见 ustcguide-repository），本站页面本身无 GitHub 身份；序署名施耀炜（21 级少年班）及公开贡献者，贡献者与致谢见 https://ustcguide.gitbook.io/coursedata/start/geng-xin-ri-zhi-yu-gong-xian-zhe-ming-dan.md。序言声明含电子书扫描版/电子版教材扫描，按本站方案不收录教材下载；无再分发许可。本轮检查 llms.txt 目录与相关课程页，资料簿 llms.txt 无本切片课程专页。
 - 关联资料入口：23 处
 - 检索记录：33 条
 
@@ -155,7 +155,7 @@
 - 类型：网站
 - 地址：<https://staff.ustc.edu.cn/>
 - 维护者：各课程授课教师
-- 说明：经评课社区课程页外链定位到 staff/faculty 课程主页；仅登记含课件/资料链接的页面，材料权利归教师。 教师个人课程主页/院系课程站点；课件权利归授课教师，页面多无再分发许可，本站只导航原页。2026-11-18 通过搜索引擎定位并实际打开页面核对标题与文件列表。
+- 说明：经评课社区课程页外链定位到 staff/faculty 课程主页/院系课程站点；仅登记含课件/资料链接的页面；课件材料权利归授课教师，页面多无再分发许可，本站只导航原页。2026-11-18 通过搜索引擎定位并实际打开页面核对标题与文件列表。
 - 关联资料入口：23 处
 - 检索记录：12 条
 
@@ -165,7 +165,7 @@
 - 地址：<https://github.com/guidongnan/ustc_ds_undergraduate_course>
 - 维护者：guidongnan
 - GitHub：guidongnan/ustc_ds_undergraduate_course（分支 main）
-- 说明：本科课程试卷与复习资料；根 LICENSE 仅覆盖原创部分。 数据科学学院本科资料；README声明禁止抄袭、侵删。含信号与系统/计算机网络/运筹学等试卷目录，课程代码未标注。 branch=main 经 GitHub API repos 元数据核验；仓库 LICENSE 为 MIT；README 声明非商业用途、禁止抄袭。2026-11-18 读取完整 git tree 核对目录。
+- 说明：数据科学学院本科课程试卷与复习资料，README 声明禁止抄袭、侵删；含信号与系统/计算机网络/运筹学等试卷目录，课程代码未标注；根 LICENSE 仅覆盖原创部分，仓库 LICENSE 为 MIT，README 声明非商业用途、禁止抄袭。branch=main 经 GitHub API repos 元数据核验；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：22 处
 - 检索记录：23 条
 
@@ -194,7 +194,7 @@
 - 地址：<https://github.com/ustcwpz/USTC-CS-Courses-Resource>
 - 维护者：ustcwpz
 - GitHub：ustcwpz/USTC-CS-Courses-Resource（分支 master）
-- 说明：历史计算机课程资料，含教材和第三方文件；本轮只用已确认课程目录，排除教材下载。 branch=master 经 GitHub API repos 元数据核验；仓库声明：资源著作权归原作者，仅供学习交流，未给出再分发许可。2026-11-18 读取完整 git tree 核对目录。 mbinary/USTC-CS-Courses-Resource 的镜像/分叉；自由选修-经管类中微观经济学、会计学原理文件与 15172658790/Blog 的 blob SHA 相同，按精确镜像合并 locations。
+- 说明：历史计算机课程资料，含教材和第三方文件；本轮只用已确认课程目录，排除教材下载。为 mbinary/USTC-CS-Courses-Resource 的镜像/分叉；自由选修-经管类中微观经济学、会计学原理文件与 15172658790/Blog 的 blob SHA 相同，按精确镜像合并 locations。branch=master 经 GitHub API repos 元数据核验；仓库声明资源著作权归原作者、仅供学习交流，未给出再分发许可；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：14 处
 - 检索记录：18 条
 
@@ -204,7 +204,7 @@
 - 地址：<https://github.com/dasWalpurgis/USTC>
 - 维护者：dasWalpurgis
 - GitHub：dasWalpurgis/USTC（分支 main）
-- 说明：README 说明按大类分目录（量子化学含应用量子化学，分子光谱学含分子光谱学基础）；作者声明文件未开源，仅目录导航。仓库无 LICENSE。 README 明确“文件没有开源”，仅作原页导航，不复制内容；含通识课程学生作品。
+- 说明：README 说明按大类分目录（量子化学含应用量子化学，分子光谱学含分子光谱学基础）；作者声明「文件没有开源」，仅作原页导航，不复制内容；含通识课程学生作品；仓库无 LICENSE。
 - 关联资料入口：14 处
 - 检索记录：15 条
 
@@ -214,7 +214,7 @@
 - 地址：<https://github.com/Mr-Philo/USTC_EEIS_Courses>
 - 维护者：Mr-Philo（wangruizhe@mail.ustc.edu.cn）
 - GitHub：Mr-Philo/USTC_EEIS_Courses（分支 main）
-- 说明：README明确“所有资料仅供科大学弟学妹参考使用，切勿随意外传”；本轮只登记公开仓库目录页，不提供受限文件直链或镜像。
+- 说明：README 明确「所有资料仅供科大学弟学妹参考使用，切勿随意外传」；本轮只登记公开仓库目录页，不提供受限文件直链或镜像。
 - 关联资料入口：14 处
 - 检索记录：7 条
 
@@ -243,7 +243,7 @@
 - 地址：<https://github.com/USTC-CS-Course-Resource/USTC-CS-Resources>
 - 维护者：USTC-CS-Course-Resource
 - GitHub：USTC-CS-Course-Resource/USTC-CS-Resources（分支 master）
-- 说明：跨课程聚合；Physics/电磁学、大物实验目录仅作候选，未确认级别；根 LICENSE 仅覆盖原创。 计算机学院个人学习资料；含Analog-and-Digital-Circuits实验、运筹学基础试卷等。课程代码未标注。 branch=master 经 GitHub API repos 元数据核验；仓库 LICENSE 为 MIT（仅覆盖仓库原创部分），README 注明仅供备份交流、切勿抄袭。2026-11-18 读取完整 git tree 核对目录。
+- 说明：跨课程聚合；Physics/电磁学、大物实验目录仅作候选，未确认级别；计算机学院个人学习资料，含 Analog-and-Digital-Circuits 实验、运筹学基础试卷等，课程代码未标注。branch=master 经 GitHub API repos 元数据核验；仓库 LICENSE 为 MIT（仅覆盖仓库原创部分），README 注明仅供备份交流、切勿抄袭；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：8 处
 - 检索记录：13 条
 
@@ -280,7 +280,7 @@
 - 地址：<https://github.com/Melmaphother/ustc-course-resources>
 - 维护者：Melmaphother
 - GitHub：Melmaphother/ustc-course-resources（分支 main）
-- 说明：课程资源补充；量子物理/计算机网络等目录。计算机网络目录仅README，不计资料。 branch=main 经 GitHub API repos 元数据核验；无许可声明；README 仅说明个人课程资源记录。2026-11-18 读取完整 git tree 核对目录。
+- 说明：课程资源补充；含量子物理/计算机网络等目录，计算机网络目录仅 README、不计资料；README 仅说明个人课程资源记录。branch=main 经 GitHub API repos 元数据核验；无许可声明；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：7 处
 - 检索记录：16 条
 
@@ -290,7 +290,7 @@
 - 地址：<https://github.com/IrvingYou/USTC-Regression-Analysis-lab2025>
 - 维护者：IrvingYou
 - GitHub：IrvingYou/USTC-Regression-Analysis-lab2025（分支 main）
-- 说明：README 自述中科大回归分析2025 lab 作业，答案由作者生成、不保证正确；仓库根目录未见 LICENSE，仅原页导航。
+- 说明：README 自述中科大回归分析 2025 lab 作业，答案由作者生成、不保证正确；仓库根目录未见 LICENSE，仅原页导航。
 - 关联资料入口：7 处
 - 检索记录：7 条
 
@@ -300,7 +300,7 @@
 - 地址：<https://github.com/15172658790/Blog>
 - 维护者：15172658790
 - GitHub：15172658790/Blog（分支 branch_1）
-- 说明：branch=branch_1 经 GitHub API repos 元数据核验；无许可声明；为 USTC-CS-Courses-Resource 的镜像/整理版本（按类别组织），与 ustcwpz 内容有重叠。2026-11-18 读取完整 git tree 核对目录。 mbinary/USTC-CS-Courses-Resource 的旧备份镜像，实际默认分支为 branch_1；README 声明无特别声明资料按 CC BY-NC-SA 4.0，第三方课件/试卷版权归原作者，仅原页导航。
+- 说明：mbinary/USTC-CS-Courses-Resource 的旧备份镜像/整理版本（按类别组织），实际默认分支为 branch_1，与 ustcwpz 内容有重叠；README 声明无特别声明资料按 CC BY-NC-SA 4.0，第三方课件/试卷版权归原作者，仅原页导航。branch=branch_1 经 GitHub API repos 元数据核验；无许可声明；2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：5 处
 - 检索记录：26 条
 
@@ -319,7 +319,7 @@
 - 地址：<https://github.com/gold3fluoride/2025spr.ustc.019175.05.wxz>
 - 维护者：gold3fluoride
 - GitHub：gold3fluoride/2025spr.ustc.019175.05.wxz（分支 main）
-- 说明：仓库名含官方课程号 019175 与学期 2025春；README 说明为分析化学作业的 MATLAB/Python 代码。无 LICENSE。
+- 说明：仓库名含官方课程号 019175 与学期 2025 春；README 说明为分析化学作业的 MATLAB/Python 代码。无 LICENSE。
 - 关联资料入口：4 处
 - 检索记录：5 条
 
@@ -329,7 +329,7 @@
 - 地址：<https://github.com/starkerfirst/USTC_2022FA_ICdesign>
 - 维护者：starkerfirst
 - GitHub：starkerfirst/USTC_2022FA_ICdesign（分支 main）
-- 说明：README说明为Chip Design Practice 2022FA项目，GDS已提交代工厂；含EDA理论/教程与ic_design工程。商业EDA工具教程权利独立。
+- 说明：README 说明为 Chip Design Practice 2022FA 项目，GDS 已提交代工厂；含 EDA 理论/教程与 ic_design 工程。商业 EDA 工具教程权利独立。
 - 关联资料入口：4 处
 - 检索记录：2 条
 
@@ -378,7 +378,7 @@
 - 地址：<https://github.com/hehaha68/USTC_2022Spring_Time-Series-Analysis-B>
 - 维护者：hehaha68
 - GitHub：hehaha68/USTC_2022Spring_Time-Series-Analysis-B（分支 master）
-- 说明：Readme 自述 USTC 2022春《时间序列分析B》课程资源；仓库根目录未见 LICENSE，版权归作者，仅原页导航。
+- 说明：README 自述 USTC 2022 春《时间序列分析B》课程资源；仓库根目录未见 LICENSE，版权归作者，仅原页导航。
 - 关联资料入口：3 处
 - 检索记录：3 条
 
@@ -416,7 +416,7 @@
 - 地址：<https://github.com/hwp-lab/USTC-Courses-Data>
 - 维护者：hwp-lab
 - GitHub：hwp-lab/USTC-Courses-Data（分支 main）
-- 说明：评课社区 2026-10 快照点评中公开引用的课程资料仓库；2026-11-19 匿名核验仓库页可访问。；评课社区点评提供的公开仓库；2026-11-19 匿名核验可访问。
+- 说明：评课社区 2026-10 快照点评中公开引用的课程资料仓库；2026-11-19 匿名核验仓库页可访问。
 - 关联资料入口：3 处
 - 检索记录：2 条
 
@@ -481,7 +481,7 @@
 - 类型：网站
 - 地址：<https://walkccc.github.io/CLRS/>
 - 维护者：walkccc
-- 说明：评课社区点评提供的公开《算法导论》第三版题解站点；2026-11-19 匿名核验可访问。；CLRS（算法导论）习题解答公开站点；原点评用于课程习题参考。第三方整理，非课程官方。
+- 说明：CLRS（算法导论）习题解答公开站点，原点评用于课程习题参考；第三方整理，非课程官方。2026-11-19 匿名核验可访问。
 - 关联资料入口：2 处
 - 检索记录：2 条
 
@@ -491,7 +491,7 @@
 - 地址：<https://github.com/Zhichenzzz/Computational-Physics-A>
 - 维护者：Zhichenzzz
 - GitHub：Zhichenzzz/Computational-Physics-A（分支 main）
-- 说明：计算物理A作业；未见根 LICENSE。
+- 说明：计算物理A 作业；未见根 LICENSE。
 - 关联资料入口：2 处
 - 检索记录：2 条
 
@@ -558,7 +558,7 @@
 - 类型：网站
 - 地址：<http://home.ustc.edu.cn/~zz0312/Courses.html>
 - 维护者：YIXUAN CHE（在校学生个人主页）
-- 说明：学生个人主页，按课程建页并标注课程号与学期（Physical Chemistry III 003156.01 Fall 2021；Basic Structures of Solid Materials 014007.01 Fall 2023），提供幻灯片与讲义 PDF；同站 Resource.html 汇总睿客网网盘并注明“仅限化院内部使用，严禁外传”，不收录。
+- 说明：学生个人主页，按课程建页并标注课程号与学期（Physical Chemistry III 003156.01 Fall 2021；Basic Structures of Solid Materials 014007.01 Fall 2023），提供幻灯片与讲义 PDF；同站 Resource.html 汇总睿客网网盘并注明「仅限化院内部使用，严禁外传」，不收录。
 - 关联资料入口：2 处
 - 检索记录：1 条
 
@@ -1316,7 +1316,7 @@
 - 地址：<https://github.com/syvshc/2019Fall_FA>
 - 维护者：syvshc
 - GitHub：syvshc/2019Fall_FA（分支 master）
-- 说明：2019秋泛函分析笔记；未见根 LICENSE。
+- 说明：2019 秋泛函分析笔记；未见根 LICENSE。
 - 关联资料入口：1 处
 - 检索记录：1 条
 
@@ -1326,7 +1326,7 @@
 - 地址：<https://github.com/TheVaticanCameos/USTC_MM_25>
 - 维护者：TheVaticanCameos
 - GitHub：TheVaticanCameos/USTC_MM_25（分支 main）
-- 说明：数学建模（MATH001139）2025春作业；未见根 LICENSE。
+- 说明：数学建模（MATH001139）2025 春作业；未见根 LICENSE。
 - 关联资料入口：1 处
 - 检索记录：1 条
 
@@ -1405,7 +1405,7 @@
 - 地址：<https://github.com/hehaha68/USTC_2022Spring_An-introduction-to-Metaverse>
 - 维护者：hehaha68
 - GitHub：hehaha68/USTC_2022Spring_An-introduction-to-Metaverse（分支 master）
-- 说明：README 自述 USTC 2022春《元宇宙导论》课程资源；仓库根目录未见 LICENSE，版权归作者，仅原页导航。
+- 说明：README 自述 USTC 2022 春《元宇宙导论》课程资源；仓库根目录未见 LICENSE，版权归作者，仅原页导航。
 - 关联资料入口：1 处
 - 检索记录：1 条
 
@@ -1480,7 +1480,7 @@
 - 地址：<https://github.com/USTC-CG/USTC_CG_25>
 - 维护者：USTC-CG
 - GitHub：USTC-CG/USTC_CG_25（分支 main）
-- 说明：计算机图形学（001065）2025春课程作业仓库；README 明示课程编号。
+- 说明：计算机图形学（001065）2025 春课程作业仓库；README 明示课程编号。
 - 关联资料入口：1 处
 - 检索记录：1 条
 
@@ -1658,7 +1658,7 @@
 - 地址：<https://github.com/lrel7/USTC-COD-SP24>
 - 维护者：lrel7
 - GitHub：lrel7/USTC-COD-SP24（分支 master）
-- 说明：branch=master 经 GitHub API repos 元数据核验；无许可声明；2024春卢建良班计算机组成原理课程实验。2026-11-18 读取完整 git tree 核对目录。
+- 说明：branch=master 经 GitHub API repos 元数据核验；无许可声明；2024 春卢建良班计算机组成原理课程实验。2026-11-18 读取完整 git tree 核对目录。
 - 关联资料入口：1 处
 - 检索记录：0 条
 
@@ -1742,7 +1742,7 @@
 - 类型：索引
 - 地址：<https://catalog.ustc.edu.cn/query/lesson>
 - 维护者：中国科学技术大学教务处
-- 说明：官方本科课程目录；course/infos API提供课程名/开课单位/学科/类别/中文简介/教材，用于课程归属与标签依据。 官方课程查询；课程信息与标签依据 /api/teach/course/infos 的实际响应。
+- 说明：官方本科课程目录；官方课程查询与标签依据 /api/teach/course/infos 的实际响应（课程名/开课单位/学科/类别/中文简介/教材）。
 - 关联资料入口：0 处
 - 检索记录：1 条
 
@@ -1762,6 +1762,6 @@
 - 地址：<https://github.com/USTCGUIDE/USTCGUIDE/tree/Coursedata>
 - 维护者：USTCGUIDE contributors
 - GitHub：USTCGUIDE/USTCGUIDE（分支 Coursedata）
-- 说明：课程资料簿的仓库版本；Coursedata 分支经 GitHub API /branches/Coursedata 实际核验存在（head e746f5029da77ee47babd4ecf27edc73a971bb5a），与 GitBook 同源，不视为多份资料。 方案指定 Coursedata 分支实际存在（head e746f50）；无本切片课程页。
+- 说明：课程资料簿的仓库版本；Coursedata 分支实际存在（GitHub API /branches/Coursedata 核验，head e746f5029da77ee47babd4ecf27edc73a971bb5a），与 GitBook 同源，不视为多份资料；无本切片课程页。
 - 关联资料入口：0 处
 - 检索记录：0 条

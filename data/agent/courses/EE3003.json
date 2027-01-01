@@ -45,7 +45,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "作业PDF。",
+      "notes": "作业 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -53,7 +53,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Fundamentals%20of%20Microwave%20Technology/homework2022.pdf",
-        "note": "作业PDF。"
+        "note": "作业 PDF。"
       },
       "locations": [
         {
@@ -72,7 +72,7 @@
     {
       "id": "homework-review-ee3003-microwave-review",
       "type": "study",
-      "title": "2025年微波技术基础期末考试复习要求",
+      "title": "2025 年微波技术基础期末考试复习要求",
       "authors": [],
       "notes": "从复核的课程资料入口核读正文，仅提供原文件导航。",
       "coverage": {
@@ -84,7 +84,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Fundamentals%20of%20Microwave%20Technology/2025%E5%B9%B4%E5%BE%AE%E6%B3%A2%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%A4%8D%E4%B9%A0%E8%A6%81%E6%B1%82.pdf",
-        "note": "11页；首页“《微波技术基础》2025年期末考试复习要求 第一章 引言…第二章 传输线理论…”，按章列掌握/理解要求。"
+        "note": "11 页；首页「《微波技术基础》2025年期末考试复习要求 第一章 引言…第二章 传输线理论…」，按章列掌握/理解要求。"
       },
       "locations": [
         {
@@ -107,7 +107,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "课件PDF；同目录有笔记版。",
+      "notes": "课件 PDF；同目录有笔记版。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -115,7 +115,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Fundamentals%20of%20Microwave%20Technology/%E5%BE%AE%E6%B3%A2%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80%E8%AF%BE%E7%A8%8BPPT%282025%EF%BC%89-%E9%99%88%E5%8D%AB%E4%B8%9C.pdf",
-        "note": "课件PDF；同目录有笔记版。"
+        "note": "课件 PDF；同目录有笔记版。"
       },
       "locations": [
         {
@@ -126,6 +126,37 @@
           "access": "public",
           "license_note": "公开仓库页面；再分发许可未见明确声明，仅导航原页面。",
           "attribution": "ly382965",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2026-11-18"
+    },
+    {
+      "id": "eng-projects-ee3003-e7f5ce6e",
+      "type": "projects",
+      "title": "微波技术基础 ADS 实验工程",
+      "authors": [
+        "Mr-Philo"
+      ],
+      "notes": "lab1-lab3 ADS 工程；作者要求勿随意外传。",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/Mr-Philo/USTC_EEIS_Courses/tree/main/%E5%BE%AE%E6%B3%A2%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80",
+        "note": "lab1-lab3 ADS 工程；作者要求勿随意外传。"
+      },
+      "locations": [
+        {
+          "source_id": "eng-github-mrphilo-eeis",
+          "page_url": "https://github.com/Mr-Philo/USTC_EEIS_Courses/tree/main/%E5%BE%AE%E6%B3%A2%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "作者 README 要求「切勿随意外传」；仅登记公开目录/文件页，不提供受限文件直链。",
+          "attribution": "Mr-Philo",
           "page_kind": null
         }
       ],
@@ -157,37 +188,6 @@
           "access": "public",
           "license_note": "公开仓库页面；再分发许可未见明确声明，仅导航原页面。",
           "attribution": "ly382965",
-          "page_kind": null
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
-      "id": "eng-projects-ee3003-e7f5ce6e",
-      "type": "projects",
-      "title": "微波技术基础ADS实验工程",
-      "authors": [
-        "Mr-Philo"
-      ],
-      "notes": "lab1-lab3 ADS工程；作者要求勿随意外传。",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://github.com/Mr-Philo/USTC_EEIS_Courses/tree/main/%E5%BE%AE%E6%B3%A2%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80",
-        "note": "lab1-lab3 ADS工程；作者要求勿随意外传。"
-      },
-      "locations": [
-        {
-          "source_id": "eng-github-mrphilo-eeis",
-          "page_url": "https://github.com/Mr-Philo/USTC_EEIS_Courses/tree/main/%E5%BE%AE%E6%B3%A2%E6%8A%80%E6%9C%AF%E5%9F%BA%E7%A1%80",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "作者README要求“切勿随意外传”；仅登记公开目录/文件页，不提供受限文件直链。",
-          "attribution": "Mr-Philo",
           "page_kind": null
         }
       ],

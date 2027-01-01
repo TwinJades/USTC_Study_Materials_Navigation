@@ -11,7 +11,7 @@
     {
       "id": "computing-exam-guch-011705-osh2025-md",
       "type": "exams",
-      "title": "操作系统(H) 2025 春回忆版（邢凯班）",
+      "title": "操作系统（H） 2025 春回忆版（邢凯班）",
       "authors": [
         "guch8017"
       ],
@@ -44,11 +44,11 @@
     {
       "id": "computing-exam-wloner-011705-2022",
       "type": "exams",
-      "title": "操作系统(H) 2022 期末样卷",
+      "title": "操作系统（H） 2022 期末样卷",
       "authors": [
         "Wloner0809/ustc-course-resource"
       ],
-      "notes": "PDF 首页标注“期末考试样卷-2022”与“操作系统（H）”，为样卷而非实考试卷，故 form=practice；不宣称是 2022 实考原卷。",
+      "notes": "PDF 首页标注「期末考试样卷-2022」与「操作系统（H）」，为样卷而非实考试卷，故 form=practice；不宣称是 2022 实考原卷。",
       "coverage": {
         "years": [
           2022
@@ -58,7 +58,7 @@
         "exam_form": "practice",
         "has_solutions": false,
         "evidence_url": "https://github.com/Wloner0809/ustc-course-resource/blob/main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9FH/exam/2022%E6%9C%9F%E6%9C%AB.pdf",
-        "note": "卷面明确“样卷”；未含答案。"
+        "note": "卷面明确「样卷」；未含答案。"
       },
       "locations": [
         {
@@ -77,11 +77,11 @@
     {
       "id": "computing-exam-wloner-011705-2021",
       "type": "exams",
-      "title": "操作系统(H) 2021 期末试题（回忆）",
+      "title": "操作系统（H） 2021 期末试题（回忆）",
       "authors": [
         "Wloner0809/ustc-course-resource"
       ],
-      "notes": "Wloner0809 2021期末.pdf 与 guch OSH2021.pdf 正文题目相同但文件字节不同，按方案不合并为镜像，保留两条独立来源；PDF 标题“OSH2021期末”。",
+      "notes": "Wloner0809 2021期末.pdf 与 guch OSH2021.pdf 正文题目相同但文件字节不同，按方案不合并为镜像，保留两条独立来源；PDF 标题「OSH2021期末」。",
       "coverage": {
         "years": [
           2021
@@ -110,7 +110,7 @@
     {
       "id": "computing-exam-guch-011705-osh2021-pdf",
       "type": "exams",
-      "title": "操作系统(H) 2021 试卷（邢凯班）",
+      "title": "操作系统（H） 2021 试卷（邢凯班）",
       "authors": [
         "guch8017"
       ],
@@ -143,7 +143,7 @@
     {
       "id": "computing-exam-wloner-011705-2018",
       "type": "exams",
-      "title": "操作系统(H) 2018 期末试题（回忆）",
+      "title": "操作系统（H） 2018 期末试题（回忆）",
       "authors": [
         "Wloner0809/ustc-course-resource"
       ],
@@ -176,7 +176,7 @@
     {
       "id": "intake-login-011705-700edfe1b4a8b3e4",
       "type": "exams",
-      "title": "操作系统(H) 往年试卷合集",
+      "title": "操作系统（H）往年试卷合集",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -205,7 +205,7 @@
     {
       "id": "computing-notes-gh-ustc-cs-resources-011705-cs-os",
       "type": "study",
-      "title": "操作系统(H) 笔记（USTC-CS-Resources）",
+      "title": "操作系统（H）笔记（USTC-CS-Resources）",
       "authors": [
         "USTC-CS-Course-Resource"
       ],
@@ -236,7 +236,7 @@
     {
       "id": "computing-notes-gh-wloner-011705-review",
       "type": "study",
-      "title": "操作系统(H) 复习笔记（Wloner0809）",
+      "title": "操作系统（H）复习笔记（Wloner0809）",
       "authors": [
         "Wloner0809/ustc-course-resource"
       ],
@@ -310,7 +310,7 @@
     {
       "id": "computing-projects-gh-wloner-011705-labs",
       "type": "projects",
-      "title": "操作系统(H) 2023 实验（Wloner0809）",
+      "title": "操作系统（H） 2023 实验（Wloner0809）",
       "authors": [
         "Wloner0809/ustc-course-resource"
       ],

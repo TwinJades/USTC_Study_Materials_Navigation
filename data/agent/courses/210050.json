@@ -11,7 +11,7 @@
     {
       "id": "intake-login-210050-c66afe6ade1252f0",
       "type": "exams",
-      "title": "数电2016年期末考试",
+      "title": "数电 2016 年期末考试",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -49,7 +49,7 @@
     {
       "id": "intake-login-210050-518607bc24efdc0b",
       "type": "exams",
-      "title": "2015-2016第1学期数字逻辑电路考试题",
+      "title": "2015—2016 第 1 学期数字逻辑电路考试题",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -85,7 +85,7 @@
     {
       "id": "computing-exam-liqilin-210050-2015-2016-answers",
       "type": "exams",
-      "title": "数字逻辑电路 2015-2016 第一学期 A 卷答案",
+      "title": "数字逻辑电路 2015—2016 第一学期 A 卷答案",
       "authors": [
         "li-qi-lin/USTC-Course-Materials-Sharing"
       ],
@@ -106,7 +106,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A%E7%AD%94%E6%A1%88.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -116,7 +116,7 @@
     {
       "id": "computing-exam-liqilin-210050-2015-2016",
       "type": "exams",
-      "title": "数字逻辑电路 2015-2016 第一学期 A 卷与答案",
+      "title": "数字逻辑电路 2015—2016 第一学期 A 卷与答案",
       "authors": [
         "li-qi-lin/USTC-Course-Materials-Sharing"
       ],
@@ -130,7 +130,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A.pdf",
-        "note": "卷头为“中国科学技术大学 2015～2016 学年第一学期考试试卷 A 卷 数字逻辑电路”，无公历考试日期，years=[]、kind=unknown；题卷不含答案，has_solutions=false；答案另建独立条目。"
+        "note": "卷头为「中国科学技术大学 2015～2016 学年第一学期考试试卷 A 卷 数字逻辑电路」，无公历考试日期，years=[]、kind=unknown；题卷不含答案，has_solutions=false；答案另建独立条目。"
       },
       "locations": [
         {
@@ -139,7 +139,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2015-2016%E7%9C%9F%E9%A2%98A.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -149,11 +149,11 @@
     {
       "id": "computing-exam-feixu-210050-2015-2016",
       "type": "exams",
-      "title": "数字逻辑电路 2015-2016 试卷",
+      "title": "数字逻辑电路 2015—2016 试卷",
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "文件名按学年标注，单卷；已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "文件名按学年标注，单卷；已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -182,7 +182,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2016-2017f-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2016-2017 期末",
+      "title": "数字逻辑电路 2016—2017 期末",
       "authors": [
         "guch8017"
       ],
@@ -215,7 +215,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2017-2018f-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2017-2018 期末",
+      "title": "数字逻辑电路 2017—2018 期末",
       "authors": [
         "guch8017",
         "li-qi-lin/USTC-Course-Materials-Sharing",
@@ -250,7 +250,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2017-2018%E7%9C%9F%E9%A2%98.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         },
@@ -270,7 +270,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2019-2020f-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2019-2020 期末",
+      "title": "数字逻辑电路 2019—2020 期末",
       "authors": [
         "guch8017",
         "share.feixu.site 投稿者"
@@ -314,7 +314,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2019-2020fans-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2019-2020 期末答案",
+      "title": "数字逻辑电路 2019—2020 期末答案",
       "authors": [
         "guch8017",
         "li-qi-lin/USTC-Course-Materials-Sharing"
@@ -348,7 +348,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2019%20%E2%80%93%202020%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -358,7 +358,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2020-2021f-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2020-2021 期末",
+      "title": "数字逻辑电路 2020—2021 期末",
       "authors": [
         "guch8017"
       ],
@@ -391,7 +391,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2020-2021fans-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2020-2021 期末答案",
+      "title": "数字逻辑电路 2020—2021 期末答案",
       "authors": [
         "guch8017",
         "li-qi-lin/USTC-Course-Materials-Sharing"
@@ -425,7 +425,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/2020%20%E2%80%93%202021%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -435,12 +435,12 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2021-2022f-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2021-2022 期末",
+      "title": "数字逻辑电路 2021—2022 期末",
       "authors": [
         "guch8017",
         "li-qi-lin/USTC-Course-Materials-Sharing"
       ],
-      "notes": "guch 与 li-qi-lin 文件 blob 相同（2ae0e762），合并 locations；不因文件名“及答案”声称有答案。",
+      "notes": "guch 与 li-qi-lin 文件 blob 相同（2ae0e762），合并 locations；不因文件名「及答案」声称有答案。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -450,7 +450,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DigitalLogic2021-2022F.pdf",
-        "note": "卷面为 2021～2022 学年第一学期考试试卷（A 卷），无公历考试日期，years=[]；li-qi-lin 同名文件虽标“试卷及答案”，但与 guch 题卷同 blob，正文未含答案，故题卷 has_solutions=false。"
+        "note": "卷面为 2021—2022 学年第一学期考试试卷（A 卷），无公历考试日期，years=[]；li-qi-lin 同名文件虽标「试卷及答案」，但与 guch 题卷同 blob，正文未含答案，故题卷 has_solutions=false。"
       },
       "locations": [
         {
@@ -469,7 +469,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/blob/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E6%95%B0%E7%94%B5%E7%9C%9F%E9%A2%98/%E7%9C%9F%E9%A2%98/20201%E2%80%93%202022%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -479,7 +479,7 @@
     {
       "id": "computing-exam-guch-210050-digitallogic2022-2023f-pdf",
       "type": "exams",
-      "title": "数字逻辑电路 2022-2023 期末",
+      "title": "数字逻辑电路 2022—2023 期末",
       "authors": [
         "guch8017"
       ],
@@ -514,7 +514,7 @@
       "type": "exams",
       "title": "数字逻辑电路：试题与解析（3 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：数电2019-2020答案、数电2020-2021答案、数电2021-2022答案。",
+      "notes": "原帖附件主题：数电 2019—2020 答案、数电 2020—2021 答案、数电 2021—2022 答案。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -545,7 +545,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -576,7 +576,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（1 个文件）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -603,7 +603,7 @@
     {
       "id": "intake-login-210050-e17978d1dcc90cfc",
       "type": "homework",
-      "title": "2025年秋季学期数字逻辑电路思考题汇编",
+      "title": "2025 年秋季学期数字逻辑电路思考题汇编",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -653,7 +653,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         },
@@ -663,7 +663,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/3-%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E7%94%B5%E8%B7%AF/%E4%BD%9C%E4%B8%9A%E8%A7%A3%E7%AD%94",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -673,7 +673,7 @@
     {
       "id": "intake-login-210050-cd6e3da8997d1acf",
       "type": "study",
-      "title": "数电复习准备v1.0",
+      "title": "数电复习准备 v1.0",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -754,7 +754,7 @@
           "download_page": "https://github.com/ly382965/USTC_learning_materials/tree/main/2FA%20Digital%20Logic%20Circuits",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系课程资料整理，README 说明含课程 PPT/作业答案/真题",
+          "license_note": "无许可声明；6 系课程资料整理，README 说明含课程 PPT/作业答案/真题",
           "attribution": "ly382965/USTC_learning_materials",
           "page_kind": null
         }
@@ -838,7 +838,7 @@
       "type": "study",
       "title": "数字逻辑电路：学习资料（3 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：2024秋数电习题课发布版、2025秋数电习题课课堂笔记版、2025秋数电考前易错点聚沙成塔复习计划。",
+      "notes": "原帖附件主题：2024 秋数电习题课发布版、2025 秋数电习题课课堂笔记版、2025 秋数电考前易错点聚沙成塔复习计划。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -929,7 +929,7 @@
       "type": "projects",
       "title": "数字逻辑电路 课程资料仓库",
       "authors": [],
-      "notes": "评课社区点评回查：评课社区公开点评（2022秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
+      "notes": "评课社区点评回查：评课社区公开点评（2022 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -937,7 +937,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/xuzhen0913/digital-circuit",
-        "note": "评课社区公开点评（2022秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
+        "note": "评课社区公开点评（2022 秋）附件；首屏未提取文字（扫描件/Word/压缩包），按文件名与点评上下文归属。"
       },
       "locations": [
         {

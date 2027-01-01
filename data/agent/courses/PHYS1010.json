@@ -11,7 +11,7 @@
     {
       "id": "intake-login-PHYS1010-957f23f1a65c0e16",
       "type": "exams",
-      "title": "量子物理试卷(2026)",
+      "title": "量子物理试卷（2026）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -49,7 +49,7 @@
     {
       "id": "intake-login-PHYS1010-675fa6975367dba8",
       "type": "exams",
-      "title": "2025春量子物理期末试卷(回忆版)",
+      "title": "2025 春量子物理期末试卷（回忆版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -61,7 +61,7 @@
         "exam_form": "recollection",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/25422/#review-93645",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 按理由所述成员/正文。doc_text.txt 全文以“25春量物期末”开头，包含 12 道简答题与 8 道计算题的回忆整理文本，覆盖原子物理与量子信息基础内容，不含参考答案。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 按理由所述成员/正文。doc_text.txt 全文以「25春量物期末」开头，包含 12 道简答题与 8 道计算题的回忆整理文本，覆盖原子物理与量子信息基础内容，不含参考答案。"
       },
       "locations": [
         {
@@ -87,7 +87,7 @@
     {
       "id": "mp-feixu-phys1010-exams-0a723f",
       "type": "exams",
-      "title": "2025期末",
+      "title": "2025 期末",
       "authors": [],
       "notes": "目录：物理类/量子物理（信计）；2025期末.pdf",
       "coverage": {
@@ -118,7 +118,7 @@
     {
       "id": "intake-login-PHYS1010-57846a86756a053e",
       "type": "exams",
-      "title": "量子物理 2025 春期末试卷(回忆整理版)",
+      "title": "量子物理 2025 春期末试卷（回忆整理版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -130,7 +130,7 @@
         "exam_form": "recollection",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/25422/#review-93645",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。全 2 页，标题“25 春量物期末”，含简答题 12 题、计算题 8 题，覆盖原子光谱、自旋与量子信息等内容，无解答。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。全 2 页，标题「25 春量物期末」，含简答题 12 题、计算题 8 题，覆盖原子光谱、自旋与量子信息等内容，无解答。"
       },
       "locations": [
         {
@@ -156,7 +156,7 @@
     {
       "id": "intake-login-PHYS1010-ec177d57e72b477f",
       "type": "exams",
-      "title": "量子物理试卷(2025)",
+      "title": "量子物理试卷（2025）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -194,7 +194,7 @@
     {
       "id": "mp-feixu-phys1010-exams-5c4eeb",
       "type": "exams",
-      "title": "2024期末-1",
+      "title": "2024 期末-1",
       "authors": [],
       "notes": "目录：物理类/量子物理（信计）；2024期末-1.jpg",
       "coverage": {
@@ -225,7 +225,7 @@
     {
       "id": "mp-feixu-phys1010-exams-80dc45",
       "type": "exams",
-      "title": "2024期末-2",
+      "title": "2024 期末-2",
       "authors": [],
       "notes": "目录：物理类/量子物理（信计）；2024期末-2.jpg",
       "coverage": {
@@ -294,7 +294,7 @@
     {
       "id": "intake-login-PHYS1010-48b4c859e93b06f4",
       "type": "exams",
-      "title": "量子物理试卷(2023)",
+      "title": "量子物理试卷（2023）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -390,7 +390,7 @@
     {
       "id": "intake-login-PHYS1010-3e94d4ec7e0a4e6f",
       "type": "exams",
-      "title": "量子物理往年试卷(2 页)",
+      "title": "量子物理往年试卷（2 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -660,7 +660,7 @@
       "type": "homework",
       "title": "量子物理：作业与习题（3 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：第1章习题答案、第2章习题答案、第3章习题答案。",
+      "notes": "原帖附件主题：第 1 章习题答案、第 2 章习题答案、第 3 章习题答案。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -687,9 +687,9 @@
     {
       "id": "mp-feixu-phys1010-homework-eee5cc",
       "type": "homework",
-      "title": "量子物理（作业12-29）",
+      "title": "量子物理（作业 12-29）",
       "authors": [],
-      "notes": "目录：物理类/量子物理（信计）/4 量子物理备考/作业答案；量子物理（作业12-29）.pdf",
+      "notes": "目录：物理类/量子物理（信计）/4 量子物理备考/作业答案；量子物理（作业 12-29）.pdf",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -697,7 +697,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%EF%BC%88%E4%BF%A1%E8%AE%A1%EF%BC%89/4%20%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%E5%A4%87%E8%80%83/%E4%BD%9C%E4%B8%9A%E7%AD%94%E6%A1%88/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86%EF%BC%88%E4%BD%9C%E4%B8%9A12-29%EF%BC%89.pdf",
-        "note": "文件：量子物理（作业12-29）.pdf"
+        "note": "文件：量子物理（作业 12-29）.pdf"
       },
       "locations": [
         {
@@ -716,7 +716,7 @@
     {
       "id": "intake-login-PHYS1010-caebf14c7a04cd24",
       "type": "homework",
-      "title": "量子物理第 3 章答案(20 页)",
+      "title": "量子物理第 3 章答案（20 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -726,7 +726,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/21420/#review-94405",
-        "note": "20 页中取样第 1–4 页：第 1 页含 PHYS1010 与「习题」，第 2–4 页为正文；附件名 第 3 章答案；未逐页核对，未核实是否覆盖全部题目。"
+        "note": "20 页中取样第 1—4 页：第 1 页含 PHYS1010 与「习题」，第 2—4 页为正文；附件名 第 3 章答案；未逐页核对，未核实是否覆盖全部题目。"
       },
       "locations": [
         {
@@ -752,7 +752,7 @@
     {
       "id": "intake-login-PHYS1010-c56af1918b119ffa",
       "type": "homework",
-      "title": "量子物理第 4 章答案(5 页)",
+      "title": "量子物理第 4 章答案（5 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -762,7 +762,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/21420/#review-94405",
-        "note": "5 页中取样第 1–4 页：第 1 页含 PHYS1010 与「习题」，第 3 页另见「讲义」字样，第 2–4 页为正文；附件名 第 4 章答案。"
+        "note": "5 页中取样第 1—4 页：第 1 页含 PHYS1010 与「习题」，第 3 页另见「讲义」字样，第 2—4 页为正文；附件名 第 4 章答案。"
       },
       "locations": [
         {
@@ -788,7 +788,7 @@
     {
       "id": "intake-login-PHYS1010-19420be1756bba24",
       "type": "homework",
-      "title": "量子物理第 5~7 章答案(15 页)",
+      "title": "量子物理第 5—7 章答案（15 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -798,7 +798,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/21420/#review-94405",
-        "note": "15 页中取样第 1–4 页：第 1 页含 PHYS1010 与「习题」，第 2–4 页为正文；附件名 第 5~7 章答案；未逐页核对。"
+        "note": "15 页中取样第 1—4 页：第 1 页含 PHYS1010 与「习题」，第 2—4 页为正文；附件名 第 5—7 章答案；未逐页核对。"
       },
       "locations": [
         {
@@ -882,7 +882,7 @@
     {
       "id": "mp-feixu-phys1010-notes-76a18f",
       "type": "study",
-      "title": "复习(无需阅读光学、原子物理)",
+      "title": "复习（无需阅读光学、原子物理）",
       "authors": [],
       "notes": "目录：物理类/量子物理（信计）/4 量子物理备考；复习(无需阅读光学、原子物理).pdf",
       "coverage": {
@@ -979,7 +979,7 @@
     {
       "id": "intake-login-PHYS1010-81f5425ab9c99b59",
       "type": "study",
-      "title": "量子物理 电子手写课堂笔记(6份PDF合集)",
+      "title": "量子物理 电子手写课堂笔记（6 份 PDF 合集）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1048,7 +1048,7 @@
       "type": "study",
       "title": "量子物理 课件/讲义（9 份）",
       "authors": [],
-      "notes": "第 1 页封面标题「第四章 氢原子」；第 2 页讲授 4.1 氢原子本征态三个量子数 (n,l,m) 取值范围、能量公式及简并度 2n^2 推导；第 3 页为「例：第四章习题1」（n=2 电子可能状态标记及解答），虽附件原标签为期末复习文件，实际前 3 页为第四章教学/复习幻灯片。；第 1 页标题「第二章 玻尔原子模型」，列出 1.1 黑体辐射至 1.5 波尔原子模型共 5 节提纲；第 2 页为 1.1 黑体辐射引论（十九世纪末力学、热力学与电动力学背景）；第 3 页介绍 1900 年开尔文关于热与光动力学理论「两朵乌云」的演讲。；第 1 页封面「第六章 二能级体系与量子比特」，页脚标明「Quantum Physics」；第 2 页讲解 6.1 二能级系统二维正交完备基、叠加态表达式、Rabi 振荡及量子比特定义；第 3 页展示经典比特与量子比特（Bloch 球叠加与测量）对比示意图。；77 页课程课件 PDF，第 1–3 页为「第七章 量子信息简介」及「7.1 EPR佯谬、量子纠缠与Bell不等式」，第 2 页页脚带中国科学技术大学物理学院标识；未见年份。；89 页教学课件 PDF，第 1–3 页包含参考教材《原子物理学》封面、第三章「波函数与测量」六节目录及 §3.1「物质波与波粒二象性」正文；未见年份。；第 1 页封面「第五章 自旋」（页脚「Quantum Physics」）",
+      "notes": "第 1 页封面标题「第四章 氢原子」；第 2 页讲授 4.1 氢原子本征态三个量子数（n,l,m）取值范围、能量公式及简并度 2n^2 推导；第 3 页为「例：第四章习题1」（n=2 电子可能状态标记及解答），虽附件原标签为期末复习文件，实际前 3 页为第四章教学/复习幻灯片。第 1 页标题「第二章 玻尔原子模型」，列出 1.1 黑体辐射至 1.5 波尔原子模型共 5 节提纲；第 2 页为 1.1 黑体辐射引论（十九世纪末力学、热力学与电动力学背景）；第 3 页介绍 1900 年开尔文关于热与光动力学理论「两朵乌云」的演讲。第 1 页封面「第六章 二能级体系与量子比特」，页脚标明「Quantum Physics」；第 2 页讲解 6.1 二能级系统二维正交完备基、叠加态表达式、Rabi 振荡及量子比特定义；第 3 页展示经典比特与量子比特（Bloch 球叠加与测量）对比示意图。77 页课程课件 PDF，第 1—3 页为「第七章 量子信息简介」及「7.1 EPR佯谬、量子纠缠与Bell不等式」，第 2 页页脚带中国科学技术大学物理学院标识；未见年份。89 页教学课件 PDF，第 1—3 页包含参考教材《原子物理学》封面、第三章「波函数与测量」六节目录及 §3.1「物质波与波粒二象性」正文；未见年份。第 1 页封面「第五章 自旋」（页脚「Quantum Physics」）",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1120,38 +1120,9 @@
       "verified_at": "2026-11-20"
     },
     {
-      "id": "mp-gh-phys1010-notes-ef6f32",
-      "type": "study",
-      "title": "量子物理 量子物理（notes）",
-      "authors": [],
-      "notes": "Kobe972-ustc_course_plus 目录 量子物理，52 个文件，例：readme.md；fig1.png；fig10.png；fig11.png；fig12.png；fig13.png",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://github.com/Kobe972/ustc_course_plus/tree/main/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86",
-        "note": "目录内容按文件名归类，未逐份读正文"
-      },
-      "locations": [
-        {
-          "source_id": "gh-kobe972",
-          "page_url": "https://github.com/Kobe972/ustc_course_plus/tree/main/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86",
-          "download_page": null,
-          "download_url": null,
-          "access": "public",
-          "license_note": "仓库未见根 LICENSE；仅作原仓库导航，不复制文件；内容权利归原作者",
-          "attribution": "Kobe972",
-          "page_kind": null
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "intake-login-PHYS1010-85013cf4a9ebb8ec",
       "type": "study",
-      "title": "量子物理 期末复习问答汇总(含光学、原子物理、量子力学与量子计算)",
+      "title": "量子物理 期末复习问答汇总（含光学、原子物理、量子力学与量子计算）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1161,7 +1132,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/24427/#review-94941",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/10/11/12/13/2/3/4/5/6/7/8/9。全 13 页「SUMMARY」期末复习问答及解答：第 1–3 页为光学（13 题）与原子物理（5 题）；第 4–6 页为薛定谔方程（9 题，含波函数、算符对易、测量假设）；第 6–7 页为氢原子（7 题，含角动量与塞曼分裂）；第 7–10 页为自旋（10 题，含 Pauli 矩阵、耦合/非耦合表象）；第 11–13 页为量子计算（13 题，含量子门、纠缠态与不可克隆定理）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/10/11/12/13/2/3/4/5/6/7/8/9。全 13 页「SUMMARY」期末复习问答及解答：第 1—3 页为光学（13 题）与原子物理（5 题）；第 4—6 页为薛定谔方程（9 题，含波函数、算符对易、测量假设）；第 6—7 页为氢原子（7 题，含角动量与塞曼分裂）；第 7—10 页为自旋（10 题，含 Pauli 矩阵、耦合/非耦合表象）；第 11—13 页为量子计算（13 题，含量子门、纠缠态与不可克隆定理）。"
       },
       "locations": [
         {
@@ -1458,6 +1429,35 @@
       "verified_at": "2026-11-18"
     },
     {
+      "id": "mp-gh-phys1010-notes-ef6f32",
+      "type": "study",
+      "title": "量子物理（notes）",
+      "authors": [],
+      "notes": "Kobe972-ustc_course_plus 目录 量子物理，52 个文件，例：readme.md；fig1.png；fig10.png；fig11.png；fig12.png；fig13.png",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://github.com/Kobe972/ustc_course_plus/tree/main/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86",
+        "note": "目录内容按文件名归类，未逐份读正文"
+      },
+      "locations": [
+        {
+          "source_id": "gh-kobe972",
+          "page_url": "https://github.com/Kobe972/ustc_course_plus/tree/main/%E9%87%8F%E5%AD%90%E7%89%A9%E7%90%86",
+          "download_page": null,
+          "download_url": null,
+          "access": "public",
+          "license_note": "仓库未见根 LICENSE；仅作原仓库导航，不复制文件；内容权利归原作者",
+          "attribution": "Kobe972",
+          "page_kind": null
+        }
+      ],
+      "verified_at": "2026-11-18"
+    },
+    {
       "id": "mp-feixu-phys1010-notes-292a0b",
       "type": "study",
       "title": "量子物理笔记-涂涛班",
@@ -1489,7 +1489,7 @@
     {
       "id": "intake-login-PHYS1010-856312934d0a9eea",
       "type": "study",
-      "title": "量子物理考前check笔记",
+      "title": "量子物理考前 check 笔记",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1525,7 +1525,7 @@
     {
       "id": "intake-login-PHYS1010-9cbdaf4e79cec298",
       "type": "study",
-      "title": "量子物理课程资料(200 页)",
+      "title": "量子物理课程资料（200 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1535,7 +1535,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/21420/#review-94405",
-        "note": "200 页中取样第 1–4 页：第 1 页 1,122 字符含 PHYS1010，第 2–3 页 1,580／909 字符，第 4 页 1,468 字符含「习题」；未见「考试/试卷/姓名/学号」类卷面标签；未逐页核对。"
+        "note": "200 页中取样第 1—4 页：第 1 页 1,122 字符含 PHYS1010，第 2—3 页 1,580／909 字符，第 4 页 1,468 字符含「习题」；未见「考试/试卷/姓名/学号」类卷面标签；未逐页核对。"
       },
       "locations": [
         {
@@ -1590,7 +1590,7 @@
     {
       "id": "intake-login-PHYS1010-89de95c658143674",
       "type": "study",
-      "title": "量子物理期末总结(33 页)",
+      "title": "量子物理期末总结（33 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1600,7 +1600,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/21424/#review-86979",
-        "note": "33 页中取样第 1–4 页：第 1 页 278 字符含 PHYS1010 与「期末」，第 2 页 OCR 315 + 文本 327、第 3 页 386、第 4 页 714 字符；附件名 量子物理期末总结 -- 20240603 2.pdf（文件名含 2024-06-03）；未逐页核对。"
+        "note": "33 页中取样第 1—4 页：第 1 页 278 字符含 PHYS1010 与「期末」，第 2 页 OCR 315 + 文本 327、第 3 页 386、第 4 页 714 字符；附件名 量子物理期末总结——20240603 2.pdf（文件名含 2024-06-03）；未逐页核对。"
       },
       "locations": [
         {

@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "固体物理 2026 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2026春；单元格：赵瑾 (A)；文件：26SpSSPAFinalZJ.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2026 春；单元格：赵瑾（A）；文件：26SpSSPAFinalZJ.pdf",
       "coverage": {
         "years": [
           2026
@@ -25,7 +25,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/SeniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2026春；单元格：赵瑾 (A)；文件：26SpSSPAFinalZJ.pdf；文本层可读；已读全2页；2026-12-12 核对物理试卷站 SeniorPhy / 固体物理 · 2026春 行「考试」实际链接标签「赵瑾 (A)」与原件摘要，不推断命题人。"
+        "note": "课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2026 春；单元格：赵瑾（A）；文件：26SpSSPAFinalZJ.pdf；文本层可读；已读全 2 页；2026-12-12 核对物理试卷站 SeniorPhy / 固体物理 · 2026春 行「考试」实际链接标签「赵瑾 (A)」与原件摘要，不推断命题人。"
       },
       "locations": [
         {
@@ -35,7 +35,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/26SpSSPAFinalZJ.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b025e263b3d10286de1f5caa6d5a00b2dd1f5205ffcf8e8401092e1870489f1d",
@@ -61,7 +61,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/gu-ti-wu-li-todo",
-        "note": "资料簿「固体物理」页试卷与答案一栏；卷面为 2021–2022 学年第二学期，无 A/B 标记；完整文件 SHA-256 0387ee92c8f95b5a…，370,168 字节；短链落地带时效签名，不写直链。"
+        "note": "资料簿「固体物理」页试卷与答案一栏；卷面为 2021—2022 学年第二学期，无 A/B 标记；完整文件 SHA-256 0387ee92c8f95b5a…，370,168 字节；短链落地带时效签名，不写直链。"
       },
       "locations": [
         {
@@ -92,7 +92,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcguide.gitbook.io/coursedata/ke-cheng-zi-liao/wu-li-cong-ru-men-dao-ru-tu/gu-ti-wu-li-todo",
-        "note": "资料簿「固体物理」页试卷与答案一栏；卷面为 2020–2021 学年第二学期，无 A/B 标记；完整文件 SHA-256 92de66a88d29bbdd…，3,365,942 字节；短链落地带时效签名，不写直链。"
+        "note": "资料簿「固体物理」页试卷与答案一栏；卷面为 2020—2021 学年第二学期，无 A/B 标记；完整文件 SHA-256 92de66a88d29bbdd…，3,365,942 字节；短链落地带时效签名，不写直链。"
       },
       "locations": [
         {
@@ -111,9 +111,9 @@
     {
       "id": "mp-feixu-002001-exams-12c257",
       "type": "exams",
-      "title": "固体物理A 2019期末考试",
+      "title": "固体物理A 2019 期末考试",
       "authors": [],
-      "notes": "目录：物理类/固体物理；固体物理A 2019期末考试.pdf；课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2020 年前；单元格：2019春期末 (A)；文件：19SpSSPAFinal.pdf",
+      "notes": "目录：物理类/固体物理；固体物理A 2019期末考试.pdf；课程目录页：https://ustcphyexam.github.io/SeniorPhy/；表头列：考试；行年份：2020 年前；单元格：2019 春期末（A）；文件：19SpSSPAFinal.pdf",
       "coverage": {
         "years": [
           2019
@@ -123,7 +123,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86A%202019%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95.pdf",
-        "note": "目录：物理类/固体物理；固体物理A 2019期末考试.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：物理类/固体物理；固体物理A 2019期末考试.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -143,7 +143,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/19SpSSPAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "61e06c4b99900e917083891ff0d750c93cf48308c7b0baa549a2a8cef873c564",

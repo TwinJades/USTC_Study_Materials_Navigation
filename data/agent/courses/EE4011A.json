@@ -16,7 +16,7 @@
       "authors": [
         "guch8017"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [
           2025
@@ -26,7 +26,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DIP-A2025S.md",
-        "note": "guch8017 README“数字图像处理A（张荣）”链接icourse 25210，课程号EE4011A01，归属EE4011A。 卷面证据：未提取到卷头/年份，仅题目正文；解答：未见/未标。"
+        "note": "guch8017 README「数字图像处理A（张荣）」链接 icourse 25210，课程号 EE4011A01，归属 EE4011A。卷面证据：未提取到卷头/年份，仅题目正文；解答：未见/未标。"
       },
       "locations": [
         {
@@ -74,11 +74,11 @@
     {
       "id": "eng-homework-ee4011a-18e8a801",
       "type": "homework",
-      "title": "数字图像处理A作业1-7与习题答案",
+      "title": "数字图像处理A 作业 1-7 与习题答案",
       "authors": [
         "ly382965"
       ],
-      "notes": "hw1-hw7与祖传习题答案；目录页。",
+      "notes": "hw1-hw7 与祖传习题答案；目录页。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -86,7 +86,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/tree/main/3SP%20Digital%20Image%20Processing%20A",
-        "note": "hw1-hw7与祖传习题答案；目录页。"
+        "note": "hw1-hw7 与祖传习题答案；目录页。"
       },
       "locations": [
         {
@@ -134,7 +134,7 @@
     {
       "id": "homework-review-ee4011a-image-processing-tutorial",
       "type": "study",
-      "title": "数字图像处理 · 2013 年习题课讲义（第 2–7 章）",
+      "title": "数字图像处理 · 2013 年习题课讲义（第 2—7 章）",
       "authors": [
         "曾凌子"
       ],
@@ -148,7 +148,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Digital%20Image%20Processing%20A/%E7%A5%96%E4%BC%A0%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
-        "note": "49页；首页“中国科学技术大学电子工程与信息科学系 2013/5/24 数字图像处理习题课(2-7章) 助教：曾凌子”，含习题解答。"
+        "note": "49 页；首页「中国科学技术大学电子工程与信息科学系 2013/5/24 数字图像处理习题课(2-7章) 助教：曾凌子」，含习题解答。"
       },
       "locations": [
         {
@@ -167,11 +167,11 @@
     {
       "id": "eng-notes-ee4011a-3ecff1b6",
       "type": "study",
-      "title": "数字图像处理A复习纲要与习题课",
+      "title": "数字图像处理A 复习纲要与习题课",
       "authors": [
         "ly382965"
       ],
-      "notes": "复习纲要PDF；同目录有习题课250606。",
+      "notes": "复习纲要 PDF；同目录有习题课 250606。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -179,7 +179,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Digital%20Image%20Processing%20A/%E5%A4%8D%E4%B9%A0%E7%BA%B2%E8%A6%81.pdf",
-        "note": "复习纲要PDF；同目录有习题课250606。"
+        "note": "复习纲要 PDF；同目录有习题课 250606。"
       },
       "locations": [
         {
@@ -208,11 +208,11 @@
     {
       "id": "eng-lectures-ee4011a-18e8a801",
       "type": "study",
-      "title": "数字图像处理A课件（2025，第1-7章）",
+      "title": "数字图像处理A 课件（2025，第 1—7 章）",
       "authors": [
         "ly382965"
       ],
-      "notes": "DIP-ch1至ch7 PDF。",
+      "notes": "DIP-ch1 至 ch7 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -220,7 +220,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/tree/main/3SP%20Digital%20Image%20Processing%20A",
-        "note": "DIP-ch1至ch7 PDF。"
+        "note": "DIP-ch1 至 ch7 PDF。"
       },
       "locations": [
         {
@@ -253,7 +253,7 @@
       "authors": [
         "duxiaoyang-creator"
       ],
-      "notes": "project_1/2 zip与汇总结果。",
+      "notes": "project_1/2 zip 与汇总结果。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -261,7 +261,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%B8%89%E4%B8%8B/%E6%95%B0%E5%AD%97%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86",
-        "note": "project_1/2 zip与汇总结果。"
+        "note": "project_1/2 zip 与汇总结果。"
       },
       "locations": [
         {
@@ -280,11 +280,11 @@
     {
       "id": "eng-projects-ee4011a-e71ee9c7",
       "type": "projects",
-      "title": "数字图像处理A实验源码（Python）",
+      "title": "数字图像处理A 实验源码（Python）",
       "authors": [
         "ly382965"
       ],
-      "notes": "hw2-hw5 Python源码与Lena图。",
+      "notes": "hw2-hw5 Python 源码与 Lena 图。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -292,7 +292,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/tree/main/3SP%20Digital%20Image%20Processing%20A/%E5%AE%9E%E9%AA%8C%E6%BA%90%E7%A0%81",
-        "note": "hw2-hw5 Python源码与Lena图。"
+        "note": "hw2-hw5 Python 源码与 Lena 图。"
       },
       "locations": [
         {

@@ -24,7 +24,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2021；文件：2022Fregressionfinal.pdf；完整文件 SHA-256 8edde2f712bf74c9…，176395 字节；最终年份取 2022（链接标签 2022秋；卷面 2023.2.24 属该学期）；2026-12-12 核对数学试卷站 ProbStat / 回归分析（管院统计系） · 2021-24秋 行「期末考试」的文件链接与授课教师栏（杨亚宁），不据此认定命题人。"
+        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2021；文件：2022Fregressionfinal.pdf；完整文件 SHA-256 8edde2f712bf74c9…，176395 字节；最终年份取 2022（链接标签 2022 秋；卷面 2023.2.24 属该学期）；2026-12-12 核对数学试卷站 ProbStat / 回归分析（管院统计系） · 2021-24秋 行「期末考试」的文件链接与授课教师栏（杨亚宁），不据此认定命题人。"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022Fregressionfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "8edde2f712bf74c9989833216125acd7d9844668184d517ab98afa7791637d8b",
@@ -70,7 +70,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021Sregressionfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "1e7c8055f8d4f0d206d4c21495ddf8e875a9a08fec9a7b44ca5b5278fff9aec8",
@@ -113,7 +113,7 @@
     {
       "id": "intake-login-017146-d50024de6623089e",
       "type": "exams",
-      "title": "回归分析 期末试卷(压缩包)",
+      "title": "回归分析 期末试卷（压缩包）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -151,7 +151,7 @@
       "type": "homework",
       "title": "回归分析 2025 Lab1–4 讲义与作业",
       "authors": [],
-      "notes": "仓库 README 自述中科大回归分析2025 lab 作业，答案由作者生成、不保证正确；含 lab1–lab4 讲义与作业 PDF。",
+      "notes": "仓库 README 自述中科大回归分析 2025 lab 作业，答案由作者生成、不保证正确；含 lab1–lab4 讲义与作业 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -159,7 +159,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/IrvingYou/USTC-Regression-Analysis-lab2025",
-        "note": "README“中科大回归分析2025lab作业”；文件树为 lab1–lab4 的 tutorial 与作业 PDF。"
+        "note": "README「中科大回归分析2025lab作业」；文件树为 lab1–lab4 的 tutorial 与作业 PDF。"
       },
       "locations": [
         {
@@ -239,7 +239,7 @@
     {
       "id": "intake-login-017146-05aff99924f4e5b3",
       "type": "homework",
-      "title": "回归分析 作业与习题材料(压缩包)",
+      "title": "回归分析 作业与习题材料（压缩包）",
       "authors": [],
       "notes": "",
       "coverage": {

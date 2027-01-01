@@ -23,7 +23,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6780/#review-103397",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -54,7 +54,7 @@
         "exam_form": "unknown",
         "has_solutions": true,
         "evidence_url": "https://icourse.club/course/6780/#review-103522",
-        "note": "在对应课程原帖正常登录后核对 2 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。2026-12-12 核对公开点评文字：原帖提醒 2024 年秋参考答案可能有误。 仅确认存在解答说明，未核对登录附件正文或完整性。"
+        "note": "在对应课程原帖正常登录后核对 2 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。2026-12-12 核对公开点评文字：原帖提醒 2024 年秋参考答案可能有误。 仅确认存在解答说明，未核对登录附件正文或完整性。"
       },
       "locations": [
         {
@@ -73,7 +73,7 @@
     {
       "id": "hum-017144-exam-2022-2",
       "type": "exams",
-      "title": "随机过程B 2021-2022学年第二学期期末试卷",
+      "title": "随机过程B 2021—2022 学年第二学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -85,7 +85,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2021-2022%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2022年6月14日 8:30—10:30，随机过程B。"
+        "note": "卷面：2022 年 6 月 14 日 8:30—10:30，随机过程B。"
       },
       "locations": [
         {
@@ -104,7 +104,7 @@
     {
       "id": "hum-017144-exam-2021-2",
       "type": "exams",
-      "title": "随机过程B 2020-2021学年第二学期期末试卷",
+      "title": "随机过程B 2020—2021 学年第二学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；同目录另有独立解答文件，已单独建项，本条目仅试卷本身。",
       "coverage": {
@@ -116,7 +116,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2020-2021%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2021年7月5日 8:30—10:30，随机过程B；本文件仅试题，无答案；独立解答见 hum-017144-exam-2021-2-solutions。"
+        "note": "卷面：2021 年 7 月 5 日 8:30—10:30，随机过程B；本文件仅试题，无答案；独立解答见 hum-017144-exam-2021-2-solutions。"
       },
       "locations": [
         {
@@ -135,9 +135,9 @@
     {
       "id": "hum-017144-exam-2021-2-solutions",
       "type": "exams",
-      "title": "随机过程B 2020-2021学年第二学期期末试卷解答（独立文件）",
+      "title": "随机过程B 2020—2021 学年第二学期期末试卷解答（独立文件）",
       "authors": [],
-      "notes": "独立的期末试卷解答 PDF，封面自述 2020-2021 学年第二学期，正文逐题解答；文件署名不采集。",
+      "notes": "独立的期末试卷解答 PDF，封面自述 2020—2021 学年第二学期，正文逐题解答；文件署名不采集。",
       "coverage": {
         "years": [
           2021
@@ -147,7 +147,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%20B%202020-2021%20%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7%E8%A7%A3%E7%AD%94.pdf",
-        "note": "解答封面自述 2020-2021 学年第二学期，对应试卷卷面日期 2021年7月5日；为独立文件，非试卷镜像。"
+        "note": "解答封面自述 2020—2021 学年第二学期，对应试卷卷面日期 2021 年 7 月 5 日；为独立文件，非试卷镜像。"
       },
       "locations": [
         {
@@ -166,7 +166,7 @@
     {
       "id": "hum-017144-exam-2020-1",
       "type": "exams",
-      "title": "随机过程B 2019-2020学年第一学期期末试卷",
+      "title": "随机过程B 2019—2020 学年第一学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -178,7 +178,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2019-2020%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2020年1月6日，随机过程B，半开卷。"
+        "note": "卷面：2020 年 1 月 6 日，随机过程B，半开卷。"
       },
       "locations": [
         {
@@ -197,7 +197,7 @@
     {
       "id": "hum-017144-exam-2019-2",
       "type": "exams",
-      "title": "随机过程B 2018-2019学年第二学期期末试卷",
+      "title": "随机过程B 2018—2019 学年第二学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -209,7 +209,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2018-2019%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2019年6月24日 14:30—16:30，随机过程B，半开卷。"
+        "note": "卷面：2019 年 6 月 24 日 14:30—16:30，随机过程B，半开卷。"
       },
       "locations": [
         {
@@ -228,7 +228,7 @@
     {
       "id": "hum-017144-exam-2019-1",
       "type": "exams",
-      "title": "随机过程B 2018-2019学年第一学期期末试卷",
+      "title": "随机过程B 2018—2019 学年第一学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -240,7 +240,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2018-2019%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2019年1月10日，随机过程B，半开卷。"
+        "note": "卷面：2019 年 1 月 10 日，随机过程B，半开卷。"
       },
       "locations": [
         {
@@ -259,7 +259,7 @@
     {
       "id": "mp-feixu-017144-exams-8537de",
       "type": "exams",
-      "title": "随机过程(B)2018期末考题",
+      "title": "随机过程（B）2018 期末考题",
       "authors": [],
       "notes": "目录：数学类/随机过程；随机过程(B)2018期末考题.pdf；文件页核验；卷面明确随机过程(B)，2018-01-09；无答案。",
       "coverage": {
@@ -273,7 +273,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B",
-        "note": "共2页；第1页卷头“2017--2018学年第一学期”“考试科目：随机过程（B）”“2018年1月9日，半开卷”；无答案。"
+        "note": "共 2 页；第 1 页卷头「2017--2018学年第一学期」「考试科目：随机过程（B）」「2018年1月9日，半开卷」；无答案。"
       },
       "locations": [
         {
@@ -292,7 +292,7 @@
     {
       "id": "hum-017144-exam-2018-2",
       "type": "exams",
-      "title": "随机过程B 2017-2018学年第二学期期末试卷",
+      "title": "随机过程B 2017—2018 学年第二学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -304,7 +304,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2017-2018%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2018年6月29日，随机过程B，半开卷。"
+        "note": "卷面：2018 年 6 月 29 日，随机过程B，半开卷。"
       },
       "locations": [
         {
@@ -323,7 +323,7 @@
     {
       "id": "hum-017144-exam-2018-1",
       "type": "exams",
-      "title": "随机过程B 2017-2018学年第一学期期末试卷",
+      "title": "随机过程B 2017—2018 学年第一学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -335,7 +335,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2017-2018%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2018年1月9日，随机过程B，半开卷。旧库固定 commit 副本 SHA-256 与 duxiaoyang 副本完全一致，互为镜像"
+        "note": "卷面：2018 年 1 月 9 日，随机过程B，半开卷。旧库固定 commit 副本 SHA-256 与 duxiaoyang 副本完全一致，互为镜像"
       },
       "locations": [
         {
@@ -369,7 +369,7 @@
     {
       "id": "hum-017144-exam-2017-2",
       "type": "exams",
-      "title": "随机过程B 2016-2017学年第二学期期末试卷",
+      "title": "随机过程B 2016—2017 学年第二学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -381,7 +381,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2016-2017%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2017年6月22日 8:30—10:30，随机过程B，闭卷。"
+        "note": "卷面：2017 年 6 月 22 日 8:30—10:30，随机过程B，闭卷。"
       },
       "locations": [
         {
@@ -400,7 +400,7 @@
     {
       "id": "hum-017144-exam-2017-1",
       "type": "exams",
-      "title": "随机过程B 2016-2017学年第一学期期末试卷",
+      "title": "随机过程B 2016—2017 学年第一学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -412,7 +412,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2016-2017%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2017年1月11日 8:30—10:30，随机过程B，闭卷。"
+        "note": "卷面：2017 年 1 月 11 日 8:30—10:30，随机过程B，闭卷。"
       },
       "locations": [
         {
@@ -431,7 +431,7 @@
     {
       "id": "hum-017144-exam-2016-makeup",
       "type": "exams",
-      "title": "随机过程B 2015-2016学年第二学期补考试卷",
+      "title": "随机过程B 2015—2016 学年第二学期补考试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -443,7 +443,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/%E7%9B%B8%E5%85%B3%E7%AD%94%E6%A1%88/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8BB2015-2016%E5%B9%B4%E7%AC%AC%E4%BA%8C%E5%AD%A6%E6%9C%9F%E8%A1%A5%E8%80%83%E8%AF%95%E5%8D%B7.pdf",
-        "note": "卷面：2016年6月24日，随机过程B，闭卷补考。"
+        "note": "卷面：2016 年 6 月 24 日，随机过程B，闭卷补考。"
       },
       "locations": [
         {
@@ -474,7 +474,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18997/#review-29106",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -551,7 +551,7 @@
     {
       "id": "hum-017144-exam-2022-1",
       "type": "exams",
-      "title": "随机过程B 2021-2022学年秋季学期期末试卷",
+      "title": "随机过程B 2021—2022 学年秋季学期期末试卷",
       "authors": [],
       "notes": "随机过程课程试卷 PDF；目录与学生投稿署名不额外采集。",
       "coverage": {
@@ -582,7 +582,7 @@
     {
       "id": "intake-login-017144-d57fb36e5ee1c279",
       "type": "exams",
-      "title": "随机过程B 期末试卷(年份未核实)",
+      "title": "随机过程B 期末试卷（年份未核实）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -657,7 +657,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18997/#review-94940",
-        "note": "在对应课程原帖正常登录后核对 3 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 3 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -802,7 +802,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/homework",
-        "note": "同目录试卷与 017144 随机过程B 文件 SHA 相同；homework 为教材/分章习题答案。 已匿名验证 GitHub 目录入口及目录列表；不是文件直链。"
+        "note": "同目录试卷与 017144 随机过程B 文件 SHA 相同；homework 为教材/分章习题答案。已匿名验证 GitHub 目录入口及目录列表；不是文件直链。"
       },
       "locations": [
         {
@@ -866,7 +866,7 @@
     {
       "id": "intake-login-017144-86f520cee81442f0",
       "type": "homework",
-      "title": "随机过程B 《方兆本随机过程第三版》习题答案整理(2024 版)",
+      "title": "随机过程B 《方兆本随机过程第三版》习题答案整理（2024 版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -904,7 +904,7 @@
     {
       "id": "intake-login-017144-42a13743e154864f",
       "type": "homework",
-      "title": "随机过程B 2024秋 随堂测试(原卷)",
+      "title": "随机过程B 2024 秋 随堂测试（原卷）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -916,7 +916,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/6780/#review-91494",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。共2页PDF；第1页卷头为「中国科学技术大学 2024学年秋季学期随堂测试」「考试科目：随机过程」，含7小题与三大计算证明题，无解答。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。共 2 页 PDF；第 1 页卷头为「中国科学技术大学 2024学年秋季学期随堂测试」「考试科目：随机过程」，含 7 小题与三大计算证明题，无解答。"
       },
       "locations": [
         {
@@ -947,7 +947,7 @@
     {
       "id": "intake-login-017144-2ac8615734047aa5",
       "type": "homework",
-      "title": "随机过程B 教材第三版课后习题答案整理(2023修订)",
+      "title": "随机过程B 教材第三版课后习题答案整理（2023 修订）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -959,7 +959,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6780/#review-91494",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。共60页PDF；第1页标注教材第三版答案整理（2023年10月修订）及第1—4章目录，第2页起为第一章引论1.1、1.2题题干与完整证明求解。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。共 60 页 PDF；第 1 页标注教材第三版答案整理（2023 年 10 月修订）及第 1—4 章目录，第 2 页起为第一章引论 1.1、1.2 题题干与完整证明求解。"
       },
       "locations": [
         {
@@ -985,7 +985,7 @@
     {
       "id": "intake-login-017144-cccfa155c37c9f7e",
       "type": "homework",
-      "title": "随机过程B 教材课后习题解析(2018未完成版)",
+      "title": "随机过程B 教材课后习题解析（2018 未完成版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -997,7 +997,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/6780/#review-91494",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。共49页PDF；第1页封面标明「随机过程习题解析（未完成版）」及日期2018-01-09，第2—3页包含第一章1.1—1.5题完整题干与解答。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。共 49 页 PDF；第 1 页封面标明「随机过程习题解析（未完成版）」及日期 2018-01-09，第 2—3 页包含第一章 1.1—1.5 题完整题干与解答。"
       },
       "locations": [
         {
@@ -1257,7 +1257,7 @@
       "type": "study",
       "title": "随机过程复习与总结",
       "authors": [],
-      "notes": "USTC-Resource/USTC-Course 仓库随机过程 notes 目录，含复习.pdf 与随机过程总结；同目录试卷文件与随机过程B 2017-2018第一学期试卷 SHA 相同，确认课程归属。",
+      "notes": "USTC-Resource/USTC-Course 仓库随机过程 notes 目录，含复习.pdf 与随机过程总结；同目录试卷文件与随机过程B 2017—2018 第一学期试卷 SHA 相同，确认课程归属。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1265,7 +1265,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/USTC-Resource/USTC-Course/tree/master/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B/notes",
-        "note": "同目录试卷与 017144 随机过程B 文件 SHA 相同；notes 为课程复习/总结。 已匿名验证 GitHub 目录入口及目录列表；不是文件直链。"
+        "note": "同目录试卷与 017144 随机过程B 文件 SHA 相同；notes 为课程复习/总结。已匿名验证 GitHub 目录入口及目录列表；不是文件直链。"
       },
       "locations": [
         {
@@ -1314,7 +1314,7 @@
     {
       "id": "intake-login-017144-3441107bb13c7ad5",
       "type": "study",
-      "title": "随机过程B 考前复习大抄(两页手写整理)",
+      "title": "随机过程B 考前复习大抄（两页手写整理）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1352,7 +1352,7 @@
       "type": "study",
       "title": "随机过程B：学习资料（12 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：第1章 引论（课件）、第2章 Poisson 过程（课件）、第3章 Markov 过程（课件）、第4章 平稳过程（课件）、第5章 Brown 运动与 Ito 积分（课件）、随机过程 大抄、A4 复习纸（其一）、A4 复习纸（其二）、大抄（其一）、大抄（其二）、随机过程B 期末考试指导、随机过程B 期末考试指导（补充）。",
+      "notes": "原帖附件主题：第 1 章 引论（课件）、第 2 章 Poisson 过程（课件）、第 3 章 Markov 过程（课件）、第 4 章 平稳过程（课件）、第 5 章 Brown 运动与 Ito 积分（课件）、随机过程 大抄、A4 复习纸（其一）、A4 复习纸（其二）、大抄（其一）、大抄（其二）、随机过程B 期末考试指导、随机过程B 期末考试指导（补充）。",
       "coverage": {
         "years": [],
         "academic_years": [],
