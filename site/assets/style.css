@@ -1598,6 +1598,13 @@
     font-size: 12px;
   }
 
+  .announcement-site-link {
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
   .announcement-project-actions {
     display: flex;
     flex-wrap: wrap;
