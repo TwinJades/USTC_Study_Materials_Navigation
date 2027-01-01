@@ -2533,7 +2533,7 @@ test(
 
     await setQuery('MATH1001 光学');
     await cdp.waitFor(
-      `document.querySelectorAll('#course-list .resource-result-item').length === 1`,
+      `new URLSearchParams(location.search).get('q') === 'MATH1001 光学' && document.querySelectorAll('#course-list .resource-result-item').length === 1`,
     );
     assert.equal(
       await cdp.evaluate(
@@ -2550,7 +2550,7 @@ test(
 
     await setQuery('MATH1001 2020 解答');
     await cdp.waitFor(
-      `document.querySelectorAll('#course-list .resource-result-item').length === 1`,
+      `new URLSearchParams(location.search).get('q') === 'MATH1001 2020 解答' && document.querySelectorAll('#course-list .resource-result-item').length === 1`,
     );
     assert.equal(
       await cdp.evaluate(
@@ -2563,7 +2563,7 @@ test(
     // 预置「仅看含解答」偏好，验证跳转无解答资料深链时自动恢复显示并高亮定位。
     await setQuery('MATH1001 光学');
     await cdp.waitFor(
-      `document.querySelector('#course-list .resource-result-item')?.dataset.resourceId === 'res-m1001-optics'`,
+      `new URLSearchParams(location.search).get('q') === 'MATH1001 光学' && document.querySelector('#course-list .resource-result-item')?.dataset.resourceId === 'res-m1001-optics'`,
     );
     await cdp.evaluate(`localStorage.setItem('ustc-course-nav.course.only-solution', 'true')`);
     await cdp.evaluate(`document.querySelector('#course-list .resource-result-link').click()`);
