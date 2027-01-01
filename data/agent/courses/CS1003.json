@@ -385,7 +385,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A12020%E7%A7%8B%E5%AD%A3%E6%9C%9F%E6%9C%AB%E8%80%83.pdf",
-        "note": "按目录文件名核验年份与卷型"
+        "note": "12 页 A 卷，单选 25 题、编程 3 题，另有孙旭磊整理的答案；与 8 页《程序设计Ⅰ》不是同一套。"
       },
       "locations": [
         {
@@ -426,7 +426,7 @@
           ]
         }
       ],
-      "verified_at": "2026-11-20"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-exam-guch-cs1003-programdesign2020-pdf",

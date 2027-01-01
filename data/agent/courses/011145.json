@@ -426,17 +426,17 @@
       "authors": [
         "lrel7"
       ],
-      "notes": "2064 个文件（tree 实际读取）；目录 仓库根",
+      "notes": "卢建良班课程实验，按仓库 README 核对。",
       "coverage": {
         "years": [
-          2023
+          2024
         ],
         "academic_years": [],
         "exam_kind": null,
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/lrel7/USTC-COD-SP24/tree/master/",
-        "note": "年份取文件/目录名中的四位年份，仅作范围参考"
+        "note": "仓库 README 明示 2024 春卢建良班课程实验。缓存目录的 2023.1 是 Vivado 软件版本，不是开课年。"
       },
       "locations": [
         {
@@ -450,7 +450,7 @@
           "page_kind": null
         }
       ],
-      "verified_at": "2026-11-18"
+      "verified_at": "2027-01-01"
     },
     {
       "id": "computing-projects-gh-course-materials-011145",

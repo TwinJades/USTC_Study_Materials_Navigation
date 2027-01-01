@@ -763,6 +763,150 @@ test('秋季学期跨年不算矛盾；真正的年份冲突保留 unknown', () 
   assert.ok(clash.issues.some((issue) => issue.code === 'term-year-mismatch'));
 });
 
+test('跨学年目录只给范围；卷面和文件名相冲突时需要当前年份的正文证据', () => {
+  const sample = resource({
+    id: 'exam',
+    title: '期末',
+    notes: '行年份：2023 秋-2024 春；',
+    coverage: { years: [2024], exam_kind: 'final', note: '卷面/首页学期：2024 春；' },
+  });
+  const initial = run({ resources: [sample] });
+  assert.equal(initial.resources[0].coverage.term, 'spring');
+  assert.deepEqual(initial.issues, []);
+  sample.locations[0].download_url = 'https://example.org/23SpFinal.pdf';
+  const fact = {
+    kind: 'fact',
+    id: 'date',
+    ref: 'exam',
+    checked_at: '2027-01-01',
+    round: 2,
+    actor: ACTOR,
+    set: { exam_year: 2024, term: 'spring' },
+    evidence: evidence('entry', sample.locations[0].download_url, '标题写 2024'),
+  };
+  const review = () => run({ resources: [sample], review: { records: [fact] } });
+  assert.ok(review().issues.some((i) => i.code === 'term-year-mismatch'));
+  fact.evidence = evidence('body', sample.locations[0].download_url, '卷首 2024-06-17');
+  assert.deepEqual(review().issues, []);
+  sample.coverage.years = [2025];
+  assert.ok(review().issues.some((i) => i.code === 'term-year-mismatch'));
+});
+
+test('已核实题解合一的卷套不反配给同年另一班，未配对的答案仍提示', () => {
+  const resources = ['同班题卷（含解答）', '另一班题卷', '独立参考答案'].map((title, i) =>
+    resource({
+      id: String(i),
+      title,
+      coverage: { years: [2024], exam_kind: 'midterm' },
+      locations: [location({ page_url: `https://example.org/${i}.pdf`, page_kind: 'file' })],
+    }),
+  );
+  const record = {
+    id: 'joint',
+    kind: 'fact',
+    ref: '0#0',
+    checked_at: '2027-01-01',
+    round: 2,
+    actor: ACTOR,
+    file: { role: 'combined' },
+    evidence: evidence('body', 'https://example.org/0.pdf', '题后有解答'),
+  };
+  const result = run({ resources, review: { records: [record] } });
+  assert.deepEqual(
+    result.issues.filter((i) => i.code === 'candidate-set').map((i) => i.refs),
+    [['2', '0', '1']],
+  );
+});
+test('同帖不同附件共用原帖入口但保留各自摘要和登录要求', () => {
+  const resources = ['a', 'b'].map((id) =>
+    resource({
+      id,
+      locations: [
+        location({
+          page_kind: 'page',
+          access: 'login',
+          attachment_snapshots: [{ sha256: SHA(id), bytes: 100, checked_at: '2026-12-01' }],
+        }),
+      ],
+    }),
+  );
+  const result = run({ resources });
+  assert.equal(result.entries.length, 1);
+  assert.deepEqual(result.files.map((f) => f.attachment_snapshots[0].sha256).sort(), [
+    SHA('a'),
+    SHA('b'),
+  ]);
+  assert.equal(result.entries[0].file_ids.length, 2);
+  assert.ok(
+    result.resources.every(
+      (r) => r.locations[0].access === 'login' && !r.locations[0].download_url,
+    ),
+  );
+});
+
+test('错卷判定只排除指定题面，来源变化后重新排队', () => {
+  const resources = ['答案', '正考', '补考'].map((id) =>
+    resource({
+      id,
+      title: id,
+      coverage: { years: [2021], exam_kind: 'final' },
+      locations: [location({ page_url: `https://example.org/${id}` })],
+    }),
+  );
+  const relation = {
+    id: 'negative',
+    kind: 'relation',
+    type: 'different_set',
+    from: '答案',
+    to: '正考',
+    checked_at: '2027-01-01',
+    round: 2,
+    actor: ACTOR,
+    bindings: { '正考#0': 'https://example.org/正考' },
+    evidence: evidence('body', 'https://example.org/正考', '题型不同'),
+  };
+  const review = () => run({ resources, review: { records: [relation] } });
+  assert.deepEqual(review().issues.find((i) => i.code === 'candidate-set').refs, ['答案', '补考']);
+  resources[1].locations[0].page_url = 'https://example.org/new';
+  const changed = review();
+  assert.ok(
+    changed.issues.some((i) => i.code === 'review-source-changed' && i.severity === 'escalate'),
+  );
+  assert.deepEqual(changed.issues.find((i) => i.code === 'candidate-set').refs, [
+    '答案',
+    '正考',
+    '补考',
+  ]);
+});
+
+test('分组时主条目的文件事实不能套给成员同编号入口', () => {
+  const resources = ['paper', 'another'].map((id) =>
+    resource({ id, locations: [location({ download_url: `https://example.org/${id}.pdf` })] }),
+  );
+  const base = {
+    checked_at: '2027-01-01',
+    round: 2,
+    actor: ACTOR,
+    evidence: evidence('body', 'https://example.org/paper.pdf', '已核题面'),
+  };
+  const result = run({
+    resources,
+    review: {
+      records: [
+        { ...base, id: 'g', kind: 'group', primary: 'paper', members: ['another'] },
+        { ...base, id: 'r', kind: 'fact', ref: 'paper#0', file: { role: 'combined' } },
+      ],
+    },
+  });
+  const item = result.resources[0];
+  assert.equal(item.versions[0].role, 'combined');
+  assert.notEqual(item.versions[1].role, 'combined');
+  assert.deepEqual(
+    result.ledger.find((e) => e.legacy_id === 'another' && e.kind === 'location').evidence_refs,
+    [],
+  );
+});
+
 test('data/evidence 按证据范围进入审计：目录教师停在入口，卷内页码记正文', () => {
   const evidenced = withEvidence(
     [

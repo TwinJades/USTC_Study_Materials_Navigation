@@ -188,6 +188,42 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "mp-uexam-017063-2024-final-2024sstatfinal",
+      "type": "exams",
+      "title": "数理统计 2024 春期末（含原题与参考答案）",
+      "authors": [],
+      "notes": "试卷合集站收录的 数理统计 试卷；年份按卷面、链接标签或目录页行确认。",
+      "coverage": {
+        "years": [
+          2024
+        ],
+        "academic_years": [],
+        "exam_kind": "final",
+        "exam_form": "original",
+        "has_solutions": true,
+        "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
+        "note": "卷首为 2024 年 6 月 28 日，8 页题面与参考答案合一。与原帖附件非同一字节。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-math-exam",
+          "page_url": "https://ustcmathexam.github.io/ProbStat/",
+          "download_page": null,
+          "download_url": "https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "f396c92294652ba84cdafbfeba29bd669d92b8f4eb68ef29cb57536b4891d5b0",
+            "bytes": 1871984,
+            "checked_at": "2026-11-23"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
+    },
+    {
       "id": "intake-login-017063-95d99522e7ec5a3f",
       "type": "exams",
       "title": "数理统计 2024 春期中考试试卷（2024-04-19 原卷）",
@@ -277,42 +313,6 @@
         }
       ],
       "verified_at": "2026-11-20"
-    },
-    {
-      "id": "mp-uexam-017063-2024-final-2024sstatfinal",
-      "type": "exams",
-      "title": "数理统计 2024 期末",
-      "authors": [],
-      "notes": "试卷合集站收录的 数理统计 试卷；年份按卷面、链接标签或目录页行确认。",
-      "coverage": {
-        "years": [
-          2024
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "original",
-        "has_solutions": null,
-        "evidence_url": "https://ustcmathexam.github.io/ProbStat/",
-        "note": "课程目录页：https://ustcmathexam.github.io/ProbStat/；表头列：期末考试；行年份：2024；文件：2024Sstatfinal.pdf；完整文件 SHA-256 f396c92294652ba8…，1871984 字节"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-math-exam",
-          "page_url": "https://ustcmathexam.github.io/ProbStat/",
-          "download_page": null,
-          "download_url": "https://ustcmathexam.github.io/USTC/2024Sstatfinal.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "f396c92294652ba84cdafbfeba29bd669d92b8f4eb68ef29cb57536b4891d5b0",
-            "bytes": 1871984,
-            "checked_at": "2026-11-23"
-          }
-        }
-      ],
-      "verified_at": "2026-11-23"
     },
     {
       "id": "intake-login-017063-46016a07833db6e5",

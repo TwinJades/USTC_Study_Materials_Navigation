@@ -46,42 +46,6 @@
       "verified_at": "2026-12-12"
     },
     {
-      "id": "mp-uexam-phys1004a-2026-final-8050d0",
-      "type": "exams",
-      "title": "电磁学 2026 期末",
-      "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：潘海俊 & 邓友金（A）；文件：26SpEMAFinalPHJ.pdf",
-      "coverage": {
-        "years": [
-          2026
-        ],
-        "academic_years": [],
-        "exam_kind": "final",
-        "exam_form": "unknown",
-        "has_solutions": null,
-        "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：潘海俊 & 邓友金（A）；文件：26SpEMAFinalPHJ.pdf；无文本层（扫描件）；抽读前 3 页（共 6 页），全文未逐页核验"
-      },
-      "locations": [
-        {
-          "source_id": "ustc-phy-exam",
-          "page_url": "https://ustcphyexam.github.io/JuniorPhy/",
-          "download_page": null,
-          "download_url": "https://ustcphyexam.github.io/USTC/26SpEMAFinalPHJ.pdf",
-          "access": "public",
-          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
-          "page_kind": null,
-          "file_snapshot": {
-            "sha256": "7fe7d9bd269e9879525959ea12da29475c88229b8edc573df77afa22670a9d1f",
-            "bytes": 1696567,
-            "checked_at": "2026-11-19"
-          }
-        }
-      ],
-      "verified_at": "2026-11-18"
-    },
-    {
       "id": "mp-uexam-phys1004a-2026-midterm-0f560a",
       "type": "exams",
       "title": "电磁学 2026 期中",
@@ -191,6 +155,44 @@
         }
       ],
       "verified_at": "2026-12-12"
+    },
+    {
+      "id": "mp-uexam-phys1004a-2026-final-8050d0",
+      "type": "exams",
+      "title": "电磁学 A 2026 春期末（目录标注潘海俊、邓友金）",
+      "authors": [],
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：潘海俊 & 邓友金（A）；文件：26SpEMAFinalPHJ.pdf",
+      "coverage": {
+        "years": [
+          2026
+        ],
+        "academic_years": [
+          "2025-2026"
+        ],
+        "exam_kind": "final",
+        "exam_form": "unknown",
+        "has_solutions": false,
+        "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
+        "note": "卷首为 2025—2026 学年第二学期。扫描件可见第 1—5、7 页，未附解答；教师按目录并列标注，非卷面署名。"
+      },
+      "locations": [
+        {
+          "source_id": "ustc-phy-exam",
+          "page_url": "https://ustcphyexam.github.io/JuniorPhy/",
+          "download_page": null,
+          "download_url": "https://ustcphyexam.github.io/USTC/26SpEMAFinalPHJ.pdf",
+          "access": "public",
+          "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
+          "page_kind": null,
+          "file_snapshot": {
+            "sha256": "7fe7d9bd269e9879525959ea12da29475c88229b8edc573df77afa22670a9d1f",
+            "bytes": 1696567,
+            "checked_at": "2026-11-19"
+          }
+        }
+      ],
+      "verified_at": "2027-01-01"
     },
     {
       "id": "mp-uexam-phys1004a-2024-midterm-a8a091",
