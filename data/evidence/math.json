@@ -1,0 +1,277 @@
+[
+  {
+    "id": "mp-feixu-001505-exams-046150",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/2019-2020%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0%28A%29%E6%9C%9F%E6%9C%AB%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "f646ea946c0e69ff57e2848aedd95f2405812160c9e4839790251ba0ba02ad5b",
+      "bytes": 2121387,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-0b49a0",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件文本层（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "d35c0dcd4b6923388ebb088bc20464cdbdba4163d6970630fbdb1b4ab54f15c5",
+      "bytes": 104571,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-132f26",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "solution",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 5 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "043efe501aabd7af2ef4d5a841345da6ad0e215a22931f78ab5996b37bc292f3",
+      "bytes": 1449342,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-1f40ce",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2017%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "d9a625f794cce21a6ad77c018f6694008e823d9c5f17800879ba6e230ac9da0c",
+      "bytes": 367016,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-252768",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2017%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "10ba824905737fb14aaaa7c12fa6755dd8bc4c3d44fe5da6b3222eeda82da80a",
+      "bytes": 312895,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-2d6c5f",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 5 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "53ac79a6f7da95a47a543a6cbb7511bff27376c10727a346a4663022bddc6d75",
+      "bytes": 301028,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-379dc1",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2025%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "a876a37f13993c2020cda6ffe7870c20b833ed4a94cd56a7b12f0bfa0602b3b9",
+      "bytes": 346191,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-41825e",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2023%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "2373885505d4438e71d91611ee39b0935ae66d9710f01ef7ec9232877d141de7",
+      "bytes": 576545,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-4debfc",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2024%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "8aad68d305f9c496ef1fcde141880587cfe296baa79d2e80d2bf2555e82e87d7",
+      "bytes": 272659,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-68c10c",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "487c8a26bcf9b018adb8739e39203b90159356a071bc4e01d28048fe7b960fc0",
+      "bytes": 329911,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-9f734c",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2019%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
+    "role": "solution",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "fa370d280a91fdc3dfa8633f5f6189626322fa5919e5d780ae0d7a48cf364d67",
+      "bytes": 3480994,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-aa15a9",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E8%A7%A3%E6%9E%90%E4%B8%8E%E8%AF%84%E5%88%86%E7%BB%86%E5%88%99.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "53b23cbd594fad006db511ca93baa9869a793037a227d6b81756f787060ed365",
+      "bytes": 372217,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-c6d040",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2025%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90B1%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "8966b9d764951b8443e94923d284dc28ffc46e9bb662afd3d4ff6fee17572201",
+      "bytes": 334863,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1006-exams-cc8ebb",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E7%A7%8B%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B1%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "c854197eea61e6e795bc79f3fa78bd1683f471d94cd5bc6fbe0105ce1bc8193d",
+      "bytes": 304672,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1007-exams-1306e5",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2019%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件文本层（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "662cc4bacaafdc2b43bce44aa9c94c8f64cb996029a74eb142da430aeaba9df4",
+      "bytes": 275104,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1007-exams-d15e58",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "b8cf6d7b29fbf19bcb18eae2a7ba3cf1c8784da7fa84472ca061399c2bbd871a",
+      "bytes": 347028,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1007-exams-e8642a",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "845eeb77ed58777b61440705da411c43eb9d2e967b33b6fbd92a1afad7a8dde8",
+      "bytes": 349325,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math1007-exams-f60b1b",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 6 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "fe07dc11406be0a69faea9938a88d15e56e3825d89d356f00053e543e9c99e24",
+      "bytes": 346966,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-math2004-exams-3fe7ac",
+    "url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%802025%E5%B9%B4%E6%9C%9F%E6%9C%ABA%E5%8D%B7%20-%20%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "9e54a8bad52c0af4ecd999e12593058d1c98bd90703261ffe7a8d9d5e87633ef",
+      "bytes": 318557,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-phys1001a-exams-4cdd45",
+    "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2024-2025%E7%A7%8B%E5%AD%A3%E5%AD%A6%E6%9C%9F%20%E5%8A%9B%E5%AD%A6A%28AH%20AL%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+    "role": "solution",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 3 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "8837d1161da83a42de1ba77b5b5751829e05e6e8dd4ac0d1db4b04e77d2932fb",
+      "bytes": 815698,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-phys1001b-exams-03327c",
+    "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2022%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 10 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "15fb370be57cfb276ccde802a04ecb459ab5b037f4ff57d0a537c7169976f95a",
+      "bytes": 1106137,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-phys1001b-exams-3210c4",
+    "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2021%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 11 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "bd8256501f2a7ae7aa4e36a25be121d6fc95a6622e20d9fdfc51ed746dcba046",
+      "bytes": 625891,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-phys1001b-exams-c70090",
+    "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2020%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 5 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "85d5bc9efe51ea88615ecd16ee20336f6e9235209000d4c70abadc95ea020f1d",
+      "bytes": 744623,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-phys1001b-exams-f9b7b1",
+    "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2024%E5%8A%9B%E5%AD%A6B%E7%AD%94%E6%A1%88.pdf",
+    "role": "solution",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 4 页）：可见作答或给分细则，未确认独立题面；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "23c24206341b6b8b171166d7227b4d9d7cba870e03e6eba1ec055a8c252a87a9",
+      "bytes": 581196,
+      "checked_at": "2026-12-12"
+    }
+  },
+  {
+    "id": "mp-feixu-phys1003a-exams-1c6317",
+    "url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%85%89%E5%AD%A6/%E5%85%89%E5%AD%A6A2022-2023%E5%AD%A6%E5%B9%B4%E7%AC%AC%E4%B8%80%E5%AD%A6%E6%9C%9F%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E8%AF%95%E5%8D%B7%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "role": "combined",
+    "basis": "2026-12-12 核对原件已有 OCR 摘录（共 8 页）：可见试题及解答或评分说明；不据此判断答案完整性或官方身份。",
+    "sample": {
+      "sha256": "e40d6cc279502ea51ab8d085b9e42b42699879c99a215ed03338c06497894466",
+      "bytes": 22950236,
+      "checked_at": "2026-12-12"
+    }
+  }
+]
