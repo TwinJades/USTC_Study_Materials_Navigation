@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="管理本机保存的课程收藏、资料、学习进度、个人笔记与浏览历史；只保存在当前浏览器。"
+    />
+    <title>我的书架 · 也西书架</title>
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <script>
+      try {
+        var t = localStorage.getItem('ustc-course-nav.theme');
+        document.documentElement.dataset.theme = t === 'dark' || t === 'system' ? t : 'light';
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/shelf.css" />
+    <link rel="stylesheet" href="assets/discovery.css" />
+    <meta name="referrer" content="no-referrer" />
+    <script type="module" src="assets/mode.mjs"></script>
+    <script type="module" src="assets/announcements.mjs"></script>
+    <script type="module" src="assets/shelf-page.mjs"></script>
+    <script type="module" src="assets/offline.mjs"></script>
+  </head>
+  <body data-page="shelf">
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <p class="brand">
+          <a href="./">
+            <img class="brand-logo" src="assets/logo.png" alt="" width="28" height="28" />
+            <svg
+              class="brand-slash"
+              viewBox="0 0 16 22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.35"
+              aria-hidden="true"
+            >
+              <path d="M13 2L3 20"></path>
+            </svg>
+            <span class="brand-text">也西书架</span>
+          </a>
+        </p>
+        <nav class="site-nav" aria-label="主导航">
+          <div class="nav-icon-group">
+            <button
+              type="button"
+              class="icon-circle-btn announcement-toggle"
+              aria-label="公告栏"
+              title="公告栏"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-controls="announcements"
+              hidden
+            >
+              <svg
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6.5 2.75V6.25M13.5 2.75V6.25"></path>
+                <rect x="2.75" y="6.25" width="14.5" height="10.75" rx="2"></rect>
+                <path d="M6 10.25h8M6 13.5h5.25"></path>
+              </svg>
+            </button>
+            <button
+              type="button"
+              class="icon-circle-btn theme-icon-btn"
+              data-theme-toggle
+              aria-label="切换外观主题"
+              hidden
+            >
+              <svg
+                class="icon-theme-light"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="10" cy="10" r="3.5"></circle>
+                <path
+                  d="M10 2.5v1.5M10 16v1.5M2.5 10H4M16 10h1.5M4.7 4.7l1.05 1.05M14.25 14.25l1.05 1.05M15.3 4.7l-1.05 1.05M5.75 14.25l-1.05 1.05"
+                ></path>
+              </svg>
+              <svg
+                class="icon-theme-dark"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M16.2 12.6A6.8 6.8 0 0 1 7.4 3.8a7 7 0 1 0 8.8 8.8Z"></path>
+              </svg>
+              <svg
+                class="icon-theme-system"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2.75" y="3.5" width="14.5" height="9.75" rx="1.6"></rect>
+                <path d="M7.5 16.5h5M10 13.25v3.25"></path>
+              </svg>
+            </button>
+          </div>
+          <a href="./">课程目录</a>
+          <a href="shelf.html" aria-current="page">我的书架</a>
+          <a href="sources.html">来源与致谢</a>
+          <a href="insights.html">收录看板</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="page-top-bar">
+        <p class="breadcrumb"><a href="./">← 返回课程目录</a></p>
+      </div>
+
+      <header class="page-hero shelf-hero">
+        <div class="hero-main">
+          <h1 id="shelf-title" tabindex="-1">我的书架</h1>
+          <p class="intro">
+            收藏的课程、资料、学习进度和个人笔记只保存在这台设备的浏览器里。换设备或清除浏览器数据前，建议先在下方导出备份。
+          </p>
+        </div>
+      </header>
+
+      <p id="shelf-error" class="load-error" role="alert" hidden></p>
+      <p id="shelf-status" class="shelf-status" role="status" aria-live="polite"></p>
+
+      <nav class="shelf-nav" aria-label="书架分区">
+        <a href="#shelf-courses">我的课程</a>
+        <a href="#shelf-resources">收藏的资料</a>
+        <a href="#shelf-review">复习清单</a>
+        <a href="#shelf-transfer">导入与备份</a>
+        <a href="#shelf-privacy">历史与隐私</a>
+      </nav>
+
+      <section id="shelf-courses" class="shelf-section" aria-labelledby="shelf-courses-heading">
+        <div class="shelf-section-head">
+          <h2 id="shelf-courses-heading">我的课程</h2>
+          <div id="shelf-course-tools" class="shelf-tools"></div>
+        </div>
+        <div id="shelf-course-body"></div>
+      </section>
+
+      <section id="shelf-resources" class="shelf-section" aria-labelledby="shelf-resources-heading">
+        <div class="shelf-section-head">
+          <h2 id="shelf-resources-heading">收藏的资料</h2>
+        </div>
+        <div id="shelf-resource-body"></div>
+      </section>
+
+      <section id="shelf-review" class="shelf-section" aria-labelledby="shelf-review-heading">
+        <div class="shelf-section-head">
+          <h2 id="shelf-review-heading">复习清单</h2>
+          <div id="shelf-review-tools" class="shelf-tools"></div>
+        </div>
+        <form id="shelf-review-filters" class="shelf-filters" aria-label="复习清单筛选"></form>
+        <p id="shelf-review-summary" class="shelf-summary"></p>
+        <div id="shelf-review-body"></div>
+      </section>
+
+      <section id="shelf-transfer" class="shelf-section" aria-labelledby="shelf-transfer-heading">
+        <div class="shelf-section-head">
+          <h2 id="shelf-transfer-heading">导入与备份</h2>
+        </div>
+
+        <div class="shelf-panel">
+          <h3>批量导入课程</h3>
+          <p class="shelf-hint">
+            每行一门课，可以写课号、「课号
+            课名」或课名；同名课程或课号与课名对不上时，预览里会让你选择。
+          </p>
+          <label class="shelf-field" for="shelf-import-text">
+            粘贴课号或课名
+            <textarea
+              id="shelf-import-text"
+              rows="5"
+              spellcheck="false"
+              placeholder="001046 数值分析&#10;MATH1001&#10;量子物理"
+            ></textarea>
+          </label>
+          <div class="shelf-tools">
+            <button type="button" class="secondary" id="shelf-import-preview">预览</button>
+            <label class="shelf-field shelf-field-inline" for="shelf-import-group">
+              导入到分组（可选）
+              <input
+                id="shelf-import-group"
+                type="text"
+                maxlength="24"
+                placeholder="例如 2026 春"
+              />
+            </label>
+          </div>
+          <div id="shelf-import-result" class="shelf-result"></div>
+        </div>
+
+        <div class="shelf-panel">
+          <h3>导出与分享</h3>
+          <div class="shelf-tools">
+            <label class="shelf-check" for="shelf-export-notes">
+              <input id="shelf-export-notes" type="checkbox" checked />
+              备份包含个人笔记
+            </label>
+            <label class="shelf-field shelf-field-inline" for="shelf-export-note">
+              备份备注（可选）
+              <input id="shelf-export-note" type="text" maxlength="120" />
+            </label>
+          </div>
+          <div class="shelf-tools">
+            <button type="button" class="secondary" id="shelf-export-download">
+              下载 JSON 备份
+            </button>
+            <button type="button" class="secondary" id="shelf-export-copy">复制 JSON</button>
+            <button type="button" class="secondary" id="shelf-share-copy">复制纯课号</button>
+          </div>
+          <p class="shelf-hint">纯课号不含课名、笔记和进度，适合发给别人再粘贴导入。</p>
+        </div>
+
+        <div class="shelf-panel">
+          <h3>导入备份</h3>
+          <div class="shelf-field shelf-field-file">
+            <label for="shelf-backup-file">选择备份文件</label>
+            <input id="shelf-backup-file" type="file" accept=".json,application/json" />
+            <p id="shelf-backup-file-name" class="shelf-hint"></p>
+          </div>
+          <label class="shelf-field" for="shelf-backup-text">
+            或粘贴备份内容
+            <textarea id="shelf-backup-text" rows="4" spellcheck="false"></textarea>
+          </label>
+          <div class="shelf-tools">
+            <button type="button" class="secondary" id="shelf-backup-check">校验备份</button>
+          </div>
+          <div id="shelf-backup-result" class="shelf-result"></div>
+        </div>
+      </section>
+
+      <section id="shelf-privacy" class="shelf-section" aria-labelledby="shelf-privacy-heading">
+        <div class="shelf-section-head">
+          <h2 id="shelf-privacy-heading">历史与隐私</h2>
+        </div>
+        <div class="shelf-panel">
+          <label class="shelf-check" for="shelf-history-toggle">
+            <input id="shelf-history-toggle" type="checkbox" />
+            记录最近搜索和课程访问
+          </label>
+          <p class="shelf-hint">
+            关闭后不再记录，并立即清空已有的访问记录；收藏、笔记和进度不受影响。
+          </p>
+          <div id="shelf-history-body"></div>
+        </div>
+        <div class="shelf-panel">
+          <h3>清理本地数据</h3>
+          <p id="shelf-storage-summary" class="shelf-hint"></p>
+          <div class="shelf-tools">
+            <button type="button" class="secondary" id="shelf-clear-shelf">
+              清空书架、笔记与进度
+            </button>
+            <button type="button" class="secondary" id="shelf-clear-all">
+              清除本站全部本地记录
+            </button>
+          </div>
+          <p class="shelf-hint">
+            「全部本地记录」还包括外观主题、显示模式、筛选偏好和公告已读状态；清除时一并注销本站的离线缓存（只影响本站，不影响其它网站和应用），随后页面重新加载并恢复默认设置。
+          </p>
+        </div>
+      </section>
+
+      <noscript>
+        <p class="load-error">书架页面需要启用 JavaScript 才能读取本机保存的记录。</p>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-notes">
+          <p>资料均直达原站，版权归原作者所有。</p>
+          <p>
+            <a href="https://yexibookshelf.stoneyu.cn/" rel="noreferrer">镜像站</a> ·
+            <a href="data/LICENSE.txt">许可与复用</a> ·
+            <a href="shelf.html" aria-current="page">管理本地记录</a>
+          </p>
+          <p>
+            <a href="sources.html">来源与致谢</a> · 如果这个项目对你有帮助，欢迎到<a
+              href="https://github.com/TwinJades/USTC_Study_Materials_Navigation"
+              >我的仓库</a
+            >点一颗 Star 支持，谢谢！
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="shelf-confirm" class="shelf-dialog" aria-labelledby="shelf-confirm-title">
+      <form method="dialog">
+        <h2 id="shelf-confirm-title">请确认</h2>
+        <p id="shelf-confirm-text"></p>
+        <div class="shelf-tools shelf-dialog-actions">
+          <button type="submit" value="cancel" class="secondary" autofocus>取消</button>
+          <button type="submit" value="ok" class="primary" id="shelf-confirm-ok">确认</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

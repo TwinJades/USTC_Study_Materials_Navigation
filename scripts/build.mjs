@@ -11,6 +11,11 @@
 import { createHash } from 'node:crypto';
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { withCourseHistory } from './lib/course-history.mjs';
+import historySources from '../data/course-history-sources.json' with { type: 'json' };
+import { discoveryFiles } from './lib/discovery.mjs';
+import { publishingFiles } from './lib/publishing.mjs';
+import { insightsFiles } from './lib/insights.mjs';
 import { fileURLToPath } from 'node:url';
 
 import {
@@ -606,28 +611,20 @@ function buildCourseCountsIndex(catalog) {
 
 function buildAgentFiles(catalog) {
   const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
+  const hashes = Object.create(null);
   const courseFiles = catalog.courses.map((course) => {
-    const sources = Object.fromEntries(
-      course.resources.flatMap(({ locations }) =>
-        locations.map(({ source_id }) => [source_id, sourceNames.get(source_id)]),
-      ),
-    );
+    const sources = Object.create(null);
+    for (const { locations } of course.resources) {
+      for (const { source_id } of locations) sources[source_id] = sourceNames.get(source_id);
+    }
     const content = serializeJson({
       schema_version: 1,
       ...course,
       sources,
     });
-    return {
-      code: course.code,
-      file: `data/agent/courses/${encodeURIComponent(course.code)}.json`,
-      content,
-      sha256: createHash('sha256').update(content, 'utf8').digest('hex'),
-    };
+    hashes[course.code] = createHash('sha256').update(content).digest('hex');
+    return [`data/agent/courses/${encodeURIComponent(course.code)}.json`, content];
   });
-  const courseHashes = {
-    schema_version: 1,
-    hashes: Object.fromEntries(courseFiles.map(({ code, sha256 }) => [code, sha256])),
-  };
   return [
     [
       'data/agent/index.json',
@@ -641,8 +638,8 @@ function buildAgentFiles(catalog) {
       }),
     ],
     ['data/agent/course-counts.json', serializeJson(buildCourseCountsIndex(catalog))],
-    ['data/agent/course-hashes.json', serializeJson(courseHashes)],
-    ...courseFiles.map(({ file, content }) => [file, content]),
+    ['data/agent/course-hashes.json', serializeJson({ schema_version: 1, hashes })],
+    ...courseFiles,
   ];
 }
 
@@ -734,19 +731,32 @@ async function main() {
     if (!ledger.ok) throw Error(`重整对账失败：${JSON.stringify(ledger.problems.slice(0, 5))}`);
     pageCatalog = buildCatalog({ ...dataset, resources: result.resources });
   }
-  const pageData = buildPageData(pageCatalog);
+  const history = await readFile(absolute('data/course-history.jsonl'), 'utf8');
+  const pageData = buildPageData({
+    ...pageCatalog,
+    courses: withCourseHistory(
+      pageCatalog.courses,
+      history.trim().split(/\r?\n/).map(JSON.parse),
+      historySources,
+    ),
+  });
   const report = buildReport(dataset, catalog, partitions);
   const groups = buildArchive(report);
   const docs = renderDocs(report, groups);
   const sourcesHtml = renderSourcesHtml(report, groups);
-  const archive = archiveFiles(groups);
+  const extraFiles = new Map([
+    ...archiveFiles(groups),
+    ...discoveryFiles(pageCatalog),
+    ...publishingFiles(pageCatalog),
+    ...insightsFiles(catalog, report),
+  ]);
 
   const agentFiles = buildAgentFiles(catalog);
 
   const siteFiles = await listSiteFiles();
   const generated = [
     ...partitions.files.map((file) => toPosix(file.path)),
-    ...archive.keys(),
+    ...extraFiles.keys(),
     ...agentFiles.flatMap(([file]) => [file, `dist/${file}`]),
     DOCS_RELATIVE,
     DIST_LICENSE_RELATIVE,
@@ -771,21 +781,32 @@ async function main() {
   }
 
   await writeText(absolute(DOCS_RELATIVE), docs);
-  for (const [file, contents] of archive) {
+  for (const [file, contents] of extraFiles) {
     await writeText(absolute(file), contents);
   }
 
+  const indexText = `${JSON.stringify(pageData.index)}\n`;
+  const shellHash = createHash('sha256')
+    .update(indexText)
+    .update(extraFiles.get('dist/data/site/resources.json'));
   for (const relativePath of siteFiles) {
+    if (relativePath === 'sw.js') continue;
     const target = path.join(DIST_DIR, ...relativePath.split('/'));
     await mkdir(path.dirname(target), { recursive: true });
     const source = path.join(SITE_DIR, ...relativePath.split('/'));
-    if ((counter || selfHosted) && relativePath.endsWith('.html')) {
+    if ((counter || selfHosted) && ['index.html', 'course.html'].includes(relativePath)) {
       const page = relativePath === 'index.html' ? '/' : `/${relativePath}`;
       const html = await readFile(source, 'utf8');
       await writeText(target, selfHosted ? addSelfHostedCounter(html) : addCounter(html, page));
     } else await copyFile(source, target);
+    shellHash.update(await readFile(target));
   }
-  await writeText(absolute('dist/data/site/index.json'), `${JSON.stringify(pageData.index)}\n`);
+  const worker = await readFile(absolute('site/sw.js'), 'utf8');
+  await writeText(
+    absolute('dist/sw.js'),
+    worker.replace('__SHELL_VERSION__', shellHash.update(worker).digest('hex').slice(0, 16)),
+  );
+  await writeText(absolute('dist/data/site/index.json'), indexText);
   await mkdir(absolute('dist/data/site/courses'), { recursive: true });
   for (const [file, course] of pageData.courseFiles) {
     await writeFile(
@@ -822,7 +843,7 @@ async function main() {
     `  检索记录 ${report.logCount} 条${report.incomplete.length > 0 ? `；待补检索 ${report.incomplete.length} 门` : '；三条检索路径均已记录'}`,
   );
   console.log(
-    `  分区文件 ${partitions.files.length} 个；站点文件 ${siteFiles.length} 个；已生成首页索引及 ${pageData.courseFiles.size} 份单课详情；归档分片 ${archive.size} 个`,
+    `  分区文件 ${partitions.files.length} 个；站点文件 ${siteFiles.length} 个；已生成首页索引及 ${pageData.courseFiles.size} 份单课详情；附加文件 ${extraFiles.size} 个`,
   );
   if (report.checkedAt) {
     console.log(

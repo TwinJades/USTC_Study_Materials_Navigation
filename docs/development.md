@@ -175,6 +175,10 @@ npm run monitor -- --publish
 
 ## 搜索与 URL 参数
 
+开课历史使用 `data/course-history.jsonl`，每个课号一行。课名来自 `data/courses.json`，只有目录外的课号和曾用名才写 `names`。`terms` 按升序记录实际开课学期，来源和采集时间见 `data/course-history-sources.json`。新增学期时登记官方地址，按课号追加本学期本科开课；不删除旧学期。比较两个学期时只需对比 `terms` 的成员，不另存差异副本。
+
+`replaces` 表示本课可替代的课号，`interchangeable` 只登记一次双向关系，`candidate_successor` 仅为待核实线索。反向关系、课程名和出处链接由构建补齐。课号不因名称相同而合并。资料检索按需读取 `data/site/resources.json`。个人书架存放在浏览器本地；离线缓存须主动启用，范围限本站路径。
+
 `site/assets/search.mjs` 为纯函数模块（无 DOM 与网络依赖）。匹配优先级：精确代码 → 精确名称 → 前缀 → 包含，同级按代码排序；匹配时代码与名称均大小写不敏感，名称经 NFKC 与空白归一化并保留 `A / B / H` 等级后缀。`course.html?code=` 经 `URLSearchParams` 编码，`PHYS1008B+` 以 `%2B` 传输。
 
 筛选维度间取交集（AND），学科标签组内取并集（OR）；资料类型与试题年份须由同一条资料满足。

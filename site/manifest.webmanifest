@@ -1,0 +1,15 @@
+{
+  "name": "也西书架 · 中科大本科课程资料导航",
+  "short_name": "也西书架",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "type": "image/png",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-12T13:33:07.641Z",
+  "semesters": {
+    "20231": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/322",
+    "20232": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/341",
+    "20233": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/361",
+    "20241": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/362",
+    "20242": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/381",
+    "20243": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/382",
+    "20251": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/401",
+    "20252": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/421",
+    "20253": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/441",
+    "20261": "https://catalog.ustc.edu.cn/api/teach/lesson/list-for-teach/461"
+  },
+  "substitutions": "https://catalog.ustc.edu.cn/api/teach/course-substitute-pool/list",
+  "candidates": "https://catalog.ustc.edu.cn/api/teach/course/search?keyword="
+}

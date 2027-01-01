@@ -1,0 +1,452 @@
+/* 个人书架：shelf.html 的页面样式，以及课程页、首页上收藏按钮与进度控件的样式。
+   页面部分全部限定在 body[data-page='shelf'] 或 shelf- 前缀之下，不改动全站既有规则。 */
+
+.shelf-toggle,
+.shelf-progress {
+  font: inherit;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 0.6rem;
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+}
+
+.shelf-toggle:hover:not(:disabled) {
+  background: var(--surface-muted);
+}
+
+.shelf-toggle[aria-pressed='true'] {
+  background: var(--ok-bg);
+  border-color: var(--ok-border);
+  color: var(--ok);
+}
+
+.shelf-toggle:disabled,
+.shelf-progress:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.shelf-progress[data-status='done'],
+.shelf-progress[data-status='corrected'] {
+  color: var(--ok);
+  border-color: var(--ok-border);
+}
+
+.shelf-progress[data-status='redo'] {
+  color: var(--warn);
+  border-color: var(--warn-border);
+}
+
+body[data-page='shelf'] .shelf-status {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+}
+
+body[data-page='shelf'] .shelf-status:empty {
+  display: none;
+}
+
+body[data-page='shelf'] .shelf-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0 0 24px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 13.5px;
+}
+
+body[data-page='shelf'] .shelf-nav a {
+  text-decoration: none;
+  color: var(--text-secondary);
+}
+
+body[data-page='shelf'] .shelf-nav a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+body[data-page='shelf'] .shelf-section {
+  margin-block: 0 36px;
+  scroll-margin-block-start: 80px;
+}
+
+body[data-page='shelf'] .shelf-section-head,
+body[data-page='shelf'] .shelf-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-block-end: 12px;
+}
+
+body[data-page='shelf'] .shelf-section-head h2,
+body[data-page='shelf'] .shelf-group-head h3 {
+  margin: 0;
+}
+
+body[data-page='shelf'] .shelf-group {
+  margin-block-end: 18px;
+}
+
+body[data-page='shelf'] .shelf-group > h3 {
+  margin-block-end: 8px;
+}
+
+body[data-page='shelf'] .shelf-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-inline-size: 0;
+}
+
+body[data-page='shelf'] .shelf-tools :is(button, .link-button) {
+  font-size: 13px;
+  padding: 6px 12px;
+}
+
+body[data-page='shelf'] .shelf-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+body[data-page='shelf'] .shelf-row {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+/* 搜索记录等「一行一个词 + 操作按钮」的行：词占满剩余宽度，按钮靠右。 */
+body[data-page='shelf'] .shelf-row-inline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+body[data-page='shelf'] .shelf-row-inline .shelf-row-main {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+body[data-page='shelf'] .shelf-row-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  min-inline-size: 0;
+}
+
+body[data-page='shelf'] .shelf-row-title {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+  min-inline-size: 0;
+  font-weight: 550;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+body[data-page='shelf'] .shelf-row-title code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+body[data-page='shelf'] .shelf-meta {
+  color: var(--text-muted);
+  font-size: 12.5px;
+}
+
+body[data-page='shelf'] .shelf-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+body[data-page='shelf'] .shelf-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border: 1px solid var(--neutral-pill-border);
+  border-radius: 999px;
+  background: var(--neutral-pill-bg);
+  color: var(--neutral-pill-text);
+  font-size: 12px;
+}
+
+body[data-page='shelf'] .shelf-badge[data-tone='ok'] {
+  color: var(--ok);
+  background: var(--ok-bg);
+  border-color: var(--ok-border);
+}
+
+body[data-page='shelf'] .shelf-badge[data-tone='warn'] {
+  color: var(--warn);
+  background: var(--warn-bg);
+  border-color: var(--warn-border);
+}
+
+body[data-page='shelf'] .shelf-badge[data-tone='bad'] {
+  color: var(--bad);
+  background: var(--bad-bg);
+  border-color: var(--bad-border);
+}
+
+body[data-page='shelf'] .shelf-note {
+  font-size: 13px;
+}
+
+body[data-page='shelf'] .shelf-note summary {
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+body[data-page='shelf'] .shelf-note-status {
+  display: block;
+  min-block-size: 1.4em;
+  margin-block-start: 4px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+body[data-page='shelf'] .shelf-field {
+  display: grid;
+  gap: 6px;
+  margin-block-end: 10px;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+}
+
+body[data-page='shelf'] .shelf-field-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+}
+
+body[data-page='shelf'] .shelf-field :is(input, textarea, select) {
+  font: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+  padding: 8px 10px;
+  min-block-size: 38px;
+  max-inline-size: 100%;
+}
+
+body[data-page='shelf'] .shelf-field textarea {
+  resize: vertical;
+  min-block-size: 5em;
+}
+
+body[data-page='shelf'] .shelf-field-inline :is(input, select) {
+  inline-size: auto;
+  max-inline-size: min(100%, 14rem);
+}
+
+/* 文件选择框：按钮加文件名在窄屏上会超出容器，固定成单列并把选择框限制在容器内。 */
+body[data-page='shelf'] .shelf-field-file {
+  grid-template-columns: minmax(0, 1fr);
+  margin-block-end: 12px;
+}
+
+body[data-page='shelf'] .shelf-field-file input[type='file'] {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 100%;
+  min-inline-size: 0;
+  padding: 8px;
+  overflow: hidden;
+}
+
+body[data-page='shelf'] .shelf-field-file input[type='file']::file-selector-button {
+  font: inherit;
+  margin-inline-end: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-xs);
+  background: var(--surface-muted);
+  color: var(--text);
+  cursor: pointer;
+}
+
+body[data-page='shelf'] .shelf-field-file .shelf-hint {
+  margin-block: 0;
+  overflow-wrap: anywhere;
+}
+
+body[data-page='shelf'] .shelf-field-file .shelf-hint:empty {
+  display: none;
+}
+
+body[data-page='shelf'] .shelf-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-block-size: 38px;
+  font-size: 13.5px;
+}
+
+body[data-page='shelf'] .shelf-inline-form {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+body[data-page='shelf'] .shelf-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-block-end: 10px;
+}
+
+body[data-page='shelf'] .shelf-summary {
+  margin-block-end: 12px;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+}
+
+body[data-page='shelf'] .shelf-panel {
+  margin-block-end: 16px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+body[data-page='shelf'] .shelf-panel h3 {
+  margin-block-start: 0;
+}
+
+body[data-page='shelf'] .shelf-hint {
+  margin-block: 0 10px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+body[data-page='shelf'] .shelf-result {
+  display: grid;
+  gap: 10px;
+  margin-block-start: 12px;
+}
+
+body[data-page='shelf'] .shelf-result:empty {
+  display: none;
+}
+
+body[data-page='shelf'] .shelf-dialog {
+  max-inline-size: min(92vw, 30rem);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-modal);
+}
+
+body[data-page='shelf'] .shelf-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+body[data-page='shelf'] .shelf-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+body[data-page='shelf'] .shelf-dialog h2 {
+  margin-block-start: 0;
+  font-size: 17px;
+}
+
+body[data-page='shelf'] .shelf-dialog-actions {
+  justify-content: flex-end;
+  margin-block-start: 16px;
+}
+
+@media (max-width: 36rem) {
+  body[data-page='shelf'] .shelf-row {
+    padding: 10px 12px;
+  }
+
+  body[data-page='shelf'] .shelf-field-inline {
+    flex: 1 1 100%;
+  }
+
+  body[data-page='shelf'] .shelf-field-inline :is(input, select) {
+    flex: 1;
+    max-inline-size: none;
+  }
+
+  body[data-page='shelf'] .shelf-field-file input[type='file'] {
+    padding: 6px;
+  }
+}
+
+@media (pointer: coarse) {
+  body[data-page='shelf'] :is(.shelf-tools :is(button, select, .link-button), .shelf-check) {
+    min-block-size: 44px;
+  }
+}
+
+@media (forced-colors: active) {
+  .shelf-toggle[aria-pressed='true'],
+  body[data-page='shelf'] .shelf-row,
+  body[data-page='shelf'] .shelf-badge {
+    border-color: CanvasText;
+  }
+}
+
+@media print {
+  body[data-page='shelf']
+    :is(
+      .site-header,
+      .site-footer,
+      .page-top-bar,
+      .shelf-nav,
+      .shelf-tools,
+      .shelf-filters,
+      .shelf-status,
+      .shelf-hint,
+      .shelf-note,
+      .shelf-dialog
+    ) {
+    display: none !important;
+  }
+
+  body[data-page='shelf'] main > :not(#shelf-review) {
+    display: none !important;
+  }
+
+  body[data-page='shelf'] .shelf-row {
+    break-inside: avoid;
+    padding: 6px 0;
+    border: 0;
+    border-block-end: 1px solid var(--border);
+    border-radius: 0;
+  }
+
+  body[data-page='shelf'] .shelf-row-title {
+    text-decoration: none;
+  }
+}

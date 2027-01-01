@@ -19,9 +19,20 @@
       }
     </script>
     <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/shelf.css" />
+    <link rel="stylesheet" href="assets/discovery.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      href="feeds/all.atom"
+      title="也西书架最近核验"
+    />
+    <meta name="referrer" content="no-referrer" />
     <script type="module" src="assets/mode.mjs"></script>
     <script type="module" src="assets/announcements.mjs"></script>
     <script type="module" src="assets/app.mjs"></script>
+    <script type="module" src="assets/offline.mjs"></script>
   </head>
   <body data-page="index">
     <a class="skip-link" href="#main">跳到主要内容</a>
@@ -155,7 +166,9 @@
             </button>
           </div>
           <a href="./" aria-current="page">课程目录</a>
+          <a href="shelf.html">我的书架</a>
           <a href="sources.html">来源与致谢</a>
+          <a href="insights.html">收录看板</a>
         </nav>
       </div>
     </header>
@@ -205,7 +218,8 @@
                     autocorrect="off"
                     spellcheck="false"
                     enterkeyhint="search"
-                    placeholder="例如 MATH1001、001548 或数学分析"
+                    placeholder="试试 数分B1 期末、001548"
+                    list="course-hints"
                   />
                   <button
                     type="button"
@@ -233,98 +247,138 @@
             </div>
           </div>
 
-          <div class="filter-groups mode-detail">
-            <fieldset class="filter-group kind-group">
-              <legend>类别</legend>
-              <div class="option-row segmented-options">
-                <label class="option"
-                  ><input type="radio" name="kind" value="all" checked /><span>全部</span></label
-                >
-                <label class="option"
-                  ><input type="radio" name="kind" value="common" /><span>通修</span></label
-                >
-                <label class="option"
-                  ><input type="radio" name="kind" value="general" /><span>通识</span></label
-                >
-                <label class="option"
-                  ><input type="radio" name="kind" value="professional" /><span>专业</span></label
-                >
+          <datalist id="course-hints"></datalist>
+          <details id="directory-tools" open>
+            <summary>筛选与排序</summary>
+            <div class="filter-groups">
+              <fieldset class="filter-group kind-group">
+                <legend>类别</legend>
+                <div class="option-row segmented-options">
+                  <label class="option"
+                    ><input type="radio" name="kind" value="all" checked /><span>全部</span></label
+                  >
+                  <label class="option"
+                    ><input type="radio" name="kind" value="common" /><span>通修</span></label
+                  >
+                  <label class="option"
+                    ><input type="radio" name="kind" value="general" /><span>通识</span></label
+                  >
+                  <label class="option"
+                    ><input type="radio" name="kind" value="professional" /><span>专业</span></label
+                  >
+                </div>
+              </fieldset>
+
+              <div class="filter-group select-group">
+                <label for="type">资料类型</label>
+                <select id="type" name="type">
+                  <option value="all">全部类型</option>
+                </select>
               </div>
-            </fieldset>
 
-            <div class="filter-group select-group">
-              <label for="type">资料类型</label>
-              <select id="type" name="type">
-                <option value="all">全部类型</option>
-              </select>
-            </div>
-
-            <div class="filter-group select-group" id="year-group" hidden>
-              <label for="year">试题年份</label>
-              <select id="year" name="year">
-                <option value="all">全部年份</option>
-              </select>
-            </div>
-
-            <fieldset class="filter-group status-group">
-              <legend>资料情况</legend>
-              <div class="option-row check-pills">
-                <label class="option"
-                  ><input type="checkbox" name="status" value="with" checked /><span
-                    >已收录</span
-                  ></label
-                >
-                <label class="option"
-                  ><input type="checkbox" name="status" value="without" /><span
-                    >暂未收录</span
-                  ></label
-                >
+              <div class="filter-group select-group" id="year-group" hidden>
+                <label for="year">试题年份</label>
+                <select id="year" name="year">
+                  <option value="all">全部年份</option>
+                </select>
               </div>
-            </fieldset>
 
-            <div class="filter-group tag-toggle-group" id="tag-toggle-group" hidden>
-              <span class="filter-label" id="tag-group-label">学科</span>
-              <button
-                type="button"
-                id="tag-toggle"
-                class="tag-drawer-toggle"
-                aria-expanded="false"
-                aria-controls="tag-drawer"
-              >
-                <span>选择学科</span>
-                <span id="tag-count" class="tag-count" hidden></span>
-                <svg
-                  class="tag-chevron"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
+              <fieldset class="filter-group status-group">
+                <legend>资料情况</legend>
+                <div class="option-row check-pills">
+                  <label class="option"
+                    ><input type="checkbox" name="status" value="with" checked /><span
+                      >已收录</span
+                    ></label
+                  >
+                  <label class="option"
+                    ><input type="checkbox" name="status" value="without" /><span
+                      >暂未收录</span
+                    ></label
+                  >
+                </div>
+              </fieldset>
+
+              <div class="filter-group tag-toggle-group" id="tag-toggle-group" hidden>
+                <span class="filter-label" id="tag-group-label">学科</span>
+                <button
+                  type="button"
+                  id="tag-toggle"
+                  class="tag-drawer-toggle"
+                  aria-expanded="false"
+                  aria-controls="tag-drawer"
                 >
-                  <path d="M4 6l4 4 4-4"></path>
-                </svg>
-              </button>
-            </div>
-          </div>
-
-          <div id="tag-drawer" class="tag-drawer mode-detail" data-open="false" hidden>
-            <div class="tag-drawer-inner">
-              <div class="tags-body">
-                <p class="field-hint">本站整理的学科标签，支持多选（命中任一学科即显示）。</p>
-                <div
-                  id="tag-options"
-                  class="tag-options"
-                  role="group"
-                  aria-labelledby="tag-group-label"
-                ></div>
+                  <span>选择学科</span>
+                  <span id="tag-count" class="tag-count" hidden></span>
+                  <svg
+                    class="tag-chevron"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6l4 4 4-4"></path>
+                  </svg>
+                </button>
               </div>
             </div>
-          </div>
+
+            <div id="tag-drawer" class="tag-drawer" data-open="false" hidden>
+              <div class="tag-drawer-inner">
+                <div class="tags-body">
+                  <p class="field-hint">本站整理的学科标签，支持多选（命中任一学科即显示）。</p>
+                  <div
+                    id="tag-options"
+                    class="tag-options"
+                    role="group"
+                    aria-labelledby="tag-group-label"
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <div id="discovery" class="explore">
+              <div class="tools">
+                <label
+                  >检索范围
+                  <select name="scope">
+                    <option value="">课程优先</option>
+                    <option value="resources">直接找资料</option>
+                    <option value="courses">只找课程</option>
+                  </select></label
+                >
+                <label
+                  >排序
+                  <select name="sort">
+                    <option value="">匹配程度</option>
+                    <option value="total">资料最多</option>
+                    <option value="latest">最近核验</option>
+                    <option value="exam">试题最多</option>
+                    <option value="open">免登录最多</option>
+                    <option value="solutions">解答最多</option>
+                    <option value="visits">经常访问</option>
+                    <option value="saved">收藏优先</option>
+                  </select></label
+                >
+                <button type="button" id="share-filter">复制检索链接</button>
+                <button type="reset">重置筛选</button>
+              </div>
+              <details id="advanced">
+                <summary>更多筛选 · 学期、解答、访问方式、来源</summary>
+                <div class="tools" id="facets"></div>
+              </details>
+            </div>
+          </details>
+          <div id="selection" class="tools"></div>
         </form>
       </search>
 
+      <div class="entry-links" aria-label="按用途浏览">
+        <a href="?type=exams">历年试题</a><a href="?type=homework">作业小测</a
+        ><a href="?type=study">讲义笔记</a><a href="?open=1">筛选课程</a>
+      </div>
       <div id="hero-pulse" class="hero-pulse" hidden>
         <span id="hero-pulse-text" class="hero-pulse-text"></span>
         <button type="button" id="hero-browse-all" class="hero-browse-btn">浏览全部 →</button>
@@ -345,6 +399,7 @@
           <p class="load-error">请启用 JavaScript 以使用搜索与课程目录。</p>
         </noscript>
 
+        <div id="resource-matches" class="resource-matches"></div>
         <ul id="course-list" class="course-list" role="list"></ul>
 
         <nav id="pagination" class="pagination" aria-label="课程结果翻页" hidden>
@@ -352,6 +407,10 @@
             ← 上一页
           </button>
           <p id="page-status" class="page-status" role="status"></p>
+          <label
+            >跳至
+            <input type="number" id="go-page" min="1" step="1" inputmode="numeric" /> 页</label
+          >
           <button type="button" id="next-page" class="secondary" aria-controls="course-list">
             下一页 →
           </button>
@@ -359,6 +418,7 @@
 
         <div id="no-results" class="empty-state" hidden>
           <p id="no-results-text"></p>
+          <div class="tools" id="suggestions"></div>
           <button type="button" id="show-without-courses" class="secondary" hidden>
             显示尚未收录课程
           </button>
@@ -369,7 +429,13 @@
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div class="footer-notes">
+          <p><a href="feeds.html">订阅课程与资料更新</a></p>
+          <div data-offline></div>
           <p>资料均直达原站，版权归原作者所有。</p>
+          <p>
+            <a href="https://yexibookshelf.stoneyu.cn/" rel="noreferrer">镜像站</a> ·
+            <a href="data/LICENSE.txt">许可与复用</a> · <a href="shelf.html">管理本地记录</a>
+          </p>
           <p>
             <a href="sources.html">来源与致谢</a> · 如果这个项目对你有帮助，欢迎到<a
               href="https://github.com/TwinJades/USTC_Study_Materials_Navigation"

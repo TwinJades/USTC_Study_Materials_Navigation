@@ -1647,6 +1647,10 @@ test(
     // 切换深色主题检查绿色复选框颜色。
     await cdp.evaluate(`document.querySelector('[data-theme-toggle]').click()`);
     await cdp.waitFor(`document.documentElement.dataset.theme === 'dark'`);
+    // 筛选区现在在两种模式下都可见，等待复选框的背景色过渡结束。
+    await cdp.evaluate(
+      `Promise.all(document.querySelector('input[name="status"][value="with"]').getAnimations().map(a => a.finished)).then(() => true)`,
+    );
     assert.equal(
       await cdp.evaluate(
         `getComputedStyle(document.querySelector('input[name="status"][value="with"]')).backgroundColor`,
