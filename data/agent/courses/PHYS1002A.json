@@ -14,7 +14,7 @@
       "type": "exams",
       "title": "热学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026春；单元格：预考（朱弘）(A)；文件：25SpThermApreFinalZH.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：预考（朱弘）(A)；文件：25SpThermApreFinalZH.pdf",
       "coverage": {
         "years": [
           2026
@@ -24,7 +24,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026春；单元格：预考（朱弘）(A)；文件：25SpThermApreFinalZH.pdf；卷面/首页学期：2026春；首页可见日期 2026年6月；年份按首页考试日期 2026年6月；文本层可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：预考（朱弘）(A)；文件：25SpThermApreFinalZH.pdf；卷面/首页学期：2026 春；首页可见日期 2026 年 6 月；年份按首页考试日期 2026 年 6 月；文本层可读；抽读前 3 页（共 5 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -34,7 +34,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25SpThermApreFinalZH.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "32a2b22c06150aa5f68e38fedd5dca21ea4f14c4f30e86739dcf052097cfc30f",
@@ -50,7 +50,7 @@
       "type": "exams",
       "title": "热学 2026 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026春；单元格：2026 春（A）；文件：26SpThermAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：2026 春（A）；文件：26SpThermAFinal.pdf",
       "coverage": {
         "years": [
           2026
@@ -60,7 +60,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026春；单元格：2026 春（A）；文件：26SpThermAFinal.pdf；卷面/首页学期：2026春；首页可见日期 2026年6月；年份按首页考试日期 2026年6月；文本层可读；抽读前3页（共8页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2026 春；单元格：2026 春（A）；文件：26SpThermAFinal.pdf；卷面/首页学期：2026 春；首页可见日期 2026 年 6 月；年份按首页考试日期 2026 年 6 月；文本层可读；抽读前 3 页（共 8 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -70,7 +70,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/26SpThermAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "fc381e1a5ca23310de62f578ae2f2043c89c1da3137057a9b6968bf0bad83ff7",
@@ -86,7 +86,7 @@
       "type": "exams",
       "title": "热学 2025 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025春；单元格：2025春 (A)；文件：25SpThermAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 春；单元格：2025 春（A）；文件：25SpThermAFinal.pdf",
       "coverage": {
         "years": [
           2025
@@ -96,7 +96,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025春；单元格：2025春 (A)；文件：25SpThermAFinal.pdf；卷面/首页学期：2024—2025学年第二学期；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 春；单元格：2025 春（A）；文件：25SpThermAFinal.pdf；卷面/首页学期：2024—2025 学年第二学期；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -106,7 +106,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25SpThermAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b5831ca89fd0cbd0ff82618178b6c60159712670ba445e665579b5be3638b380",
@@ -122,7 +122,7 @@
       "type": "exams",
       "title": "热学 2024 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024春；单元格：2024春 (A)；文件：24SpThermAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024 春；单元格：2024 春（A）；文件：24SpThermAFinal.pdf",
       "coverage": {
         "years": [
           2024
@@ -132,7 +132,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024春；单元格：2024春 (A)；文件：24SpThermAFinal.pdf；卷面/首页学期：2024春；首页可见日期 2024年6月；年份按首页考试日期 2024年6月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024 春；单元格：2024 春（A）；文件：24SpThermAFinal.pdf；卷面/首页学期：2024 春；首页可见日期 2024 年 6 月；年份按首页考试日期 2024 年 6 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -142,7 +142,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24SpThermAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "ed75944a21a40fe5c68817174d7b1e7a7122ca76926b1baac39a66e48dc31a09",
@@ -158,7 +158,7 @@
       "type": "exams",
       "title": "热学 2022 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022春；单元格：2022春 (A)；文件：22SpThermAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022 春；单元格：2022 春（A）；文件：22SpThermAFinal.pdf",
       "coverage": {
         "years": [
           2022
@@ -168,7 +168,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022春；单元格：2022春 (A)；文件：22SpThermAFinal.pdf；卷面/首页学期：2022春；首页可见日期 2022年6月；年份按首页考试日期 2022年6月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2022 春；单元格：2022 春（A）；文件：22SpThermAFinal.pdf；卷面/首页学期：2022 春；首页可见日期 2022 年 6 月；年份按首页考试日期 2022 年 6 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -178,7 +178,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/22SpThermAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "37a2b0559937998f79b9c76a6efd265ab842e71788589c77c98841baa21dd83f",
@@ -230,7 +230,7 @@
     {
       "id": "intake-login-PHYS1002A-c25b1b5f1c72e170",
       "type": "exams",
-      "title": "2017年热学公共题部分",
+      "title": "2017 年热学公共题部分",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -242,7 +242,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/20182/#review-86729",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -263,7 +263,7 @@
       "type": "exams",
       "title": "热学A：试题与解析（3 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：期末答案Part1、期末答案Part3、热学期末Part2。",
+      "notes": "原帖附件主题：期末答案 Part1、期末答案 Part3、热学期末 Part2。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -329,7 +329,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E7%83%AD%E5%AD%A6/2023%E6%98%A5wxf%E7%8F%AD%E7%83%AD%E5%AD%A6%E5%8F%82%E8%80%83%E9%A2%98.docx",
-        "note": "目录：物理类/热学；正文首行“23春热学参考题（wxf班）”；参考题/练习，非正式考试"
+        "note": "目录：物理类/热学；正文首行「23春热学参考题（wxf班）」；参考题/练习，非正式考试"
       },
       "locations": [
         {
@@ -379,7 +379,7 @@
       "type": "homework",
       "title": "热学A：作业与习题（5 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：1st Quiz and Answer、2nd Quiz and Answer、3rd Quiz and Answer、4.20随堂小测答案、6.10随堂小测答案。",
+      "notes": "原帖附件主题：1st Quiz and Answer、2nd Quiz and Answer、3rd Quiz and Answer、4.20 随堂小测答案、6.10 随堂小测答案。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -551,7 +551,7 @@
     {
       "id": "mp-feixu-phys1002a-notes-3046bd",
       "type": "study",
-      "title": "热学A全书要点",
+      "title": "热学A 全书要点",
       "authors": [],
       "notes": "目录：物理类/热学；热学A全书要点.pdf",
       "coverage": {
@@ -580,7 +580,7 @@
     {
       "id": "mp-feixu-phys1002a-notes-8c7b7d",
       "type": "study",
-      "title": "热学A知识点整理",
+      "title": "热学A 知识点整理",
       "authors": [],
       "notes": "目录：物理类/热学；热学A知识点整理.docx",
       "coverage": {

@@ -43,7 +43,7 @@
       "type": "exams",
       "title": "信号与系统B：试题与解析（9 个附件）",
       "authors": [],
-      "notes": "原帖附件主题：信号与系统期中考试2017、信号与系统期中考试2018、信号与系统期中考试2018-答案、2023-2024信号系统期末试题、2020-2021信号系统期末试题、2022-2023信号系统期末试题含解析、2022春信号与系统期中答案、2022春信号与系统期中答案1、信号与系统期中考试2017-答案。",
+      "notes": "原帖附件主题：信号与系统期中考试 2017、信号与系统期中考试 2018、信号与系统期中考试 2018-答案、2023—2024 信号系统期末试题、2020—2021 信号系统期末试题、2022—2023 信号系统期末试题含解析、2022 春信号与系统期中答案、2022 春信号与系统期中答案 1、信号与系统期中考试 2017-答案。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -51,7 +51,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/21214/#review-95214",
-        "note": "在对应课程原帖正常登录后核对 9 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 9 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -99,7 +99,7 @@
     {
       "id": "intake-login-006502-18daa5edcdb4e675",
       "type": "study",
-      "title": "2024信号与系统笔记",
+      "title": "2024 信号与系统笔记",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -126,38 +126,9 @@
       "verified_at": "2026-11-19"
     },
     {
-      "id": "intake-login-006502-b524252cab4b61bd",
-      "type": "study",
-      "title": "信号与系统B：学习资料（31 个附件）",
-      "authors": [],
-      "notes": "原帖附件主题：信号与系统B Lecture19、信号与系统B Lecture20、信号与系统B Lecture21、信号与系统B Lecture22、信号与系统B Lecture23、信号与系统B Lecture24、信号与系统B Lecture25、信号与系统B Lecture26、信号与系统B Lecture27、信号与系统B (旧)Lecture28、信号与系统B (新)Lecture28、信号与系统B (最新)Lecture28、信号与系统B Lecture1、信号与系统B Lecture2、信号与系统B Lecture3-1、信号与系统B Lecture3-2、信号与系统B Lecture4、信号与系统B Lecture5、信号与系统B Lecture6、信号与系统B Lecture7、信号与系统B Lecture8、信号与系统B Lecture9、信号与系统B Lecture10、信号与系统B Lecture11等。",
-      "coverage": {
-        "years": [],
-        "academic_years": [],
-        "exam_kind": null,
-        "exam_form": null,
-        "has_solutions": null,
-        "evidence_url": "https://icourse.club/course/21214/#review-95214",
-        "note": "在对应课程原帖正常登录后核对 31 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
-      },
-      "locations": [
-        {
-          "source_id": "icourse-club",
-          "page_url": "https://icourse.club/course/21214/#review-95214",
-          "download_page": null,
-          "download_url": null,
-          "access": "login",
-          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
-          "attribution": "USTC 评课社区原帖",
-          "page_kind": "page"
-        }
-      ],
-      "verified_at": "2026-11-19"
-    },
-    {
       "id": "intake-login-006502-8cbd864c66c504c3",
       "type": "study",
-      "title": "信号与系统B笔记",
+      "title": "信号与系统B 笔记",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -173,6 +144,35 @@
         {
           "source_id": "icourse-club",
           "page_url": "https://icourse.club/course/22458/#review-103884",
+          "download_page": null,
+          "download_url": null,
+          "access": "login",
+          "license_note": "仅链接原帖；须登录 USTC 评课社区下载，版权归原作者。",
+          "attribution": "USTC 评课社区原帖",
+          "page_kind": "page"
+        }
+      ],
+      "verified_at": "2026-11-19"
+    },
+    {
+      "id": "intake-login-006502-b524252cab4b61bd",
+      "type": "study",
+      "title": "信号与系统B：学习资料（31 个附件）",
+      "authors": [],
+      "notes": "原帖附件主题：信号与系统B Lecture19、信号与系统B Lecture20、信号与系统B Lecture21、信号与系统B Lecture22、信号与系统B Lecture23、信号与系统B Lecture24、信号与系统B Lecture25、信号与系统B Lecture26、信号与系统B Lecture27、信号与系统B（旧）Lecture28、信号与系统B（新）Lecture28、信号与系统B（最新）Lecture28、信号与系统B Lecture1、信号与系统B Lecture2、信号与系统B Lecture3-1、信号与系统B Lecture3-2、信号与系统B Lecture4、信号与系统B Lecture5、信号与系统B Lecture6、信号与系统B Lecture7、信号与系统B Lecture8、信号与系统B Lecture9、信号与系统B Lecture10、信号与系统B Lecture11 等。",
+      "coverage": {
+        "years": [],
+        "academic_years": [],
+        "exam_kind": null,
+        "exam_form": null,
+        "has_solutions": null,
+        "evidence_url": "https://icourse.club/course/21214/#review-95214",
+        "note": "在对应课程原帖正常登录后核对 31 个附件入口；按附件标题判断资料类型，未逐份核读正文。"
+      },
+      "locations": [
+        {
+          "source_id": "icourse-club",
+          "page_url": "https://icourse.club/course/21214/#review-95214",
           "download_page": null,
           "download_url": null,
           "access": "login",

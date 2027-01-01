@@ -23,7 +23,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2026；单元格：期末；文件：2026MAB2final.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2026；单元格：期末；文件：2026MAB2final.pdf；文本层编码不可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -33,7 +33,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2026MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "0b62db62dffe077c31abd39ab7d196f5d58c1583e2a74e2f058b7d3eb64cf04f",
@@ -59,7 +59,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2026；单元格：期中；文件：2026MAB2mid.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2026；单元格：期中；文件：2026MAB2mid.pdf；文本层编码不可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -69,7 +69,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2026MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "a7b01ab172925902fa2eedbec67f7a3f5402df705d0a13f4a9b2099cd9230c4e",
@@ -95,7 +95,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2025；单元格：期末；文件：2025MAB2final.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2025；单元格：期末；文件：2025MAB2final.pdf；文本层编码不可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -105,7 +105,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "9fb11913eb185d05b431c3849c2993a580938716af162cfb6235032b04a3c158",
@@ -131,7 +131,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2025；单元格：期中；文件：2025MAB2mid.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2025；单元格：期中；文件：2025MAB2mid.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -141,7 +141,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "285088ca200ae99f9988568ddae733cbbc7a24ad2fcc4369aa9b9d71e2537d07",
@@ -167,7 +167,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2024；单元格：期末；文件：2024MAB2final.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2024；单元格：期末；文件：2024MAB2final.pdf；文本层编码不可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -177,7 +177,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "7e0351e749ad2ac10274be9a57d57338abcbc019f91dc20d770953175cd68bfc",
@@ -203,7 +203,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2024；单元格：期中；文件：2024MAB2mid.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2024；单元格：期中；文件：2024MAB2mid.pdf；文本层编码不可读；抽读前 3 页（共 5 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -213,7 +213,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "92f123bb6f8deafc6e343a5f15635cacd381b818f50c31bab2f2730aa86de517",
@@ -239,7 +239,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2023；单元格：期末；文件：2023MAB2final.pdf；卷面/首页学期：2023春；首页可见日期 2023年7月；年份按首页考试日期 2023年7月；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2023；单元格：期末；文件：2023MAB2final.pdf；卷面/首页学期：2023 春；首页可见日期 2023 年 7 月；年份按首页考试日期 2023 年 7 月；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -249,7 +249,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "84f4aa3449f6ba1e40ff0b818a18bcd2b744a10291a5b8e23fc94564a64c5eab",
@@ -292,7 +292,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2023；单元格：期中；文件：2023MAB2mid.pdf；卷面/首页学期：2023春；文本层可读；抽读前3页（共7页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2023；单元格：期中；文件：2023MAB2mid.pdf；卷面/首页学期：2023 春；文本层可读；抽读前 3 页（共 7 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -302,7 +302,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "95b448dba06ee96027cc5ac6d9b69ce111c47701c5fd4071fa51282a990fb3b2",
@@ -316,7 +316,7 @@
     {
       "id": "mp-feixu-math1007-exams-ad20c9",
       "type": "exams",
-      "title": "2022春数学分析(B2)期末参考答案",
+      "title": "2022 春数学分析(B2)期末参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期末参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2022；单元格：期末；文件：2022MAB2final.pdf",
       "coverage": {
@@ -328,7 +328,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前 3 页（共 5 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -348,7 +348,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "d0b0708f19d7fe327fcd7071491472cc82bfa5f5bd5231adabb7005c089000a4",
@@ -379,7 +379,7 @@
     {
       "id": "mp-feixu-math1007-exams-4fb584",
       "type": "exams",
-      "title": "2022春数学分析(B2)期中参考答案",
+      "title": "2022 春数学分析(B2)期中参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期中参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2022；单元格：期中；文件：2022MAB2mid.pdf",
       "coverage": {
@@ -391,7 +391,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2022%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期中参考答案.pdf；文本层编码不可读；抽读前3页（共11页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2022春数学分析(B2)期中参考答案.pdf；文本层编码不可读；抽读前 3 页（共 11 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -411,7 +411,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "d9c3a158e692537516cfbb65a437159ec4632403708fe6e9e10121d6677f027c",
@@ -459,7 +459,7 @@
     {
       "id": "mp-feixu-math1007-exams-29cff3",
       "type": "exams",
-      "title": "2021春数学分析(B2)期末参考答案",
+      "title": "2021 春数学分析(B2)期末参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2021春数学分析(B2)期末参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2021；单元格：期末；文件：2021MAB2final.pdf",
       "coverage": {
@@ -471,7 +471,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2021春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2021春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前 3 页（共 8 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -491,7 +491,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "f478195238b436b47a2af2984db7d80604e43d10d6af4e43c2bd64fe000b0b54",
@@ -505,7 +505,7 @@
     {
       "id": "mp-feixu-math1007-exams-e8642a",
       "type": "exams",
-      "title": "2021春数学分析(B2)期中参考答案",
+      "title": "2021 春数学分析(B2)期中参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2021春数学分析(B2)期中参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2021；单元格：期中；文件：2021MAB2mid.pdf",
       "coverage": {
@@ -517,7 +517,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2021%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2021春数学分析(B2)期中参考答案.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2021春数学分析(B2)期中参考答案.pdf；文本层编码不可读；抽读前 3 页（共 8 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -537,7 +537,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "845eeb77ed58777b61440705da411c43eb9d2e967b33b6fbd92a1afad7a8dde8",
@@ -568,7 +568,7 @@
     {
       "id": "mp-feixu-math1007-exams-f60b1b",
       "type": "exams",
-      "title": "2020春数学分析(B2)期末参考答案",
+      "title": "2020 春数学分析(B2)期末参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2020春数学分析(B2)期末参考答案.pdf",
       "coverage": {
@@ -580,7 +580,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2020%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2020春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2020春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -611,7 +611,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2020；单元格：期末；文件：2020MAB2final.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2020；单元格：期末；文件：2020MAB2final.pdf；文本层编码不可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -621,7 +621,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "4a5d9c903158757bf8aa41fbd3223ee031fd028facb186ebc0941c485438e9b5",
@@ -647,7 +647,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2020；单元格：期中；文件：2020MAB2mid.pdf；文本层可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2020；单元格：期中；文件：2020MAB2mid.pdf；文本层可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -657,7 +657,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "662cc4bacaafdc2b43bce44aa9c94c8f64cb996029a74eb142da430aeaba9df4",
@@ -671,7 +671,7 @@
     {
       "id": "mp-feixu-math1007-exams-56b373",
       "type": "exams",
-      "title": "2019春数学分析(B2)期末参考答案",
+      "title": "2019 春数学分析(B2)期末参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2019春数学分析(B2)期末参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2019；单元格：期末；文件：2019MAB2final.pdf",
       "coverage": {
@@ -683,7 +683,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2019%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2019春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前3页（共8页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2019春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前 3 页（共 8 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -703,7 +703,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2019MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "71793b2fe5b51dfd7dfb446a0d060602ab3e40795a6d97c8a136f43bdd462226",
@@ -717,7 +717,7 @@
     {
       "id": "mp-feixu-math1007-exams-1306e5",
       "type": "exams",
-      "title": "2019春数学分析(B2)期中参考答案",
+      "title": "2019 春数学分析(B2)期中参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2019春数学分析(B2)期中参考答案.pdf",
       "coverage": {
@@ -748,7 +748,7 @@
     {
       "id": "mp-feixu-math1007-exams-16fd15",
       "type": "exams",
-      "title": "2018春数学分析(B2)期末参考答案",
+      "title": "2018 春数学分析(B2)期末参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2018春数学分析(B2)期末参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2018；单元格：期末；文件：2018MAB2final.pdf",
       "coverage": {
@@ -760,7 +760,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E6%9C%AB%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2018春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前3页（共7页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2018春数学分析(B2)期末参考答案.pdf；文本层编码不可读；抽读前 3 页（共 7 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -780,7 +780,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2018MAB2final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "24e93ca83835fdbccfc530ce87d3a8a2bca961768815d25bee9fb973628d1a28",
@@ -794,7 +794,7 @@
     {
       "id": "mp-feixu-math1007-exams-d15e58",
       "type": "exams",
-      "title": "2018春数学分析(B2)期中参考答案",
+      "title": "2018 春数学分析(B2)期中参考答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；2018春数学分析(B2)期中参考答案.pdf；课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2018；单元格：期中；文件：2018MAB2mid.pdf",
       "coverage": {
@@ -806,7 +806,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/2018%E6%98%A5%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E6%9C%9F%E4%B8%AD%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2018春数学分析(B2)期中参考答案.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；2018春数学分析(B2)期中参考答案.pdf；文本层编码不可读；抽读前 3 页（共 4 页），全文未逐页核验；同一文件另有镜像条目，字段按同一文件统一"
       },
       "locations": [
         {
@@ -826,7 +826,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2018MAB2mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b8cf6d7b29fbf19bcb18eae2a7ba3cf1c8784da7fa84472ca061399c2bbd871a",
@@ -840,7 +840,7 @@
     {
       "id": "intake-login-MATH1006-525082412697afbc",
       "type": "exams",
-      "title": "数学分析(B) 历年考试真题(2022 版)",
+      "title": "数学分析(B) 历年考试真题（2022 版）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -850,7 +850,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/19516/#review-77292",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。81页PDF前4页：说明无参考答案，目录分列 B1（39套）与 B2（30套）真题。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3/4。81 页 PDF 前 4 页：说明无参考答案，目录分列 B1（39 套）与 B2（30 套）真题。"
       },
       "locations": [
         {
@@ -876,7 +876,7 @@
     {
       "id": "intake-login-MATH1007-ed8816aba954f653",
       "type": "exams",
-      "title": "数学分析(B)历年考试真题(2025 I 版,含B2部分)",
+      "title": "数学分析(B)历年考试真题（2025 I 版，含 B2 部分）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -914,7 +914,7 @@
       "type": "exams",
       "title": "数学分析(B)历年真题",
       "authors": [],
-      "notes": "目录：数学类/数学分析；数学分析(B)历年真题.pdf；文件页核验；77页合集，B1/B2/B3 多套试题；按合集记多课、mixed；无答案。",
+      "notes": "目录：数学类/数学分析；数学分析(B)历年真题.pdf；文件页核验；77 页合集，B1/B2/B3 多套试题；按合集记多课、mixed；无答案。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -937,7 +937,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90",
-        "note": "共77页；抽读封面、目录第v—vi页与B1第1部分；目录分 B1/B2，并注明另提供一套 B3 期中；含测试/期中/期末，无答案；未逐卷拆条。"
+        "note": "共 77 页；抽读封面、目录第 v—vi 页与 B1 第 1 部分；目录分 B1/B2，并注明另提供一套 B3 期中；含测试/期中/期末，无答案；未逐卷拆条。"
       },
       "locations": [
         {
@@ -966,7 +966,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/2854/#review-21739",
-        "note": "47 页合集；第 1 页 437 字符含课程码 MATH1007 与 期中/考试/试卷/参考答案/习题/复习（年份信号 2017/2018），第 2–4 页 482/514/780/586 字符（年份信号 2011–2013）；仅核前 4 页（共 47 页），各年卷别、是否含答案未逐页核验；目录所列年份不等于本件年份，years 留空；附件标题写「数分B」，正文只出现 B2 课程码，是否同时含 B1 试卷未核。"
+        "note": "47 页合集；第 1 页 437 字符含课程码 MATH1007 与 期中/考试/试卷/参考答案/习题/复习（年份信号 2017/2018），第 2—4 页 482/514/780/586 字符（年份信号 2011—2013）；仅核前 4 页（共 47 页），各年卷别、是否含答案未逐页核验；目录所列年份不等于本件年份，years 留空；附件标题写「数分B」，正文只出现 B2 课程码，是否同时含 B1 试卷未核。"
       },
       "locations": [
         {
@@ -1031,7 +1031,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/13222/#review-86578",
-        "note": "95 页合集；第 1 页 489 字符含 MATH1007 与 期中/考试/试卷/参考答案/习题/复习（年份信号 2017/2018），第 2 页 837 字符含 期末/期中/考试/试卷/目录（年份信号 2007/2008/2016–2018/2020–2022）；仅核前 2 页（共 95 页）；目录年份不等于本件年份，标题中的 2024 视为汇编标记，years 留空；同帖另有 期末总结、期中总结 两个已登记附件，非本件。"
+        "note": "95 页合集；第 1 页 489 字符含 MATH1007 与 期中/考试/试卷/参考答案/习题/复习（年份信号 2017/2018），第 2 页 837 字符含 期末/期中/考试/试卷/目录（年份信号 2007/2008/2016—2018/2020—2022）；仅核前 2 页（共 95 页）；目录年份不等于本件年份，标题中的 2024 视为汇编标记，years 留空；同帖另有 期末总结、期中总结 两个已登记附件，非本件。"
       },
       "locations": [
         {
@@ -1057,7 +1057,7 @@
     {
       "id": "mp-feixu-math1007-exams-345998",
       "type": "exams",
-      "title": "数学分析(B2)历年真题sxl答案",
+      "title": "数学分析(B2)历年真题 sxl 答案",
       "authors": [],
       "notes": "目录：数学类/数学分析/数学分析(B2)真题答案；数学分析(B2)历年真题sxl答案.pdf",
       "coverage": {
@@ -1067,7 +1067,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B2%29%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98sxl%E7%AD%94%E6%A1%88.pdf",
-        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；数学分析(B2)历年真题sxl答案.pdf；无明确年份信息，年份留空；含多个年份/合集，未逐一确认年份；文本层可读；抽读前3页（共24页），全文未逐页核验"
+        "note": "目录：数学类/数学分析/数学分析(B2)真题答案；数学分析(B2)历年真题sxl答案.pdf；无明确年份信息，年份留空；含多个年份/合集，未逐一确认年份；文本层可读；抽读前 3 页（共 24 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -1090,7 +1090,7 @@
       "authors": [
         "李清臣（wanzhao-ysy）"
       ],
-      "notes": "独立整理的教材习题详解，覆盖前两册第 1–13 章；不是课程组官方答案。",
+      "notes": "独立整理的教材习题详解，覆盖前两册第 1—13 章；不是课程组官方答案。",
       "exercise_source": "程艺、陈卿、李平《数学分析讲义》（第一版，第一、二册）",
       "coverage": {
         "years": [],
@@ -1123,7 +1123,7 @@
     {
       "id": "intake-login-MATH1007-353e1d242715b30b",
       "type": "homework",
-      "title": "数学分析(B2) 2018–2019 春季练习",
+      "title": "数学分析(B2) 2018—2019 春季练习",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1159,7 +1159,7 @@
     {
       "id": "intake-login-MATH1007-2a7e8f3a89ba3bd8",
       "type": "homework",
-      "title": "数学分析(B2) 2020 春第8–9章测验",
+      "title": "数学分析(B2) 2020 春第 8—9 章测验",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1171,7 +1171,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/course/2854/#review-21739",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。2 页完整原卷：2020年3月23日数学分析B2第8–9章阶段测验共七大题，无解答，无个人隐私。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2。2 页完整原卷：2020 年 3 月 23 日数学分析B2 第 8—9 章阶段测验共七大题，无解答，无个人隐私。"
       },
       "locations": [
         {
@@ -1226,9 +1226,9 @@
     {
       "id": "mp-feixu-math1007-study-847f64",
       "type": "study",
-      "title": "第11章复习提纲",
+      "title": "第 11 章复习提纲",
       "authors": [],
-      "notes": "目录：数学类/数学分析/数学分析(B)提纲及习题课讲义；第11章复习提纲.pdf；文件页核验；第11章提纲；章号与同目录 B1（1—7章）/B2（11—13章）范围对应；正文编码不可读，未逐字校对。",
+      "notes": "目录：数学类/数学分析/数学分析(B)提纲及习题课讲义；第11章复习提纲.pdf；文件页核验；第 11 章提纲；章号与同目录 B1（1—7 章）/B2（11—13 章）范围对应；正文编码不可读，未逐字校对。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1236,7 +1236,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89",
-        "note": "第11章复习提纲；共读首页及目录行；正文为繁/编码字体，未逐字校对；按章号与同目录 B1/B2 讲义范围对应。"
+        "note": "第 11 章复习提纲；共读首页及目录行；正文为繁/编码字体，未逐字校对；按章号与同目录 B1/B2 讲义范围对应。"
       },
       "locations": [
         {
@@ -1255,9 +1255,9 @@
     {
       "id": "mp-feixu-math1007-study-bd89c2",
       "type": "study",
-      "title": "第12章复习提纲",
+      "title": "第 12 章复习提纲",
       "authors": [],
-      "notes": "目录：数学类/数学分析/数学分析(B)提纲及习题课讲义；第12章复习提纲.pdf；文件页核验；第12章提纲；章号与同目录 B1（1—7章）/B2（11—13章）范围对应；正文编码不可读，未逐字校对。",
+      "notes": "目录：数学类/数学分析/数学分析(B)提纲及习题课讲义；第12章复习提纲.pdf；文件页核验；第 12 章提纲；章号与同目录 B1（1—7 章）/B2（11—13 章）范围对应；正文编码不可读，未逐字校对。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1265,7 +1265,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89",
-        "note": "第12章复习提纲；共读首页及目录行；正文为繁/编码字体，未逐字校对；按章号与同目录 B1/B2 讲义范围对应。"
+        "note": "第 12 章复习提纲；共读首页及目录行；正文为繁/编码字体，未逐字校对；按章号与同目录 B1/B2 讲义范围对应。"
       },
       "locations": [
         {
@@ -1284,9 +1284,9 @@
     {
       "id": "mp-feixu-math1007-study-fa54e9",
       "type": "study",
-      "title": "第13章复习提纲",
+      "title": "第 13 章复习提纲",
       "authors": [],
-      "notes": "目录：数学类/数学分析/数学分析(B)提纲及习题课讲义；第13章复习提纲.pdf；文件页核验；第13章提纲；章号与同目录 B1（1—7章）/B2（11—13章）范围对应；正文编码不可读，未逐字校对。",
+      "notes": "目录：数学类/数学分析/数学分析(B)提纲及习题课讲义；第13章复习提纲.pdf；文件页核验；第 13 章提纲；章号与同目录 B1（1—7 章）/B2（11—13 章）范围对应；正文编码不可读，未逐字校对。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1294,7 +1294,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%28B%29%E6%8F%90%E7%BA%B2%E5%8F%8A%E4%B9%A0%E9%A2%98%E8%AF%BE%E8%AE%B2%E4%B9%89",
-        "note": "第13章复习提纲；共读首页及目录行；正文为繁/编码字体，未逐字校对；按章号与同目录 B1/B2 讲义范围对应。"
+        "note": "第 13 章复习提纲；共读首页及目录行；正文为繁/编码字体，未逐字校对；按章号与同目录 B1/B2 讲义范围对应。"
       },
       "locations": [
         {
@@ -1342,7 +1342,7 @@
     {
       "id": "intake-login-MATH1007-3857275c091b25cd",
       "type": "study",
-      "title": "数学分析(B2) 习题课讲义(2026,52 页)",
+      "title": "数学分析(B2) 习题课讲义（2026,52 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -1469,7 +1469,7 @@
       "type": "study",
       "title": "数学分析(B2)笔记",
       "authors": [],
-      "notes": "目录：数学类/数学分析；数学分析(B2)笔记.pdf；文件页核验；共23页；首页水印为“我的科大 2021级 少年班学院 孙旭磊”；文件名/目录确认 B2 笔记；正文为图片层，未 OCR。",
+      "notes": "目录：数学类/数学分析；数学分析(B2)笔记.pdf；文件页核验；共 23 页；首页水印为「我的科大 2021级 少年班学院 孙旭磊」；文件名/目录确认 B2 笔记；正文为图片层，未 OCR。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -1477,7 +1477,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90",
-        "note": "PDF 共23页；前3页仅水印与页码，无文字层正文；文件名/目录明确为 B2 笔记，正文未 OCR。"
+        "note": "PDF 共 23 页；前 3 页仅水印与页码，无文字层正文；文件名/目录明确为 B2 笔记，正文未 OCR。"
       },
       "locations": [
         {

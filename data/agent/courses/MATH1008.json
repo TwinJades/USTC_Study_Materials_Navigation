@@ -11,7 +11,7 @@
     {
       "id": "intake-login-MATH1008-94b01eff8543f0e8",
       "type": "exams",
-      "title": "数学分析(B3) 2025 A 卷评分标准与解答(第 7—10 页)",
+      "title": "数学分析(B3) 2025 A 卷评分标准与解答（第 7—10 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -61,7 +61,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2024；单元格：期末；文件：2024MAB3final.pdf；卷面/首页学期：2024—2025学年第1学期；首页可见日期 2025年1月；年份按首页考试日期 2025年1月；文本层可读；抽读前3页（共10页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2024；单元格：期末；文件：2024MAB3final.pdf；卷面/首页学期：2024—2025 学年第 1 学期；首页可见日期 2025 年 1 月；年份按首页考试日期 2025 年 1 月；文本层可读；抽读前 3 页（共 10 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -71,7 +71,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024MAB3final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b538edc754d8762b1d27afc91a30042afe5c11795f3719d5263e3116533aa06a",
@@ -97,7 +97,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2025；单元格：统考；文件：2025MAB3mid.pdf；文本层可读；抽读前3页（共9页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2025；单元格：统考；文件：2025MAB3mid.pdf；文本层可读；抽读前 3 页（共 9 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -107,7 +107,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2025MAB3mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "8eaf7265f8a38bc31d0917a8f8274c2651da83346271b1e59f090153245c1e38",
@@ -133,7 +133,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2024；单元格：统考；文件：2024MAB3mid.pdf；首页可见日期 2024年11月；年份按首页考试日期 2024年11月；文本层可读；抽读前3页（共8页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2024；单元格：统考；文件：2024MAB3mid.pdf；首页可见日期 2024 年 11 月；年份按首页考试日期 2024 年 11 月；文本层可读；抽读前 3 页（共 8 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -143,7 +143,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024MAB3mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "207a207f0d2352bdd42383cb63827427edb2e32d9f346fd43294a46b7fada291",
@@ -169,7 +169,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2023；单元格：期末；文件：2023MAB3final.pdf；文本层可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2023；单元格：期末；文件：2023MAB3final.pdf；文本层可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -179,7 +179,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023MAB3final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "267c1d3091349ebfd5dc73905aff90393a17b38543b7157c863ef9fee4e3098f",
@@ -205,7 +205,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2023；单元格：统考；文件：2023MAB3mid.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2023；单元格：统考；文件：2023MAB3mid.pdf；文本层编码不可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -215,7 +215,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2023MAB3mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "2fa0293cb093243035f8abea36dadffc3325c7db1ff115390ae0cdc94c717930",
@@ -241,7 +241,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2022；单元格：统考；文件：2022MAB3mid.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2022；单元格：统考；文件：2022MAB3mid.pdf；文本层编码不可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -251,7 +251,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2022MAB3mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "7f43434a1f76d8de840ab78a7eea1f07b4c05eae43c605227ea05e53c7b3c86b",
@@ -277,7 +277,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2020；单元格：期末；文件：2020MAB3final.pdf；卷面/首页学期：2020秋；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2020；单元格：期末；文件：2020MAB3final.pdf；卷面/首页学期：2020 秋；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -287,7 +287,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020MAB3final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "38494fd575eb52e4a99c2598246d13d9d9cdfb455f7c9a8b94bc706552736329",
@@ -313,7 +313,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2020；单元格：统考；文件：2020MAB3mid.pdf；卷面/首页学期：2020秋；文本层可读；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2020；单元格：统考；文件：2020MAB3mid.pdf；卷面/首页学期：2020 秋；文本层可读；已读全 1 页"
       },
       "locations": [
         {
@@ -323,7 +323,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020MAB3mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "cea8000ee3bb708a6b68842200f5efbb3f4d0dcb24d2026cabf6710abcdedd62",
@@ -349,7 +349,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2018；单元格：期末；文件：2018MAB3final.pdf；文本层编码不可读；抽读前3页（共6页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2018；单元格：期末；文件：2018MAB3final.pdf；文本层编码不可读；抽读前 3 页（共 6 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -359,7 +359,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2018MAB3final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "4234ca9de8ac941d9157072f3c78833ef580ee33d2e17200eeb719218a058650",
@@ -385,7 +385,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2018；单元格：统考；文件：2018MAB3mid.pdf；文本层编码不可读；抽读前3页（共4页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2018；单元格：统考；文件：2018MAB3mid.pdf；文本层编码不可读；抽读前 3 页（共 4 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -395,7 +395,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2018MAB3mid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "0437338b825236ad348b63adfda3a529a3e19ec8375821979efa3687ddd6e84f",
@@ -421,7 +421,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2017；单元格：期末；文件：2017MAB3final.pdf；文本层编码不可读；抽读前3页（共5页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2017；单元格：期末；文件：2017MAB3final.pdf；文本层编码不可读；抽读前 3 页（共 5 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -431,7 +431,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2017MAB3final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "13d74e18824ee0cb31d55069334c93e2d23a01708cc6c2441bc35397cecea4dc",
@@ -457,7 +457,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2016；单元格：期末；文件：2016MAB3final.pdf；文本层编码不可读；抽读前3页（共9页），全文未逐页核验"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期末考试；行年份：2016；单元格：期末；文件：2016MAB3final.pdf；文本层编码不可读；抽读前 3 页（共 9 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -467,7 +467,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2016MAB3final.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "b5dd5b64d41fb2fe7cc81ce338c0361d991db971a0b33279f45f29c0749e8dbf",
@@ -483,7 +483,7 @@
       "type": "exams",
       "title": "数学分析(B)历年真题",
       "authors": [],
-      "notes": "目录：数学类/数学分析；数学分析(B)历年真题.pdf；文件页核验；77页合集，B1/B2/B3 多套试题；按合集记多课、mixed；无答案。",
+      "notes": "目录：数学类/数学分析；数学分析(B)历年真题.pdf；文件页核验；77 页合集，B1/B2/B3 多套试题；按合集记多课、mixed；无答案。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -506,7 +506,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E6%95%B0%E5%AD%A6%E7%B1%BB/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90",
-        "note": "共77页；抽读封面、目录第v—vi页与B1第1部分；目录分 B1/B2，并注明另提供一套 B3 期中；含测试/期中/期末，无答案；未逐卷拆条。"
+        "note": "共 77 页；抽读封面、目录第 v—vi 页与 B1 第 1 部分；目录分 B1/B2，并注明另提供一套 B3 期中；含测试/期中/期末，无答案；未逐卷拆条。"
       },
       "locations": [
         {
@@ -527,7 +527,7 @@
       "type": "homework",
       "title": "数学分析B3 2026 小测",
       "authors": [],
-      "notes": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2026；单元格：小测2；文件：2026MAB3mid2.pdf",
+      "notes": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2026；单元格：小测 2；文件：2026MAB3mid2.pdf",
       "coverage": {
         "years": [
           2026
@@ -537,7 +537,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/Services/",
-        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2026；单元格：小测2；文件：2026MAB3mid2.pdf；文本层可读；已读全1页"
+        "note": "课程目录页：https://ustcmathexam.github.io/Services/；表头列：期中考试；行年份：2026；单元格：小测 2；文件：2026MAB3mid2.pdf；文本层可读；已读全 1 页"
       },
       "locations": [
         {
@@ -547,7 +547,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2026MAB3mid2.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "0e8421b47194c72b91f193bc55a3f04445ed1ae307e8b1b3c264abb08f0a491b",

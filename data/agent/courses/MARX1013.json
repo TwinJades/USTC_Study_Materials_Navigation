@@ -11,9 +11,9 @@
     {
       "id": "hum-MARX1013-exam-2025",
       "type": "exams",
-      "title": "毛概 2025年春季学期期末试卷（A卷）",
+      "title": "毛概 2025 年春季学期期末试卷（A 卷）",
       "authors": [],
-      "notes": "三张试卷照片（毛概2025期末-1/-2/-3.jpg），卷面标 2025年春季学期、A卷、开卷；仅试题，无答案。",
+      "notes": "三张试卷照片（毛概2025期末-1/-2/-3.jpg），卷面标 2025 年春季学期、A 卷、开卷；仅试题，无答案。",
       "coverage": {
         "years": [
           2025
@@ -23,7 +23,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://share.feixu.site/%E6%94%BF%E6%B2%BB%E7%B1%BB/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA/%E6%AF%9B%E6%A6%822025%E6%9C%9F%E6%9C%AB-1.jpg",
-        "note": "卷面核对：2025年春季学期期末考试 A卷，开卷，共3页（-1/-2/-3.jpg）；无答案。"
+        "note": "卷面核对：2025 年春季学期期末考试 A 卷，开卷，共 3 页（-1/-2/-3.jpg）；无答案。"
       },
       "locations": [
         {
@@ -62,9 +62,9 @@
     {
       "id": "hum-MARX1013-exam-2023-practice",
       "type": "exams",
-      "title": "毛概 2023年春季学期参考题及部分解答",
+      "title": "毛概 2023 年春季学期参考题及部分解答",
       "authors": [],
-      "notes": "正文标题为“2023年春季学期参考题及其部分解答”，属练习/参考题，不是正式原卷。",
+      "notes": "正文标题为「2023年春季学期参考题及其部分解答」，属练习/参考题，不是正式原卷。",
       "coverage": {
         "years": [
           2023
@@ -74,7 +74,7 @@
         "exam_form": "practice",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E6%94%BF%E6%B2%BB%E7%B1%BB/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA/%E3%80%8A%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA%E3%80%8B2023%E6%98%A5%E6%9C%9F%E6%9C%AB.docx",
-        "note": "正文核对：2023年春季学期参考题及部分解答；按练习卷记录。"
+        "note": "正文核对：2023 年春季学期参考题及部分解答；按练习卷记录。"
       },
       "locations": [
         {
@@ -103,9 +103,9 @@
     {
       "id": "hum-MARX1013-exam-2022",
       "type": "exams",
-      "title": "毛概 2022年春季学期期末考试试卷",
+      "title": "毛概 2022 年春季学期期末考试试卷",
       "authors": [],
-      "notes": "正文为“中国科学技术大学马克思主义学院 2022年春季学期考试试卷”，仅试题无答案。与 hum-MARX1013-openbook-kobe（考场抄写版）为同一 docx（git blob 21b271f5），分别按试题/开卷资料归类。",
+      "notes": "正文为「中国科学技术大学马克思主义学院 2022年春季学期考试试卷」，仅试题无答案。与 hum-MARX1013-openbook-kobe（考场抄写版）为同一 docx（git blob 21b271f5），分别按试题/开卷资料归类。",
       "coverage": {
         "years": [
           2022
@@ -115,7 +115,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://share.feixu.site/%E6%94%BF%E6%B2%BB%E7%B1%BB/%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA/%E3%80%8A%E6%AF%9B%E6%B3%BD%E4%B8%9C%E6%80%9D%E6%83%B3%E5%92%8C%E4%B8%AD%E5%9B%BD%E7%89%B9%E8%89%B2%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E7%90%86%E8%AE%BA%E4%BD%93%E7%B3%BB%E6%A6%82%E8%AE%BA%E3%80%8B2022%E6%98%A5%E6%9C%9F%E6%9C%AB.docx",
-        "note": "正文核对：2022年春季学期考试试卷，简答+论述，无答案。"
+        "note": "正文核对：2022 年春季学期考试试卷，简答+论述，无答案。"
       },
       "locations": [
         {
@@ -168,9 +168,9 @@
     {
       "id": "hum-MARX1013-homework-duxiaoyang",
       "type": "homework",
-      "title": "23版毛概课后习题答案",
+      "title": "23 版毛概课后习题答案",
       "authors": [],
-      "notes": "2023版教材配套课后习题答案 PDF。",
+      "notes": "2023 版教材配套课后习题答案 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -178,7 +178,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/blob/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/2023%E7%89%88%E6%AF%9B%E6%A6%82/23%E7%89%88%E6%AF%9B%E6%A6%82%E8%AF%BE%E5%90%8E%E4%B9%A0%E9%A2%98%E7%AD%94%E6%A1%88.pdf",
-        "note": "文件名明示23版毛概课后习题答案。"
+        "note": "文件名明示 23 版毛概课后习题答案。"
       },
       "locations": [
         {
@@ -226,9 +226,9 @@
     {
       "id": "hum-MARX1013-notes-feixu-jieda",
       "type": "study",
-      "title": "《毛泽东思想和中国特色社会主义理论体系概论》（2021年版）笔记和课后习题（含考研真题）详解",
+      "title": "《毛泽东思想和中国特色社会主义理论体系概论》（2021 年版）笔记和课后习题（含考研真题）详解",
       "authors": [],
-      "notes": "264 页 PDF；内容简介与目录显示为 2021 年版教材配套复习笔记、课后习题与考研真题详解，非中科大官方资料；PDF 元数据署名“中国出版”，无个人作者。",
+      "notes": "264 页 PDF；内容简介与目录显示为 2021 年版教材配套复习笔记、课后习题与考研真题详解，非中科大官方资料；PDF 元数据署名「中国出版」，无个人作者。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -255,9 +255,9 @@
     {
       "id": "hum-MARX1013-notes-ly382965",
       "type": "study",
-      "title": "毛概2021版分章知识点、练习题与复习重点",
+      "title": "毛概 2021 版分章知识点、练习题与复习重点",
       "authors": [],
-      "notes": "目录含2021版绪论至第十四章知识点及练习题、毛概重点/复习文档与课后题提取；同目录2023版笔记和课后习题PDF与另一仓库文件 SHA 相同，属出版教辅扫描，未收录。",
+      "notes": "目录含 2021 版绪论至第十四章知识点及练习题、毛概重点/复习文档与课后题提取；同目录 2023 版笔记和课后习题 PDF 与另一仓库文件 SHA 相同，属出版教辅扫描，未收录。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -313,7 +313,7 @@
     {
       "id": "hum-MARX1013-openbook-kobe",
       "type": "study",
-      "title": "毛概期末试卷考场抄写版（2022春）",
+      "title": "毛概期末试卷考场抄写版（2022 春）",
       "authors": [],
       "notes": "仓库 readme 说明为 2022 春季学期王冬青班考场现抄、与真实试卷相同；含学生作品，本索引不采集姓名学号。该 docx 与 hum-MARX1013-exam-2022（飞絮站 2022春期末.docx）git blob 均为 21b271f5，同一文件；按用途分别归入开卷资料与试题。",
       "coverage": {
@@ -381,7 +381,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18075/#review-93198",
-        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。；完整 SHA-256 与字节数一致的重复入口已去除，适用课程不变。"
+        "note": "在对应课程原帖正常登录后核对 1 个附件入口；按附件标题判断资料类型，未逐份核读正文。完整 SHA-256 与字节数一致的重复入口已去除，适用课程不变。"
       },
       "locations": [
         {

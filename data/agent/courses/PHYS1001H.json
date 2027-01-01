@@ -12,9 +12,9 @@
     {
       "id": "mp-feixu-phys1001a-exams-160f74",
       "type": "exams",
-      "title": "2025-2026秋力学A期末",
+      "title": "2025—2026 秋力学A 期末",
       "authors": [],
-      "notes": "目录：物理类/力学；2025-2026秋力学A期末.pdf；课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025秋；单元格：2025 秋 (A)&(H)；文件：25FaMechAFinal.pdf",
+      "notes": "目录：物理类/力学；2025-2026秋力学A期末.pdf；课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2025 秋；单元格：2025 秋（A）&(H)；文件：25FaMechAFinal.pdf",
       "coverage": {
         "years": [
           2026
@@ -24,7 +24,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://share.feixu.site/%E7%89%A9%E7%90%86%E7%B1%BB/%E5%8A%9B%E5%AD%A6/2025-2026%E7%A7%8B%E5%8A%9B%E5%AD%A6A%E6%9C%9F%E6%9C%AB.pdf",
-        "note": "目录：物理类/力学；2025-2026秋力学A期末.pdf；首页可见日期 2026年1月；年份按首页考试日期 2026年1月；文本层可读；已读全3页；同一文件另有镜像条目，字段按同一文件统一；同一文件在目录行标注 (A)&(H)，按共用试卷同时挂 PHYS1001H"
+        "note": "目录：物理类/力学；2025-2026秋力学A期末.pdf；首页可见日期 2026 年 1 月；年份按首页考试日期 2026 年 1 月；文本层可读；已读全 3 页；同一文件另有镜像条目，字段按同一文件统一；同一文件在目录行标注（A）&(H)，按共用试卷同时挂 PHYS1001H"
       },
       "locations": [
         {
@@ -44,7 +44,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaMechAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "c6a5e59368b937d82a6bb4ef87a77f916f1307671945c8ff87d94d3c8ba649ce",
@@ -60,7 +60,7 @@
       "type": "exams",
       "title": "力学 2026 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2026秋；单元格：刘衍文 (H)；文件：26FaMechHMid.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2026 秋；单元格：刘衍文（H）；文件：26FaMechHMid.pdf",
       "coverage": {
         "years": [
           2026
@@ -70,7 +70,7 @@
         "exam_form": "recollection",
         "has_solutions": true,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2026秋；单元格：刘衍文 (H)；文件：26FaMechHMid.pdf；文本层可读；抽读前3页（共12页），全文未逐页核验"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2026 秋；单元格：刘衍文（H）；文件：26FaMechHMid.pdf；文本层可读；抽读前 3 页（共 12 页），全文未逐页核验"
       },
       "locations": [
         {
@@ -80,7 +80,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/26FaMechHMid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "36b7fbd5656a024bb7a1f49769f25f00a60c50825dc2f2334ffc985d932cca67",
@@ -96,7 +96,7 @@
       "type": "exams",
       "title": "力学 2025 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2025秋；单元格：刘衍文 (H)；文件：25FaMechHMid.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2025 秋；单元格：刘衍文（H）；文件：25FaMechHMid.pdf",
       "coverage": {
         "years": [
           2025
@@ -106,7 +106,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2025秋；单元格：刘衍文 (H)；文件：25FaMechHMid.pdf；卷面/首页学期：2025秋；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2025 秋；单元格：刘衍文（H）；文件：25FaMechHMid.pdf；卷面/首页学期：2025 秋；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -116,7 +116,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/25FaMechHMid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "1cd7a48edd5d67215ec73f85b21bf6f3b4b9992e18cefab286b0032f514285ea",
@@ -132,7 +132,7 @@
       "type": "exams",
       "title": "力学 2024 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024秋；单元格：2024秋 (A)&(H)；文件：24FaMechAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：2024 秋（A）&(H)；文件：24FaMechAFinal.pdf",
       "coverage": {
         "years": [
           2024
@@ -142,7 +142,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024秋；单元格：2024秋 (A)&(H)；文件：24FaMechAFinal.pdf；卷面/首页学期：2024—2025学年第一学期；文本层可读；已读全3页"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2024 秋；单元格：2024 秋（A）&(H)；文件：24FaMechAFinal.pdf；卷面/首页学期：2024—2025 学年第一学期；文本层可读；已读全 3 页"
       },
       "locations": [
         {
@@ -152,7 +152,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaMechAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "709367f8eae12fc639eb8fbf7cd4315e17171b6e940e4a66d8de9f8c477abd31",
@@ -178,7 +178,7 @@
       "type": "exams",
       "title": "力学 2024 期中",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024秋；单元格：刘衍文 (H) 期中卷；文件：24FaMechHMid.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：刘衍文（H）期中卷；文件：24FaMechHMid.pdf",
       "coverage": {
         "years": [
           2024
@@ -188,7 +188,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024秋；单元格：刘衍文 (H) 期中卷；文件：24FaMechHMid.pdf；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期中考试；行年份：2024 秋；单元格：刘衍文（H）期中卷；文件：24FaMechHMid.pdf；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -198,7 +198,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/24FaMechHMid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "c0db3ac84105d84307600cad0a8d446f3639e2ef9a24cc0c6343b7aa14dace82",
@@ -214,7 +214,7 @@
       "type": "exams",
       "title": "力学 2023 期末",
       "authors": [],
-      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023秋；单元格：2023秋 (A)&(H)；文件：23FaMechAFinal.pdf",
+      "notes": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：2023 秋（A）&(H)；文件：23FaMechAFinal.pdf",
       "coverage": {
         "years": [
           2023
@@ -224,7 +224,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcphyexam.github.io/JuniorPhy/",
-        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023秋；单元格：2023秋 (A)&(H)；文件：23FaMechAFinal.pdf；卷面/首页学期：2023—2024学年第一学期；文本层可读；已读全2页"
+        "note": "课程目录页：https://ustcphyexam.github.io/JuniorPhy/；表头列：期末考试；行年份：2023 秋；单元格：2023 秋（A）&(H)；文件：23FaMechAFinal.pdf；卷面/首页学期：2023—2024 学年第一学期；文本层可读；已读全 2 页"
       },
       "locations": [
         {
@@ -234,7 +234,7 @@
           "download_url": "https://ustcphyexam.github.io/USTC/23FaMechAFinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "8d4591236a851f482b53094ef134631f98efe31aaabb3e62bcc3579c4d7d95f0",

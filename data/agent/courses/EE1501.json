@@ -16,7 +16,7 @@
       "authors": [
         "ustcwpz"
       ],
-      "notes": "课程PPT目录。",
+      "notes": "课程 PPT 目录。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -24,7 +24,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ustcwpz/USTC-CS-Courses-Resource/tree/master/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%89%A9%E8%81%94%E7%BD%91%E5%AF%BC%E8%AE%BA/ppt",
-        "note": "课程PPT目录。"
+        "note": "课程 PPT 目录。"
       },
       "locations": [
         {
@@ -43,11 +43,11 @@
     {
       "id": "eng-projects-ee1501-00839433",
       "type": "projects",
-      "title": "物联网导论读书报告与RFID/QRCode项目",
+      "title": "物联网导论读书报告与 RFID/QRCode 项目",
       "authors": [
         "ustcwpz"
       ],
-      "notes": "RFID安全/图像搜索/QRCode等报告与代码。",
+      "notes": "RFID 安全/图像搜索/QRCode 等报告与代码。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -55,7 +55,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ustcwpz/USTC-CS-Courses-Resource/tree/master/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%89%A9%E8%81%94%E7%BD%91%E5%AF%BC%E8%AE%BA",
-        "note": "RFID安全/图像搜索/QRCode等报告与代码。"
+        "note": "RFID 安全/图像搜索/QRCode 等报告与代码。"
       },
       "locations": [
         {

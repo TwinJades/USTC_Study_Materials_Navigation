@@ -11,11 +11,20 @@ export const ANNOUNCEMENTS = {
   seenStorageKey: 'ustc-course-nav.announcements.seen',
   news: [
     {
+      id: '2027-01-01-course-review-sites',
+      date: '2027-01-01',
+      tag: '相关项目',
+      tagTone: 'feature',
+      isLatest: true,
+      title: '新增三门课的期末复习站',
+      summary:
+        '打开「与本项目相关的项目」，可分别进入计算机系统概论 H、电磁学 C 和数据结构 A 的复习站。',
+    },
+    {
       id: '2026-12-09-dsh-ustc-campus',
       date: '2026-12-09',
       tag: '相关项目',
       tagTone: 'feature',
-      isLatest: true,
       title: '科大校园工作台已收录，可在 AI 对话里查课程资料',
       summary:
         '在 DeepSeek Harness（DSH）或词元工坊安装插件后，可以对 AI 说「去也西书架找找这门课的资料」。插件还支持查看课表、报名二课、提交作业和预约图书馆；安装方式见「与本项目相关的项目」。',
@@ -79,6 +88,28 @@ export const ANNOUNCEMENTS = {
   submitProjectUrl:
     'https://github.com/TwinJades/USTC_Study_Materials_Navigation/issues/new?template=suggest-project.yml',
   projects: [
+    {
+      id: 'water555-review',
+      name: '三门课的期末复习站',
+      author: 'napgu',
+      sites: [
+        {
+          course: '计算机系统概论 H（ICS）',
+          url: 'https://ics-review.water555.com/',
+          summary: '跟着 LC-3 指令逐步推演寄存器变化，做配套练习，回看错题。',
+        },
+        {
+          course: '电磁学 C',
+          url: 'https://dianci-review.water555.com/',
+          summary: '查公式和适用条件，按专题练习 2021—2023 年期末真题。',
+        },
+        {
+          course: '数据结构 A',
+          url: 'https://ds-review.water555.com/',
+          summary: '按重要性和难度选题，结合知识点讲解、历年真题和速记清单复习。',
+        },
+      ],
+    },
     {
       id: 'dsh-ustc-campus',
       name: '科大校园工作台',
@@ -259,7 +290,15 @@ function buildProjectsList() {
       head.append(tagRow);
     }
 
-    const summary = el('p', 'announcement-item-summary', project.summary);
+    li.append(head);
+    for (const site of project.sites ?? []) {
+      const link = externalLink(site.url, site.course, 'announcement-site-link');
+      if (!link) continue;
+      const row = el('p', 'announcement-item-summary');
+      row.append(link, `：${site.summary}`);
+      li.append(row);
+    }
+    if (project.summary) li.append(el('p', 'announcement-item-summary', project.summary));
 
     const actions = el('div', 'announcement-project-actions');
     const repoLink = externalLink(project.repoUrl, '查看项目仓库', 'link-button primary-link');
@@ -270,7 +309,6 @@ function buildProjectsList() {
     }
     if (noticeLink) actions.append(noticeLink);
 
-    li.append(head, summary);
     if (actions.childNodes.length > 0) li.append(actions);
     list.append(li);
   }

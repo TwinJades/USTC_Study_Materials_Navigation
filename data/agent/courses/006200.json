@@ -12,7 +12,7 @@
     {
       "id": "intake-login-006200-a218132725e18b30",
       "type": "exams",
-      "title": "26春统计信号_回忆版_2",
+      "title": "26 春统计信号_回忆版_2",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -41,11 +41,11 @@
     {
       "id": "eng-exam-006200-543856a2",
       "type": "exams",
-      "title": "统计信号分析与处理 2021—2022学年（公历年份未确认） 期末（回忆版）",
+      "title": "统计信号分析与处理 2021—2022 学年（公历年份未确认）期末（回忆版）",
       "authors": [
         "ly382965"
       ],
-      "notes": "公开仓库文件页；课程归属与卷面证据见coverage。",
+      "notes": "公开仓库文件页；课程归属与卷面证据见 coverage。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -55,7 +55,7 @@
         "exam_form": "recollection",
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Statistical%20Signal%20Analysis%20and%20Processing/22%E6%98%A5%E6%9C%9F%E6%9C%AB.pdf",
-        "note": "卷面证据：学年2021-2022；期末；回忆版；解答：未见/未标。"
+        "note": "卷面证据：学年 2021—2022；期末；回忆版；解答：未见/未标。"
       },
       "locations": [
         {
@@ -74,7 +74,7 @@
     {
       "id": "intake-login-006200-f6f0987eb8f31ba8",
       "type": "exams",
-      "title": "统计信号分析与处理 手写回忆版试题(1 页,卷面年份未注)",
+      "title": "统计信号分析与处理 手写回忆版试题（1 页，卷面年份未注）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -150,7 +150,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "作业答案PDF。",
+      "notes": "作业答案 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -158,7 +158,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Statistical%20Signal%20Analysis%20and%20Processing/%E4%BD%9C%E4%B8%9A%E7%AD%94%E6%A1%88.pdf",
-        "note": "作业答案PDF。"
+        "note": "作业答案 PDF。"
       },
       "locations": [
         {
@@ -187,7 +187,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Statistical%20Signal%20Analysis%20and%20Processing/%E8%AF%BE%E5%A0%82%E4%B9%A0%E9%A2%98.pdf",
-        "note": "PDF 首页“例1：设零均值的平稳随机信号 x(t) 输入到滤波器 h(t)…证明输出存在以下关系”，为课堂讲解例题。"
+        "note": "PDF 首页「例1：设零均值的平稳随机信号 x(t) 输入到滤波器 h(t)…证明输出存在以下关系」，为课堂讲解例题。"
       },
       "locations": [
         {
@@ -206,7 +206,7 @@
     {
       "id": "intake-login-006200-de7f63937a3ff15f",
       "type": "study",
-      "title": "统计信号分析与处理 课程考点与公式复习笔记(5 页)",
+      "title": "统计信号分析与处理 课程考点与公式复习笔记（5 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -246,7 +246,7 @@
       "authors": [
         "ly382965"
       ],
-      "notes": "2025复习PDF。",
+      "notes": "2025 复习 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -254,7 +254,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/ly382965/USTC_learning_materials/blob/main/3SP%20Statistical%20Signal%20Analysis%20and%20Processing/%E5%A4%8D%E4%B9%A0%20-%202025.pdf",
-        "note": "2025复习PDF。"
+        "note": "2025 复习 PDF。"
       },
       "locations": [
         {
@@ -273,7 +273,7 @@
     {
       "id": "eng-lectures-006200-6c88ba33",
       "type": "study",
-      "title": "统计信号分析与处理课程PDF（绪论至第六章）",
+      "title": "统计信号分析与处理课程 PDF（绪论至第六章）",
       "authors": [
         "ly382965"
       ],

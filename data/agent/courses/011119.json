@@ -82,7 +82,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（3个文件）",
+      "notes": "已在 share.feixu.site /api/fs/list 实际列出目录与文件名（3 个文件）",
       "coverage": {
         "years": [
           2021
@@ -145,7 +145,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/USTC-CS-Course-Resource/USTC-CS-Resources/blob/master/CS/Artificial-Intelligence/test_paper/2020%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98.pdf",
-        "note": "PDF 卷头：中国科学技术大学 2019～2020 学年第2学期考试试卷，课程名称 人工智能基础，课程代码 011119，A 卷；卷面无公历考试日期，故 years=[]，不把学年猜成 2020；三处试题字节摘要相同。"
+        "note": "PDF 卷头：中国科学技术大学 2019—2020 学年第 2 学期考试试卷，课程名称 人工智能基础，课程代码 011119，A 卷；卷面无公历考试日期，故 years=[]，不把学年猜成 2020；三处试题字节摘要相同。"
       },
       "locations": [
         {
@@ -188,7 +188,7 @@
       "authors": [
         "share.feixu.site 投稿者"
       ],
-      "notes": "feixu 独立答案文件，作者自述“不一定对”，非官方；对应 2019～2020 学年第2学期 011119 A 卷；答案文件无公历日期，years=[]。",
+      "notes": "feixu 独立答案文件，作者自述「不一定对」，非官方；对应 2019—2020 学年第 2 学期 011119 A 卷；答案文件无公历日期，years=[]。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -196,7 +196,7 @@
         "exam_form": "original",
         "has_solutions": true,
         "evidence_url": "https://share.feixu.site/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B1%BB/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/2020%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%9F%BA%E7%A1%80%E6%9C%9F%E6%9C%AB%E8%AF%95%E9%A2%98%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88sxl%EF%BC%88%E4%B8%8D%E4%B8%80%E5%AE%9A%E5%AF%B9%EF%BC%89.pdf",
-        "note": "feixu 独立答案文件，作者自述“不一定对”，非官方；对应 2019～2020 学年第2学期 011119 A 卷；答案文件无公历日期，years=[]。"
+        "note": "feixu 独立答案文件，作者自述「不一定对」，非官方；对应 2019—2020 学年第 2 学期 011119 A 卷；答案文件无公历日期，years=[]。"
       },
       "locations": [
         {
@@ -227,7 +227,7 @@
       "type": "study",
       "title": "人工智能基础 课程资料包（实验、复习资料与 2019—2021 期末试卷）",
       "authors": [],
-      "notes": "Google Drive 公开分享 ai.zip（74,409,737 字节，76 个成员）；纯内存列目录见「人工智能导论」实验 1/3/5 代码与报告、人工智能导论复习 PDF，以及 2019春/2020春/2021春人工智能基础期末试卷 PDF。",
+      "notes": "Google Drive 公开分享 ai.zip（74,409,737 字节，76 个成员）；纯内存列目录见「人工智能导论」实验 1/3/5 代码与报告、人工智能导论复习 PDF，以及 2019 春/2020 春/2021 春人工智能基础期末试卷 PDF。",
       "coverage": {
         "years": [],
         "academic_years": [],
