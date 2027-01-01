@@ -246,7 +246,7 @@ npm run monitor -- --publish
 
 构建产物全量使用相对路径以兼容 GitHub Pages 项目子路径，并生成 `.nojekyll`；Pages 由 `actions/upload-pages-artifact@v3` 与 `actions/deploy-pages@v4` 部署。
 
-vLab 内测版独立于 GitHub Pages：Node 24 下以 `YEXI_SELF_HOSTED=1` 构建，`npm run serve:vlab` 运行，`YEXI_STATS_DB` 指向发布目录外的绝对 SQLite 路径。`deploy/vlab` 定时同步 `main` 与 `monitoring-data`，构建或校验失败时保留旧站。
+vLab 内测版独立于 GitHub Pages：Node 24 下以 `YEXI_SELF_HOSTED=1` 构建，`npm run serve:vlab` 运行，`YEXI_STATS_DB` 指向发布目录外的绝对 SQLite 路径。`deploy/vlab` 定时同步 `main` 与 `monitoring-data`。每轮 Git 拉取单次限时 60 秒，失败最多重试两次；拉取、校验或构建失败均保留当前版本。
 
 vLab 切换版本后检查首页、脚本、样式、课程数据（含带加号的课号）与 Agent 接口。检查失败则切换回上一个版本并重启，首次发布失败则停止服务。相对上一版，收录课程数或逐课资料总数下降超过 10% 时也会回退；可用 `YEXI_VLAB_MAX_DROP_PERCENT` 调整阈值。
 
