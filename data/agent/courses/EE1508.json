@@ -12,7 +12,7 @@
     {
       "id": "intake-login-EE1508-1c3111d96cce57b3",
       "type": "study",
-      "title": "电子设计实践基础 电子系统与电路板(第2讲)",
+      "title": "电子设计实践基础 电子系统与电路板（第 2 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -22,7 +22,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 电子系统与电路板”封面，第2页回顾上一讲电子系统与元器件内容，第3页列出本讲电子系统设计与电路板加工制作大纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 电子系统与电路板」封面，第 2 页回顾上一讲电子系统与元器件内容，第 3 页列出本讲电子系统设计与电路板加工制作大纲。"
       },
       "locations": [
         {
@@ -48,7 +48,7 @@
     {
       "id": "intake-login-EE1508-5d95aafa65fc0c36",
       "type": "study",
-      "title": "电子设计实践基础 电子系统与电子元器件(第1讲)",
+      "title": "电子设计实践基础 电子系统与电子元器件（第 1 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -58,7 +58,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 电子系统与电子元器件”封面，第2–3页带USTC校徽，展示电子系统软硬件构成与软件概念。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 电子系统与电子元器件」封面，第 2—3 页带 USTC 校徽，展示电子系统软硬件构成与软件概念。"
       },
       "locations": [
         {
@@ -84,7 +84,7 @@
     {
       "id": "intake-login-EE1508-0b573808cab68341",
       "type": "study",
-      "title": "电子设计实践基础 嘉立创EDA实验电路板设计:原理图与PCB绘制",
+      "title": "电子设计实践基础 嘉立创 EDA 实验电路板设计：原理图与 PCB 绘制",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -94,7 +94,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1–3页为带USTC校徽的PPT课件，封面为“电子设计实践基础 嘉立创EDA 实验电路板设计：原理图与PCB绘制”，第2页列教学内容与要求，第3页进入软件设置与运行。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1—3 页为带 USTC 校徽的 PPT 课件，封面为「电子设计实践基础 嘉立创EDA 实验电路板设计：原理图与PCB绘制」，第 2 页列教学内容与要求，第 3 页进入软件设置与运行。"
       },
       "locations": [
         {
@@ -120,7 +120,7 @@
     {
       "id": "intake-login-EE1508-775c48213223dc21",
       "type": "study",
-      "title": "电子设计实践基础 课程介绍(2025春,第0讲)",
+      "title": "电子设计实践基础 课程介绍（2025 春，第 0 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -132,7 +132,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 2025春”封面，第2页说明公选课课时、学分与成绩评定（明确“不考试”），第3页为课程简介（原理图、PCB与焊接加工）。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 2025春」封面，第 2 页说明公选课课时、学分与成绩评定（明确「不考试」），第 3 页为课程简介（原理图、PCB 与焊接加工）。"
       },
       "locations": [
         {
@@ -158,7 +158,7 @@
     {
       "id": "intake-login-EE1508-59d599269b627ac4",
       "type": "study",
-      "title": "电子设计实践基础 实验一:元器件焊接基础(2025 课件)",
+      "title": "电子设计实践基础 实验一：元器件焊接基础（2025 课件）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -196,7 +196,7 @@
     {
       "id": "intake-login-EE1508-e6a077e166d17dfd",
       "type": "study",
-      "title": "电子设计实践基础 温湿度传感器、超声波传感器、MCU ADC与光敏电阻等(第7讲)",
+      "title": "电子设计实践基础 温湿度传感器、超声波传感器、MCU ADC 与光敏电阻等（第 7 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -206,7 +206,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 温湿度传感器、超声波传感器、MCU ADC与光敏电阻等”封面，第2页带USTC校徽回顾TWI与LCD1602编程，第3页为本讲传感器与ADC提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 温湿度传感器、超声波传感器、MCU ADC与光敏电阻等」封面，第 2 页带 USTC 校徽回顾 TWI 与 LCD1602 编程，第 3 页为本讲传感器与 ADC 提纲。"
       },
       "locations": [
         {
@@ -232,7 +232,7 @@
     {
       "id": "intake-login-EE1508-b596ba16a3b0d911",
       "type": "study",
-      "title": "电子设计实践基础 MCU的TWI接口(I2C)与液晶屏(LCD1602)及其编程(第6讲)",
+      "title": "电子设计实践基础 MCU 的 TWI 接口（I2C）与液晶屏（LCD1602）及其编程（第 6 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -242,7 +242,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU的TWI接口（I2C）与液晶屏（LCD1602）及其编程”封面，第2页带USTC校徽回顾中断与数码管/键盘，第3页列出TWI与LCD1602编程提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU的TWI接口（I2C）与液晶屏（LCD1602）及其编程」封面，第 2 页带 USTC 校徽回顾中断与数码管/键盘，第 3 页列出 TWI 与 LCD1602 编程提纲。"
       },
       "locations": [
         {
@@ -268,7 +268,7 @@
     {
       "id": "intake-login-EE1508-132466241b03c892",
       "type": "study",
-      "title": "电子设计实践基础 MCU定时器/计数器与PWM、直流电机、步进电机及其编程(第8讲)",
+      "title": "电子设计实践基础 MCU 定时器/计数器与 PWM、直流电机、步进电机及其编程（第 8 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -278,7 +278,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU定时器/计数器与PWM、直流电机、步进电机及其编程”封面，第2页带USTC校徽回顾传感器与ADC，第3页列出ATmega8A定时器、PWM与电机提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU定时器/计数器与PWM、直流电机、步进电机及其编程」封面，第 2 页带 USTC 校徽回顾传感器与 ADC，第 3 页列出 ATmega8A 定时器、PWM 与电机提纲。"
       },
       "locations": [
         {
@@ -304,7 +304,7 @@
     {
       "id": "intake-login-EE1508-22383dffc69034e8",
       "type": "study",
-      "title": "电子设计实践基础 MCU及其C语言编程(第3讲)",
+      "title": "电子设计实践基础 MCU 及其 C 语言编程（第 3 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -314,7 +314,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU及其C语言编程”封面，第2页带USTC校徽回顾电子设计与PCB流程，第3页列出ATmega8A结构与C语言编程教学提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU及其C语言编程」封面，第 2 页带 USTC 校徽回顾电子设计与 PCB 流程，第 3 页列出 ATmega8A 结构与 C 语言编程教学提纲。"
       },
       "locations": [
         {
@@ -340,7 +340,7 @@
     {
       "id": "intake-login-EE1508-e8c80868dfa06e43",
       "type": "study",
-      "title": "电子设计实践基础 MCU加密位、熔丝位、USART接口等(第9讲)",
+      "title": "电子设计实践基础 MCU 加密位、熔丝位、USART 接口等（第 9 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -350,7 +350,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU加密位、熔丝位、USART接口等”封面，第2页带USTC校徽回顾定时器与电机控制，第3页列出加密位、熔丝位与USART串口提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU加密位、熔丝位、USART接口等」封面，第 2 页带 USTC 校徽回顾定时器与电机控制，第 3 页列出加密位、熔丝位与 USART 串口提纲。"
       },
       "locations": [
         {
@@ -376,7 +376,7 @@
     {
       "id": "intake-login-EE1508-8c491f5599f4cbfe",
       "type": "study",
-      "title": "电子设计实践基础 MCU简单任务调度、中断与小键盘、LCD命令与汉字、蜂鸣器发声等(第10讲)",
+      "title": "电子设计实践基础 MCU 简单任务调度、中断与小键盘、LCD 命令与汉字、蜂鸣器发声等（第 10 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -386,7 +386,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU简单任务调度、中断与小键盘、LCD命令与汉字、蜂鸣器发声等”封面，第2页带USTC校徽回顾加密位与USART，第3页列出任务调度、中断键盘、LCD汉字与蜂鸣器提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU简单任务调度、中断与小键盘、LCD命令与汉字、蜂鸣器发声等」封面，第 2 页带 USTC 校徽回顾加密位与 USART，第 3 页列出任务调度、中断键盘、LCD 汉字与蜂鸣器提纲。"
       },
       "locations": [
         {
@@ -412,7 +412,7 @@
     {
       "id": "intake-login-EE1508-f50550c5784f2a15",
       "type": "study",
-      "title": "电子设计实践基础 MCU与RGB LED和触摸开关之C语言编程(第4讲)",
+      "title": "电子设计实践基础 MCU 与 RGB LED 和触摸开关之 C 语言编程（第 4 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -422,7 +422,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU与RGB LED和触摸开关之C语言编程”封面，第2页带USTC校徽回顾ATmega8A基础，第3页为本讲IO控制、位运算与外设编程提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU与RGB LED和触摸开关之C语言编程」封面，第 2 页带 USTC 校徽回顾 ATmega8A 基础，第 3 页为本讲 IO 控制、位运算与外设编程提纲。"
       },
       "locations": [
         {
@@ -448,7 +448,7 @@
     {
       "id": "intake-login-EE1508-c56d2b20bfb5a87c",
       "type": "study",
-      "title": "电子设计实践基础 MCU中断、数码管、按键阵列及其编程(第5讲)",
+      "title": "电子设计实践基础 MCU 中断、数码管、按键阵列及其编程（第 5 讲）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -458,7 +458,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/14423/#review-94935",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第1页为“电子设计实践基础 MCU中断、数码管、按键阵列及其编程”封面，第2页带USTC校徽回顾IO寄存器与LED编程，第3页为本讲中断、数码管与矩阵键盘编程提纲。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页为「电子设计实践基础 MCU中断、数码管、按键阵列及其编程」封面，第 2 页带 USTC 校徽回顾 IO 寄存器与 LED 编程，第 3 页为本讲中断、数码管与矩阵键盘编程提纲。"
       },
       "locations": [
         {
@@ -484,7 +484,7 @@
     {
       "id": "eng-lectures-ee1508-5a943126",
       "type": "study",
-      "title": "电子设计实践基础课程讲义（0-10讲）",
+      "title": "电子设计实践基础课程讲义（0-10 讲）",
       "authors": [
         "duxiaoyang-creator"
       ],
@@ -519,7 +519,7 @@
       "authors": [
         "duxiaoyang-creator"
       ],
-      "notes": "实验1代码/报告；同目录另有实验2-6。",
+      "notes": "实验 1 代码/报告；同目录另有实验 2-6。",
       "coverage": {
         "years": [],
         "academic_years": [],
@@ -527,7 +527,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/duxiaoyang-creator/USTC-Course-Materials/tree/main/%E5%A4%A7%E4%BA%8C%E4%B8%8B/%E7%94%B5%E5%AD%90%E8%AE%BE%E8%AE%A1%E5%AE%9E%E8%B7%B5%E5%9F%BA%E7%A1%80/%E5%AE%9E%E9%AA%8C1",
-        "note": "实验1代码/报告；同目录另有实验2-6。"
+        "note": "实验 1 代码/报告；同目录另有实验 2-6。"
       },
       "locations": [
         {

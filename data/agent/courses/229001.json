@@ -24,7 +24,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/25952/#review-100440",
-        "note": "在对应课程原帖正常登录后核对 2 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 2 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -56,7 +56,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/23469/#review-88316",
-        "note": "在对应课程原帖正常登录后核对 3 个附件入口；按附件标题判断资料类型，未逐份核读正文。 年份仅取自明确标注的附件标题。"
+        "note": "在对应课程原帖正常登录后核对 3 个附件入口；按附件标题判断资料类型，未逐份核读正文。年份仅取自明确标注的附件标题。"
       },
       "locations": [
         {
@@ -77,7 +77,7 @@
       "type": "exams",
       "title": "离散数学 2021 秋期末（回忆版，附期中回忆）",
       "authors": [],
-      "notes": "USTC 评课社区公开 PDF（383480 字节，1 页）；评课社区课程 18419（离散数学（丁虎），2021秋，课程号 22900101）佐证课程与任课教师；PDF 正文未署名，元数据 author 为 Tsingping Tang、创建时间 2022-01-11。正文为 2021 秋期末 6 道题回忆，附 2 道期中回忆题；部分数值与图形在原回忆中省略。",
+      "notes": "USTC 评课社区公开 PDF（383480 字节，1 页）；评课社区课程 18419（离散数学（丁虎），2021 秋，课程号 22900101）佐证课程与任课教师；PDF 正文未署名，元数据 author 为 Tsingping Tang、创建时间 2022-01-11。正文为 2021 秋期末 6 道题回忆，附 2 道期中回忆题；部分数值与图形在原回忆中省略。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -87,7 +87,7 @@
         "exam_form": "recollection",
         "has_solutions": false,
         "evidence_url": "https://icourse.club/uploads/files/02aedd502d07e0c243ca9517d7e89dd77f48903f.pdf",
-        "note": "标题“离散数学 2021 秋期末考试（回忆版）”；1 页；主体期末 6 题（真值表、Huffman、ord_p/群、正规子群、网络流/TSP），附 2 道期中回忆（中国剩余定理、线性方程组解空间群）；无答案；与 2023 期中/期末、2024 期末逐题比对无重复。"
+        "note": "标题「离散数学 2021 秋期末考试（回忆版）」；1 页；主体期末 6 题（真值表、Huffman、ord_p/群、正规子群、网络流/TSP），附 2 道期中回忆（中国剩余定理、线性方程组解空间群）；无答案；与 2023 期中/期末、2024 期末逐题比对无重复。"
       },
       "locations": [
         {
@@ -115,7 +115,7 @@
       "authors": [
         "guch8017"
       ],
-      "notes": "guch8017/USTC_CS_EXAM README 的“离散数学｜邵帅｜本科”行列出本文件（2023 期末）；评课社区课程 23469（离散数学（邵帅），课程号 22900101）开课学期含 2023 秋。文件为文字回忆版，含图论、平面图、计数与集合函数。",
+      "notes": "guch8017/USTC_CS_EXAM README 的「离散数学｜邵帅｜本科」行列出本文件（2023 期末）；评课社区课程 23469（离散数学（邵帅），课程号 22900101）开课学期含 2023 秋。文件为文字回忆版，含图论、平面图、计数与集合函数。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -153,7 +153,7 @@
       "authors": [
         "guch8017"
       ],
-      "notes": "guch8017/USTC_CS_EXAM README 的“离散数学｜邵帅｜本科”行列出本文件（2023 期中）；评课社区课程 23469（离散数学（邵帅），课程号 22900101）开课学期含 2023 秋。文件为文字回忆版，含数论、群、环、组合与路径计数。",
+      "notes": "guch8017/USTC_CS_EXAM README 的「离散数学｜邵帅｜本科」行列出本文件（2023 期中）；评课社区课程 23469（离散数学（邵帅），课程号 22900101）开课学期含 2023 秋。文件为文字回忆版，含数论、群、环、组合与路径计数。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -163,7 +163,7 @@
         "exam_form": "recollection",
         "has_solutions": false,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DMA23M.md",
-        "note": "README 标注 2023 期中；正文题干已核；1 页 markdown（1146 字节），无答案；部分题面为回忆性省略（如第 7 题只记“二项式系数的题”）。"
+        "note": "README 标注 2023 期中；正文题干已核；1 页 markdown（1146 字节），无答案；部分题面为回忆性省略（如第 7 题只记「二项式系数的题」）。"
       },
       "locations": [
         {
@@ -191,7 +191,7 @@
       "authors": [
         "guch8017"
       ],
-      "notes": "guch8017/USTC_CS_EXAM README 的“离散数学｜邵帅｜本科”行列出本文件（2024）；评课社区课程 23469（离散数学（邵帅），课程号 22900101）开课学期含 2024 秋。卷头为“2024秋 离散数学 期末考试”，2 页 10 题。",
+      "notes": "guch8017/USTC_CS_EXAM README 的「离散数学｜邵帅｜本科」行列出本文件（2024）；评课社区课程 23469（离散数学（邵帅），课程号 22900101）开课学期含 2024 秋。卷头为「2024秋 离散数学 期末考试」，2 页 10 题。",
       "coverage": {
         "years": [],
         "academic_years": [
@@ -201,7 +201,7 @@
         "exam_form": "original",
         "has_solutions": false,
         "evidence_url": "https://github.com/guch8017/USTC_CS_EXAM/blob/master/Exams/DMA24F.pdf",
-        "note": "卷头：2024秋 离散数学 期末考试；2 页 10 题；含 gcd/中国剩余定理/群/置换/Ramsey/欧拉图/平面图/组合计数/二项反演；卷面无答案；PDF 创建时间 2025-01-06 与 2024 秋期末时间相符，卷面未印日期。"
+        "note": "卷头：2024 秋 离散数学 期末考试；2 页 10 题；含 gcd/中国剩余定理/群/置换/Ramsey/欧拉图/平面图/组合计数/二项反演；卷面无答案；PDF 创建时间 2025-01-06 与 2024 秋期末时间相符，卷面未印日期。"
       },
       "locations": [
         {
@@ -235,7 +235,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://github.com/guidongnan/ustc_ds_undergraduate_course/blob/main/%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/%E3%80%8A%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6%E6%95%99%E7%A8%8B%E3%80%8B%E4%B9%A0%E9%A2%98%E8%A7%A3%E7%AD%94%20beta%2016%5B1%5D%5B1%5D.11%20%E7%89%88.pdf",
-        "note": "“SOLVED AND TEXIFIED”“本习题解答系个人作品，仅供学习交流之用，可以自由复制、修改和传播，但不得用于商业用途”（首页版式文字）"
+        "note": "「SOLVED AND TEXIFIED」「本习题解答系个人作品，仅供学习交流之用，可以自由复制、修改和传播，但不得用于商业用途」（首页版式文字）"
       },
       "locations": [
         {
@@ -334,7 +334,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/22485/#review-102166",
-        "note": "61 页；第 1 页仅 12–13 字符（封面图），第 2 页 87/88 字符含课程码 229001 与「作业」「讲义」，第 3–4 页为目录（1,412/1,502 字符）；正文未逐页核验，年份与是否含解答未核实。"
+        "note": "61 页；第 1 页仅 12–13 字符（封面图），第 2 页 87/88 字符含课程码 229001 与「作业」「讲义」，第 3—4 页为目录（1,412/1,502 字符）；正文未逐页核验，年份与是否含解答未核实。"
       },
       "locations": [
         {

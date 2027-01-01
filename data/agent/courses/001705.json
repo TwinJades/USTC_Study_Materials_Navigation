@@ -25,7 +25,7 @@
         "exam_form": "recollection",
         "has_solutions": true,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2024；单元格：刘世平；文件：2024DGHfinal.pdf；卷面/首页学期：2024秋；文本层可读；抽读前3页（共11页），全文未逐页核验；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2024；单元格：刘世平；文件：2024DGHfinal.pdf；卷面/首页学期：2024 秋；文本层可读；抽读前 3 页（共 11 页），全文未逐页核验；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -35,7 +35,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024DGHfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "842e1ba2c7e79b65380f89904f14e56b218f6073ad06bf1d981f53ec06868012",
@@ -63,7 +63,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2024；单元格：刘世平；文件：2024DGHmid.pdf；卷面/首页学期：2024秋；文本层可读；抽读前3页（共8页），全文未逐页核验；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2024；单元格：刘世平；文件：2024DGHmid.pdf；卷面/首页学期：2024 秋；文本层可读；抽读前 3 页（共 8 页），全文未逐页核验；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -73,7 +73,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2024DGHmid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "ce783bb698a643a665fb63184fac6006eb3afdfc98c13a36ece25dcef2b16e2a",
@@ -87,7 +87,7 @@
     {
       "id": "intake-login-001705-36bdf5486958c827",
       "type": "exams",
-      "title": "微分几何(H) 2023年秋季学期期末考试试卷(2024年1月)",
+      "title": "微分几何(H) 2023 年秋季学期期末考试试卷（2024 年 1 月）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -139,7 +139,7 @@
         "exam_form": "unknown",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2021；单元格：张希；文件：2021DGHfinal.pdf；卷面/首页学期：2021秋；文本层可读；已读全2页；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2021；单元格：张希；文件：2021DGHfinal.pdf；卷面/首页学期：2021 秋；文本层可读；已读全 2 页；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -149,7 +149,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2021DGHfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "1b1e1847ca75ca6125147a09c3dcfde2d30fa83951af2eeb8adb31ad13e4247c",
@@ -177,7 +177,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2019；单元格：张希；文件：2019DGHfinal.pdf；卷面/首页学期：2019秋；首页可见日期 2020年1月；年份按首页考试日期 2020年1月；文本层可读；已读全1页；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2019；单元格：张希；文件：2019DGHfinal.pdf；卷面/首页学期：2019 秋；首页可见日期 2020 年 1 月；年份按首页考试日期 2020 年 1 月；文本层可读；已读全 1 页；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -187,7 +187,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2019DGHfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "8e3d39fc66dbae3b3007e704f46874b942b488038ca632fc068f8225bf60a675",
@@ -215,7 +215,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2021；单元格：张希；文件：2020DGHmid.pdf；卷面/首页学期：2020秋；文本层可读；已读全1页；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期中考试；行年份：2021；单元格：张希；文件：2020DGHmid.pdf；卷面/首页学期：2020 秋；文本层可读；已读全 1 页；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -225,7 +225,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2020DGHmid.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "28e2145c02eb6a042bf529531a330ad61feb2fdf1380bbb9452f6757aadb0d9b",
@@ -253,7 +253,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2018；单元格：张希；文件：2018DGHfinal.pdf；卷面/首页学期：2018秋；首页可见日期 2019年1月；年份按首页考试日期 2019年1月；文本层可读；已读全1页；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2018；单元格：张希；文件：2018DGHfinal.pdf；卷面/首页学期：2018 秋；首页可见日期 2019 年 1 月；年份按首页考试日期 2019 年 1 月；文本层可读；已读全 1 页；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -263,7 +263,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2018DGHfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "84b838850577e61ef48d5126dd3c4ac5a897c3b8077dea9382ef2b8247e57a49",
@@ -291,7 +291,7 @@
         "exam_form": "original",
         "has_solutions": null,
         "evidence_url": "https://ustcmathexam.github.io/GeoTopo/",
-        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2017；单元格：张希；文件：2017DGHfinal.pdf；卷面/首页学期：2017秋；文本层可读；已读全1页；卷面标注微分几何(H)，按H级别改挂官方代码 001705（ID 不变）"
+        "note": "课程目录页：https://ustcmathexam.github.io/GeoTopo/；表头列：期末考试；行年份：2017；单元格：张希；文件：2017DGHfinal.pdf；卷面/首页学期：2017 秋；文本层可读；已读全 1 页；卷面标注微分几何(H)，按 H 级别改挂官方代码 001705（ID 不变）"
       },
       "locations": [
         {
@@ -301,7 +301,7 @@
           "download_url": "https://ustcmathexam.github.io/USTC/2017DGHfinal.pdf",
           "access": "public",
           "license_note": "公开试卷合集站点；站点模板 MIT 许可不覆盖试卷内容，试卷权利归命题/授课教师，未见逐份再分发许可",
-          "attribution": "USTC数学/物理课程往年试卷（学生运营站点）",
+          "attribution": "USTC 数学/物理课程往年试卷（学生运营站点）",
           "page_kind": null,
           "file_snapshot": {
             "sha256": "58f5c0882947bdaf842b9c367b9202ec530f92aa03de9df76cca4947fbdccc24",
@@ -344,7 +344,7 @@
     {
       "id": "intake-login-001705-4bbc8a427515553f",
       "type": "study",
-      "title": "微分几何(H) 课程手写笔记(2024 秋,73 页)",
+      "title": "微分几何(H) 课程手写笔记（2024 秋，73 页）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -411,7 +411,7 @@
     {
       "id": "intake-login-001705-bc3edc415f676c96",
       "type": "study",
-      "title": "微分几何(H) 手写课程笔记(76 页)",
+      "title": "微分几何(H) 手写课程笔记（76 页）",
       "authors": [],
       "notes": "",
       "coverage": {

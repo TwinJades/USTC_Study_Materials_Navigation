@@ -24,7 +24,7 @@
         "exam_form": null,
         "has_solutions": null,
         "evidence_url": "https://icourse.club/course/18064/#review-44247",
-        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页标题标注 2025 春季学期信息论课程群答疑汇总（已脱敏），第 1—3 页内嵌“2024-2025 学年第二学期 信息论答疑记录纸”手写推导，包括无记忆加性噪声信道互信息分解、雅可比行列式求密度及反馈信道推导。"
+        "note": "匿名原帖附件；整件 SHA-256 与字节数实测；取样页 1/2/3。第 1 页标题标注 2025 春季学期信息论课程群答疑汇总（已脱敏），第 1—3 页内嵌「2024-2025 学年第二学期 信息论答疑记录纸」手写推导，包括无记忆加性噪声信道互信息分解、雅可比行列式求密度及反馈信道推导。"
       },
       "locations": [
         {
@@ -73,7 +73,7 @@
           "download_page": "https://github.com/ly382965/USTC_learning_materials/tree/main/3SP%20Information%20Theory%20A",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系课程资料整理，README 说明含课程 PPT/作业答案/真题",
+          "license_note": "无许可声明；6 系课程资料整理，README 说明含课程 PPT/作业答案/真题",
           "attribution": "ly382965/USTC_learning_materials",
           "page_kind": null
         }
@@ -83,7 +83,7 @@
     {
       "id": "computing-lectures-gh-ustc-course-materi-033002-6",
       "type": "study",
-      "title": "信息论 课件与作业（USTC-Course-Materials-Sharing，6系信息论B）",
+      "title": "信息论 课件与作业（USTC-Course-Materials-Sharing，6 系信息论B）",
       "authors": [
         "li-qi-lin"
       ],
@@ -104,7 +104,7 @@
           "download_page": "https://github.com/li-qi-lin/USTC-Course-Materials-Sharing/tree/master/6-%E4%BF%A1%E6%81%AF%E8%AE%BA",
           "download_url": null,
           "access": "public",
-          "license_note": "无许可声明；6系电子信息工程课程资料整理",
+          "license_note": "无许可声明；6 系电子信息工程课程资料整理",
           "attribution": "li-qi-lin/USTC-Course-Materials-Sharing",
           "page_kind": null
         }
@@ -114,7 +114,7 @@
     {
       "id": "intake-login-033002-e21c88753e9267d0",
       "type": "study",
-      "title": "信息论答问录(2026春定稿)",
+      "title": "信息论答问录（2026 春定稿）",
       "authors": [],
       "notes": "",
       "coverage": {
@@ -152,7 +152,7 @@
     {
       "id": "intake-login-033002-2a34f742fb8ec187",
       "type": "study",
-      "title": "信息论学习指导(课程助教编写)",
+      "title": "信息论学习指导（课程助教编写）",
       "authors": [],
       "notes": "",
       "coverage": {
