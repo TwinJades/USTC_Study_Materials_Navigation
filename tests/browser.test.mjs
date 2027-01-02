@@ -1564,7 +1564,7 @@ test(
 );
 
 test(
-  '首页默认只勾已收录、绿框白勾、空结果引导、本地记住偏好与课程直达点击排序',
+  '首页默认只勾已收录、绿框白勾、空结果引导与本地记住偏好',
   {
     skip: BROWSER_PATH
       ? false
@@ -1623,26 +1623,22 @@ test(
 
     const { origin, cdp } = await openBrowserEnv(t, { catalog: richCatalog });
     await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(
-      `document.readyState === 'complete' && document.querySelectorAll('#hero-quick-links .hero-quick-chip').length === 6`,
-    );
+    await cdp.waitFor(`document.querySelector('#hero-pulse')?.hidden === false`);
 
     const initial = await cdp.evaluate(`(() => {
-      const label = document.querySelector('.hero-quick-label')?.textContent ?? '';
-      const codes = [...document.querySelectorAll('#hero-quick-links .hero-quick-code')].map((n) => n.textContent);
       const withBox = document.querySelector('input[name="status"][value="with"]');
       const withoutBox = document.querySelector('input[name="status"][value="without"]');
       return {
-        label,
-        codes,
+        tagline: document.querySelector('.hero-tagline').checkVisibility(),
+        scopeVisible: document.querySelector('#switch-scope').checkVisibility(),
         withChecked: withBox?.checked ?? null,
         withoutChecked: withoutBox?.checked ?? null,
         withCheckBg: getComputedStyle(withBox).backgroundColor,
         listCount: document.querySelectorAll('#course-list li').length,
       };
     })()`);
-    assert.equal(initial.label, '课程直达：');
-    assert.deepEqual(initial.codes, ['C007', 'C006', 'C005', 'C004', 'C003', 'C002']);
+    assert.equal(initial.tagline, true);
+    assert.equal(initial.scopeVisible, false);
     await cdp.send('Input.dispatchKeyEvent', { type: 'keyDown', key: '/', code: 'Slash' });
     assert.equal(
       await cdp.evaluate(`document.activeElement?.id`),
@@ -1653,6 +1649,10 @@ test(
     assert.equal(initial.withoutChecked, false);
     assert.equal(initial.withCheckBg, 'rgb(16, 125, 50)', '浅色下「已收录」复选框应为深绿底');
     assert.equal(initial.listCount, 7, '默认不展示暂未收录课程 PHYS9999');
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('.hero-tagline').checkVisibility()`),
+      false,
+    );
 
     // 切换深色主题检查绿色复选框颜色。
     await cdp.evaluate(`document.querySelector('[data-theme-toggle]').click()`);
@@ -1728,35 +1728,6 @@ test(
       await cdp.evaluate(`document.querySelector('input[name="status"][value="without"]').checked`),
       false,
     );
-
-    // 多次访问 C001（包含一次刷新，刷新不重复计次）后回到首页，「课程直达」应把 C001 排到第一位，总数仍为 6。
-    await cdp.send('Page.navigate', { url: `${origin}/course.html?code=C001` });
-    await cdp.waitFor(
-      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
-    );
-    await cdp.send('Page.reload', { ignoreCache: true });
-    await cdp.waitFor(
-      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
-    );
-    await cdp.send('Page.navigate', { url: `${origin}/course.html?code=C001` });
-    await cdp.waitFor(
-      `document.readyState === 'complete' && document.querySelector('#course-content') && !document.querySelector('#course-content').hidden`,
-    );
-
-    const visitsCount = await cdp.evaluate(
-      `JSON.parse(localStorage.getItem('ustc-course-nav.course.visits') || '{}').C001`,
-    );
-    assert.equal(visitsCount, 2, '刷新页面不应重复增加访问计数');
-
-    await cdp.send('Page.navigate', { url: `${origin}/` });
-    await cdp.waitFor(
-      `document.readyState === 'complete' && document.querySelectorAll('#hero-quick-links .hero-quick-chip').length === 6`,
-    );
-    const reorderedCodes = await cdp.evaluate(
-      `[...document.querySelectorAll('#hero-quick-links .hero-quick-code')].map((n) => n.textContent)`,
-    );
-    assert.equal(reorderedCodes.length, 6);
-    assert.equal(reorderedCodes[0], 'C001');
   },
 );
 
@@ -2282,7 +2253,7 @@ test(
 );
 
 test(
-  '浏览全部包含未收录课，浏览器后退与面包屑都恢复翻页位置',
+  '包含未收录课时，浏览器后退与面包屑都恢复翻页位置',
   { skip: !BROWSER_PATH, timeout: 60000 },
   async (t) => {
     const data = createFixtureDataset();
@@ -2292,9 +2263,7 @@ test(
       data.courseMetadata[code] = { kind: 'common', tags: ['math'] };
     }
     const { origin, cdp } = await openBrowserEnv(t, { catalog: buildCatalog(data) });
-    await cdp.send('Page.navigate', { url: origin });
-    await cdp.waitFor(`document.querySelector('#hero-pulse')?.hidden === false`);
-    await cdp.evaluate(`document.querySelector('#hero-browse-all').click()`);
+    await cdp.send('Page.navigate', { url: `${origin}/?status=all` });
     await cdp.waitFor(`document.querySelector('#page-status').textContent.includes('93 门')`);
     await cdp.evaluate(`document.querySelector('#next-page').click()`);
     const restored = `document.querySelector('#page-status')?.textContent.includes('第 2 / 2 页')`;
@@ -2521,7 +2490,7 @@ test(
     await cdp.waitFor(
       `new URLSearchParams(location.search).get('q') === 'MATH1001' && document.querySelectorAll('#course-list .course-item').length === 1`,
     );
-    await cdp.evaluate(`document.querySelector('input[name="scope"][value="resources"]').click()`);
+    await cdp.evaluate(`document.querySelector('#switch-scope').click()`);
     await cdp.waitFor(
       `location.search.includes('scope=resources') && document.querySelectorAll('#course-list .resource-result-item').length === 3`,
     );
@@ -2592,20 +2561,18 @@ test(
     assert.equal(landing.backScope, 'resources', '返回链接保留资料检索范围');
     assert.equal(landing.backQ, 'MATH1001 光学');
 
-    // 返回首页后验证资源模式无结果时的「切回搜课程」恢复按钮。
+    // 返回首页后，资料无结果时仍能切回课程搜索。
     await cdp.evaluate(`document.querySelector('.breadcrumb a').click()`);
     await cdp.waitFor(
-      `document.body.dataset.page === 'index' && document.querySelector('input[name="scope"][value="resources"]').checked`,
+      `document.body.dataset.page === 'index' && document.querySelector('#results-heading')?.textContent === '资料列表'`,
     );
     await setQuery('不存在的资料词qwe');
     await cdp.waitFor(
-      `!document.querySelector('#no-results').hidden && document.querySelector('#no-results-actions [data-switch-scope="courses"]')`,
+      `!document.querySelector('#no-results').hidden && document.querySelector('#switch-scope').checkVisibility()`,
     );
-    await cdp.evaluate(
-      `document.querySelector('#no-results-actions [data-switch-scope="courses"]').click()`,
-    );
+    await cdp.evaluate(`document.querySelector('#switch-scope').click()`);
     await cdp.waitFor(
-      `document.querySelector('input[name="scope"][value="courses"]').checked && !new URLSearchParams(location.search).has('scope')`,
+      `document.querySelector('#results-heading').textContent === '课程列表' && !new URLSearchParams(location.search).has('scope')`,
     );
   },
 );

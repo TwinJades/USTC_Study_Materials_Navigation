@@ -31,7 +31,6 @@ import {
   PAGE_KIND_IDS,
   paginate,
   parseFilters,
-  pickQuickCourses,
   RESOURCE_TYPE_IDS,
   resourceAcademicYears,
   resourceFacts,
@@ -600,30 +599,6 @@ test('URLSearchParams 往返保持筛选条件，默认值不写入', () => {
     serializeFilters({ status: 'with' }, undefined, { defaultStatus: '' }).get('status'),
     'with',
     'defaultStatus 为空时显式写出 status',
-  );
-});
-
-test('课程直达挑选：本地访问次数优先，其余按资料数排序，总数保持 6 门', () => {
-  const courses = Array.from({ length: 8 }, (_, idx) => {
-    const code = `C${idx + 1}`;
-    return {
-      code,
-      name: `课程 ${idx + 1}`,
-      resources: Array.from({ length: idx + 1 }, (__, rIdx) => ({ id: `${code}-${rIdx}` })),
-    };
-  });
-  courses.push({ code: 'EMPTY0', name: '无资料课', resources: [] });
-
-  assert.deepEqual(
-    pickQuickCourses(courses, {}, 6).map((c) => c.code),
-    ['C8', 'C7', 'C6', 'C5', 'C4', 'C3'],
-  );
-
-  const ranked = pickQuickCourses(courses, { C1: 3, C2: 5, C999: 9, C4: -1, C5: 'bad' }, 6);
-  assert.equal(ranked.length, 6);
-  assert.deepEqual(
-    ranked.map((c) => c.code),
-    ['C2', 'C1', 'C8', 'C7', 'C6', 'C5'],
   );
 });
 
