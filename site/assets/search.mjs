@@ -876,32 +876,3 @@ export function courseSummary(course, typeLabels = {}) {
     hasUnknownExamYear: unknown_exam_year,
   };
 }
-
-/** 为首页「课程直达」挑选课程：本地访问次数优先，其次按收录资料条数与课号排序。 */
-export function pickQuickCourses(courses, visits = {}, limit = 6) {
-  const size = Number.isInteger(limit) && limit >= 0 ? limit : 6;
-  if (size === 0) return [];
-  const visitCounts = new Map();
-  if (visits && typeof visits === 'object') {
-    for (const [code, raw] of Object.entries(visits)) {
-      if (typeof code === 'string' && Number.isSafeInteger(raw) && raw > 0) {
-        visitCounts.set(code, raw);
-      }
-    }
-  }
-  const candidates = [];
-  for (const course of asList(courses)) {
-    if (!course || typeof course.code !== 'string') continue;
-    const visitCount = visitCounts.get(course.code) ?? 0;
-    const resourceCount = courseResourceCount(course);
-    if (visitCount === 0 && resourceCount === 0) continue;
-    candidates.push({ course, visitCount, resourceCount });
-  }
-  candidates.sort(
-    (a, b) =>
-      b.visitCount - a.visitCount ||
-      b.resourceCount - a.resourceCount ||
-      compareCourseCodes(a.course, b.course),
-  );
-  return candidates.slice(0, size).map((entry) => entry.course);
-}

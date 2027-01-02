@@ -162,12 +162,9 @@
 
     <main id="main" class="wrap" tabindex="-1">
       <header class="page-hero">
-        <div class="hero-main">
-          <img class="hero-logo" src="assets/logo.png" alt="" width="72" height="72" />
-          <h1>也西书架</h1>
-          <p class="hero-tagline">中国科学技术大学本科课程学习资料导航</p>
-          <p class="intro mode-detail">涵盖 2025 秋—2026 秋本科开课，按课程代码整理。</p>
-        </div>
+        <img class="hero-logo" src="assets/logo.png" alt="" width="72" height="72" />
+        <h1>也西书架</h1>
+        <p class="hero-tagline">中国科学技术大学本科课程学习资料导航</p>
       </header>
 
       <search>
@@ -181,24 +178,6 @@
           <h2 id="filters-heading" class="visually-hidden">搜索与筛选</h2>
 
           <div class="query-block">
-            <div class="search-scope-bar">
-              <fieldset class="scope-group">
-                <legend class="visually-hidden">搜索范围</legend>
-                <div class="option-row scope-options">
-                  <label class="option"
-                    ><input type="radio" name="scope" value="courses" checked /><span
-                      >搜课程</span
-                    ></label
-                  >
-                  <label class="option"
-                    ><input type="radio" name="scope" value="resources" /><span>搜资料</span></label
-                  >
-                </div>
-              </fieldset>
-              <p id="search-scope-hint" class="field-hint search-scope-hint">
-                支持课号、课名、简称和拼音（如 sxf、shuxuefenxi）
-              </p>
-            </div>
             <div class="query-row">
               <div class="query-field">
                 <label for="q" class="query-label">课程代码或名称</label>
@@ -223,7 +202,7 @@
                     autocorrect="off"
                     spellcheck="false"
                     enterkeyhint="search"
-                    placeholder="例如 MATH1001、001548 或数学分析"
+                    placeholder="课号或课名"
                   />
                   <button
                     type="button"
@@ -341,13 +320,12 @@
             </div>
           </div>
         </form>
+        <p class="intro mode-detail">涵盖 2025 秋—2026 秋本科开课，按课程代码整理。</p>
       </search>
 
       <div id="hero-pulse" class="hero-pulse" hidden>
         <span id="hero-pulse-text" class="hero-pulse-text"></span>
-        <button type="button" id="hero-browse-all" class="hero-browse-btn">浏览全部 →</button>
       </div>
-      <div id="hero-quick-links" class="hero-quick-links" hidden aria-label="课程直达"></div>
 
       <section class="results" aria-labelledby="results-heading">
         <div class="results-head">
@@ -355,6 +333,7 @@
             <h2 id="results-heading" tabindex="-1">课程列表</h2>
             <p id="result-status" class="result-status" role="status">正在加载课程…</p>
           </div>
+          <button type="button" id="switch-scope" class="secondary" hidden>搜资料</button>
         </div>
 
         <p id="load-error" class="load-error" role="alert" hidden></p>
