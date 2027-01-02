@@ -721,17 +721,8 @@
   }
 
   .page-hero {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 10px 24px;
-    margin-block-end: 20px;
-  }
-
-  .hero-main {
-    flex: 1 1 420px;
-    min-inline-size: 0;
+    text-align: center;
+    margin-block-end: 24px;
   }
 
   .hero-tagline {
@@ -741,12 +732,10 @@
   }
 
   .intro {
-    max-inline-size: 680px;
-    color: var(--text-secondary);
+    color: var(--text-muted);
     margin: 8px 0 0;
-    font-size: 13.5px;
+    font-size: 13px;
   }
-
   /* Compact Centered Home State */
 
   body[data-page='index'][data-hero='centered'] {
@@ -755,23 +744,6 @@
       flex-direction: column;
       justify-content: center;
       padding: 36px 24px clamp(64px, 14vh, 140px);
-    }
-
-    & .page-hero {
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 8px;
-      margin-block-end: 24px;
-    }
-
-    & .hero-main {
-      flex: 0 0 auto;
-    }
-
-    & .hero-logo {
-      display: block;
-      margin: 0 auto 14px;
     }
 
     & main search {
@@ -791,7 +763,8 @@
   }
 
   .hero-logo {
-    display: none;
+    display: block;
+    margin: 0 auto 14px;
     inline-size: 64px;
     block-size: 64px;
     object-fit: cover;
@@ -813,6 +786,7 @@
     text-align: center;
   }
 
+  body[data-hero='expanded'] .hero-logo,
   body[data-hero='expanded'] .hero-tagline {
     display: none;
   }
@@ -2123,38 +2097,10 @@
   .inventory-types {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    align-items: center;
-  }
-
-  .inventory-total {
-    display: inline-flex;
-    align-items: center;
-    padding: 4px 8px;
-    border-radius: var(--radius-xs);
-    background: var(--surface-muted);
-    color: var(--text);
-    font-size: 12px;
-    font-weight: 600;
-    white-space: nowrap;
-  }
-
-  .inventory-type {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    padding: 4px 8px;
-    border-radius: var(--radius-xs);
-    background: var(--bg);
-    border: 1px solid var(--border);
+    gap: 4px 14px;
     color: var(--text-secondary);
-    font-size: 12px;
-
-    & strong {
-      font-family: var(--font-mono);
-      font-weight: 600;
-      color: var(--text);
-    }
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
   }
 
   .course-years-row {
@@ -3015,6 +2961,7 @@
     display: none !important;
   }
 
+  body[data-hero='expanded'] .page-hero,
   .visually-hidden:where(:not(:focus-within, :active)) {
     position: absolute !important;
     clip-path: inset(50%) !important;

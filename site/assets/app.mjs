@@ -297,7 +297,6 @@ function initIndex(catalog) {
   const qLabel = document.querySelector('label[for="q"]');
   const clearSearchButton = document.getElementById('clear-search');
   const searchWrap = qInput?.closest('.search-input-wrap') ?? null;
-  const pageHero = document.querySelector('.page-hero');
   const searchSection = document.querySelector('main search');
   const heroPulse = document.getElementById('hero-pulse');
   const heroPulseText = document.getElementById('hero-pulse-text');
@@ -433,22 +432,12 @@ function initIndex(catalog) {
   function expandHero({ animate = true } = {}) {
     if (document.body.dataset.hero !== 'centered') return;
     const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    const heroBefore = pageHero?.getBoundingClientRect().top ?? 0;
     const searchBefore = searchSection?.getBoundingClientRect().top ?? 0;
 
     document.body.dataset.hero = 'expanded';
 
     if (!animate || reduceMotion) return;
     const timing = { duration: 360, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' };
-    if (pageHero?.animate) {
-      const dy = heroBefore - pageHero.getBoundingClientRect().top;
-      if (Math.abs(dy) > 1) {
-        pageHero.animate(
-          [{ transform: `translateY(${dy}px)` }, { transform: 'translateY(0)' }],
-          timing,
-        );
-      }
-    }
     if (searchSection?.animate) {
       const dy = searchBefore - searchSection.getBoundingClientRect().top;
       if (Math.abs(dy) > 1) {
@@ -893,6 +882,7 @@ function initIndex(catalog) {
     qInput.placeholder = resources ? '资料关键词' : '课号或课名';
     setText(qLabel, resources ? '资料关键词' : '课程代码或名称');
     setText(resultsHeading, resources ? '资料列表' : '课程列表');
+    resultStatus.classList.toggle('visually-hidden', !resources);
     scopeButton.hidden = !resources && !filters.q;
     setText(scopeButton, resources ? '搜课程' : '搜资料');
     if (resources) {
@@ -927,7 +917,7 @@ function initIndex(catalog) {
     const active = hasOtherFilters || filters.status !== readIndexStatus();
     syncSearchWrapState(active);
 
-    setText(resultStatus, `${results.length} 门`);
+    setText(resultStatus, `共 ${results.length} 门课程`);
 
     const empty = results.length === 0;
     noResults.hidden = !empty;
@@ -988,9 +978,8 @@ function renderCourseItem(course, labels) {
   const link = el('a', 'course-link');
   link.href = courseHref(course.code);
   link.append(el('span', 'course-code', course.code), el('span', 'course-name', course.name));
-  const status = el('span', `badge ${hasRes ? 'with' : 'without'}`);
-  status.textContent = hasRes ? '已收录' : '暂未收录';
-  top.append(link, status);
+  top.append(link);
+  if (!hasRes) top.append(el('span', 'badge without', '暂未收录'));
   item.append(top);
 
   const kindText = labels.kindLabels.get(course.kind);
@@ -1015,14 +1004,9 @@ function renderCourseItem(course, labels) {
     const inventory = el('div', 'course-inventory');
     if (hasRes) {
       const typesRow = el('div', 'inventory-types');
-      typesRow.append(el('span', 'inventory-total', `资料 ${summary.total} 条`));
-      for (const entry of summary.types) {
-        const chip = el('span', 'inventory-type');
-        chip.append(
-          document.createTextNode(`${entry.label} `),
-          el('strong', null, String(entry.count)),
-        );
-        typesRow.append(chip);
+      typesRow.append(el('span', null, `资料 ${summary.total} 条`));
+      for (const { label, count } of summary.types) {
+        typesRow.append(el('span', null, `${label} ${count}`));
       }
       inventory.append(typesRow);
     }

@@ -1654,6 +1654,20 @@ test(
       false,
     );
 
+    const expanded = await cdp.evaluate(`(() => {
+      const card = document.querySelector('#course-list .has-resources');
+      return {
+        headingSpace: document.querySelector('.page-hero').offsetHeight,
+        countWidth: document.querySelector('#result-status').offsetWidth,
+        badge: card.querySelector('.badge.with')?.textContent ?? '',
+        inventory: card.querySelector('.inventory-types').innerText,
+      };
+    })()`);
+    assert.ok(expanded.headingSpace <= 1 && expanded.countWidth <= 1);
+    assert.equal(expanded.badge, '');
+    assert.match(expanded.inventory, /资料 1 条/);
+    assert.match(expanded.inventory, /学习资料 1/);
+
     // 切换深色主题检查绿色复选框颜色。
     await cdp.evaluate(`document.querySelector('[data-theme-toggle]').click()`);
     await cdp.waitFor(`document.documentElement.dataset.theme === 'dark'`);
@@ -1687,6 +1701,11 @@ test(
       `document.querySelectorAll('#course-list li').length === 1 && document.querySelector('#show-without-courses').hidden`,
     );
     assert.equal(await cdp.evaluate(`localStorage.getItem('ustc-course-nav.index.status')`), 'all');
+
+    assert.equal(
+      await cdp.evaluate(`document.querySelector('.course-top .without')?.textContent`),
+      '暂未收录',
+    );
 
     // 新打开干净首页应记住上次勾选；显式 URL ?status=with 优先于 localStorage 且不覆盖记忆。
     await cdp.send('Page.navigate', { url: `${origin}/` });
