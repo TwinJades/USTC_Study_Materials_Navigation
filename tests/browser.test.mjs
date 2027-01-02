@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 
 import { buildCatalog, renderSourcesHtml } from '../scripts/build.mjs';
 import { buildPageData } from '../scripts/lib/page-data.mjs';
+import { resourceAnchorId } from '../site/assets/course-search.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE_DIR = path.join(ROOT, 'site');
@@ -298,7 +299,7 @@ function sendText(response, status, text) {
 
 /** 只读服务 site/，并提供构建投影的首页索引、单课详情及来源页。 */
 async function startSiteServer(catalog, { failDataPath, prefix = '', onDataRequest } = {}) {
-  const { index, courseFiles, courseData } = buildPageData(catalog);
+  const { index, courseFiles, courseData, resourceIndex } = buildPageData(catalog);
   const sourcesBody = createFixtureSourcesHtml(catalog);
   const server = createServer(async (request, response) => {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
@@ -322,8 +323,17 @@ async function startSiteServer(catalog, { failDataPath, prefix = '', onDataReque
       return sendText(response, 503, 'data unavailable');
     }
     const course = courseFiles.get(pathname.slice(1));
-    if (pathname === '/data/site/index.json' || course) {
-      const body = JSON.stringify(course ? courseData(course) : index);
+    if (
+      pathname === '/data/site/index.json' ||
+      pathname === '/data/site/resources.json' ||
+      course
+    ) {
+      const payload = course
+        ? courseData(course)
+        : pathname === '/data/site/resources.json'
+          ? resourceIndex
+          : index;
+      const body = JSON.stringify(payload);
       const headers = {
         'content-type': 'application/json; charset=utf-8',
         'content-length': Buffer.byteLength(body),
@@ -2370,5 +2380,232 @@ test(
       `document.body.dataset.page === 'index' && document.querySelector('#q')?.value === 'A2' && document.querySelectorAll('#course-list li').length === 1`,
     );
     assert.equal(await cdp.evaluate(`new URLSearchParams(location.search).get('q')`), 'A2');
+  },
+);
+
+test(
+  '首页拼音与错字建议、资料级检索关键词不丢失并深链定位到具体资料卡片',
+  {
+    skip: !BROWSER_PATH,
+    timeout: 60000,
+  },
+  async (t) => {
+    const makeResource = (id, code, type, title, opts = {}) => {
+      const {
+        years = [],
+        examKind = null,
+        solutions = null,
+        authors = [],
+        pageUrl = `https://example.org/ustc/${code}/${id}`,
+      } = opts;
+      return {
+        id,
+        course_codes: [code],
+        type,
+        title,
+        authors,
+        notes: '',
+        coverage: {
+          years,
+          academic_years: [],
+          exam_kind: examKind,
+          exam_form: type === 'exams' ? 'original' : null,
+          has_solutions: solutions,
+          evidence_url: null,
+          note: '',
+        },
+        locations: [
+          {
+            source_id: 'fixture-source',
+            page_url: pageUrl,
+            download_page: null,
+            download_url: null,
+            access: 'public',
+            page_kind: 'page',
+            license_note: '仅链接原页面；授权以原页面声明为准（合成测试）',
+            attribution: '课程组公开署名（合成测试）',
+          },
+        ],
+        verified_at: SNAPSHOT_DATE,
+      };
+    };
+
+    const courses = [
+      { code: 'MATH1001', name: '数学分析' },
+      { code: 'MATH1006', name: '数学分析B1' },
+      { code: 'STAT2002', name: '概率论与数理统计' },
+      { code: 'PHYS9001', name: '量子场论导论' },
+    ];
+    const courseMetadata = Object.fromEntries(
+      courses.map((c) => [c.code, { kind: 'common', tags: ['math'] }]),
+    );
+    const resources = [
+      makeResource('res-m1001-optics', 'MATH1001', 'study', '光学专题笔记', {
+        authors: ['张老师'],
+      }),
+      makeResource('res-m1001-2020', 'MATH1001', 'exams', '2020 期末（含解答）', {
+        years: [2020],
+        examKind: 'final',
+        solutions: true,
+      }),
+      makeResource('res-m1001-2024', 'MATH1001', 'exams', '2024 期末', {
+        years: [2024],
+        examKind: 'final',
+        solutions: false,
+      }),
+      makeResource('res-b1-2020', 'MATH1006', 'exams', '2020 期末', {
+        years: [2020],
+        examKind: 'final',
+        solutions: false,
+      }),
+      makeResource('res-stat-2022', 'STAT2002', 'exams', '2022 概率论期末', {
+        years: [2022],
+        examKind: 'final',
+        solutions: false,
+      }),
+    ];
+    const catalog = buildCatalog({
+      ...createFixtureDataset(),
+      courses,
+      courseMetadata,
+      resources,
+    });
+    const dataRequests = [];
+    const { origin, cdp } = await openBrowserEnv(t, {
+      catalog,
+      onDataRequest: (requestPath) => dataRequests.push(requestPath),
+    });
+
+    const setQuery = (value) =>
+      cdp.evaluate(`(() => {
+        const input = document.querySelector('#q');
+        input.value = ${JSON.stringify(value)};
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      })()`);
+
+    await cdp.send('Page.navigate', { url: `${origin}/` });
+    await cdp.waitFor(
+      `document.readyState === 'complete' && document.querySelectorAll('#course-list li.course-item').length === 3`,
+    );
+    assert.ok(!dataRequests.includes('/data/site/resources.json'), '首屏课程搜索不下载资料索引');
+
+    await setQuery('sxf');
+    await cdp.waitFor(`(() => {
+      const codes = [...document.querySelectorAll('#course-list .course-code')].map(n => n.textContent);
+      return new URLSearchParams(location.search).get('q') === 'sxf' && codes.includes('MATH1001') && codes.includes('MATH1006');
+    })()`);
+    assert.equal(
+      await cdp.evaluate(`new URLSearchParams(location.search).get('scope')`),
+      null,
+      '课程模式不写入 scope 参数',
+    );
+
+    await setQuery('gailvlun');
+    await cdp.waitFor(
+      `[...document.querySelectorAll('#course-list .course-code')].some(n => n.textContent === 'STAT2002')`,
+    );
+
+    await setQuery('数学份析');
+    await cdp.waitFor(
+      `!document.querySelector('#no-results').hidden && document.querySelector('#no-results-actions [data-suggestion-code="MATH1001"]')`,
+    );
+    await cdp.evaluate(
+      `document.querySelector('#no-results-actions [data-suggestion-code="MATH1001"]').click()`,
+    );
+    await cdp.waitFor(
+      `document.querySelector('#q').value === '数学分析' && new URLSearchParams(location.search).get('q') === '数学分析' && document.querySelector('#course-list .course-code')?.textContent === 'MATH1001'`,
+    );
+
+    // 先把课程限定为 MATH1001，再切到资料模式（全课浏览该课 3 条资料）。
+    await setQuery('MATH1001');
+    await cdp.waitFor(
+      `new URLSearchParams(location.search).get('q') === 'MATH1001' && document.querySelectorAll('#course-list .course-item').length === 1`,
+    );
+    await cdp.evaluate(`document.querySelector('input[name="scope"][value="resources"]').click()`);
+    await cdp.waitFor(
+      `location.search.includes('scope=resources') && document.querySelectorAll('#course-list .resource-result-item').length === 3`,
+    );
+    assert.equal(
+      dataRequests.filter((p) => p === '/data/site/resources.json').length,
+      1,
+      '首次进入资料模式只请求一次资料索引',
+    );
+
+    await setQuery('MATH1001 光学');
+    await cdp.waitFor(
+      `new URLSearchParams(location.search).get('q') === 'MATH1001 光学' && document.querySelectorAll('#course-list .resource-result-item').length === 1`,
+    );
+    assert.equal(
+      await cdp.evaluate(
+        `document.querySelector('#course-list .resource-result-item')?.dataset.resourceId`,
+      ),
+      'res-m1001-optics',
+      'MATH1001 光学 只返回该课含光学的资料，不丢关键词也不混入其他课',
+    );
+    assert.equal(
+      dataRequests.filter((p) => p === '/data/site/resources.json').length,
+      1,
+      '资料索引在后续输入中复用内存缓存',
+    );
+
+    await setQuery('MATH1001 2020 解答');
+    await cdp.waitFor(
+      `new URLSearchParams(location.search).get('q') === 'MATH1001 2020 解答' && document.querySelectorAll('#course-list .resource-result-item').length === 1`,
+    );
+    assert.equal(
+      await cdp.evaluate(
+        `document.querySelector('#course-list .resource-result-item')?.dataset.resourceId`,
+      ),
+      'res-m1001-2020',
+      '课号、年份词与解答条件须在同一条资料上同时满足',
+    );
+
+    // 预置「仅看含解答」偏好，验证跳转无解答资料深链时自动恢复显示并高亮定位。
+    await setQuery('MATH1001 光学');
+    await cdp.waitFor(
+      `new URLSearchParams(location.search).get('q') === 'MATH1001 光学' && document.querySelector('#course-list .resource-result-item')?.dataset.resourceId === 'res-m1001-optics'`,
+    );
+    await cdp.evaluate(`localStorage.setItem('ustc-course-nav.course.only-solution', 'true')`);
+    await cdp.evaluate(`document.querySelector('#course-list .resource-result-link').click()`);
+
+    const anchor = resourceAnchorId('res-m1001-optics');
+    await cdp.waitFor(`(() => {
+      const target = document.getElementById(${JSON.stringify(anchor)});
+      return document.body.dataset.page === 'course' && location.hash === ${JSON.stringify(`#${anchor}`)} && target && !target.hidden;
+    })()`);
+    const landing = await cdp.evaluate(`(() => {
+      const anchor = ${JSON.stringify(anchor)};
+      const target = document.getElementById(anchor);
+      const card = target?.querySelector('.resource');
+      const back = document.querySelector('.breadcrumb a');
+      return {
+        hasAnchorClass: Boolean(target?.classList.contains('is-anchor-target')),
+        sameIdCount: document.querySelectorAll('[id="' + anchor + '"]').length,
+        outlineStyle: card ? getComputedStyle(card).outlineStyle : '',
+        backScope: back ? new URL(back.getAttribute('href'), location.origin).searchParams.get('scope') : null,
+        backQ: back ? new URL(back.getAttribute('href'), location.origin).searchParams.get('q') : null,
+      };
+    })()`);
+    assert.equal(landing.hasAnchorClass, true, '深链目标卡片带有定位 class');
+    assert.equal(landing.sameIdCount, 1, '页面内资料锚点 id 唯一');
+    assert.equal(landing.outlineStyle, 'solid', '定位卡片有高亮边框');
+    assert.equal(landing.backScope, 'resources', '返回链接保留资料检索范围');
+    assert.equal(landing.backQ, 'MATH1001 光学');
+
+    // 返回首页后验证资源模式无结果时的「切回搜课程」恢复按钮。
+    await cdp.evaluate(`document.querySelector('.breadcrumb a').click()`);
+    await cdp.waitFor(
+      `document.body.dataset.page === 'index' && document.querySelector('input[name="scope"][value="resources"]').checked`,
+    );
+    await setQuery('不存在的资料词qwe');
+    await cdp.waitFor(
+      `!document.querySelector('#no-results').hidden && document.querySelector('#no-results-actions [data-switch-scope="courses"]')`,
+    );
+    await cdp.evaluate(
+      `document.querySelector('#no-results-actions [data-switch-scope="courses"]').click()`,
+    );
+    await cdp.waitFor(
+      `document.querySelector('input[name="scope"][value="courses"]').checked && !new URLSearchParams(location.search).has('scope')`,
+    );
   },
 );

@@ -1,4 +1,10 @@
-import { allExamYears, courseDataPath, courseInventory } from '../../site/assets/search.mjs';
+import {
+  allExamYears,
+  courseDataPath,
+  courseInventory,
+  normalizeResourceType,
+  resourceYears,
+} from '../../site/assets/search.mjs';
 import { normalizedHttpUrl } from './link-coverage.mjs';
 
 export function buildPageData(catalog) {
@@ -25,6 +31,7 @@ export function buildPageData(catalog) {
     courses,
     exam_years: allExamYears(courses),
   };
+  const resourceIndex = buildResourceIndex(catalog);
   const tagLabels = new Map(tags.map((tag) => [tag.id, tag]));
   const sourceNames = new Map(catalog.sources.map(({ id, name }) => [id, name]));
 
@@ -58,5 +65,45 @@ export function buildPageData(catalog) {
       links,
     };
   }
-  return { index, courseFiles, courseData };
+  return { index, courseFiles, courseData, resourceIndex };
+}
+
+/**
+ * 供首页「搜资料」按需加载的紧凑资料投影：只保留匹配与定位所需字段，不带入口列表与长说明。
+ * 同一资料跨多课时按 id 合并并记录全部归属课号，排序稳定保证构建字节一致。
+ */
+function buildResourceIndex(catalog) {
+  const byId = new Map();
+  for (const course of catalog.courses) {
+    for (const resource of course.resources ?? []) {
+      let item = byId.get(resource.id);
+      if (!item) {
+        item = {
+          id: resource.id,
+          codes: [],
+          type: normalizeResourceType(resource.type),
+          title: resource.title,
+        };
+        const years = resourceYears(resource);
+        if (years.length) item.years = years;
+        const examKind = resource.coverage?.exam_kind;
+        if (examKind && examKind !== 'unknown') item.ek = examKind;
+        if (
+          resource.coverage?.has_solutions === true ||
+          (resource.locations ?? []).some((location) => location.role === 'solution')
+        ) {
+          item.sol = true;
+        }
+        if (Array.isArray(resource.authors) && resource.authors.length) {
+          item.by = resource.authors.join(' ');
+        }
+        byId.set(resource.id, item);
+      }
+      if (!item.codes.includes(course.code)) item.codes.push(course.code);
+    }
+  }
+  const resources = [...byId.values()]
+    .map((item) => ({ ...item, codes: [...item.codes].sort() }))
+    .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  return { schema_version: catalog.schema_version, resources };
 }

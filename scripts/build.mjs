@@ -751,6 +751,7 @@ async function main() {
     DOCS_RELATIVE,
     DIST_LICENSE_RELATIVE,
     'dist/data/site/index.json',
+    'dist/data/site/resources.json',
     ...Array.from(pageData.courseFiles.keys(), (file) => `dist/${file}`),
     ...(!selfHosted ? ['dist/data/repo-traffic.json'] : []),
     'dist/sources.html',
@@ -786,6 +787,10 @@ async function main() {
     } else await copyFile(source, target);
   }
   await writeText(absolute('dist/data/site/index.json'), `${JSON.stringify(pageData.index)}\n`);
+  await writeText(
+    absolute('dist/data/site/resources.json'),
+    `${JSON.stringify(pageData.resourceIndex)}\n`,
+  );
   await mkdir(absolute('dist/data/site/courses'), { recursive: true });
   for (const [file, course] of pageData.courseFiles) {
     await writeFile(
